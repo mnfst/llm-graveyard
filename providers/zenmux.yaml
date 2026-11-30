@@ -1,0 +1,9 @@
+name: ZenMux
+host: zenmux.ai
+site: https://zenmux.ai
+category: inference
+sources:
+  - kind: changelog
+    url: https://zenmux.ai/changelog
+  - kind: models_dev
+    url: https://models.dev/api.json#zenmux

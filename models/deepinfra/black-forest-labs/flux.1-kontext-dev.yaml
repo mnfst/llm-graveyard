@@ -1,0 +1,15 @@
+model: black-forest-labs/flux.1-kontext-dev
+title: black-forest-labs/flux.1-kontext-dev stops working
+outcome: fails
+shutdown_on: 2026-10-08
+replacement: Move to black-forest-labs/FLUX-2-dev, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model black-forest-labs/flux.1-kontext-dev on October 8, 2026. Calls
+  specifying this model fail since that date.
+migration_guide: Move to black-forest-labs/FLUX-2-dev, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T04:07:52.787Z

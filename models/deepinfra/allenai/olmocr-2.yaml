@@ -1,0 +1,16 @@
+model: allenai/olmocr-2
+title: allenai/olmocr-2 stops working
+outcome: fails
+shutdown_on: 2026-05-07
+replacement: Move to google/gemma-4-31B-it, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model allenai/olmocr-2 on May 7, 2026. Requests specifying model
+  allenai/olmocr-2 fail since that date. The endpoint no longer serves responses for this model
+  identifier.
+migration_guide: Move to google/gemma-4-31B-it, which DeepInfra recommends as the replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T08:56:44.270Z

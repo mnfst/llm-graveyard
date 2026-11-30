@@ -1,0 +1,10 @@
+model: claude-opus-4-5
+title: claude-opus-4-5 stops working
+outcome: fails
+shutdown_on: 2027-01-22
+source:
+  kind: model_deprecations
+  url: >-
+    https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models
+published_at: 2026-11-25T22:49:10.536Z
+updated_at: 2026-11-25T22:49:10.536Z

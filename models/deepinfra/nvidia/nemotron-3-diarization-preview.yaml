@@ -1,0 +1,15 @@
+model: nvidia/nemotron-3-diarization-preview
+title: nvidia/nemotron-3-diarization-preview stops working
+outcome: fails
+shutdown_on: 2026-09-25
+replacement: Move to nvidia/Nemotron-3-Diarization, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model nvidia/nemotron-3-diarization-preview on September 25, 2026. Calls
+  targeting this model fail since that date.
+migration_guide: Move to nvidia/Nemotron-3-Diarization, recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T07:07:36.885Z

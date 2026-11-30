@@ -1,0 +1,8 @@
+model: kimi-k2-thinking
+title: kimi-k2-thinking is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-10-19T18:50:22.396Z
+updated_at: 2026-10-19T18:50:22.396Z

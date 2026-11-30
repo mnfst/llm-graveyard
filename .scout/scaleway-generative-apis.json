@@ -1,0 +1,217 @@
+{
+  "logo": "c9547825e6258ccaf97602787045e8efbe312fa892e7816b0ee5694508f4dfa8",
+  "models": {
+    "deepseek-r1-distill-llama-70b": {
+      "announced_on": "2026-01-16",
+      "model": "deepseek-r1-distill-llama-70b",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Deepseek; Model string: deepseek-r1-distill-llama-70b; Deprecation date: January 16, 2026; EOL date: April 16, 2026; Requests routed to model: llama-3.3-70b-instruct",
+      "shutdown_on": "2026-04-16",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "deepseek-r1-distill-llama-70b stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "devstral-2-123b-instruct-2512": {
+      "announced_on": "2026-07-01",
+      "model": "devstral-2-123b-instruct-2512",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Mistral; Model string: devstral-2-123b-instruct-2512; Deprecation date: July 1, 2026; EOL date: August 1, 2026; Requests routed to model: qwen3.5-397b-a17b",
+      "shutdown_on": "2026-08-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "devstral-2-123b-instruct-2512 stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "devstral-small-2505": {
+      "announced_on": "2025-08-14",
+      "model": "devstral-small-2505",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Mistral; Model string: devstral-small-2505; Deprecation date: August 14, 2025; EOL date: November 14, 2025; Requests routed to model: qwen3-coder-30b-a3b-instruct",
+      "shutdown_on": "2025-11-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "devstral-small-2505 stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "gemma-3-27b-it": {
+      "announced_on": "2026-07-01",
+      "model": "gemma-3-27b-it",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Google; Model string: gemma-3-27b-it; Deprecation date: July 1, 2026; EOL date: August 1, 2026; Requests routed to model: gemma-4-26b-a4b-it",
+      "shutdown_on": "2026-08-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "gemma-3-27b-it stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "glm-5.2": {
+      "announced_on": "2026-10-16",
+      "model": "glm-5.2",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Z.ai; Model string: glm-5.2; Deprecation date: October 16, 2026; EOL date: November 16, 2026; Requests routed to model: glm-5.3",
+      "shutdown_on": "2026-11-16",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "glm-5.2 stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "holo2-30b-a3b": {
+      "announced_on": "2026-07-09",
+      "model": "holo2-30b-a3b",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: H Company; Model string: holo2-30b-a3b; Deprecation date: July 9, 2026; EOL date: August 9, 2026; Requests routed to model: qwen3.6-35b-a3b",
+      "shutdown_on": "2026-08-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "holo2-30b-a3b stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "llama-3.1-70b-instruct": {
+      "announced_on": "2025-02-25",
+      "model": "llama-3.1-70b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Meta; Model string: llama-3.1-70b-instruct; Deprecation date: February 25, 2025; EOL date: May 25, 2025; Requests routed to model: llama-3.3-70b-instruct",
+      "shutdown_on": "2025-05-25",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "llama-3.1-70b-instruct stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "mistral-nemo-instruct-2407": {
+      "announced_on": "2026-01-16",
+      "model": "mistral-nemo-instruct-2407",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Mistral; Model string: mistral-nemo-instruct-2407; Deprecation date: January 16, 2026; EOL date: April 16, 2026; Requests routed to model: mistral-small-3.2-24b-instruct-2506",
+      "shutdown_on": "2026-04-16",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "mistral-nemo-instruct-2407 stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "mistral-small-3.1-24b-instruct-2503": {
+      "announced_on": "2025-08-14",
+      "model": "mistral-small-3.1-24b-instruct-2503",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Mistral; Model string: mistral-small-3.1-24b-instruct-2503; Deprecation date: August 14, 2025; EOL date: November 14, 2025; Requests routed to model: mistral-small-3.2-24b-instruct-2506",
+      "shutdown_on": "2025-11-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "mistral-small-3.1-24b-instruct-2503 stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "pixtral-12b-2409": {
+      "announced_on": "2026-07-01",
+      "model": "pixtral-12b-2409",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Mistral; Model string: pixtral-12b-2409; Deprecation date: July 1, 2026; EOL date: October 1, 2026; Requests routed to model: mistral-small-3.2-24b-instruct-2506",
+      "shutdown_on": "2026-10-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "pixtral-12b-2409 stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "qwen2.5-coder-32b-instruct": {
+      "announced_on": "2025-08-14",
+      "model": "qwen2.5-coder-32b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Qwen; Model string: qwen2.5-coder-32b-instruct; Deprecation date: August 14, 2025; EOL date: November 14, 2025; Requests routed to model: qwen3-coder-30b-a3b-instruct",
+      "shutdown_on": "2025-11-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "qwen2.5-coder-32b-instruct stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "qwen3-coder-30b-a3b-instruct": {
+      "announced_on": "2026-07-01",
+      "model": "qwen3-coder-30b-a3b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Qwen; Model string: qwen3-coder-30b-a3b-instruct; Deprecation date: July 1, 2026; EOL date: October 1, 2026; Requests routed to model: qwen3.6-35b-a3b",
+      "shutdown_on": "2026-10-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "qwen3-coder-30b-a3b-instruct stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "sentence-t5-xxl": {
+      "announced_on": "2024-11-26",
+      "model": "sentence-t5-xxl",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: SBERT; Model string: sentence-t5-xxl; Deprecation date: November 26, 2024; EOL date: February 26, 2025; Requests routed to model: None",
+      "shutdown_on": "2025-02-26",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "sentence-t5-xxl stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    },
+    "voxtral-small-24b-2507": {
+      "announced_on": "2026-07-01",
+      "model": "voxtral-small-24b-2507",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:44.150Z",
+      "quote": "Provider: Mistral; Model string: voxtral-small-24b-2507; Deprecation date: July 1, 2026; EOL date: August 1, 2026; Requests routed to model: whisper-large-v3 ( /audio/transcription only)",
+      "shutdown_on": "2026-08-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      },
+      "title": "voxtral-small-24b-2507 stops working",
+      "updated_at": "2026-11-04T14:03:40.220Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.scaleway.ai",
+    "name": "Scaleway Generative APIs",
+    "site": "https://scaleway.ai",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#scaleway"
+      },
+      {
+        "kind": "model_deprecations",
+        "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
+      }
+    ]
+  }
+}

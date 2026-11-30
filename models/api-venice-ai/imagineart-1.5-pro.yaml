@@ -1,0 +1,17 @@
+model: ImagineArt 1.5 Pro
+title: ImagineArt 1.5 Pro is deprecated
+outcome: fails
+replacement: Use Ideogram V4 instead.
+summary: >-
+  The provider has deprecated the ImagineArt 1.5 Pro model without announcing a shutdown date. Calls
+  to model ImagineArt 1.5 Pro fail under this retirement. Developers currently sending requests to
+  this model need to prepare for outright failures as it is taken out of service.
+migration_guide: Use Ideogram V4 instead.
+text_by: writer
+quote: ImagineArt 1.5 Pro→replaced by [Ideogram V4](https://basehub.venice.ai/models/ideogram-v4)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:16.705Z

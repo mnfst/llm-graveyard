@@ -1,0 +1,20 @@
+model: claude-opus-4-1
+title: claude-opus-4-1 stops working
+outcome: fails
+shutdown_on: 2026-08-05
+replacement: claude-opus-5, named first, stops working on 2027-07-08. No replacement that holds is named yet.
+summary: >-
+  On August 5, 2026, Azure AI Foundry retired model claude-opus-4-1. Calls targeting this model fail
+  since that date. The retirement affects all requests specifying model claude-opus-4-1.
+migration_guide: >-
+  Migrate to claude-opus-5. Note that claude-opus-5 stops working on July 8, 2027, and no permanent
+  replacement is named yet.
+text_by: writer
+quote: >-
+  Model: claude-opus-4-1; Version: —; Lifecycle: Retired; Retirement date: 2026-08-05; Replacement:
+  claude-opus-5
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-05T12:45:58.959Z

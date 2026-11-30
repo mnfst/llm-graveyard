@@ -1,0 +1,8 @@
+name: Ofox
+host: api.ofox.ai
+site: https://ofox.ai
+category: inference
+changelog_url: https://ofox.ai/docs/changelog
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#ofox

@@ -1,0 +1,8 @@
+model: mistral-medium-latest
+title: mistral-medium-latest is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#mistral
+published_at: 2026-11-24T20:49:14.296Z
+updated_at: 2026-11-24T20:49:14.296Z

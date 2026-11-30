@@ -1,0 +1,29 @@
+model: gpt-4o-mini-tts-2025-03-20
+title: gpt-4o-mini-tts-2025-03-20 stops working
+outcome: fails
+shutdown_on: 2027-01-06
+replacement: Move to gpt-realtime-2.1-mini, recommended by OpenAI.
+replacement_change: >-
+  gpt-realtime-2.1-mini is not served on /v1/audio/speech: it runs only on the Realtime API
+  (/v1/realtime, over WebRTC or WebSocket). Audio comes back as base64 chunks in
+  response.output_audio.delta events (for example audio/pcm at 24 kHz), not as an mp3 or wav
+  response body.
+summary: >-
+  On January 6, 2027, model gpt-4o-mini-tts-2025-03-20 will be retired. Calls specifying this model
+  will fail after that date. This shutdown also applies to gpt-4o-mini-tts and
+  gpt-4o-mini-tts-2025-12-15.
+migration_guide: >-
+  Migrate to the recommended replacement gpt-realtime-2.1-mini. This transition requires more than
+  updating the model identifier, as gpt-realtime-2.1-mini is not served on /v1/audio/speech and runs
+  only on the Realtime API (/v1/realtime, over WebRTC or WebSocket). Audio returns as base64 chunks
+  in response.output_audio.delta events rather than as an mp3 or wav response body.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 6, 2027; Affected model: gpt-4o-mini-tts , gpt-4o-mini-tts-2025-03-20 ,
+  gpt-4o-mini-tts-2025-12-15; Status: Deprecated; Recommended replacement: gpt-realtime-2.1-mini;
+  Notice date: Oct 1, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T17:12:39.991Z

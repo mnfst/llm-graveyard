@@ -1,0 +1,21 @@
+model: qwen/qwen2-72b
+title: qwen/qwen2-72b stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.
+summary: >-
+  Together AI retired model qwen/qwen2-72b on July 29, 2026. Calls requesting this model fail since
+  that date. The removal applies to all requests sent to host api.together.xyz targeting this
+  identifier.
+migration_guide: >-
+  Move to meta-llama/Llama-3.3-70B-Instruct-Reference, which is recommended by Together AI as the
+  replacement.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: Qwen/Qwen2-72B; Suggested replacement:
+  meta-llama/Llama-3.3-70B-Instruct-Reference
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T17:51:42.300Z

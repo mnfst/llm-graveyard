@@ -1,0 +1,13 @@
+model: glm-5.2
+title: glm-5.2 stops working
+outcome: fails
+announced_on: 2026-10-16
+shutdown_on: 2026-11-16
+quote: >-
+  Provider: Z.ai; Model string: glm-5.2; Deprecation date: October 16, 2026; EOL date: November 16,
+  2026; Requests routed to model: glm-5.3
+source:
+  kind: model_deprecations
+  url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
+published_at: 2026-10-27T09:37:44.150Z
+updated_at: 2026-11-04T14:03:40.220Z

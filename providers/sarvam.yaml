@@ -1,0 +1,9 @@
+name: Sarvam
+host: api.sarvam.ai
+site: https://sarvam.ai
+category: inference
+sources:
+  - kind: changelog
+    url: https://docs.sarvam.ai/changelog
+  - kind: models_dev
+    url: https://models.dev/api.json#sarvam

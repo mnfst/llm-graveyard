@@ -1,0 +1,12 @@
+model: gpt-5.6-luna
+title: gpt-5.6-luna stops working
+outcome: fails
+shutdown_on: 2028-01-11
+quote: >-
+  Model: gpt-5.6-luna; Version: 2026-07-09; Lifecycle: GA; Retirement date: 2028-01-11; Replacement:
+  —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-04T01:19:54.141Z

@@ -1,0 +1,18 @@
+model: sora-2
+title: sora-2 stops working
+outcome: fails
+shutdown_on: 2026-07-15
+replacement: Move to 2025-12-08. sora-2, also named, stopped working on 2026-07-15.
+summary: >-
+  On July 15, 2026, the preview version 2025-10-06 of model sora-2 was retired. Calls targeting this
+  model version fail since that date. The retirement affects requests made under Azure AI Foundry.
+migration_guide: Move to sora-2 version 2025-12-08 as the replacement.
+text_by: writer
+quote: >-
+  Model: sora-2; Version: 2025-10-06; Lifecycle: Preview; Retirement date: 2026-07-15; Replacement:
+  sora-2 (2025-12-08)
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-06T00:50:04.067Z

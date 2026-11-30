@@ -1,0 +1,8 @@
+model: deepseek-v3.2
+title: deepseek-v3.2 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#iflowcn
+published_at: 2026-10-21T20:27:14.127Z
+updated_at: 2026-10-21T20:27:14.127Z

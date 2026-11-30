@@ -1,0 +1,21 @@
+model: eleven_turbo_v2_5
+title: eleven_turbo_v2_5 is deprecated
+outcome: fails
+replacement: Move to eleven_flash_v2_5, recommended by ElevenLabs.
+summary: >-
+  ElevenLabs has deprecated model eleven_turbo_v2_5 without a shutdown date. Calls requesting this
+  model will fail once retirement takes effect. This deprecation impacts requests sent to
+  api.elevenlabs.io using model eleven_turbo_v2_5.
+migration_guide: Move to eleven_flash_v2_5, as recommended by ElevenLabs.
+text_by: writer
+quote: >-
+  Model ID: eleven_turbo_v2_5; Description: First generation low-latency model (outclassed by Flash
+  models); Languages: en , ja , zh , de , hi , fr , ko , pt , it , es , id , nl , tr , fil , pl , sv
+  , bg , ro , ar , cs , el , fi , hr , ms , sk , da , ta , uk , ru , hu , no , vi; Replacement model
+  suggestion: eleven_flash_v2_5
+source:
+  kind: model_deprecations
+  url: https://elevenlabs.io/docs/models
+shortfall: []
+published_at: 2026-10-19T18:50:13.413Z
+updated_at: 2026-11-07T07:34:14.135Z

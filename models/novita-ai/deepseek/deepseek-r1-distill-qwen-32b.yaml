@@ -1,0 +1,18 @@
+model: deepseek/deepseek-r1-distill-qwen-32b
+title: deepseek/deepseek-r1-distill-qwen-32b stops working
+outcome: fails
+shutdown_on: 2026-01-08
+replacement: Move to deepseek/deepseek-r1-0528, recommended by Novita.
+summary: >-
+  Calls to model deepseek/deepseek-r1-distill-qwen-32b fail since January 8, 2026. Novita AI retired
+  the model on that date, and requests targeting it no longer succeed.
+migration_guide: Move to deepseek/deepseek-r1-0528, recommended by Novita.
+text_by: writer
+quote: >-
+  Deprecated model: deepseek/deepseek-r1-distill-qwen-32b; Recommended alternatives:
+  deepseek/deepseek-r1-0528
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T17:02:16.199Z

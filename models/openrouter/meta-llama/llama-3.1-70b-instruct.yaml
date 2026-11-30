@@ -1,0 +1,17 @@
+model: meta-llama/llama-3.1-70b-instruct
+title: meta-llama/llama-3.1-70b-instruct stops working
+outcome: fails
+shutdown_on: 2026-11-03
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  Requests using model meta-llama/llama-3.1-70b-instruct fail since November 3, 2026. OpenRouter
+  shut down the model on that day, and subsequent calls to it no longer succeed.
+migration_guide: >-
+  OpenRouter stopped serving this model, so you must update your code to point to another model it
+  lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-10-28T03:37:38.733Z
+updated_at: 2026-11-04T22:07:41.908Z

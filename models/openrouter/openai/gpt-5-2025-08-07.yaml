@@ -1,0 +1,15 @@
+model: openai/gpt-5-2025-08-07
+title: openai/gpt-5-2025-08-07 stops working
+outcome: fails
+shutdown_on: 2026-12-11
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On December 11, 2026, the model openai/gpt-5-2025-08-07 will stop working on OpenRouter. Requests
+  specifying model openai/gpt-5-2025-08-07 will fail after this date.
+migration_guide: OpenRouter stops serving it, so update your requests to another model that it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-11-12T14:13:05.167Z
+updated_at: 2026-11-12T15:12:02.859Z

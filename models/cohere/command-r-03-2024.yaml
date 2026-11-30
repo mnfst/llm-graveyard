@@ -1,28 +1,15 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: cohere
 model: command-r-03-2024
-name: Command R (03-2024)
-description: >-
-  The model that put Cohere on the map for retrieval-augmented generation, with
-  citations and connectors built into the chat API rather than bolted on. Cohere
-  deprecated it on 15 September 2025 and has not published a shutdown date. Under
-  Cohere's own policy the date is assigned at deprecation time; here it was not,
-  so the id is closed to new customers and still answering for existing ones.
-aliases:
-  - command-r
-deprecated_on: 2025-09-15
-status: deprecated
-replacements:
-  - provider: cohere
-    model: command-r-08-2024
-    recommended: true
-    note: >-
-      Cohere also names command-r-plus-08-2024 and command-a-03-2025. Whichever
-      you pick, the connectors parameter went away in the same announcement, so a
-      RAG integration built on managed connectors needs rewriting rather than
-      repointing.
-sources:
-  - url: https://docs.cohere.com/docs/deprecations
-    title: Cohere deprecations
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+title: command-r-03-2024 stops working
+outcome: fails
+shutdown_on: 2025-09-15
+replacement: Move to command-r-08-2024 or command-r-plus-08-2024 or command-a-03-2025, recommended by Cohere.
+summary: >-
+  Cohere retired model command-r-03-2024 on September 15, 2025. Requests specifying model
+  command-r-03-2024 fail since that date.
+migration_guide: Cohere recommends moving to command-r-08-2024, command-r-plus-08-2024, or command-a-03-2025.
+text_by: writer
+source:
+  kind: model_deprecations
+  url: https://docs.cohere.com/docs/deprecations
+published_at: 2026-10-20T10:30:28.787Z
+updated_at: 2026-11-06T23:33:56.409Z

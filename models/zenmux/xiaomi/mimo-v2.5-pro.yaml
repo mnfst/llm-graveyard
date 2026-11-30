@@ -1,0 +1,8 @@
+model: xiaomi/mimo-v2.5-pro
+title: xiaomi/mimo-v2.5-pro is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#zenmux
+published_at: 2026-10-21T20:25:36.337Z
+updated_at: 2026-10-21T20:25:36.337Z

@@ -1,0 +1,16 @@
+model: qwen3.6-27b
+title: qwen3.6-27b stops working
+outcome: fails
+shutdown_on: 2027-02-10
+replacement: "OVHcloud AI Endpoints stops serving it: move to another model it lists."
+summary: >-
+  OVHcloud AI Endpoints will retire model qwen3.6-27b on February 10, 2027. Calls targeting this
+  model will fail after that day. Ensure you update any integrations using model qwen3.6-27b before
+  the retirement date to avoid service disruptions.
+migration_guide: OVHcloud AI Endpoints stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2
+published_at: 2026-11-10T18:13:27.389Z
+updated_at: 2026-11-10T19:11:58.148Z

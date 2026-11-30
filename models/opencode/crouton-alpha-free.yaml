@@ -1,0 +1,8 @@
+model: crouton-alpha-free
+title: crouton-alpha-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-11-10T10:12:46.619Z
+updated_at: 2026-11-10T10:12:46.619Z

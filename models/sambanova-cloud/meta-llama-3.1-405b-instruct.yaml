@@ -1,0 +1,18 @@
+model: meta-llama-3.1-405b-instruct
+title: meta-llama-3.1-405b-instruct stops working
+outcome: fails
+shutdown_on: 2025-06-25
+replacement: "Recommended by SambaNova: DeepSeek-V3-0324, Meta-Llama-3.3-70B-Instruct."
+summary: >-
+  SambaNova Cloud retired the model meta-llama-3.1-405b-instruct on June 25, 2025. API requests
+  targeting this model fail since that day.
+migration_guide: Switch calls to the recommended replacements DeepSeek-V3-0324 or Meta-Llama-3.3-70B-Instruct.
+text_by: writer
+quote: >-
+  Model ID: Meta-Llama-3.1-405B-Instruct; Removal date: 6/25/2025; Recommended replacement:
+  DeepSeek-V3-0324 , Meta-Llama-3.3-70B-Instruct
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-07T01:34:06.773Z

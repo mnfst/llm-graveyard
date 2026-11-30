@@ -1,0 +1,12 @@
+name: DeepInfra
+host: api.deepinfra.com
+site: https://deepinfra.com
+category: inference
+changelog_url: https://docs.deepinfra.com/api-reference/introduction
+sources:
+  - kind: gateway_models
+    url: https://api.deepinfra.com/models/list
+  - kind: openapi
+    url: https://api.deepinfra.com/openapi.json
+  - kind: models_dev
+    url: https://models.dev/api.json#deepinfra

@@ -1,0 +1,19 @@
+model: music_v1
+title: music_v1 stops working
+outcome: fails
+shutdown_on: 2027-01-31
+replacement: Move to music_v2_5, recommended by ElevenLabs.
+summary: >-
+  On January 31, 2027, the music_v1 model will be retired. Calls targeting model music_v1 will fail
+  after this date. This affects first-generation music generation requests across supported
+  languages.
+migration_guide: Switch your requests to use music_v2_5 instead, as recommended by ElevenLabs.
+text_by: writer
+quote: >-
+  Model ID: music_v1; Description: First generation music generation (outclassed by v2 models);
+  Languages: en , es , de , ja , and more; Replacement model suggestion: music_v2_5
+source:
+  kind: model_deprecations
+  url: https://elevenlabs.io/docs/models
+published_at: 2026-11-03T04:27:21.500Z
+updated_at: 2026-11-04T06:15:16.228Z

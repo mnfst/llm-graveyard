@@ -1,0 +1,21 @@
+model: baidu/ernie-4.5-21b-a3b
+title: baidu/ernie-4.5-21b-a3b stops working
+outcome: fails
+shutdown_on: 2026-05-22
+replacement: Move to qwen/qwen3.5-35b-a3b, qwen/qwen3.6-35b-a3b, recommended by Novita.
+summary: >-
+  Novita AI retired the model baidu/ernie-4.5-21b-a3b on May 22, 2026. Requests specifying this
+  model fail since that date. The change affects all callers sending requests to model
+  baidu/ernie-4.5-21b-a3b on api.novita.ai.
+migration_guide: >-
+  Switch your requests to qwen/qwen3.5-35b-a3b or qwen/qwen3.6-35b-a3b, which are recommended
+  alternatives.
+text_by: writer
+quote: >-
+  Deprecated model: baidu/ernie-4.5-21B-a3b; Recommended alternatives: qwen/qwen3.5-35b-a3b,
+  qwen/qwen3.6-35b-a3b
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T06:50:08.344Z

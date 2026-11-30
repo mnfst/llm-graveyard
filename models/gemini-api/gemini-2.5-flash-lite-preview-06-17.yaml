@@ -1,0 +1,16 @@
+model: gemini-2.5-flash-lite-preview-06-17
+title: gemini-2.5-flash-lite-preview-06-17 stops working
+outcome: fails
+announced_on: 2025-11-04
+shutdown_on: 2025-11-18
+quote: |-
+  November 18th:
+
+  - gemini-2.5-flash-lite-preview-06-17
+
+  - gemini-2.5-flash-preview-05-20
+source:
+  kind: changelog
+  url: https://ai.google.dev/gemini-api/docs/changelog
+published_at: 2026-10-18T07:00:14.655Z
+updated_at: 2026-10-28T19:19:41.274Z

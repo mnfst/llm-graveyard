@@ -1,0 +1,12 @@
+model: togethercomputer/redpajama-incite-instruct-3b-v1
+title: togethercomputer/redpajama-incite-instruct-3b-v1 stops working
+outcome: fails
+shutdown_on: 2024-08-22
+quote: >-
+  Removal date: 2024-08-22; Model: togethercomputer/RedPajama-INCITE-Instruct-3B-v1; Supported by
+  on-demand dedicated endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

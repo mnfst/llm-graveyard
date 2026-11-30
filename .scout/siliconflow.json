@@ -1,0 +1,140 @@
+{
+  "logo": "97b04b1e6d7049b375c933f65dd7ce841e77966b76cae7ac1681119b82711bc6",
+  "models": {
+    "deepseek-ai/deepseek-coder-v2-instruct": {
+      "announced_on": "2024-10-09",
+      "migration_guide": "Migrate your calls to other models available on the platform.",
+      "model": "deepseek-ai/DeepSeek-Coder-V2-Instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-24T07:56:45.566Z",
+      "quote": "To provide more stable, high-quality, and sustainable services, the following models will be offline on November 22, 2024: - deepseek-ai/DeepSeek-Coder-V2-Instruct",
+      "replacement": "Please migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-11-22",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "On November 22, 2024, model deepseek-ai/DeepSeek-Coder-V2-Instruct was taken offline. Calls targeting model deepseek-ai/DeepSeek-Coder-V2-Instruct fail since that date. The change was made to deliver more sustainable services across the platform.",
+      "text_by": "writer",
+      "title": "deepseek-ai/DeepSeek-Coder-V2-Instruct stops working",
+      "updated_at": "2026-11-24T08:49:16.375Z"
+    },
+    "pro/01-ai/yi-1.5-6b-chat": {
+      "announced_on": "2024-10-09",
+      "migration_guide": "Migrate your requests to other models available on the platform.",
+      "model": "Pro/01-ai/Yi-1.5-6B-Chat",
+      "outcome": "fails",
+      "published_at": "2026-11-24T07:56:45.566Z",
+      "quote": "To provide more stable, high-quality, and sustainable services, the following models will be offline on November 22, 2024: - Pro/01-ai/Yi-1.5-6B-Chat",
+      "replacement": "Please migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-11-22",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow took model Pro/01-ai/Yi-1.5-6B-Chat offline on November 22, 2024. Requests using this model fail since that date. The change affects all calls referencing model Pro/01-ai/Yi-1.5-6B-Chat directly.",
+      "text_by": "writer",
+      "title": "Pro/01-ai/Yi-1.5-6B-Chat stops working",
+      "updated_at": "2026-11-24T08:49:24.345Z"
+    },
+    "pro/01-ai/yi-1.5-9b-chat-16k": {
+      "announced_on": "2024-10-09",
+      "migration_guide": "Migrate your calls to other models available on the platform.",
+      "model": "Pro/01-ai/Yi-1.5-9B-Chat-16K",
+      "outcome": "fails",
+      "published_at": "2026-11-24T07:56:45.566Z",
+      "quote": "To provide more stable, high-quality, and sustainable services, the following models will be offline on November 22, 2024: - Pro/01-ai/Yi-1.5-9B-Chat-16K",
+      "replacement": "Please migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-11-22",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "On November 22, 2024, model Pro/01-ai/Yi-1.5-9B-Chat-16K was taken offline. Requests specifying model Pro/01-ai/Yi-1.5-9B-Chat-16K fail since that date. The change was announced on October 9, 2024.",
+      "text_by": "writer",
+      "title": "Pro/01-ai/Yi-1.5-9B-Chat-16K stops working",
+      "updated_at": "2026-11-24T08:48:52.258Z"
+    },
+    "pro/internlm/internlm2_5-7b-chat": {
+      "announced_on": "2024-10-09",
+      "migration_guide": "Migrate your requests to other models available on the platform.",
+      "model": "Pro/internlm/internlm2_5-7b-chat",
+      "outcome": "fails",
+      "published_at": "2026-11-24T07:56:45.566Z",
+      "quote": "To provide more stable, high-quality, and sustainable services, the following models will be offline on November 22, 2024: - Pro/internlm/internlm2_5-7b-chat",
+      "replacement": "Please migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-11-22",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow took model Pro/internlm/internlm2_5-7b-chat offline on November 22, 2024. Requests specifying model Pro/internlm/internlm2_5-7b-chat fail since that date. The retirement was announced on October 9, 2024.",
+      "text_by": "writer",
+      "title": "Pro/internlm/internlm2_5-7b-chat stops working",
+      "updated_at": "2026-11-24T08:48:46.376Z"
+    },
+    "pro/moonshotai/kimi-k2.5": {
+      "model": "pro/moonshotai/kimi-k2.5",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:25:04.689Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#siliconflow-cn"
+      },
+      "title": "pro/moonshotai/kimi-k2.5 is deprecated",
+      "updated_at": "2026-10-21T20:25:04.689Z"
+    },
+    "pro/thudm/chatglm3-6b": {
+      "announced_on": "2024-10-09",
+      "migration_guide": "Migrate to other models available on the platform as soon as possible.",
+      "model": "Pro/THUDM/chatglm3-6b",
+      "outcome": "fails",
+      "published_at": "2026-11-24T07:56:45.566Z",
+      "quote": "To provide more stable, high-quality, and sustainable services, the following models will be offline on November 22, 2024: - Pro/THUDM/chatglm3-6b",
+      "replacement": "Please migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-11-22",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow took the model Pro/THUDM/chatglm3-6b offline on November 22, 2024. Requests specifying model Pro/THUDM/chatglm3-6b fail since that date. The change was announced on October 9, 2024.",
+      "text_by": "writer",
+      "title": "Pro/THUDM/chatglm3-6b stops working",
+      "updated_at": "2026-11-24T08:48:38.550Z"
+    },
+    "qwen/qwen2-57b-a14b-instruct": {
+      "announced_on": "2024-10-09",
+      "migration_guide": "Migrate your integrations to other models available on the platform as soon as possible.",
+      "model": "Qwen/Qwen2-57B-A14B-Instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-24T07:56:45.566Z",
+      "quote": "To provide more stable, high-quality, and sustainable services, the following models will be offline on November 22, 2024: - Qwen/Qwen2-57B-A14B-Instruct",
+      "replacement": "Please migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-11-22",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow took model Qwen/Qwen2-57B-A14B-Instruct offline on November 22, 2024. Requests specifying this model fail since that day. The change affects all API calls directed to model Qwen/Qwen2-57B-A14B-Instruct on api.siliconflow.cn.",
+      "text_by": "writer",
+      "title": "Qwen/Qwen2-57B-A14B-Instruct stops working",
+      "updated_at": "2026-11-24T08:48:49.519Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.siliconflow.cn",
+    "name": "SiliconFlow",
+    "site": "https://siliconflow.cn",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#siliconflow-cn"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+# Where the catalogue's pages live: every URL the build writes starts here.
+site_url: https://manifest.build
+
+# Where modeldeprecations.dev, the catalogue's first address, redirects to.
+# okapi.bot has the pages at the same paths until manifest.build does: delete
+# this line the day the pages are live on manifest.build.
+redirect_site_url: https://www.okapi.bot
+
+# A shutdown this many days away, or fewer, is "imminent" (Manifest's gateway
+# raises a notification at that point).
+imminent_days: 30
+
+# Providers the scout follows that are not AI model providers: their "models"
+# are something else (file templates, server types). Never imported.
+exclude_providers:
+  - box-api
+  - hetzner-cloud-api
+  - pinecone-api
+  - shotstack-api

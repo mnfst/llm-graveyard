@@ -1,0 +1,12 @@
+model: claude-fable-5-1
+title: claude-fable-5-1 stops working
+outcome: fails
+shutdown_on: 2027-12-07
+quote: >-
+  Model: claude-fable-5-1; Version: 1; Lifecycle: Preview; Retirement date: 2027-12-07; Replacement:
+  —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-19T12:53:03.610Z

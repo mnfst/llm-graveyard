@@ -1,24 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-5.1-codex-mini
-name: GPT-5.1 Codex mini
-description: >-
-  The small Codex model for editor-loop completions, where a 200ms difference in
-  latency is more valuable than a smarter answer. Retired July 23, 2026.
-deprecated_on: 2026-04-22
+title: gpt-5.1-codex-mini stops working
+outcome: fails
 shutdown_on: 2026-07-23
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-5.6-terra,
-      recommended: true,
-      note: "OpenAI names Terra rather than a Codex id here. For editor-latency work gpt-5.3-codex-spark is the closer fit.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-terra, recommended by OpenAI.
+summary: >-
+  On July 23, 2026, OpenAI retired model gpt-5.1-codex-mini. Requests sent to model
+  gpt-5.1-codex-mini fail since that date.
+migration_guide: Move to gpt-5.6-terra, recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jul 23, 2026; Affected model or feature: gpt-5.1-codex-mini; Listed replacement:
+  gpt-5.6-terra; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:11:56.463Z

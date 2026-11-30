@@ -1,0 +1,30 @@
+name: MiniMax
+host: api.minimax.io
+site: https://minimax.io
+category: identity
+aliases:
+  - minimax
+sources:
+  - kind: changelog
+    url: https://platform.minimax.io/docs/release-notes/apis
+  - kind: openapi
+    url: https://platform.minimax.io/docs/api-reference/file/management/api/openapi.json
+  - kind: openapi
+    url: https://platform.minimax.io/docs/api-reference/models/anthropic/api/list-models.json
+  - kind: openapi
+    url: https://platform.minimax.io/docs/api-reference/speech/t2a/api/openapi.json
+  - kind: openapi
+    url: https://platform.minimax.io/docs/api-reference/speech/t2a-async/api/openapi.json
+  - kind: openapi
+    url: https://platform.minimax.io/docs/api-reference/speech/voice-management/api/openapi.json
+  - kind: openapi
+    url: https://platform.minimax.io/docs/api-reference/text/api/openapi-chat-anthropic.json
+  - kind: openapi
+    url: https://platform.minimax.io/docs/api-reference/text/api/openapi-chat-openai.json
+  - kind: models_dev
+    url: https://models.dev/api.json#minimax
+errors:
+  - body: >-
+      {"type":"error","error":{"type":"bad_request_error","message":"invalid params, unknown model
+      '{model}' (2013)","http_code":"400"}}
+    status: 400

@@ -1,0 +1,10 @@
+model: qwen3-vl-8b-instruct
+title: qwen3-vl-8b-instruct stops working
+outcome: fails
+shutdown_on: 2026-10-10
+replacement: Move to qwen3.6-flash.
+source:
+  kind: models_dev
+  url: https://modeldeprecations.dev/api/v1/models.json?provider=alibaba
+published_at: 2026-10-15T08:22:36.564Z
+updated_at: 2026-10-15T08:22:36.564Z

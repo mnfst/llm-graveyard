@@ -1,0 +1,15 @@
+model: google/gemma-2-27b-it
+title: google/gemma-2-27b-it stops working
+outcome: fails
+shutdown_on: 2025-04-01
+replacement: Move to google/gemma-3-27b-it, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model google/gemma-2-27b-it on April 1, 2025. Calls using model
+  google/gemma-2-27b-it fail since that date.
+migration_guide: Move to google/gemma-3-27b-it, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-07T03:34:02.622Z

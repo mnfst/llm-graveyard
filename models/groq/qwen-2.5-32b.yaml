@@ -1,0 +1,24 @@
+model: qwen-2.5-32b
+title: qwen-2.5-32b stops working
+outcome: fails
+shutdown_on: 2025-04-14
+replacement: >-
+  Move to openai/gpt-oss-120b. qwen-qwq-32b, named first, stopped working on 2025-07-14.
+  meta-llama/llama-4-scout-17b-16e-instruct, named first, stopped working on 2026-07-17.
+summary: >-
+  On April 14, 2025, Groq shut down model qwen-2.5-32b. Calls specifying this model fail since that
+  date. The deprecation notice designated it as a deprecated model with a shutdown date of April 14,
+  2025.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. Earlier recommendations qwen-qwq-32b and
+  meta-llama/llama-4-scout-17b-16e-instruct stopped working on July 14, 2025, and July 17, 2026,
+  respectively.
+text_by: writer
+quote: >-
+  Deprecated Model: qwen-2.5-32b; Shutdown Date: 04/14/25; Recommended Replacement Model ID:
+  qwen-qwq-32b meta-llama/llama-4-scout-17b-16e-instruct
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T03:33:52.232Z

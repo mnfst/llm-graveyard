@@ -1,0 +1,21 @@
+model: gpt-3.5-turbo-16k-0613
+title: gpt-3.5-turbo-16k-0613 stops working
+outcome: fails
+shutdown_on: 2024-09-13
+replacement: Move to gpt-5.6-terra. gpt-3.5-turbo, named first, stopped working on 2026-10-23.
+summary: >-
+  Calls to model gpt-3.5-turbo-16k-0613 fail since September 13, 2024. The model was shut down on
+  that date and requests targeting it no longer succeed.
+migration_guide: >-
+  Move to gpt-5.6-terra. The initially listed replacement, gpt-3.5-turbo, stopped working on October
+  23, 2026.
+text_by: writer
+quote: >-
+  Shutdown date: Sep 13, 2024; Affected model or feature: gpt-3.5-turbo-16k-0613 Historical price
+  $3.00 / 1M input tokens + $4.00 / 1M output tokens; Listed replacement: gpt-3.5-turbo; Notice
+  date: Nov 6, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T21:12:07.961Z

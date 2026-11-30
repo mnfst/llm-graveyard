@@ -1,0 +1,15 @@
+model: qwen/qwen2.5-7b-instruct
+title: qwen/qwen2.5-7b-instruct stops working
+outcome: fails
+shutdown_on: 2025-11-06
+replacement: Move to Qwen/Qwen3-14B, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model qwen/qwen2.5-7b-instruct on November 6, 2025. Requests directed to this
+  model fail since that date. The change affects all calls targeting the model identifier.
+migration_guide: Move to Qwen/Qwen3-14B, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T20:02:15.825Z

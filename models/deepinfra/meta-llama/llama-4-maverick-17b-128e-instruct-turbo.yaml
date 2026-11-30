@@ -1,0 +1,15 @@
+model: meta-llama/llama-4-maverick-17b-128e-instruct-turbo
+title: meta-llama/llama-4-maverick-17b-128e-instruct-turbo stops working
+outcome: fails
+shutdown_on: 2026-10-01
+replacement: Move to google/gemma-4-31B-it-turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model meta-llama/llama-4-maverick-17b-128e-instruct-turbo on October 1,
+  2026. Calls targeting this model fail since that day.
+migration_guide: Move to google/gemma-4-31B-it-turbo, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T05:07:42.173Z

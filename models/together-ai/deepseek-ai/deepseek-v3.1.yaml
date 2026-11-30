@@ -1,0 +1,12 @@
+model: deepseek-ai/deepseek-v3.1
+title: deepseek-ai/deepseek-v3.1 stops working
+outcome: fails
+shutdown_on: 2026-05-14
+quote: >-
+  Removal date: 2026-05-14; Model: deepseek-ai/DeepSeek-V3.1; Supported by on-demand dedicated
+  endpoints: Yes
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

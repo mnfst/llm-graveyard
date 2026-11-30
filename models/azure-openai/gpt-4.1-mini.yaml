@@ -1,0 +1,12 @@
+model: gpt-4.1-mini
+title: gpt-4.1-mini stops working
+outcome: fails
+shutdown_on: 2027-10-14
+quote: >-
+  Model: gpt-4.1-mini; Version: 2025-04-14; Training retirement date: No earlier than 2027-04-14 1;
+  Deployment retirement date: 2027-10-14
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements
+published_at: 2026-10-19T18:50:24.179Z
+updated_at: 2026-11-04T05:15:38.033Z

@@ -1,0 +1,14 @@
+model: ca.ai21.jamba-1-5-large-v1:0
+title: ca.ai21.jamba-1-5-large-v1:0 stops working
+outcome: fails
+announced_on: 2026-05-26
+shutdown_on: 2026-11-26
+quote: >-
+  Model provider: AI21 Labs; Model name: Jamba 1.5 Large; Model ID: ai21.jamba-1-5-large-v1:0;
+  Regions: us-east-1; Legacy date: May 26, 2026; EOL date: November 26, 2026; Public extended access
+  start date: August 26, 2026
+source:
+  kind: model_deprecations
+  url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
+published_at: 2026-10-19T18:50:00.843Z
+updated_at: 2026-11-04T04:15:31.652Z

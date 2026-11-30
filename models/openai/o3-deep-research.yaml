@@ -1,28 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: o3-deep-research
-name: o3-deep-research
-aliases: [o3-deep-research-2025-06-26]
-description: >-
-  A research-agent model that ran multi-step web investigations autonomously and
-  returned a cited report. It was only ever available on the Responses API with
-  the web-search tool enabled, and was retired in July 2026 with its o4-mini
-  sibling.
-released_on: 2025-06-26
-deprecated_on: 2026-04-22
+title: o3-deep-research stops working
+outcome: fails
 shutdown_on: 2026-07-23
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-5.6-sol,
-      recommended: true,
-      note: "Sol plus the web-search tool covers the same ground, but you now orchestrate the research loop yourself rather than getting it built into the model.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  On July 23, 2026, OpenAI retired model o3-deep-research. Calls targeting this model fail since
+  that date and no longer return completions.
+migration_guide: Move to gpt-5.6-sol, which OpenAI lists as the replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Jul 23, 2026; Affected model or feature: o3-deep-research-2025-06-26 ,
+  o3-deep-research; Listed replacement: gpt-5.6-sol; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:11:59.422Z

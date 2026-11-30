@@ -1,0 +1,29 @@
+{
+  "logo": "563a8bb6de31eabcbb6cd7440552070789dbf546dd2cc9b7ab0995ec20451b35",
+  "models": {
+    "devstral-2512": {
+      "model": "devstral-2512",
+      "outcome": "fails",
+      "published_at": "2026-10-28T14:11:15.218Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#llmgateway"
+      },
+      "title": "devstral-2512 is deprecated",
+      "updated_at": "2026-10-28T14:11:15.218Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://docs.llmgateway.io/resources/api-versioning",
+    "host": "api.llmgateway.io",
+    "name": "api.llmgateway.io",
+    "site": "https://llmgateway.io",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#llmgateway"
+      }
+    ]
+  }
+}

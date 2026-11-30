@@ -1,0 +1,15 @@
+model: nvidia/nvidia-nemotron-nano-9b-v2
+title: nvidia/nvidia-nemotron-nano-9b-v2 stops working
+outcome: fails
+shutdown_on: 2026-10-08
+replacement: Move to nvidia/NVIDIA-Nemotron-3.5-Lightning, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model nvidia/nvidia-nemotron-nano-9b-v2 on October 8, 2026. Calls requesting
+  model nvidia/nvidia-nemotron-nano-9b-v2 fail since that date.
+migration_guide: Move to nvidia/NVIDIA-Nemotron-3.5-Lightning, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T04:07:54.022Z

@@ -1,0 +1,8 @@
+model: x-preview-f-free
+title: x-preview-f-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-10-19T18:50:22.396Z
+updated_at: 2026-10-19T18:50:22.396Z

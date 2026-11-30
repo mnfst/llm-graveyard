@@ -1,0 +1,11 @@
+name: Amazon Bedrock
+host: bedrock.us-east-1.amazonaws.com
+site: https://amazonaws.com
+category: cloud
+aliases:
+  - bedrock
+sources:
+  - kind: model_deprecations
+    url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
+  - kind: models_dev
+    url: https://models.dev/api.json#amazon-bedrock

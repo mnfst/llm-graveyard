@@ -1,0 +1,16 @@
+model: moonshotai/kimi-k2.7-code
+title: moonshotai/kimi-k2.7-code stops working
+outcome: fails
+shutdown_on: 2026-11-09
+replacement: Move to moonshotai/Kimi-K3, recommended by Nebius.
+summary: >-
+  Requests specifying model moonshotai/kimi-k2.7-code fail since November 9, 2026. Nebius retired
+  the model on that date, and calls using this identifier no longer succeed.
+migration_guide: Move to moonshotai/Kimi-K3, which Nebius recommends as the replacement.
+text_by: writer
+quote: "Deprecating Model: moonshotai/Kimi-K2.7-Code; Recommended Replacement: moonshotai/Kimi-K3"
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-27T09:37:45.875Z
+updated_at: 2026-11-10T15:12:51.745Z

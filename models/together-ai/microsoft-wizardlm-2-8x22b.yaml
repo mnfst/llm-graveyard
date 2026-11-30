@@ -1,0 +1,12 @@
+model: microsoft-wizardlm-2-8x22b
+title: microsoft-wizardlm-2-8x22b stops working
+outcome: fails
+shutdown_on: 2025-04-24
+quote: >-
+  Removal date: 2025-04-24; Model: microsoft-wizardlm-2-8x22b; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

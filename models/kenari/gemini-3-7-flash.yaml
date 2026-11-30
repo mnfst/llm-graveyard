@@ -1,0 +1,8 @@
+model: gemini-3-7-flash
+title: gemini-3-7-flash is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#kenari
+published_at: 2026-10-26T16:26:57.221Z
+updated_at: 2026-10-26T16:26:57.221Z

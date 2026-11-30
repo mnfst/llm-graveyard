@@ -1,0 +1,18 @@
+model: o1
+title: o1 stops working
+outcome: fails
+shutdown_on: 2026-11-19
+replacement: Move to gpt-5.6-sol 4, recommended by Microsoft.
+summary: >-
+  Azure AI Foundry retired model o1 on November 19, 2026. Calls targeting model o1 fail starting on
+  this date. The deprecation applies to version 2024-12-17.
+migration_guide: Move to gpt-5.6-sol 4, recommended by Microsoft.
+text_by: writer
+quote: >-
+  Model: o1; Version: 2024-12-17; Lifecycle: Deprecated; Retirement date: 2026-11-19; Replacement:
+  gpt-5.6-sol 4
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:28.244Z
+updated_at: 2026-11-19T13:48:37.982Z

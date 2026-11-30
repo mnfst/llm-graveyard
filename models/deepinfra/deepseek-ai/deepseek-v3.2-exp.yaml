@@ -1,0 +1,15 @@
+model: deepseek-ai/deepseek-v3.2-exp
+title: deepseek-ai/deepseek-v3.2-exp stops working
+outcome: fails
+shutdown_on: 2025-12-11
+replacement: Move to deepseek-ai/DeepSeek-V3.2, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model deepseek-ai/deepseek-v3.2-exp on December 11, 2025. Any requests sent to
+  this model fail since that date.
+migration_guide: Move to deepseek-ai/DeepSeek-V3.2, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T18:02:33.904Z

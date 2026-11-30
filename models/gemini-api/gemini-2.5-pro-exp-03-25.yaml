@@ -1,0 +1,11 @@
+model: gemini-2.5-pro-exp-03-25
+title: gemini-2.5-pro-exp-03-25 stops working
+outcome: fails
+announced_on: 2025-06-26
+shutdown_on: 2025-06-26
+quote: gemini-2.5-pro-exp-03-25 is shut down.
+source:
+  kind: changelog
+  url: https://ai.google.dev/gemini-api/docs/changelog
+published_at: 2026-11-02T22:30:24.279Z
+updated_at: 2026-11-02T22:30:24.279Z

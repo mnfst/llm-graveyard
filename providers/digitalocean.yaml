@@ -1,0 +1,11 @@
+name: DigitalOcean API
+host: api.digitalocean.com
+site: https://digitalocean.com
+category: cloud
+sources:
+  - kind: changelog
+    url: https://docs.digitalocean.com/release-notes/ai-platform/
+  - kind: changelog
+    url: https://docs.digitalocean.com/release-notes/api/
+  - kind: openapi
+    url: https://api-engineering.nyc3.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml

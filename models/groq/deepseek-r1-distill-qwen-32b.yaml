@@ -1,0 +1,20 @@
+model: deepseek-r1-distill-qwen-32b
+title: deepseek-r1-distill-qwen-32b stops working
+outcome: fails
+shutdown_on: 2025-04-14
+replacement: Move to openai/gpt-oss-120b. qwen-qwq-32b, named first, stopped working on 2025-07-14.
+summary: >-
+  Calls to model deepseek-r1-distill-qwen-32b fail since April 14, 2025. The model was shut down on
+  that day, and any subsequent requests targeting it are rejected.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. The initially recommended replacement qwen-qwq-32b stopped working on
+  July 14, 2025.
+text_by: writer
+quote: >-
+  Deprecated Model: deepseek-r1-distill-qwen-32b; Shutdown Date: 04/14/25; Recommended Replacement
+  Model ID: qwen-qwq-32b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T03:33:52.717Z

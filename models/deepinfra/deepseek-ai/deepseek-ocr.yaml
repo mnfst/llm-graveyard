@@ -1,0 +1,16 @@
+model: deepseek-ai/deepseek-ocr
+title: deepseek-ai/deepseek-ocr stops working
+outcome: fails
+shutdown_on: 2026-05-07
+replacement: Move to google/gemma-4-31B-it, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model deepseek-ai/deepseek-ocr on May 7, 2026. Calls specifying this model
+  fail since that date. The change affects any requests sent to model deepseek-ai/deepseek-ocr on
+  api.deepinfra.com.
+migration_guide: DeepInfra recommends moving to google/gemma-4-31B-it instead.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T08:56:42.521Z

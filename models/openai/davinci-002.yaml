@@ -1,29 +1,26 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: davinci-002
-name: davinci-002
-description: >-
-  The larger of the two remaining base completions models, and the last
-  descendant of the original davinci line still callable until it shut down on
-  September 28, 2026.
-released_on: 2023-08-22
-deprecated_on: 2025-09-26
+title: davinci-002 stops working
+outcome: fails
 shutdown_on: 2026-09-28
-status: retired
-replacements:
-  - provider: openai
-    model: gpt-5.6-terra
-    recommended: true
-    api_change: >-
-      gpt-5.6-terra is not served on /v1/completions. Move the call to Chat
-      Completions (/v1/chat/completions) or the Responses API (/v1/responses):
-      the prompt string becomes messages or input.
-    note: >-
-      Nothing on the current platform offers raw base-model continuation. If your
-      use case depends on it rather than on instruction following, an open-weight
-      model is a closer match than anything OpenAI still hosts.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-10-19
-last_verified: 2026-10-19
+replacement: Move to gpt-5.6-terra, recommended by OpenAI.
+replacement_change: >-
+  gpt-5.6-terra is not served on /v1/completions. Move the call to Chat Completions
+  (/v1/chat/completions) or the Responses API (/v1/responses): the prompt string becomes messages or
+  input.
+summary: >-
+  Model davinci-002 was shut down on September 28, 2026. Calls specifying model davinci-002 fail
+  since that date. The model is no longer available from the provider.
+migration_guide: >-
+  Move to gpt-5.6-terra, recommended by OpenAI. Because gpt-5.6-terra is not served on
+  /v1/completions, moving to it requires more than updating an identifier: transfer calls to Chat
+  Completions (/v1/chat/completions) or the Responses API (/v1/responses), converting the prompt
+  string into messages or input.
+text_by: writer
+quote: >-
+  Shutdown date: Sep 28, 2026; Affected model or feature: davinci-002; Listed replacement:
+  gpt-5.6-terra; Notice date: Sep 26, 2025
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T19:13:04.625Z

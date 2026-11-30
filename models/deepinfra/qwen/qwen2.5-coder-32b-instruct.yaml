@@ -1,0 +1,16 @@
+model: qwen/qwen2.5-coder-32b-instruct
+title: qwen/qwen2.5-coder-32b-instruct stops working
+outcome: fails
+shutdown_on: 2025-09-11
+replacement: Move to Qwen/Qwen3-32B, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model qwen/qwen2.5-coder-32b-instruct on September 11, 2025. Requests sent
+  to this model fail since that date. Any integration targeting model
+  qwen/qwen2.5-coder-32b-instruct is affected.
+migration_guide: DeepInfra recommends moving to Qwen/Qwen3-32B as the replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T23:34:02.177Z

@@ -1,0 +1,16 @@
+model: google/gemini-3.7-flash
+title: google/gemini-3.7-flash is redirected to a newer model
+outcome: redirected
+shutdown_on: 2027-01-28
+replacement: "Lovable AI Gateway sends its calls to a replacement model: move to another model it lists."
+summary: >-
+  On January 28, 2027, Lovable AI Gateway will retire google/gemini-3.7-flash. This change affects
+  requests to model google/gemini-3.7-flash. After that date, the provider will not fail these calls
+  but will answer them by redirecting them to a newer model.
+migration_guide: Lovable AI Gateway sends its calls to a replacement model, so move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://ai.gateway.lovable.dev/v1/models
+published_at: 2026-10-14T20:15:40.770Z
+updated_at: 2026-10-22T21:24:07.223Z

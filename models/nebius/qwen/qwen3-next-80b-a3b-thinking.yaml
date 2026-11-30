@@ -1,0 +1,21 @@
+model: qwen/qwen3-next-80b-a3b-thinking
+title: qwen/qwen3-next-80b-a3b-thinking stops working
+outcome: fails
+shutdown_on: 2026-08-31
+replacement: Move to qwen/qwen3.8-27b. qwen/qwen3.5-397b-a17b, named first, stopped working on 2026-11-09.
+summary: >-
+  On August 31, 2026, Nebius retired model qwen/qwen3-next-80b-a3b-thinking. Requests targeting this
+  model fail since that date. The deprecation notice designated the model as retired and initially
+  suggested an alternate model.
+migration_guide: >-
+  Move to qwen/qwen3.8-27b. Note that qwen/qwen3.5-397b-a17b, which was named first as the
+  recommended replacement, stopped working on November 9, 2026.
+text_by: writer
+quote: >-
+  Deprecating Model: Qwen/Qwen3-Next-80B-A3B-Thinking; Recommended Replacement:
+  Qwen/Qwen3.5-397B-A17B
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-26T09:36:56.483Z
+updated_at: 2026-11-10T19:12:06.576Z

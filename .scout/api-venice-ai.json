@@ -1,0 +1,412 @@
+{
+  "logo": "3fb9f891b4e0fb68276d25aab669c9f9b129b9891c8c546c65a5e3d08e58a959",
+  "models": {
+    "claude-opus-4.8-fast": {
+      "migration_guide": "Use Claude Opus 5.5 Fast instead.",
+      "model": "Claude Opus 4.8 Fast",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Claude Opus 4.8 Fast→replaced by [Claude Opus 5.5 Fast](https://basehub.venice.ai/models/claude-opus-5-5)",
+      "replacement": "Use Claude Opus 5.5 Fast instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the Claude Opus 4.8 Fast model without announcing a shutdown date. Calls specifying model Claude Opus 4.8 Fast will fail. Check existing implementations to identify where this identifier is in use.",
+      "text_by": "writer",
+      "title": "Claude Opus 4.8 Fast is deprecated",
+      "updated_at": "2026-11-01T22:42:15.167Z"
+    },
+    "claude-sonnet-4.5": {
+      "migration_guide": "Use Claude Sonnet 5.5 instead.",
+      "model": "Claude Sonnet 4.5",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Claude Sonnet 4.5→replaced by [Claude Sonnet 5.5](https://basehub.venice.ai/models/claude-sonnet-5-5)",
+      "replacement": "Use Claude Sonnet 5.5 instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated model Claude Sonnet 4.5 without a shutdown date. Calls specifying this model will fail once the retirement takes effect. This change impacts any integrations targeting the model Claude Sonnet 4.5 on api.venice.ai.",
+      "text_by": "writer",
+      "title": "Claude Sonnet 4.5 is deprecated",
+      "updated_at": "2026-11-01T22:42:08.000Z"
+    },
+    "gemma-3-27b": {
+      "migration_guide": "Use Gemma 4 26B A4B Uncensored instead.",
+      "model": "Gemma 3 27B",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:36:13.936Z",
+      "quote": "Gemma 3 27B→replaced by Gemma 4 26B A4B Uncensored",
+      "replacement": "Use Gemma 4 26B A4B Uncensored instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the Gemma 3 27B model without specifying a shutdown date. Calls referencing model Gemma 3 27B will eventually fail. The provider notes that Gemma 3 27B is replaced by Gemma 4 26B A4B Uncensored.",
+      "text_by": "writer",
+      "title": "Gemma 3 27B is deprecated",
+      "updated_at": "2026-10-26T23:37:28.192Z"
+    },
+    "glm-4.7-flash": {
+      "migration_guide": "Use GLM 5.3 Flash instead.",
+      "model": "GLM 4.7 Flash",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "GLM 4.7 Flash→replaced by [GLM 5.3 Flash](https://basehub.venice.ai/models/z-ai-glm-5-3-flash)",
+      "replacement": "Use GLM 5.3 Flash instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the model GLM 4.7 Flash without a shutdown date. Calls using this model will fail once retirement takes effect. This change applies to all requests specifying model GLM 4.7 Flash on api.venice.ai.",
+      "text_by": "writer",
+      "title": "GLM 4.7 Flash is deprecated",
+      "updated_at": "2026-11-01T22:42:10.337Z"
+    },
+    "glm-5.1": {
+      "migration_guide": "Use GLM 5.2 instead.",
+      "model": "GLM 5.1",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:36:13.936Z",
+      "quote": "GLM 5.1→replaced by GLM 5.2",
+      "replacement": "Use GLM 5.2 instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated model GLM 5.1 without announcing a shutdown date. Calls targeting model GLM 5.1 will fail once the retirement takes effect.",
+      "text_by": "writer",
+      "title": "GLM 5.1 is deprecated",
+      "updated_at": "2026-10-26T23:37:24.284Z"
+    },
+    "gpt-5.2-codex": {
+      "migration_guide": "Use GPT-5.3 Codex instead.",
+      "model": "GPT-5.2 Codex",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:36:13.936Z",
+      "quote": "GPT-5.2 Codex→replaced by GPT-5.3 Codex",
+      "replacement": "Use GPT-5.3 Codex instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the model GPT-5.2 Codex without a shutdown date. This deprecation affects all requests calling model GPT-5.2 Codex. Once retirement takes effect, these calls fail.",
+      "text_by": "writer",
+      "title": "GPT-5.2 Codex is deprecated",
+      "updated_at": "2026-10-26T23:37:25.619Z"
+    },
+    "gpt-oss-20b": {
+      "migration_guide": "Use GPT OSS 120B instead.",
+      "model": "GPT OSS 20B",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:36:13.936Z",
+      "quote": "GPT OSS 20B→replaced by GPT OSS 120B",
+      "replacement": "Use GPT OSS 120B instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated model GPT OSS 20B without a shutdown date. Calls specifying this model will fail once retirement takes effect. This deprecation impacts any integration currently requesting model GPT OSS 20B.",
+      "text_by": "writer",
+      "title": "GPT OSS 20B is deprecated",
+      "updated_at": "2026-10-26T23:37:26.224Z"
+    },
+    "grok-imagine-high-quality": {
+      "migration_guide": "Use Grok Imagine 2.0 instead.",
+      "model": "Grok Imagine High Quality",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Grok Imagine High Quality→replaced byGrok Imagine 2.0",
+      "replacement": "Use Grok Imagine 2.0 instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the Grok Imagine High Quality model without announcing a shutdown date. Calls specifying this model are set to fail as it is being replaced. Developers using model Grok Imagine High Quality will need to update their integrations to avoid disruptions.",
+      "text_by": "writer",
+      "title": "Grok Imagine High Quality is deprecated",
+      "updated_at": "2026-11-01T22:42:10.415Z"
+    },
+    "grok-imagine-high-quality-sota": {
+      "migration_guide": "Use Grok Imagine 2.0 instead.",
+      "model": "Grok Imagine High Quality (SOTA)",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Grok Imagine High Quality (SOTA)→replaced by [Grok Imagine 2.0](https://basehub.venice.ai/models/grok-imagine-image-2-0)",
+      "replacement": "Use Grok Imagine 2.0 instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the model Grok Imagine High Quality (SOTA) without a shutdown date. Calls targeting this model fail. Check your requests to see if your integration relies on this identifier.",
+      "text_by": "writer",
+      "title": "Grok Imagine High Quality (SOTA) is deprecated",
+      "updated_at": "2026-11-01T22:42:08.335Z"
+    },
+    "hermes-3-llama-3.1-405b": {
+      "migration_guide": "Use DeepSeek V4.1 Flash instead.",
+      "model": "Hermes 3 Llama 3.1 405b",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Hermes 3 Llama 3.1 405b→replaced by [DeepSeek V4.1 Flash](https://basehub.venice.ai/models/deepseek-v4-1-flash)",
+      "replacement": "Use DeepSeek V4.1 Flash instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the model Hermes 3 Llama 3.1 405b without a shutdown date. Calls using this model will fail once the retirement takes effect. This change directly affects any integrations targeting the Hermes 3 Llama 3.1 405b model.",
+      "text_by": "writer",
+      "title": "Hermes 3 Llama 3.1 405b is deprecated",
+      "updated_at": "2026-11-01T22:42:16.500Z"
+    },
+    "imagineart-1.5-pro": {
+      "migration_guide": "Use Ideogram V4 instead.",
+      "model": "ImagineArt 1.5 Pro",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "ImagineArt 1.5 Pro→replaced by [Ideogram V4](https://basehub.venice.ai/models/ideogram-v4)",
+      "replacement": "Use Ideogram V4 instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the ImagineArt 1.5 Pro model without announcing a shutdown date. Calls to model ImagineArt 1.5 Pro fail under this retirement. Developers currently sending requests to this model need to prepare for outright failures as it is taken out of service.",
+      "text_by": "writer",
+      "title": "ImagineArt 1.5 Pro is deprecated",
+      "updated_at": "2026-11-01T22:42:16.705Z"
+    },
+    "inkling": {
+      "migration_guide": "Use Muse Spark Open instead.",
+      "model": "Inkling",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Inkling→replaced by [Muse Spark Open](https://basehub.venice.ai/models/muse-spark-open)",
+      "replacement": "Use Muse Spark Open instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the Inkling model without publishing a specific shutdown date. Requests specifying this model will eventually fail. The change applies across calls targeting model Inkling.",
+      "text_by": "writer",
+      "title": "Inkling is deprecated",
+      "updated_at": "2026-11-01T22:42:12.311Z"
+    },
+    "mistral-small-4": {
+      "migration_guide": "Use Mistral Small 3.2 24B Instruct instead.",
+      "model": "Mistral Small 4",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:36:13.936Z",
+      "quote": "Mistral Small 4→replaced by Mistral Small 3.2 24B Instruct",
+      "replacement": "Use Mistral Small 3.2 24B Instruct instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "Mistral Small 4 has been deprecated without an announced shutdown date. This deprecation affects API requests using model Mistral Small 4. After the retirement takes effect, calls targeting this model fail.",
+      "text_by": "writer",
+      "title": "Mistral Small 4 is deprecated",
+      "updated_at": "2026-10-26T23:37:27.276Z"
+    },
+    "qwen-3.5-9b": {
+      "migration_guide": "Use Qwen 3.6 35B A3B instead.",
+      "model": "Qwen 3.5 9B",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Qwen 3.5 9B→replaced by [Qwen 3.6 35B A3B](https://basehub.venice.ai/models/qwen3-6-35b-a3b)",
+      "replacement": "Use Qwen 3.6 35B A3B instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the Qwen 3.5 9B model without a shutdown date. Calls referencing model Qwen 3.5 9B will fail once it is retired. Check your implementation to confirm whether your requests currently target this identifier.",
+      "text_by": "writer",
+      "title": "Qwen 3.5 9B is deprecated",
+      "updated_at": "2026-11-01T22:42:12.556Z"
+    },
+    "qwen3.6-35b-a3b-uncensored": {
+      "migration_guide": "Use Gemma 4 26B A4B Uncensored instead.",
+      "model": "Qwen3.6 35B A3B Uncensored",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:36:13.936Z",
+      "quote": "Qwen3.6 35B A3B Uncensored→replaced by Gemma 4 26B A4B Uncensored",
+      "replacement": "Use Gemma 4 26B A4B Uncensored instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the model Qwen3.6 35B A3B Uncensored without a shutdown date. Calls referencing this model fail. The model is marked as replaced by Gemma 4 26B A4B Uncensored.",
+      "text_by": "writer",
+      "title": "Qwen3.6 35B A3B Uncensored is deprecated",
+      "updated_at": "2026-10-26T23:37:23.828Z"
+    },
+    "seedance-1.5-pro": {
+      "migration_guide": "Use Seedance 2.0 Mini instead.",
+      "model": "Seedance 1.5 Pro",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Seedance 1.5 Pro→replaced by [Seedance 2.0 Mini](https://basehub.venice.ai/models/seedance-2-0-mini-image-to-video-basic)",
+      "replacement": "Use Seedance 2.0 Mini instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The model Seedance 1.5 Pro is deprecated without a shutdown date. Calls specifying this model will fail. The change affects all requests targeting model Seedance 1.5 Pro on api.venice.ai.",
+      "text_by": "writer",
+      "title": "Seedance 1.5 Pro is deprecated",
+      "updated_at": "2026-11-01T22:42:14.180Z"
+    },
+    "seedance-2.5-us": {
+      "migration_guide": "Use Flux 3 Max instead.",
+      "model": "Seedance 2.5 US",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Seedance 2.5 US→replaced by [Flux 3 Max](https://basehub.venice.ai/models/flux-3-max)",
+      "replacement": "Use Flux 3 Max instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated model Seedance 2.5 US without announcing a shutdown date. Calls targeting this model will fail once retirement takes effect. This change specifically affects any requests specifying model Seedance 2.5 US.",
+      "text_by": "writer",
+      "title": "Seedance 2.5 US is deprecated",
+      "updated_at": "2026-11-01T22:42:10.000Z"
+    },
+    "seedance-2.5-us-r2v": {
+      "migration_guide": "Use MiniMax H3 Max R2V instead.",
+      "model": "Seedance 2.5 US R2V",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Seedance 2.5 US R2V→replaced by [MiniMax H3 Max R2V](https://basehub.venice.ai/models/minimax-h3-max)",
+      "replacement": "Use MiniMax H3 Max R2V instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The model Seedance 2.5 US R2V has been deprecated without an announced shutdown date. Requests targeting model Seedance 2.5 US R2V will fail once retirement takes effect. Check your implementations to confirm whether this retirement impacts your workload.",
+      "text_by": "writer",
+      "title": "Seedance 2.5 US R2V is deprecated",
+      "updated_at": "2026-11-01T22:42:14.759Z"
+    },
+    "sora-2-pro": {
+      "migration_guide": "Use MiniMax H3 Max instead.",
+      "model": "Sora 2 Pro",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:36:13.936Z",
+      "quote": "Sora 2 Pro→replaced by MiniMax H3 Max",
+      "replacement": "Use MiniMax H3 Max instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "Venice has deprecated the Sora 2 Pro model without announcing a shutdown date. This change affects API requests specifying model Sora 2 Pro. Once decommissioned, calls using this model will fail.",
+      "text_by": "writer",
+      "title": "Sora 2 Pro is deprecated",
+      "updated_at": "2026-10-26T23:37:21.257Z"
+    },
+    "veo-3-fast": {
+      "migration_guide": "Use Veo 3.1 Fast instead.",
+      "model": "Veo 3 Fast",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Veo 3 Fast→replaced by [Veo 3.1 Fast](https://basehub.venice.ai/models/veo3-1-fast)",
+      "replacement": "Use Veo 3.1 Fast instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated model Veo 3 Fast without a shutdown date. Calls specifying this model will eventually fail once it is fully retired.",
+      "text_by": "writer",
+      "title": "Veo 3 Fast is deprecated",
+      "updated_at": "2026-11-01T22:42:12.735Z"
+    },
+    "veo-3-full-quality": {
+      "migration_guide": "Use Veo 3.1 Full Quality instead.",
+      "model": "Veo 3 Full Quality",
+      "outcome": "fails",
+      "published_at": "2026-11-01T21:44:44.308Z",
+      "quote": "Veo 3 Full Quality→replaced by [Veo 3.1 Full Quality](https://basehub.venice.ai/models/veo3-1-full)",
+      "replacement": "Use Veo 3.1 Full Quality instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the model Veo 3 Full Quality without announcing a shutdown date. Calls targeting this model will fail once retirement takes effect. This change specifically affects any requests configured to use Veo 3 Full Quality.",
+      "text_by": "writer",
+      "title": "Veo 3 Full Quality is deprecated",
+      "updated_at": "2026-11-01T22:42:08.252Z"
+    },
+    "wan-2.1-pro": {
+      "migration_guide": "Use Wan 3.0 Pro instead.",
+      "model": "Wan 2.1 Pro",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:36:13.936Z",
+      "quote": "Wan 2.1 Pro→replaced byWan 3.0 Pro",
+      "replacement": "Use Wan 3.0 Pro instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated model Wan 2.1 Pro without a shutdown date. Requests that target this model will fail. The change affects calls using model Wan 2.1 Pro as the provider phases it out.",
+      "text_by": "writer",
+      "title": "Wan 2.1 Pro is deprecated",
+      "updated_at": "2026-10-26T23:37:24.928Z"
+    },
+    "wan-2.2-a14b": {
+      "migration_guide": "Use Wan 3.0 instead.",
+      "model": "Wan 2.2 A14B",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:36:13.936Z",
+      "quote": "Wan 2.2 A14B→replaced by Wan 3.0",
+      "replacement": "Use Wan 3.0 instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated the model Wan 2.2 A14B without announcing a shutdown date. Calls directed to model Wan 2.2 A14B will fail once it is retired. Check your requests to determine whether your application relies on this model.",
+      "text_by": "writer",
+      "title": "Wan 2.2 A14B is deprecated",
+      "updated_at": "2026-10-26T23:37:22.256Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.venice.ai",
+    "name": "api.venice.ai",
+    "site": "https://venice.ai",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://api.venice.ai/doc/api/swagger.yaml"
+      }
+    ]
+  }
+}

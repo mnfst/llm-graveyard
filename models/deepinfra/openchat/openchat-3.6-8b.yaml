@@ -1,0 +1,16 @@
+model: openchat/openchat-3.6-8b
+title: openchat/openchat-3.6-8b stops working
+outcome: fails
+shutdown_on: 2026-07-16
+replacement: Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model openchat/openchat-3.6-8b on July 16, 2026. Calls specifying this model
+  fail since that date. The change affects all requests directed to openchat/openchat-3.6-8b on
+  api.deepinfra.com.
+migration_guide: Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T23:50:19.078Z

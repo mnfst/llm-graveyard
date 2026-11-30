@@ -1,26 +1,22 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-4o-mini-transcribe-2025-03-20
-name: GPT-4o mini Transcribe (2025-03-20)
-description: >-
-  The March 2025 snapshot of OpenAI's small speech-to-text model, and the first
-  thing to beat Whisper on word error rate on OpenAI's own API. It is the only
-  transcription id in the July 2026 legacy-audio deprecation: the floating
-  gpt-4o-mini-transcribe slug moved to the December snapshot, and this pinned one
-  is what stops answering.
-deprecated_on: 2026-07-20
+title: gpt-4o-mini-transcribe-2025-03-20 stops working
+outcome: fails
 shutdown_on: 2027-01-20
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-4o-mini-transcribe-2025-12-15
-    recommended: true
-    note: >-
-      If your code says gpt-4o-mini-transcribe without a date you are already on
-      the December snapshot, but that one shuts down on February 26, 2027 too,
-      with gpt-transcribe as its named successor: move straight there.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI deprecations
-    accessed: 2026-10-19
-last_verified: 2026-10-19
+replacement: >-
+  Move to gpt-live-transcribe. gpt-4o-mini-transcribe-2025-12-15, named first, stops working on
+  2027-02-26.
+summary: >-
+  On January 20, 2027, the model gpt-4o-mini-transcribe-2025-03-20 will be shut down. Calls
+  targeting model gpt-4o-mini-transcribe-2025-03-20 will fail after that date.
+migration_guide: >-
+  Move to gpt-live-transcribe. The replacement model gpt-4o-mini-transcribe-2025-12-15 was
+  recommended first, but it stops working on February 26, 2027.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 20, 2027; Affected model: gpt-4o-mini-transcribe-2025-03-20; Status:
+  Deprecated; Recommended replacement: gpt-4o-mini-transcribe-2025-12-15; Notice date: Jul 20, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T18:11:50.663Z

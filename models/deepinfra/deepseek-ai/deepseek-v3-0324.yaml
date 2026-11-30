@@ -1,0 +1,16 @@
+model: deepseek-ai/deepseek-v3-0324
+title: deepseek-ai/deepseek-v3-0324 stops working
+outcome: fails
+shutdown_on: 2026-09-29
+replacement: Move to deepseek-ai/DeepSeek-V4.1-Flash, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model deepseek-ai/deepseek-v3-0324 on September 29, 2026. Calls to this model
+  fail since that date. Any application still requesting model deepseek-ai/deepseek-v3-0324 no
+  longer receives successful responses.
+migration_guide: Move to deepseek-ai/DeepSeek-V4.1-Flash, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T06:07:42.414Z

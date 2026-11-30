@@ -1,0 +1,16 @@
+model: Sora 2 Pro
+title: Sora 2 Pro is deprecated
+outcome: fails
+replacement: Use MiniMax H3 Max instead.
+summary: >-
+  Venice has deprecated the Sora 2 Pro model without announcing a shutdown date. This change affects
+  API requests specifying model Sora 2 Pro. Once decommissioned, calls using this model will fail.
+migration_guide: Use MiniMax H3 Max instead.
+text_by: writer
+quote: Sora 2 Pro→replaced by MiniMax H3 Max
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-10-23T15:36:13.936Z
+updated_at: 2026-10-26T23:37:21.257Z

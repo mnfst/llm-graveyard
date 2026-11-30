@@ -1,0 +1,145 @@
+{
+  "logo": "01d9afdedc6c8ac7bb34e75830f18ee8e33a1a3ae5424c1b1d83109f7f6230b4",
+  "models": {
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:55:12.768Z",
+      "quote": "DeepSeek R1 (`deepseek-r1-0528`) has been removed from the catalog.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.tinfoil.sh/resources/changelog"
+      },
+      "title": "deepseek-r1-0528 model stops working",
+      "updated_at": "2026-10-23T08:55:12.768Z"
+    },
+    "deepseek-v31-terminus": {
+      "model": "deepseek-v31-terminus",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:55:12.768Z",
+      "quote": "DeepSeek V3.1 Terminus (`deepseek-v31-terminus`) has been removed from the catalog.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.tinfoil.sh/resources/changelog"
+      },
+      "title": "deepseek-v31-terminus model stops working",
+      "updated_at": "2026-10-23T08:55:12.768Z"
+    },
+    "deepseek-v4-flash": {
+      "migration_guide": "Switch to DeepSeek V4.1 Flash (deepseek-v4-1-flash) instead.",
+      "model": "deepseek-v4-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:55:12.768Z",
+      "quote": "DeepSeek V4 Flash (`deepseek-v4-flash`) has been removed from the catalog. Use DeepSeek V4.1 Flash (`deepseek-v4-1-flash`) instead.",
+      "replacement": "Use DeepSeek V4.1 Flash (`deepseek-v4-1-flash`) instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.tinfoil.sh/resources/changelog"
+      },
+      "summary": "The deepseek-v4-flash model has been deprecated and retired without a shutdown date announced in advance. Calls requesting model deepseek-v4-flash on inference.tinfoil.sh fail because the provider removed it from the catalog.",
+      "text_by": "writer",
+      "title": "deepseek-v4-flash model stops working",
+      "updated_at": "2026-10-25T14:32:51.209Z"
+    },
+    "deepseek-v4-pro": {
+      "model": "deepseek-v4-pro",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:55:12.768Z",
+      "quote": "DeepSeek V4 Pro (`deepseek-v4-pro`) has been removed from the catalog.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.tinfoil.sh/resources/changelog"
+      },
+      "title": "deepseek-v4-pro model stops working",
+      "updated_at": "2026-10-23T08:55:12.768Z"
+    },
+    "glm-5-2": {
+      "migration_guide": "Use GLM-5.3 (glm-5-3) instead.",
+      "model": "glm-5-2",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:55:12.768Z",
+      "quote": "GLM-5.2 (`glm-5-2`) has been removed from the catalog. Use GLM-5.3 (`glm-5-3`) instead.",
+      "replacement": "Use GLM-5.3 (`glm-5-3`) instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.tinfoil.sh/resources/changelog"
+      },
+      "summary": "Tinfoil has retired the model glm-5-2 without a shutdown date. The provider removed it from the catalog, so calls targeting this model now fail.",
+      "text_by": "writer",
+      "title": "glm-5-2 model stops working",
+      "updated_at": "2026-10-25T14:32:50.201Z"
+    },
+    "kimi-k2-5": {
+      "model": "kimi-k2-5",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:55:12.768Z",
+      "quote": "Kimi K2.5 (`kimi-k2-5`) has been removed from the catalog.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.tinfoil.sh/resources/changelog"
+      },
+      "title": "kimi-k2-5 model stops working",
+      "updated_at": "2026-10-23T08:55:12.768Z"
+    },
+    "kimi-k2-6": {
+      "model": "kimi-k2-6",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:55:12.768Z",
+      "quote": "Kimi K2.6 (`kimi-k2-6`) has been removed from the catalog.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.tinfoil.sh/resources/changelog"
+      },
+      "title": "kimi-k2-6 model stops working",
+      "updated_at": "2026-10-23T08:55:12.768Z"
+    },
+    "mistral-small-3-1-24b": {
+      "model": "mistral-small-3-1-24b",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:55:12.768Z",
+      "quote": "* **Mistral Small 3.1 24B** (`mistral-small-3-1-24b`)",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.tinfoil.sh/resources/changelog"
+      },
+      "title": "mistral-small-3-1-24b model stops working",
+      "updated_at": "2026-10-23T08:55:12.768Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "inference.tinfoil.sh",
+    "name": "Tinfoil",
+    "site": "https://tinfoil.sh",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.tinfoil.sh/resources/changelog"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#tinfoil"
+      }
+    ]
+  }
+}

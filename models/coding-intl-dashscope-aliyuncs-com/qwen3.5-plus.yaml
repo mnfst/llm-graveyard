@@ -1,0 +1,8 @@
+model: qwen3.5-plus
+title: qwen3.5-plus is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#alibaba-coding-plan
+published_at: 2026-11-25T05:52:15.981Z
+updated_at: 2026-11-25T05:52:15.981Z

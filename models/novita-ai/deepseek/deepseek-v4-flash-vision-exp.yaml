@@ -1,0 +1,19 @@
+model: deepseek/deepseek-v4-flash-vision-exp
+title: deepseek/deepseek-v4-flash-vision-exp stops working
+outcome: fails
+shutdown_on: 2026-10-09
+replacement: Move to zai-org/glm-5.3-flash, recommended by Novita.
+summary: >-
+  Novita AI retired the model deepseek/deepseek-v4-flash-vision-exp on October 9, 2026. Calls
+  specifying this model fail since that day. Requests using deepseek/deepseek-v4-flash-vision-exp
+  are no longer processed.
+migration_guide: Switch to zai-org/glm-5.3-flash, which Novita recommends as the replacement.
+text_by: writer
+quote: >-
+  Model ID: deepseek/deepseek-v4-flash-vision-exp; Retirement date: Oct 9, 2026; Replacement model:
+  zai-org/glm-5.3-flash
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-05T04:07:50.421Z

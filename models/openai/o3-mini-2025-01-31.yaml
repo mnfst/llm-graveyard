@@ -1,0 +1,18 @@
+model: o3-mini-2025-01-31
+title: o3-mini-2025-01-31 stops working
+outcome: fails
+shutdown_on: 2026-10-23
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  On October 23, 2026, OpenAI retired model o3-mini-2025-01-31. API requests using model
+  o3-mini-2025-01-31 now fail. This shutdown also affected o3-mini.
+migration_guide: Update your requests to use gpt-5.6-sol, which OpenAI lists as the replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Oct 23, 2026; Affected model or feature: o3-mini-2025-01-31 , o3-mini; Listed
+  replacement: gpt-5.6-sol; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T19:12:07.000Z

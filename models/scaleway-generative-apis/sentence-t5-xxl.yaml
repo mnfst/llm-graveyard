@@ -1,0 +1,13 @@
+model: sentence-t5-xxl
+title: sentence-t5-xxl stops working
+outcome: fails
+announced_on: 2024-11-26
+shutdown_on: 2025-02-26
+quote: >-
+  Provider: SBERT; Model string: sentence-t5-xxl; Deprecation date: November 26, 2024; EOL date:
+  February 26, 2025; Requests routed to model: None
+source:
+  kind: model_deprecations
+  url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
+published_at: 2026-10-27T09:37:44.150Z
+updated_at: 2026-11-04T14:03:40.220Z

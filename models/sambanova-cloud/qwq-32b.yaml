@@ -1,0 +1,20 @@
+model: qwq-32b
+title: qwq-32b stops working
+outcome: fails
+shutdown_on: 2025-06-25
+replacement: "Recommended by SambaNova: DeepSeek-V3-0324, Llama-4-Maverick-17B-128E-Instruct."
+summary: >-
+  On June 25, 2025, SambaNova Cloud retired the model qwq-32b. Calls specifying model qwq-32b fail
+  since that date. The change took effect on the removal date with no automatic redirection.
+migration_guide: >-
+  Update your requests to use one of the recommended replacements: DeepSeek-V3-0324 or
+  Llama-4-Maverick-17B-128E-Instruct.
+text_by: writer
+quote: >-
+  Model ID: QwQ-32B; Removal date: 6/25/2025; Recommended replacement: DeepSeek-V3-0324 ,
+  Llama-4-Maverick-17B-128E-Instruct
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-14T02:28:21.491Z

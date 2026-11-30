@@ -1,0 +1,12 @@
+model: mai-thinking-1
+title: mai-thinking-1 stops working
+outcome: fails
+shutdown_on: 2027-03-02
+quote: >-
+  Model: MAI-Thinking-1; Version: 2026-06-01; Lifecycle: Preview; Retirement date: 2027-03-02;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-11-19T12:53:03.610Z

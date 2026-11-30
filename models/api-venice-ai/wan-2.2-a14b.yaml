@@ -1,0 +1,17 @@
+model: Wan 2.2 A14B
+title: Wan 2.2 A14B is deprecated
+outcome: fails
+replacement: Use Wan 3.0 instead.
+summary: >-
+  The provider has deprecated the model Wan 2.2 A14B without announcing a shutdown date. Calls
+  directed to model Wan 2.2 A14B will fail once it is retired. Check your requests to determine
+  whether your application relies on this model.
+migration_guide: Use Wan 3.0 instead.
+text_by: writer
+quote: Wan 2.2 A14B→replaced by Wan 3.0
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-10-23T15:36:13.936Z
+updated_at: 2026-10-26T23:37:22.256Z

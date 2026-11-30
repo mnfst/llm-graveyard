@@ -1,0 +1,10 @@
+model: grok-4.7
+title: grok-4.7 stops working
+outcome: fails
+shutdown_on: 2027-10-05
+quote: "Model: grok-4.7; Version: 1; Lifecycle: GA; Retirement date: 2027-10-05; Replacement: —"
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-11-19T12:53:03.610Z

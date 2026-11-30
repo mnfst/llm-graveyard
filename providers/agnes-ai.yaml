@@ -1,0 +1,7 @@
+name: Agnes-ai
+host: apihub.agnes-ai.com
+site: https://agnes-ai.com
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#agnes

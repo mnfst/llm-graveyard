@@ -1,0 +1,12 @@
+model: meta-llama-meta-llama-3-1-70b-instruct-turbo-lora
+title: meta-llama-meta-llama-3-1-70b-instruct-turbo-lora stops working
+outcome: fails
+shutdown_on: 2025-04-24
+quote: >-
+  Removal date: 2025-04-24; Model: meta-llama-meta-llama-3-1-70b-instruct-turbo-lora; Supported by
+  on-demand dedicated endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

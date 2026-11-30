@@ -1,0 +1,19 @@
+model: qwen/qwen3.8-2.4t-a95b
+title: qwen/qwen3.8-2.4t-a95b stops working
+outcome: fails
+shutdown_on: 2026-11-04
+replacement: Move to Qwen/Qwen3.7-Max, recommended by Together AI.
+summary: >-
+  On November 4, 2026, Together AI retired model qwen/qwen3.8-2.4t-a95b. Requests targeting model
+  qwen/qwen3.8-2.4t-a95b fail starting on this day. Any calls relying on this model identifier no
+  longer work.
+migration_guide: Move to Qwen/Qwen3.7-Max, recommended by Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-11-04; Model: Qwen/Qwen3.8-2.4T-A95B; Recommended replacement:
+  Qwen/Qwen3.7-Max; Supported by on-demand dedicated endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-31T00:21:12.523Z
+updated_at: 2026-11-04T22:07:29.198Z

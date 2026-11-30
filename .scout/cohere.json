@@ -1,0 +1,243 @@
+{
+  "logo": "fc40ce178a940a2a5643691557ee44974ef19a2d79fc3bd93b1e375af10b839c",
+  "models": {
+    "c4ai-aya-expanse-8b": {
+      "migration_guide": "Cohere recommends moving to command-r7b-12-2024, command-a-03-2025, or command-a-reasoning-08-2025.",
+      "model": "c4ai-aya-expanse-8b",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.859Z",
+      "replacement": "Move to command-r7b-12-2024 or command-a-03-2025 or command-a-reasoning-08-2025, recommended by Cohere.",
+      "shutdown_on": "2026-04-04",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "Cohere retired model c4ai-aya-expanse-8b on April 4, 2026. Calls specifying this model fail since that date. Requests made to api.cohere.ai targeting this identifier are no longer served.",
+      "text_by": "writer",
+      "title": "c4ai-aya-expanse-8b stops working",
+      "updated_at": "2026-11-06T13:02:07.172Z"
+    },
+    "c4ai-aya-vision-8b": {
+      "model": "c4ai-aya-vision-8b",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.859Z",
+      "shutdown_on": "2026-04-04",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "title": "c4ai-aya-vision-8b stops working",
+      "updated_at": "2026-10-20T10:30:28.787Z"
+    },
+    "command-light": {
+      "migration_guide": "Move to command-r-08-2024, command-r-plus-08-2024, or command-a-03-2025 as recommended by Cohere.",
+      "model": "command-light",
+      "outcome": "fails",
+      "published_at": "2026-10-20T10:30:28.787Z",
+      "replacement": "Move to command-r-08-2024 or command-r-plus-08-2024 or command-a-03-2025, recommended by Cohere.",
+      "shutdown_on": "2025-09-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "Cohere retired the command-light model on September 15, 2025. Calls specifying model command-light fail since that date. The change took effect immediately on the cutoff day.",
+      "text_by": "writer",
+      "title": "command-light stops working",
+      "updated_at": "2026-11-06T23:33:55.662Z"
+    },
+    "command-r": {
+      "migration_guide": "Move to command-r-08-2024, command-r-plus-08-2024, or command-a-03-2025 as recommended by Cohere.",
+      "model": "command-r",
+      "outcome": "fails",
+      "published_at": "2026-10-20T10:30:28.787Z",
+      "replacement": "Move to command-r-08-2024 or command-r-plus-08-2024 or command-a-03-2025, recommended by Cohere.",
+      "shutdown_on": "2025-09-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "Cohere retired model command-r on September 15, 2025. Calls using model command-r fail since that date. The change took effect immediately across requests sent to api.cohere.ai.",
+      "text_by": "writer",
+      "title": "command-r stops working",
+      "updated_at": "2026-11-06T23:33:52.648Z"
+    },
+    "command-r-03-2024": {
+      "migration_guide": "Cohere recommends moving to command-r-08-2024, command-r-plus-08-2024, or command-a-03-2025.",
+      "model": "command-r-03-2024",
+      "outcome": "fails",
+      "published_at": "2026-10-20T10:30:28.787Z",
+      "replacement": "Move to command-r-08-2024 or command-r-plus-08-2024 or command-a-03-2025, recommended by Cohere.",
+      "shutdown_on": "2025-09-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "Cohere retired model command-r-03-2024 on September 15, 2025. Requests specifying model command-r-03-2024 fail since that date.",
+      "text_by": "writer",
+      "title": "command-r-03-2024 stops working",
+      "updated_at": "2026-11-06T23:33:56.409Z"
+    },
+    "command-r-plus": {
+      "migration_guide": "Move to command-r-08-2024, command-r-plus-08-2024, or command-a-03-2025, which Cohere recommends as replacements.",
+      "model": "command-r-plus",
+      "outcome": "fails",
+      "published_at": "2026-10-20T10:30:28.787Z",
+      "replacement": "Move to command-r-08-2024 or command-r-plus-08-2024 or command-a-03-2025, recommended by Cohere.",
+      "shutdown_on": "2025-09-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "Cohere retired model command-r-plus on September 15, 2025. Calls using model command-r-plus fail since that date. Any application still targeting this model now receives an error.",
+      "text_by": "writer",
+      "title": "command-r-plus stops working",
+      "updated_at": "2026-11-06T23:33:55.587Z"
+    },
+    "command-r-plus-04-2024": {
+      "migration_guide": "Move to command-r-08-2024, command-r-plus-08-2024, or command-a-03-2025, which are recommended by Cohere.",
+      "model": "command-r-plus-04-2024",
+      "outcome": "fails",
+      "published_at": "2026-10-20T10:30:28.787Z",
+      "replacement": "Move to command-r-08-2024 or command-r-plus-08-2024 or command-a-03-2025, recommended by Cohere.",
+      "shutdown_on": "2025-09-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "Cohere retired model command-r-plus-04-2024 on September 15, 2025. Requests targeting model command-r-plus-04-2024 fail since that date.",
+      "text_by": "writer",
+      "title": "command-r-plus-04-2024 stops working",
+      "updated_at": "2026-11-06T23:33:54.592Z"
+    },
+    "embed-english-light-v2.0": {
+      "migration_guide": "Move to embed-english-v3.0, embed-multilingual-v3.0, or embed-v4.0 as recommended by Cohere. Because embeddings from another model are not comparable with those from the retired model, all stored vectors must be recomputed with the replacement.",
+      "model": "embed-english-light-v2.0",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.859Z",
+      "replacement": "Move to embed-english-v3.0 or embed-multilingual-v3.0 or embed-v4.0, recommended by Cohere.",
+      "replacement_change": "Embeddings from another model are not comparable with this one's: vectors the code stores must all be computed again with the new model.",
+      "shutdown_on": "2026-04-04",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "Requests specifying model embed-english-light-v2.0 fail since April 4, 2026. Cohere retired the model on that date, and calls using it no longer succeed.",
+      "text_by": "writer",
+      "title": "embed-english-light-v2.0 stops working",
+      "updated_at": "2026-11-06T13:02:11.555Z"
+    },
+    "embed-english-v2.0": {
+      "migration_guide": "Cohere recommends moving to embed-english-v3.0, embed-multilingual-v3.0, or embed-v4.0. Because embeddings from another model are not comparable, all stored vectors must be recomputed with the replacement model.",
+      "model": "embed-english-v2.0",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.859Z",
+      "replacement": "Move to embed-english-v3.0 or embed-multilingual-v3.0 or embed-v4.0, recommended by Cohere.",
+      "replacement_change": "Embeddings from another model are not comparable with this one's: vectors the code stores must all be computed again with the new model.",
+      "shutdown_on": "2026-04-04",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "Cohere retired model embed-english-v2.0 on April 4, 2026. Calls specifying model embed-english-v2.0 fail since that date.",
+      "text_by": "writer",
+      "title": "embed-english-v2.0 stops working",
+      "updated_at": "2026-11-20T13:48:39.254Z"
+    },
+    "embed-multilingual-v2.0": {
+      "migration_guide": "Move to embed-english-v3.0, embed-multilingual-v3.0, or embed-v4.0 as recommended by Cohere. Embeddings from another model are not comparable with this one, so all stored vectors must be recomputed with the new model.",
+      "model": "embed-multilingual-v2.0",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.859Z",
+      "replacement": "Move to embed-english-v3.0 or embed-multilingual-v3.0 or embed-v4.0, recommended by Cohere.",
+      "replacement_change": "Embeddings from another model are not comparable with this one's: vectors the code stores must all be computed again with the new model.",
+      "shutdown_on": "2026-04-04",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "Cohere retired model embed-multilingual-v2.0 on April 4, 2026. Requests specifying model embed-multilingual-v2.0 fail since that date.",
+      "text_by": "writer",
+      "title": "embed-multilingual-v2.0 stops working",
+      "updated_at": "2026-11-06T12:02:38.515Z"
+    },
+    "rerank-english-v2.0": {
+      "migration_guide": "Move to rerank-v3.5, recommended by Cohere.",
+      "model": "rerank-english-v2.0",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:35.784Z",
+      "quote": "Shutdown Date: 2025-04-30; Deprecated Model: rerank-english-v2.0; Deprecated Model Price: $1.00 / 1K searches; Recommended Replacement: rerank-v3.5",
+      "replacement": "Move to rerank-v3.5, recommended by Cohere.",
+      "shutdown_on": "2025-04-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "Cohere shut down the model rerank-english-v2.0 on April 30, 2025. API calls using model rerank-english-v2.0 fail since that date.",
+      "text_by": "writer",
+      "title": "rerank-english-v2.0 stops working",
+      "updated_at": "2026-11-07T02:33:59.450Z"
+    },
+    "rerank-multilingual-v2.0": {
+      "migration_guide": "Move to rerank-v3.5, which is recommended by Cohere.",
+      "model": "rerank-multilingual-v2.0",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:35.784Z",
+      "quote": "Shutdown Date: 2025-04-30; Deprecated Model: rerank-multilingual-v2.0; Deprecated Model Price: $1.00 / 1K searches; Recommended Replacement: rerank-v3.5",
+      "replacement": "Move to rerank-v3.5, recommended by Cohere.",
+      "shutdown_on": "2025-04-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "Cohere shut down model rerank-multilingual-v2.0 on April 30, 2025. Calls using this model fail since that date. The deprecation affects all requests sent to the retired model on api.cohere.ai.",
+      "text_by": "writer",
+      "title": "rerank-multilingual-v2.0 stops working",
+      "updated_at": "2026-11-07T02:33:58.912Z"
+    },
+    "summarize": {
+      "migration_guide": "Refer to the migration guide for alternatives.",
+      "model": "summarize",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:37.945Z",
+      "quote": "* summarize (Refer to the migration guide for alternatives).",
+      "replacement": "Refer to the migration guide for alternatives.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cohere.com/changelog"
+      },
+      "summary": "Cohere has deprecated the summarize model without a shutdown date. This deprecation affects all requests calling model summarize. Once shut down, requests targeting this model will fail.",
+      "text_by": "writer",
+      "title": "summarize is deprecated",
+      "updated_at": "2026-10-26T23:37:29.640Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.cohere.ai",
+    "name": "Cohere",
+    "site": "https://cohere.ai",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.cohere.com/changelog"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://raw.githubusercontent.com/cohere-ai/cohere-developer-experience/main/cohere-openapi.yaml"
+      },
+      {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.cohere.com/docs/deprecations.md"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#cohere"
+      }
+    ]
+  }
+}

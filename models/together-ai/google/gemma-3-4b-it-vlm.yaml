@@ -1,0 +1,18 @@
+model: google/gemma-3-4b-it-vlm
+title: google/gemma-3-4b-it-vlm stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to google/gemma-4-26B-A4B-it, recommended by Together AI.
+summary: >-
+  Together AI retired google/gemma-3-4b-it-vlm on July 29, 2026. Calls specifying model
+  google/gemma-3-4b-it-vlm fail since that date.
+migration_guide: Move to google/gemma-4-26B-A4B-it, recommended by Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: google/gemma-3-4b-it-VLM; Suggested replacement:
+  google/gemma-4-26B-A4B-it
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T17:52:00.447Z

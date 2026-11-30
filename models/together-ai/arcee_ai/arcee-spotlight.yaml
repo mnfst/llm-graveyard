@@ -1,0 +1,12 @@
+model: arcee_ai/arcee-spotlight
+title: arcee_ai/arcee-spotlight stops working
+outcome: fails
+shutdown_on: 2025-11-17
+quote: >-
+  Removal date: 2025-11-17; Model: arcee_ai/arcee-spotlight; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

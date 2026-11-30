@@ -1,0 +1,12 @@
+name: OpenCode
+host: opencode.ai
+site: https://opencode.ai
+category: devtools
+aliases:
+  - opencode-zen
+  - opencode-go
+sources:
+  - kind: changelog
+    url: https://opencode.ai/docs
+  - kind: models_dev
+    url: https://models.dev/api.json#opencode

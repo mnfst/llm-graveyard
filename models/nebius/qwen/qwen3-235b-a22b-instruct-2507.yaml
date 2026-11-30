@@ -1,0 +1,21 @@
+model: qwen/qwen3-235b-a22b-instruct-2507
+title: qwen/qwen3-235b-a22b-instruct-2507 stops working
+outcome: fails
+shutdown_on: 2026-11-09
+replacement: Move to Qwen/Qwen3-30B-A3B-Instruct-2507, recommended by Nebius.
+summary: >-
+  Nebius retired model qwen/qwen3-235b-a22b-instruct-2507 on November 9, 2026. Requests calling this
+  model fail since that date. The change affects any integration sending traffic to
+  api.studio.nebius.ai using this specific model identifier.
+migration_guide: >-
+  Update your requests to use Qwen/Qwen3-30B-A3B-Instruct-2507, which is the replacement recommended
+  by Nebius.
+text_by: writer
+quote: >-
+  Deprecating Model: Qwen/Qwen3-235B-A22B-Instruct-2507; Recommended Replacement:
+  Qwen/Qwen3-30B-A3B-Instruct-2507
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-27T09:37:45.875Z
+updated_at: 2026-11-10T15:13:54.948Z

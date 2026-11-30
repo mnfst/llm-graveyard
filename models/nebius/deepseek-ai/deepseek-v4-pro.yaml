@@ -1,0 +1,19 @@
+model: deepseek-ai/deepseek-v4-pro
+title: deepseek-ai/deepseek-v4-pro stops working
+outcome: fails
+shutdown_on: 2026-11-09
+replacement: Move to deepseek-ai/DeepSeek-V4-Pro-0813, recommended by Nebius.
+summary: >-
+  On November 9, 2026, the model deepseek-ai/deepseek-v4-pro was retired on api.studio.nebius.ai.
+  Requests specifying this model fail since that day. Nebius deprecated the model and stopped
+  serving traffic to it.
+migration_guide: Update your requests to use the recommended replacement model deepseek-ai/DeepSeek-V4-Pro-0813.
+text_by: writer
+quote: >-
+  Deprecating Model: deepseek-ai/DeepSeek-V4-Pro; Recommended Replacement:
+  deepseek-ai/DeepSeek-V4-Pro-0813
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-27T09:37:45.875Z
+updated_at: 2026-11-10T15:12:12.473Z

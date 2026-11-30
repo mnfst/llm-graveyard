@@ -1,0 +1,9 @@
+name: Scaleway Generative APIs
+host: api.scaleway.ai
+site: https://scaleway.ai
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#scaleway
+  - kind: model_deprecations
+    url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/

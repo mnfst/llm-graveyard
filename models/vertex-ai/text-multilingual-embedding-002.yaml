@@ -1,0 +1,12 @@
+model: text-multilingual-embedding-002
+title: text-multilingual-embedding-002 stops working
+outcome: fails
+shutdown_on: 2027-04-01
+quote: >-
+  Model ID: text-multilingual-embedding-002; Release date: May 14, 2024; Retirement date: April 1,
+  2027
+source:
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-10-19T18:50:17.968Z
+updated_at: 2026-11-04T05:15:33.844Z

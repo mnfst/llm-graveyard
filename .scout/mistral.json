@@ -1,0 +1,908 @@
+{
+  "logo": "629301790349c8423505f8ddc0ae28c2c3bd395a6d6e6da5b13ed4d71bde5a3d",
+  "models": {
+    "codestral-2405": {
+      "announced_on": "2024-12-02",
+      "migration_guide": "Mistral recommends switching to Codestral.",
+      "model": "codestral-2405",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Codestral.",
+      "shutdown_on": "2025-06-16",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model codestral-2405 on June 16, 2025. Requests targeting model codestral-2405 fail since that date. The change was announced on December 2, 2024.",
+      "text_by": "writer",
+      "title": "codestral-2405 stops working",
+      "updated_at": "2026-11-07T01:34:12.526Z"
+    },
+    "codestral-2501": {
+      "announced_on": "2025-11-06",
+      "migration_guide": "Update your requests to use Codestral, which is recommended by Mistral as the replacement.",
+      "model": "codestral-2501",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Codestral.",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the codestral-2501 model on November 30, 2025. Any requests specifying model codestral-2501 fail since that date. The change affects all callers sending traffic to this model identifier.",
+      "text_by": "writer",
+      "title": "codestral-2501 stops working",
+      "updated_at": "2026-11-06T19:02:11.431Z"
+    },
+    "devstral-2512": {
+      "announced_on": "2026-05-22",
+      "migration_guide": "Mistral recommends migrating to Mistral Medium 3.5.",
+      "model": "devstral-2512",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2026-07-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model devstral-2512 on July 31, 2026. Calls specifying this model fail since that date. The change was announced on May 22, 2026.",
+      "text_by": "writer",
+      "title": "devstral-2512 stops working",
+      "updated_at": "2026-11-05T12:45:58.657Z"
+    },
+    "devstral-medium-2507": {
+      "announced_on": "2026-02-27",
+      "migration_guide": "Mistral recommends migrating to Mistral Medium 3.5.",
+      "model": "devstral-medium-2507",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2026-05-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Requests using model devstral-medium-2507 fail since May 31, 2026. Mistral announced the model retirement on February 27, 2026. Any calls specifying devstral-medium-2507 receive errors after that shutdown date.",
+      "text_by": "writer",
+      "title": "devstral-medium-2507 stops working",
+      "updated_at": "2026-11-06T06:49:53.699Z"
+    },
+    "devstral-small-2505": {
+      "announced_on": "2025-10-31",
+      "migration_guide": "Mistral recommends migrating to Mistral Medium 3.5.",
+      "model": "devstral-small-2505",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the model devstral-small-2505 on November 30, 2025. API calls requesting model devstral-small-2505 fail since that date. The change was originally announced on October 31, 2025.",
+      "text_by": "writer",
+      "title": "devstral-small-2505 stops working",
+      "updated_at": "2026-11-06T19:02:09.372Z"
+    },
+    "devstral-small-2507": {
+      "announced_on": "2026-02-27",
+      "migration_guide": "Update your requests to use Mistral Small 4, which is recommended by Mistral as the replacement.",
+      "model": "devstral-small-2507",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2026-05-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the model devstral-small-2507 on May 31, 2026. Requests specifying this model fail since that date. The change took effect following its announcement on February 27, 2026.",
+      "text_by": "writer",
+      "title": "devstral-small-2507 stops working",
+      "updated_at": "2026-11-06T06:49:55.330Z"
+    },
+    "glm-5-2": {
+      "model": "glm-5-2",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:11.175Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#mistral"
+      },
+      "title": "glm-5-2 is deprecated",
+      "updated_at": "2026-10-19T18:50:11.175Z"
+    },
+    "labs-devstral-small-2512": {
+      "announced_on": "2026-02-27",
+      "migration_guide": "Mistral recommends migrating to Mistral Medium 3.5.",
+      "model": "labs-devstral-small-2512",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2026-03-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model labs-devstral-small-2512 on March 31, 2026. Calls specifying this model fail since that date. The change was originally announced on February 27, 2026.",
+      "text_by": "writer",
+      "title": "labs-devstral-small-2512 stops working",
+      "updated_at": "2026-11-06T13:02:26.384Z"
+    },
+    "labs-leanstral-1-5": {
+      "announced_on": "2026-09-29",
+      "model": "labs-leanstral-1-5",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:14.951Z",
+      "shutdown_on": "2026-09-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "title": "labs-leanstral-1-5 stops working",
+      "updated_at": "2026-10-19T18:50:14.951Z"
+    },
+    "labs-leanstral-2603": {
+      "announced_on": "2026-05-22",
+      "migration_guide": "Mistral recommends migrating to Leanstral 1.5.",
+      "model": "labs-leanstral-2603",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Leanstral 1.5.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "On June 30, 2026, the model labs-leanstral-2603 was retired. Calls specifying model labs-leanstral-2603 fail since that date.",
+      "text_by": "writer",
+      "title": "labs-leanstral-2603 stops working",
+      "updated_at": "2026-11-06T01:50:11.878Z"
+    },
+    "labs-mistral-small-creative": {
+      "announced_on": "2026-03-31",
+      "migration_guide": "Switch to Ministral 3 8B, which is recommended by Mistral as the replacement.",
+      "model": "labs-mistral-small-creative",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Ministral 3 8B.",
+      "shutdown_on": "2026-04-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the model labs-mistral-small-creative on April 30, 2026. Any requests specifying model labs-mistral-small-creative fail since that date. The change took effect following an announcement on March 31, 2026.",
+      "text_by": "writer",
+      "title": "labs-mistral-small-creative stops working",
+      "updated_at": "2026-11-06T08:57:00.482Z"
+    },
+    "magistral-medium-2506": {
+      "announced_on": "2025-10-31",
+      "migration_guide": "Switch your requests to Mistral Medium 3.5, which is recommended by Mistral.",
+      "model": "magistral-medium-2506",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model magistral-medium-2506 on November 30, 2025. API calls targeting this model fail since that date. The change was announced on October 31, 2025.",
+      "text_by": "writer",
+      "title": "magistral-medium-2506 stops working",
+      "updated_at": "2026-11-06T19:02:07.512Z"
+    },
+    "magistral-medium-2507": {
+      "announced_on": "2025-10-31",
+      "migration_guide": "Mistral recommends migrating to Mistral Medium 3.5.",
+      "model": "magistral-medium-2507",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Requests using model magistral-medium-2507 fail since November 30, 2025. Mistral announced the retirement on October 31, 2025, and calls specifying this model are no longer served.",
+      "text_by": "writer",
+      "title": "magistral-medium-2507 stops working",
+      "updated_at": "2026-11-06T19:02:10.111Z"
+    },
+    "magistral-medium-2509": {
+      "announced_on": "2026-05-22",
+      "migration_guide": "Mistral recommends migrating to Mistral Medium 3.5.",
+      "model": "magistral-medium-2509",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2026-07-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model magistral-medium-2509 on July 31, 2026. Calls specifying this model fail since that date. The change took effect following an announcement on May 22, 2026.",
+      "text_by": "writer",
+      "title": "magistral-medium-2509 stops working",
+      "updated_at": "2026-11-05T12:46:01.288Z"
+    },
+    "magistral-medium-latest": {
+      "model": "magistral-medium-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:11.175Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#mistral"
+      },
+      "title": "magistral-medium-latest is deprecated",
+      "updated_at": "2026-10-19T18:50:11.175Z"
+    },
+    "magistral-small-2506": {
+      "announced_on": "2025-10-31",
+      "migration_guide": "Mistral recommends migrating your requests to Mistral Small 4.",
+      "model": "magistral-small-2506",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model magistral-small-2506 on November 30, 2025. Any requests sent to model magistral-small-2506 fail since that date. The change was announced on October 31, 2025.",
+      "text_by": "writer",
+      "title": "magistral-small-2506 stops working",
+      "updated_at": "2026-11-06T18:02:40.362Z"
+    },
+    "magistral-small-2507": {
+      "announced_on": "2025-10-31",
+      "migration_guide": "Mistral recommends migrating to Mistral Small 4.",
+      "model": "magistral-small-2507",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the magistral-small-2507 model on November 30, 2025. This change directly affects calls targeting model magistral-small-2507. Requests using this model fail since that date.",
+      "text_by": "writer",
+      "title": "magistral-small-2507 stops working",
+      "updated_at": "2026-11-06T18:02:39.595Z"
+    },
+    "magistral-small-2509": {
+      "announced_on": "2026-04-30",
+      "migration_guide": "Mistral recommends migrating to Mistral Small 4.",
+      "model": "magistral-small-2509",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2026-07-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model magistral-small-2509 on July 31, 2026. Calls to this model fail since that date. The change took effect following an announcement on April 30, 2026.",
+      "text_by": "writer",
+      "title": "magistral-small-2509 stops working",
+      "updated_at": "2026-11-05T12:46:00.846Z"
+    },
+    "ministral-3b-2410": {
+      "announced_on": "2025-12-02",
+      "migration_guide": "Mistral recommends migrating to Ministral 3 3B.",
+      "model": "ministral-3b-2410",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Ministral 3 3B.",
+      "shutdown_on": "2025-12-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Requests using model ministral-3b-2410 fail since December 31, 2025. Mistral retired this model after announcing the change on December 2, 2025. Calls targeting this identifier are no longer served.",
+      "text_by": "writer",
+      "title": "ministral-3b-2410 stops working",
+      "updated_at": "2026-11-06T18:02:07.241Z"
+    },
+    "ministral-8b-2410": {
+      "announced_on": "2025-12-02",
+      "migration_guide": "Mistral recommends migrating to Ministral 3 8B.",
+      "model": "ministral-8b-2410",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Ministral 3 8B.",
+      "shutdown_on": "2025-12-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model ministral-8b-2410 on December 31, 2025. Calls using this model fail since that date. The change took effect following its announcement on December 2, 2025.",
+      "text_by": "writer",
+      "title": "ministral-8b-2410 stops working",
+      "updated_at": "2026-11-06T17:02:34.642Z"
+    },
+    "mistral-large-2402": {
+      "announced_on": "2024-11-30",
+      "migration_guide": "Mistral recommends migrating to Mistral Large 3.",
+      "model": "mistral-large-2402",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Large 3.",
+      "shutdown_on": "2025-06-16",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "On June 16, 2025, model mistral-large-2402 was retired. Requests using this model fail since that date. The change affects all API calls specifying model mistral-large-2402 on api.mistral.ai.",
+      "text_by": "writer",
+      "title": "mistral-large-2402 stops working",
+      "updated_at": "2026-11-07T01:34:09.856Z"
+    },
+    "mistral-large-2407": {
+      "announced_on": "2024-11-30",
+      "migration_guide": "Mistral recommends migrating to Mistral Large 3.",
+      "model": "mistral-large-2407",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Large 3.",
+      "shutdown_on": "2025-03-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model mistral-large-2407 on March 30, 2025. Calls using model mistral-large-2407 fail since that date. The change was announced on November 30, 2024.",
+      "text_by": "writer",
+      "title": "mistral-large-2407 stops working",
+      "updated_at": "2026-11-07T04:33:53.026Z"
+    },
+    "mistral-large-2411": {
+      "announced_on": "2026-02-27",
+      "migration_guide": "Update your requests to use Mistral Medium 3.5 instead.",
+      "model": "mistral-large-2411",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2026-05-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the mistral-large-2411 model on May 31, 2026. Calls specifying model mistral-large-2411 now fail. Requests sent to this model have ceased working after this shutdown date.",
+      "text_by": "writer",
+      "title": "mistral-large-2411 stops working",
+      "updated_at": "2026-11-06T06:49:55.588Z"
+    },
+    "mistral-large-2512": {
+      "announced_on": "2026-10-31",
+      "migration_guide": "Mistral recommends migrating to Mistral Large 4.",
+      "model": "mistral-large-2512",
+      "outcome": "fails",
+      "published_at": "2026-10-31T02:21:02.793Z",
+      "replacement": "Recommended by Mistral: Mistral Large 4.",
+      "shutdown_on": "2027-04-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "On April 30, 2027, the mistral-large-2512 model will be retired. Calls targeting model mistral-large-2512 will fail after this date. Mistral announced this change on October 31, 2026.",
+      "text_by": "writer",
+      "title": "mistral-large-2512 stops working",
+      "updated_at": "2026-11-01T07:42:09.791Z"
+    },
+    "mistral-medium-2312": {
+      "announced_on": "2024-11-30",
+      "migration_guide": "Mistral recommends migrating to Mistral Medium 3.5.",
+      "model": "mistral-medium-2312",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2025-06-16",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the mistral-medium-2312 model on June 16, 2025. Requests specifying model mistral-medium-2312 fail since that date. The retirement was announced on November 30, 2024.",
+      "text_by": "writer",
+      "title": "mistral-medium-2312 stops working",
+      "updated_at": "2026-11-07T01:34:10.901Z"
+    },
+    "mistral-medium-2505": {
+      "announced_on": "2026-05-22",
+      "migration_guide": "Mistral recommends migrating to Mistral Medium 3.5.",
+      "model": "mistral-medium-2505",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Requests specifying model mistral-medium-2505 fail since August 31, 2026. Mistral retired the model after announcing the shutdown on May 22, 2026. Any calls still using this identifier no longer return completions.",
+      "text_by": "writer",
+      "title": "mistral-medium-2505 stops working",
+      "updated_at": "2026-11-05T09:59:37.451Z"
+    },
+    "mistral-medium-2508": {
+      "announced_on": "2026-05-22",
+      "migration_guide": "Mistral recommends migrating to Mistral Medium 3.5.",
+      "model": "mistral-medium-2508",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model mistral-medium-2508 on August 31, 2026. Calls to model mistral-medium-2508 fail since that date. The change was announced on May 22, 2026.",
+      "text_by": "writer",
+      "title": "mistral-medium-2508 stops working",
+      "updated_at": "2026-11-05T09:59:36.251Z"
+    },
+    "mistral-medium-2604": {
+      "model": "mistral-medium-2604",
+      "outcome": "fails",
+      "published_at": "2026-11-24T20:49:14.296Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#mistral"
+      },
+      "title": "mistral-medium-2604 is deprecated",
+      "updated_at": "2026-11-24T20:49:14.296Z"
+    },
+    "mistral-medium-3-5": {
+      "announced_on": "2026-10-31",
+      "migration_guide": "Mistral recommends migrating to Mistral Large 4.",
+      "model": "mistral-medium-3-5",
+      "outcome": "fails",
+      "published_at": "2026-10-31T02:21:02.793Z",
+      "replacement": "Recommended by Mistral: Mistral Large 4.",
+      "shutdown_on": "2027-04-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral will retire model mistral-medium-3-5 on April 30, 2027. Requests specifying model mistral-medium-3-5 will fail after that day. The retirement was announced on October 31, 2026.",
+      "text_by": "writer",
+      "title": "mistral-medium-3-5 stops working",
+      "updated_at": "2026-11-01T07:42:08.828Z"
+    },
+    "mistral-medium-latest": {
+      "model": "mistral-medium-latest",
+      "outcome": "fails",
+      "published_at": "2026-11-24T20:49:14.296Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#mistral"
+      },
+      "title": "mistral-medium-latest is deprecated",
+      "updated_at": "2026-11-24T20:49:14.296Z"
+    },
+    "mistral-moderation-2411": {
+      "announced_on": "2026-03-31",
+      "migration_guide": "Mistral recommends migrating to Mistral Moderation 2 as a replacement.",
+      "model": "mistral-moderation-2411",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Moderation 2.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the mistral-moderation-2411 model on June 30, 2026. Requests calling model mistral-moderation-2411 fail since that date. The change was previously announced on March 31, 2026.",
+      "text_by": "writer",
+      "title": "mistral-moderation-2411 stops working",
+      "updated_at": "2026-11-06T01:50:10.457Z"
+    },
+    "mistral-ocr-2503": {
+      "announced_on": "2025-12-02",
+      "migration_guide": "Mistral recommends migrating to OCR 4.1 as the replacement.",
+      "model": "mistral-ocr-2503",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: OCR 4.1.",
+      "shutdown_on": "2025-12-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the mistral-ocr-2503 model on December 31, 2025. API requests specifying model mistral-ocr-2503 fail since that date. The change was announced on December 2, 2025.",
+      "text_by": "writer",
+      "title": "mistral-ocr-2503 stops working",
+      "updated_at": "2026-11-06T18:02:07.132Z"
+    },
+    "mistral-ocr-2505": {
+      "announced_on": "2026-02-27",
+      "migration_guide": "Switch your requests to OCR 4.1, which Mistral recommends as the replacement.",
+      "model": "mistral-ocr-2505",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: OCR 4.1.",
+      "shutdown_on": "2026-05-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the mistral-ocr-2505 model on May 31, 2026. This change impacts all API calls using model mistral-ocr-2505. Requests targeting this model fail since that date.",
+      "text_by": "writer",
+      "title": "mistral-ocr-2505 stops working",
+      "updated_at": "2026-11-06T06:49:51.764Z"
+    },
+    "mistral-ocr-4-0": {
+      "announced_on": "2026-09-29",
+      "migration_guide": "Switch to OCR 4.1, which is recommended by Mistral.",
+      "model": "mistral-ocr-4-0",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:14.951Z",
+      "replacement": "Recommended by Mistral: OCR 4.1.",
+      "shutdown_on": "2026-09-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the mistral-ocr-4-0 model on September 30, 2026. Calls to this model fail since that date. The change affects all requests directed to model mistral-ocr-4-0.",
+      "text_by": "writer",
+      "title": "mistral-ocr-4-0 stops working",
+      "updated_at": "2026-11-05T05:07:53.632Z"
+    },
+    "mistral-saba-2502": {
+      "announced_on": "2025-06-10",
+      "migration_guide": "Mistral recommends migrating to Mistral Small 4.",
+      "model": "mistral-saba-2502",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2025-09-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the mistral-saba-2502 model on September 30, 2025. API calls using model mistral-saba-2502 fail since that date. The change was announced on June 10, 2025.",
+      "text_by": "writer",
+      "title": "mistral-saba-2502 stops working",
+      "updated_at": "2026-11-06T21:34:10.316Z"
+    },
+    "mistral-small-2402": {
+      "announced_on": "2024-11-30",
+      "migration_guide": "Mistral recommends migrating to Mistral Small 4.",
+      "model": "mistral-small-2402",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2025-06-16",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the mistral-small-2402 model on June 16, 2025. Requests using model mistral-small-2402 fail since that date. The change was announced on November 30, 2024.",
+      "text_by": "writer",
+      "title": "mistral-small-2402 stops working",
+      "updated_at": "2026-11-07T01:34:10.550Z"
+    },
+    "mistral-small-2409": {
+      "announced_on": "2025-11-06",
+      "migration_guide": "Switch to Mistral Small 4 as recommended by Mistral.",
+      "model": "mistral-small-2409",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the mistral-small-2409 model on November 30, 2025. Calls using model mistral-small-2409 fail since that day.",
+      "text_by": "writer",
+      "title": "mistral-small-2409 stops working",
+      "updated_at": "2026-11-06T18:02:41.847Z"
+    },
+    "mistral-small-2501": {
+      "announced_on": "2025-11-06",
+      "migration_guide": "Mistral recommends migrating to Mistral Small 4.",
+      "model": "mistral-small-2501",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the mistral-small-2501 model on November 30, 2025. Calls using model mistral-small-2501 fail since that date. The change took effect following an announcement on November 6, 2025.",
+      "text_by": "writer",
+      "title": "mistral-small-2501 stops working",
+      "updated_at": "2026-11-06T19:02:07.897Z"
+    },
+    "mistral-small-2503": {
+      "announced_on": "2025-11-06",
+      "migration_guide": "Migrate requests to Mistral Small 4.",
+      "model": "mistral-small-2503",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model mistral-small-2503 on November 30, 2025. Calls using model mistral-small-2503 fail since that date.",
+      "text_by": "writer",
+      "title": "mistral-small-2503 stops working",
+      "updated_at": "2026-11-06T19:02:07.119Z"
+    },
+    "mistral-small-2506": {
+      "announced_on": "2026-04-30",
+      "migration_guide": "Mistral recommends migrating to Mistral Small 4.",
+      "model": "mistral-small-2506",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2026-07-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Requests specifying model mistral-small-2506 fail since July 31, 2026. Mistral announced the retirement on April 30, 2026, and permanently shut down the model on the effective date. Any API requests targeting mistral-small-2506 now return errors.",
+      "text_by": "writer",
+      "title": "mistral-small-2506 stops working",
+      "updated_at": "2026-11-05T12:46:02.876Z"
+    },
+    "open-codestral-mamba": {
+      "announced_on": "2025-06-06",
+      "migration_guide": "Mistral recommends migrating to Codestral.",
+      "model": "open-codestral-mamba",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Codestral.",
+      "shutdown_on": "2025-06-06",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "On June 6, 2025, the open-codestral-mamba model was retired. Requests targeting model open-codestral-mamba fail after this date.",
+      "text_by": "writer",
+      "title": "open-codestral-mamba stops working",
+      "updated_at": "2026-10-24T21:33:18.508Z"
+    },
+    "open-mistral-7b": {
+      "announced_on": "2024-11-30",
+      "migration_guide": "Mistral recommends migrating to Ministral 3 8B.",
+      "model": "open-mistral-7b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Ministral 3 8B.",
+      "shutdown_on": "2025-03-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the open-mistral-7b model on March 30, 2025. This change directly affects calls using model open-mistral-7b on api.mistral.ai. Requests targeting this model fail since that date.",
+      "text_by": "writer",
+      "title": "open-mistral-7b stops working",
+      "updated_at": "2026-11-07T04:33:53.148Z"
+    },
+    "open-mistral-nemo-2407": {
+      "announced_on": "2026-05-22",
+      "migration_guide": "Mistral recommends migrating to Ministral 3 8B.",
+      "model": "open-mistral-nemo-2407",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Ministral 3 8B.",
+      "shutdown_on": "2026-07-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the open-mistral-nemo-2407 model on July 31, 2026. Calls specifying model open-mistral-nemo-2407 fail since that date. The retirement was originally announced on May 22, 2026.",
+      "text_by": "writer",
+      "title": "open-mistral-nemo-2407 stops working",
+      "updated_at": "2026-11-05T12:46:00.222Z"
+    },
+    "open-mixtral-8x22b": {
+      "announced_on": "2024-11-30",
+      "migration_guide": "Mistral recommends migrating to Mistral Small 4 as a replacement.",
+      "model": "open-mixtral-8x22b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2025-03-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the open-mixtral-8x22b model on March 30, 2025. Any requests specifying model open-mixtral-8x22b fail since that date.",
+      "text_by": "writer",
+      "title": "open-mixtral-8x22b stops working",
+      "updated_at": "2026-11-07T04:33:55.164Z"
+    },
+    "open-mixtral-8x7b": {
+      "announced_on": "2024-11-30",
+      "migration_guide": "Mistral recommends migrating to Mistral Small 4.",
+      "model": "open-mixtral-8x7b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Small 4.",
+      "shutdown_on": "2025-03-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the open-mixtral-8x7b model on March 30, 2025. API requests specifying model open-mixtral-8x7b fail since that date. The change took effect following an announcement on November 30, 2024.",
+      "text_by": "writer",
+      "title": "open-mixtral-8x7b stops working",
+      "updated_at": "2026-11-07T04:33:53.463Z"
+    },
+    "pixtral-12b-2409": {
+      "announced_on": "2025-12-02",
+      "migration_guide": "Mistral recommends migrating to Ministral 3 14B.",
+      "model": "pixtral-12b-2409",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Ministral 3 14B.",
+      "shutdown_on": "2025-12-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model pixtral-12b-2409 on December 31, 2025. API requests specifying model pixtral-12b-2409 fail since that date. The change was announced on December 2, 2025.",
+      "text_by": "writer",
+      "title": "pixtral-12b-2409 stops working",
+      "updated_at": "2026-11-06T17:02:33.459Z"
+    },
+    "pixtral-large-2411": {
+      "announced_on": "2026-02-27",
+      "migration_guide": "Mistral recommends migrating to Mistral Medium 3.5.",
+      "model": "pixtral-large-2411",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Mistral Medium 3.5.",
+      "shutdown_on": "2026-05-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model pixtral-large-2411 on May 31, 2026. Calls to model pixtral-large-2411 fail since that date. The change was announced on February 27, 2026.",
+      "text_by": "writer",
+      "title": "pixtral-large-2411 stops working",
+      "updated_at": "2026-11-06T06:49:57.459Z"
+    },
+    "voxtral-mini-2507": {
+      "announced_on": "2026-02-27",
+      "migration_guide": "Mistral recommends migrating to Voxtral Mini Transcribe 2.",
+      "model": "voxtral-mini-2507",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.656Z",
+      "replacement": "Recommended by Mistral: Voxtral Mini Transcribe 2.",
+      "shutdown_on": "2026-05-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired model voxtral-mini-2507 on May 31, 2026. This change affects calls specifying model voxtral-mini-2507. Requests using this model fail since that date.",
+      "text_by": "writer",
+      "title": "voxtral-mini-2507 stops working",
+      "updated_at": "2026-11-06T06:49:54.287Z"
+    },
+    "voxtral-mini-2602": {
+      "announced_on": "2026-10-31",
+      "migration_guide": "Mistral recommends migrating to Voxtral Mini Transcribe 3.",
+      "model": "voxtral-mini-2602",
+      "outcome": "fails",
+      "published_at": "2026-10-31T02:21:02.793Z",
+      "replacement": "Recommended by Mistral: Voxtral Mini Transcribe 3.",
+      "shutdown_on": "2027-04-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral will retire the model voxtral-mini-2602 on April 30, 2027. Calls targeting this model will fail after that date. The change was announced on October 31, 2026.",
+      "text_by": "writer",
+      "title": "voxtral-mini-2602 stops working",
+      "updated_at": "2026-11-01T07:42:10.751Z"
+    },
+    "voxtral-mini-latest": {
+      "model": "voxtral-mini-latest",
+      "outcome": "fails",
+      "published_at": "2026-11-23T19:49:14.224Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#mistral"
+      },
+      "title": "voxtral-mini-latest is deprecated",
+      "updated_at": "2026-11-23T19:49:14.224Z"
+    },
+    "voxtral-mini-transcribe-realtime-2602": {
+      "announced_on": "2026-10-31",
+      "migration_guide": "Mistral recommends migrating to Voxtral Mini Transcribe Realtime 3.",
+      "model": "voxtral-mini-transcribe-realtime-2602",
+      "outcome": "fails",
+      "published_at": "2026-10-31T02:21:02.793Z",
+      "replacement": "Recommended by Mistral: Voxtral Mini Transcribe Realtime 3.",
+      "shutdown_on": "2027-04-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "On April 30, 2027, Mistral will retire the model voxtral-mini-transcribe-realtime-2602. Requests targeting this model will fail after that day. The deprecation was announced on October 31, 2026.",
+      "text_by": "writer",
+      "title": "voxtral-mini-transcribe-realtime-2602 stops working",
+      "updated_at": "2026-11-01T07:42:06.962Z"
+    },
+    "voxtral-mini-tts-2603": {
+      "announced_on": "2026-10-31",
+      "migration_guide": "Mistral recommends migrating to Voxtral TTS 3.",
+      "model": "voxtral-mini-tts-2603",
+      "outcome": "fails",
+      "published_at": "2026-10-31T02:21:02.793Z",
+      "replacement": "Recommended by Mistral: Voxtral TTS 3.",
+      "shutdown_on": "2027-04-30",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral will retire the model voxtral-mini-tts-2603 on April 30, 2027. Starting on that date, requests made to model voxtral-mini-tts-2603 will fail. The retirement was announced on October 31, 2026.",
+      "text_by": "writer",
+      "title": "voxtral-mini-tts-2603 stops working",
+      "updated_at": "2026-11-01T07:42:12.377Z"
+    },
+    "voxtral-mini-tts-latest": {
+      "model": "voxtral-mini-tts-latest",
+      "outcome": "fails",
+      "published_at": "2026-11-23T19:49:14.224Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#mistral"
+      },
+      "title": "voxtral-mini-tts-latest is deprecated",
+      "updated_at": "2026-11-23T19:49:14.224Z"
+    },
+    "zai-glm-5-2": {
+      "announced_on": "2026-09-29",
+      "migration_guide": "Mistral recommends migrating to Z.ai GLM 5.3.",
+      "model": "zai-glm-5-2",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:11.175Z",
+      "replacement": "Recommended by Mistral: Z.ai GLM 5.3.",
+      "shutdown_on": "2026-10-31",
+      "source": {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      "summary": "Mistral retired the zai-glm-5-2 model on October 31, 2026. Requests specifying model zai-glm-5-2 fail since that date. The change took effect following an announcement on September 29, 2026.",
+      "text_by": "writer",
+      "title": "zai-glm-5-2 stops working",
+      "updated_at": "2026-11-04T23:07:28.282Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://docs.mistral.ai/resources/deprecated/customization.md",
+    "host": "api.mistral.ai",
+    "name": "Mistral",
+    "site": "https://mistral.ai",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.mistral.ai/resources/changelogs"
+      },
+      {
+        "kind": "mistral",
+        "url": "https://docs.mistral.ai/getting-started/models/models_overview/"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.mistral.ai/resources/deprecated/guardrailing/safe_prompt"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#mistral"
+      }
+    ]
+  }
+}

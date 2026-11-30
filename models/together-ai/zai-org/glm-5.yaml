@@ -1,0 +1,21 @@
+model: zai-org/glm-5
+title: zai-org/glm-5 stops working
+outcome: fails
+shutdown_on: 2026-06-22
+replacement: >-
+  zai-org/glm-5.1, named first, stopped working on 2026-07-10. No replacement that holds is named
+  yet.
+summary: >-
+  Requests to model zai-org/glm-5 fail since June 22, 2026. Together AI retired the model on that
+  day and removed support from on-demand dedicated endpoints. Any API calls targeting this model now
+  fail.
+migration_guide: >-
+  The initial replacement zai-org/glm-5.1 stopped working on July 10, 2026. No replacement that
+  holds is named yet.
+text_by: writer
+quote: "Removal date: 2026-06-22; Model: zai-org/GLM-5; Supported by on-demand dedicated endpoints: No"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-06T02:50:09.443Z

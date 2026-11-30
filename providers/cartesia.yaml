@@ -1,0 +1,7 @@
+name: Cartesia
+host: api.cartesia.ai
+site: https://cartesia.ai
+category: inference
+sources:
+  - kind: model_deprecations
+    url: https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes

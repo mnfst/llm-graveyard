@@ -1,0 +1,8 @@
+model: deepseek-r1-distill-llama-8b
+title: deepseek-r1-distill-llama-8b is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#alibaba-cn
+published_at: 2026-10-20T19:49:35.431Z
+updated_at: 2026-10-20T19:49:35.431Z

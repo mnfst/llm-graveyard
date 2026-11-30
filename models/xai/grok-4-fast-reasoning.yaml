@@ -1,22 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: xai
 model: grok-4-fast-reasoning
-name: Grok 4 Fast Reasoning
-description: >-
-  The September 2025 model that introduced the 2M context window to the xAI API
-  and undercut every comparable frontier model on price, which is why it ended up
-  in so many agent frameworks as the default. Retired 15 May 2026, one generation
-  behind 4.1 Fast and shut down on the same day as it.
+title: grok-4-fast-reasoning is redirected to a newer model
+outcome: redirected
 shutdown_on: 2026-05-15
-status: retired
-replacements:
-  - provider: xai
-    model: grok-4.3
-    recommended: true
-    note: >-
-      Maps to grok-4.3 with reasoning effort "low".
-sources:
-  - url: https://docs.x.ai/developers/migration/may-15-retirement
-    title: Grok Model Retirement on May 15, 2026
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+replacement: Move to grok-4.3 with low reasoning effort, recommended by xAI.
+summary: >-
+  Calls to model grok-4-fast-reasoning are redirected starting May 15, 2026. After that date, the
+  provider answers these requests using grok-4.3 with low reasoning effort instead of the original
+  model.
+migration_guide: Move to grok-4.3 with low reasoning effort as recommended by xAI.
+text_by: writer
+quote: >-
+  Model being retired: grok-4-fast-reasoning; Redirect target after May 15: grok-4.3 with low
+  reasoning effort
+source:
+  kind: model_index
+  url: https://docs.x.ai/llms.txt#model-retirement
+published_at: 2026-10-14T20:16:06.372Z
+updated_at: 2026-11-06T07:50:08.519Z

@@ -1,0 +1,16 @@
+model: allenai/olmo-3.1-32b-instruct
+title: allenai/olmo-3.1-32b-instruct stops working
+outcome: fails
+shutdown_on: 2026-05-07
+replacement: Move to google/gemma-4-31B-it, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model allenai/olmo-3.1-32b-instruct on May 7, 2026. Calls specifying this model
+  fail since that date. Developers sending requests to this model need to update their configuration
+  to a supported alternative.
+migration_guide: Move to google/gemma-4-31B-it, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T08:56:39.771Z

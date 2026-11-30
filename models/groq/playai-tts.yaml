@@ -1,0 +1,20 @@
+model: playai-tts
+title: playai-tts stops working
+outcome: fails
+shutdown_on: 2025-12-31
+replacement: Move to canopylabs/orpheus-v1-english, recommended by Groq.
+summary: >-
+  Groq shut down model playai-tts on December 31, 2025. Calls using this model fail since that date.
+  The deprecation applies across the API for any requests directed to the retired model identifier.
+migration_guide: >-
+  Switch your requests to canopylabs/orpheus-v1-english, which is the replacement recommended by
+  Groq.
+text_by: writer
+quote: >-
+  Deprecated Model: playai-tts; Shutdown Date: 12/31/25; Recommended Replacement Model ID:
+  canopylabs/orpheus-v1-english
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-06T18:02:07.094Z

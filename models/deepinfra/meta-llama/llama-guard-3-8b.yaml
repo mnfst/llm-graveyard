@@ -1,0 +1,15 @@
+model: meta-llama/llama-guard-3-8b
+title: meta-llama/llama-guard-3-8b stops working
+outcome: fails
+shutdown_on: 2025-11-11
+replacement: Move to meta-llama/Llama-Guard-4-12B, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model meta-llama/llama-guard-3-8b on November 11, 2025. Requests specifying
+  model meta-llama/llama-guard-3-8b fail since that date.
+migration_guide: DeepInfra recommends moving to meta-llama/Llama-Guard-4-12B.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T19:02:29.166Z

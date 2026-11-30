@@ -1,0 +1,16 @@
+model: deepseek-ai/deepseek-r1-0528-turbo
+title: deepseek-ai/deepseek-r1-0528-turbo stops working
+outcome: fails
+shutdown_on: 2026-05-21
+replacement: Move to deepseek-ai/DeepSeek-R1-0528, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model deepseek-ai/deepseek-r1-0528-turbo on May 21, 2026. Requests
+  specifying this model fail since that date. The change affects all API calls targeting this
+  specific model identifier.
+migration_guide: DeepInfra recommends moving to deepseek-ai/DeepSeek-R1-0528 as a replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T06:50:14.330Z

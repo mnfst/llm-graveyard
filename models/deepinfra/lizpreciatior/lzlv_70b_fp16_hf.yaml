@@ -1,0 +1,16 @@
+model: lizpreciatior/lzlv_70b_fp16_hf
+title: lizpreciatior/lzlv_70b_fp16_hf stops working
+outcome: fails
+shutdown_on: 2025-11-06
+replacement: Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model lizpreciatior/lzlv_70b_fp16_hf on November 6, 2025. Requests targeting
+  this model fail since that date. Any calls configured with model lizpreciatior/lzlv_70b_fp16_hf
+  are no longer served.
+migration_guide: Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T20:02:18.833Z

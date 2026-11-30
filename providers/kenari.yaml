@@ -1,0 +1,7 @@
+name: Kenari
+host: kenari.id
+site: https://kenari.id
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#kenari

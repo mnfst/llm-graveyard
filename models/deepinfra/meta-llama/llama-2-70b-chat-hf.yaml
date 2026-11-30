@@ -1,0 +1,16 @@
+model: meta-llama/llama-2-70b-chat-hf
+title: meta-llama/llama-2-70b-chat-hf stops working
+outcome: fails
+shutdown_on: 2026-11-03
+replacement: Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model meta-llama/llama-2-70b-chat-hf on November 3, 2026. Calls to this
+  model fail since that date. Any application still sending requests to this model identifier now
+  receives errors.
+migration_guide: Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-04T22:07:44.583Z

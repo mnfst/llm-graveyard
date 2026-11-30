@@ -1,25 +1,21 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: cohere
 model: embed-english-light-v2.0
-name: Embed English Light v2
-description: >-
-  The 1024-dimension light English embedder, chosen by people who cared about
-  index size more than recall. Retired on 4 April 2026 with no notice period.
-  Note that its direct successor embed-english-light-v3.0 is still active, so
-  this is one of the few v2.0 retirements with a genuine like-for-like target.
-deprecated_on: 2026-04-04
+title: embed-english-light-v2.0 stops working
+outcome: fails
 shutdown_on: 2026-04-04
-status: retired
-replacements:
-  - provider: cohere
-    model: embed-english-light-v3.0
-    recommended: false
-    note: >-
-      Cohere's notice names embed-english-v3.0 and embed-v4.0, neither of which
-      is a light model. The light v3.0 id is the closer match on vector size and
-      cost, but it is our recommendation rather than Cohere's.
-sources:
-  - url: https://docs.cohere.com/docs/deprecations
-    title: Cohere deprecations
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+replacement: Move to embed-english-v3.0 or embed-multilingual-v3.0 or embed-v4.0, recommended by Cohere.
+replacement_change: >-
+  Embeddings from another model are not comparable with this one's: vectors the code stores must all
+  be computed again with the new model.
+summary: >-
+  Requests specifying model embed-english-light-v2.0 fail since April 4, 2026. Cohere retired the
+  model on that date, and calls using it no longer succeed.
+migration_guide: >-
+  Move to embed-english-v3.0, embed-multilingual-v3.0, or embed-v4.0 as recommended by Cohere.
+  Because embeddings from another model are not comparable with those from the retired model, all
+  stored vectors must be recomputed with the replacement.
+text_by: writer
+source:
+  kind: model_deprecations
+  url: https://docs.cohere.com/docs/deprecations
+published_at: 2026-10-15T08:22:36.859Z
+updated_at: 2026-11-06T13:02:11.555Z

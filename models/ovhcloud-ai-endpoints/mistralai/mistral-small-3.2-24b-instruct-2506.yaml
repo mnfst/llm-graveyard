@@ -1,0 +1,17 @@
+model: mistralai/mistral-small-3.2-24b-instruct-2506
+title: mistralai/mistral-small-3.2-24b-instruct-2506 stops working
+outcome: fails
+shutdown_on: 2026-11-04
+replacement: "OVHcloud AI Endpoints stops serving it: move to another model it lists."
+summary: >-
+  On November 4, 2026, the model mistralai/mistral-small-3.2-24b-instruct-2506 was retired on
+  OVHcloud AI Endpoints. Calls targeting this model fail starting on this date.
+migration_guide: >-
+  OVHcloud AI Endpoints stops serving it, so update your applications to move to another model it
+  lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2
+published_at: 2026-10-26T09:34:38.920Z
+updated_at: 2026-11-04T22:07:24.206Z

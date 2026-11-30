@@ -1,0 +1,12 @@
+model: kwaipilot/kat-coder-pro
+title: kwaipilot/kat-coder-pro stops working
+outcome: fails
+shutdown_on: 2026-08-31
+quote: >-
+  Model ID: kwaipilot/kat-coder-pro; Retirement time: Aug 31, 2026, 15:59 UTC; Replacement model:
+  None
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-04T05:15:39.960Z

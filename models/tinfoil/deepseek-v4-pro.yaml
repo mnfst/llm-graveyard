@@ -1,0 +1,11 @@
+model: deepseek-v4-pro
+title: deepseek-v4-pro model stops working
+outcome: fails
+quote: DeepSeek V4 Pro (`deepseek-v4-pro`) has been removed from the catalog.
+source:
+  kind: changelog
+  url: https://docs.tinfoil.sh/resources/changelog
+shortfall:
+  - no_migration
+published_at: 2026-10-23T08:55:12.768Z
+updated_at: 2026-10-23T08:55:12.768Z

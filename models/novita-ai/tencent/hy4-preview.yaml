@@ -1,0 +1,18 @@
+model: tencent/hy4-preview
+title: tencent/hy4-preview stops working
+outcome: fails
+shutdown_on: 2026-12-06
+replacement: Move to tencent/hy4, recommended by Novita.
+summary: >-
+  Novita AI will retire the model tencent/hy4-preview on December 6, 2026. Any requests sent to
+  model tencent/hy4-preview will fail after that date.
+migration_guide: Move to tencent/hy4, which is recommended by Novita.
+text_by: writer
+quote: >-
+  Model ID: tencent/hy4-preview; Retirement time: Dec 6, 2026, 00:00 UTC; Replacement model:
+  tencent/hy4
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-11-12T12:12:28.841Z
+updated_at: 2026-11-12T13:11:51.228Z

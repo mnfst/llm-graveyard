@@ -1,0 +1,11 @@
+model: mistral-small-3-1-24b
+title: mistral-small-3-1-24b model stops working
+outcome: fails
+quote: "* **Mistral Small 3.1 24B** (`mistral-small-3-1-24b`)"
+source:
+  kind: changelog
+  url: https://docs.tinfoil.sh/resources/changelog
+shortfall:
+  - no_migration
+published_at: 2026-10-23T08:55:12.768Z
+updated_at: 2026-10-23T08:55:12.768Z

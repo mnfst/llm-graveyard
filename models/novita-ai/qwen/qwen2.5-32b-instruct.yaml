@@ -1,0 +1,19 @@
+model: qwen/qwen2.5-32b-instruct
+title: qwen/qwen2.5-32b-instruct stops working
+outcome: fails
+shutdown_on: 2026-05-22
+replacement: Move to qwen/qwen3.5-27b, qwen/qwen3.6-27b, recommended by Novita.
+summary: >-
+  Calls to model qwen/qwen2.5-32b-instruct fail since May 22, 2026. The provider retired the model
+  on api.novita.ai after designating it as a deprecated model. Requests sent to this model after
+  that date no longer succeed.
+migration_guide: Move to qwen/qwen3.5-27b or qwen/qwen3.6-27b, which are recommended by Novita.
+text_by: writer
+quote: >-
+  Deprecated model: qwen/qwen2.5-32b-instruct; Recommended alternatives: qwen/qwen3.5-27b,
+  qwen/qwen3.6-27b
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T06:50:02.859Z

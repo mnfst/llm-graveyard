@@ -1,0 +1,19 @@
+model: eleven_turbo_v2
+title: eleven_turbo_v2 is deprecated
+outcome: fails
+replacement: Move to eleven_flash_v2, recommended by ElevenLabs.
+summary: >-
+  ElevenLabs deprecated the model eleven_turbo_v2 without a shutdown date. The provider notes that
+  this first generation low-latency model is outclassed by Flash models. Requests using
+  eleven_turbo_v2 will fail.
+migration_guide: Move to eleven_flash_v2, recommended by ElevenLabs.
+text_by: writer
+quote: >-
+  Model ID: eleven_turbo_v2; Description: First generation low-latency model (outclassed by Flash
+  models); Languages: en; Replacement model suggestion: eleven_flash_v2
+source:
+  kind: model_deprecations
+  url: https://elevenlabs.io/docs/models
+shortfall: []
+published_at: 2026-10-19T18:50:13.413Z
+updated_at: 2026-11-07T07:34:13.432Z

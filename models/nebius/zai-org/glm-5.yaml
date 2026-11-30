@@ -1,0 +1,10 @@
+model: zai-org/glm-5
+title: zai-org/glm-5 stops working
+outcome: fails
+shutdown_on: 2026-06-22
+quote: "Deprecated Models: zai-org/GLM-5"
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-26T09:36:56.483Z
+updated_at: 2026-11-04T14:03:41.470Z

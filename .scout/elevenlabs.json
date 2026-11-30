@@ -1,0 +1,112 @@
+{
+  "logo": "6517faf797a577b7aed64ec8201639b3e1ff5a5f715fd0f512341d66c4eba267",
+  "models": {
+    "eleven_text_to_sound_v2": {
+      "migration_guide": "Move to eleven_text_to_sound_v3, which is recommended by ElevenLabs as the replacement model.",
+      "model": "eleven_text_to_sound_v2",
+      "outcome": "fails",
+      "published_at": "2026-11-03T04:27:21.500Z",
+      "quote": "Model ID: eleven_text_to_sound_v2; Description: Sound effects generation from text prompts (outclassed by v3); Languages: N/A; Replacement model suggestion: eleven_text_to_sound_v3",
+      "replacement": "Move to eleven_text_to_sound_v3, recommended by ElevenLabs.",
+      "shutdown_on": "2027-03-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://elevenlabs.io/docs/models"
+      },
+      "summary": "On March 1, 2027, model eleven_text_to_sound_v2 will be retired. Calls using this model will fail after that date. The model is described as outclassed by v3.",
+      "text_by": "writer",
+      "title": "eleven_text_to_sound_v2 stops working",
+      "updated_at": "2026-11-04T06:15:15.277Z"
+    },
+    "eleven_turbo_v2": {
+      "migration_guide": "Move to eleven_flash_v2, recommended by ElevenLabs.",
+      "model": "eleven_turbo_v2",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:13.413Z",
+      "quote": "Model ID: eleven_turbo_v2; Description: First generation low-latency model (outclassed by Flash models); Languages: en; Replacement model suggestion: eleven_flash_v2",
+      "replacement": "Move to eleven_flash_v2, recommended by ElevenLabs.",
+      "shortfall": [],
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://elevenlabs.io/docs/models"
+      },
+      "summary": "ElevenLabs deprecated the model eleven_turbo_v2 without a shutdown date. The provider notes that this first generation low-latency model is outclassed by Flash models. Requests using eleven_turbo_v2 will fail.",
+      "text_by": "writer",
+      "title": "eleven_turbo_v2 is deprecated",
+      "updated_at": "2026-11-07T07:34:13.432Z"
+    },
+    "eleven_turbo_v2_5": {
+      "migration_guide": "Move to eleven_flash_v2_5, as recommended by ElevenLabs.",
+      "model": "eleven_turbo_v2_5",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:13.413Z",
+      "quote": "Model ID: eleven_turbo_v2_5; Description: First generation low-latency model (outclassed by Flash models); Languages: en , ja , zh , de , hi , fr , ko , pt , it , es , id , nl , tr , fil , pl , sv , bg , ro , ar , cs , el , fi , hr , ms , sk , da , ta , uk , ru , hu , no , vi; Replacement model suggestion: eleven_flash_v2_5",
+      "replacement": "Move to eleven_flash_v2_5, recommended by ElevenLabs.",
+      "shortfall": [],
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://elevenlabs.io/docs/models"
+      },
+      "summary": "ElevenLabs has deprecated model eleven_turbo_v2_5 without a shutdown date. Calls requesting this model will fail once retirement takes effect. This deprecation impacts requests sent to api.elevenlabs.io using model eleven_turbo_v2_5.",
+      "text_by": "writer",
+      "title": "eleven_turbo_v2_5 is deprecated",
+      "updated_at": "2026-11-07T07:34:14.135Z"
+    },
+    "music_v1": {
+      "migration_guide": "Switch your requests to use music_v2_5 instead, as recommended by ElevenLabs.",
+      "model": "music_v1",
+      "outcome": "fails",
+      "published_at": "2026-11-03T04:27:21.500Z",
+      "quote": "Model ID: music_v1; Description: First generation music generation (outclassed by v2 models); Languages: en , es , de , ja , and more; Replacement model suggestion: music_v2_5",
+      "replacement": "Move to music_v2_5, recommended by ElevenLabs.",
+      "shutdown_on": "2027-01-31",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://elevenlabs.io/docs/models"
+      },
+      "summary": "On January 31, 2027, the music_v1 model will be retired. Calls targeting model music_v1 will fail after this date. This affects first-generation music generation requests across supported languages.",
+      "text_by": "writer",
+      "title": "music_v1 stops working",
+      "updated_at": "2026-11-04T06:15:16.228Z"
+    },
+    "scribe_v1": {
+      "announced_on": "2026-06-08",
+      "migration_guide": "Move to scribe_v2, or use scribe_v2_realtime for streaming.",
+      "model": "scribe_v1",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:13.413Z",
+      "quote": "The scribe_v1 model is deprecated and will be removed on July 9, 2026. Migrate to scribe_v2 or scribe_v2_realtime before removal.",
+      "replacement": "Move to scribe_v2, or scribe_v2_realtime for streaming.",
+      "shutdown_on": "2026-07-09",
+      "source": {
+        "kind": "archive",
+        "url": "https://elevenlabs.io/docs/changelog/2026/6/8"
+      },
+      "summary": "ElevenLabs retired the scribe_v1 model on July 9, 2026. Any API requests targeting model scribe_v1 fail since that date. The change took effect following an announcement on June 8, 2026.",
+      "text_by": "writer",
+      "title": "scribe_v1 stops working",
+      "updated_at": "2026-11-06T00:50:09.739Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://elevenlabs.io/docs/changelog.md",
+    "host": "api.elevenlabs.io",
+    "name": "ElevenLabs",
+    "site": "https://elevenlabs.io",
+    "sources": [
+      {
+        "kind": "openapi",
+        "url": "https://api.elevenlabs.io/openapi.json"
+      },
+      {
+        "kind": "archive",
+        "url": "https://elevenlabs.io/docs/changelog/2026/6/8"
+      },
+      {
+        "kind": "model_deprecations",
+        "url": "https://elevenlabs.io/docs/models"
+      }
+    ]
+  }
+}

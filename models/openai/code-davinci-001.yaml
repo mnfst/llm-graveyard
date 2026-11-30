@@ -1,0 +1,20 @@
+model: code-davinci-001
+title: code-davinci-001 stops working
+outcome: fails
+shutdown_on: 2023-03-23
+replacement: Move to gpt-6-luna. gpt-4o, named first, stops working on 2027-01-14.
+summary: >-
+  On March 23, 2023, the model code-davinci-001 was shut down. Requests sent to model
+  code-davinci-001 fail since that day.
+migration_guide: >-
+  Move to gpt-6-luna. While gpt-4o was named first as a replacement, it stops working on January 14,
+  2027.
+text_by: writer
+quote: >-
+  Shutdown date: Mar 23, 2023; Affected model or feature: code-davinci-001; Listed replacement:
+  gpt-4o; Notice date: Mar 20, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-20T22:48:38.900Z

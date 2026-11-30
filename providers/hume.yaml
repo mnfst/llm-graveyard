@@ -1,0 +1,7 @@
+name: Hume
+host: api.hume.ai
+site: https://hume.ai
+category: inference
+sources:
+  - kind: changelog
+    url: https://dev.hume.ai/changelog

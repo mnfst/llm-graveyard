@@ -1,0 +1,8 @@
+model: qwen4-max-free
+title: qwen4-max-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-11-23T20:49:14.450Z
+updated_at: 2026-11-23T20:49:14.450Z

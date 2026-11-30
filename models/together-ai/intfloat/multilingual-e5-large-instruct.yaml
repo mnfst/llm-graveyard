@@ -1,0 +1,12 @@
+model: intfloat/multilingual-e5-large-instruct
+title: intfloat/multilingual-e5-large-instruct stops working
+outcome: fails
+shutdown_on: 2026-09-14
+quote: >-
+  Removal date: 2026-09-14; Model: intfloat/multilingual-e5-large-instruct; Supported by on-demand
+  dedicated endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

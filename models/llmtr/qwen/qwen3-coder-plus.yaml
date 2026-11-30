@@ -1,0 +1,8 @@
+model: qwen/qwen3-coder-plus
+title: qwen/qwen3-coder-plus is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#llmtr
+published_at: 2026-10-21T20:24:55.826Z
+updated_at: 2026-10-21T20:24:55.826Z

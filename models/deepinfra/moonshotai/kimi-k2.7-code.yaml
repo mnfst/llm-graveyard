@@ -1,0 +1,15 @@
+model: moonshotai/kimi-k2.7-code
+title: moonshotai/kimi-k2.7-code stops working
+outcome: fails
+shutdown_on: 2026-09-29
+replacement: Move to moonshotai/Kimi-K3, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model moonshotai/kimi-k2.7-code on September 29, 2026. Calls specifying this
+  model fail since that date. The change took effect across api.deepinfra.com without redirection.
+migration_guide: Move to moonshotai/Kimi-K3, which DeepInfra recommends as the replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T06:07:40.181Z

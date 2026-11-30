@@ -1,0 +1,12 @@
+model: qwen/qwq-32b-preview
+title: qwen/qwq-32b-preview stops working
+outcome: fails
+shutdown_on: 2025-03-25
+quote: >-
+  Removal date: 2025-03-25; Model: Qwen/QwQ-32B-Preview; Supported by on-demand dedicated endpoints:
+  No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

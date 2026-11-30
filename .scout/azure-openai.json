@@ -1,0 +1,231 @@
+{
+  "logo": "33a03200b71055b3eafcd46496b977612b1e28f828bdc2eaf1f8c78035ccc6ab",
+  "models": {
+    "claude-sonnet-4-5": {
+      "model": "claude-sonnet-4-5",
+      "outcome": "fails",
+      "published_at": "2026-11-25T22:49:13.730Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "claude-sonnet-4-5 is deprecated",
+      "updated_at": "2026-11-25T22:49:13.730Z"
+    },
+    "cohere-embed-v3-english": {
+      "model": "cohere-embed-v3-english",
+      "outcome": "fails",
+      "published_at": "2026-11-25T22:49:13.730Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "cohere-embed-v3-english is deprecated",
+      "updated_at": "2026-11-25T22:49:13.730Z"
+    },
+    "cohere-embed-v3-multilingual": {
+      "model": "cohere-embed-v3-multilingual",
+      "outcome": "fails",
+      "published_at": "2026-11-25T22:49:13.730Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "cohere-embed-v3-multilingual is deprecated",
+      "updated_at": "2026-11-25T22:49:13.730Z"
+    },
+    "deepseek-v4.1-flash": {
+      "model": "deepseek-v4.1-flash",
+      "outcome": "fails",
+      "published_at": "2026-11-25T22:49:13.730Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "deepseek-v4.1-flash is deprecated",
+      "updated_at": "2026-11-25T22:49:13.730Z"
+    },
+    "gpt-3.5-turbo-0125": {
+      "model": "gpt-3.5-turbo-0125",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:24.349Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "gpt-3.5-turbo-0125 is deprecated",
+      "updated_at": "2026-10-19T18:50:24.349Z"
+    },
+    "gpt-3.5-turbo-1106": {
+      "model": "gpt-3.5-turbo-1106",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:24.349Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "gpt-3.5-turbo-1106 is deprecated",
+      "updated_at": "2026-10-19T18:50:24.349Z"
+    },
+    "gpt-3.5-turbo-instruct": {
+      "model": "gpt-3.5-turbo-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:24.349Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "gpt-3.5-turbo-instruct is deprecated",
+      "updated_at": "2026-10-19T18:50:24.349Z"
+    },
+    "gpt-4-turbo": {
+      "model": "gpt-4-turbo",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:24.349Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "gpt-4-turbo is deprecated",
+      "updated_at": "2026-10-19T18:50:24.349Z"
+    },
+    "gpt-4-turbo-vision": {
+      "model": "gpt-4-turbo-vision",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:24.349Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "gpt-4-turbo-vision is deprecated",
+      "updated_at": "2026-10-19T18:50:24.349Z"
+    },
+    "gpt-4.1": {
+      "model": "gpt-4.1",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:24.179Z",
+      "quote": "Model: gpt-4.1; Version: 2025-04-14; Training retirement date: No earlier than 2027-04-14 1; Deployment retirement date: 2027-10-14",
+      "shutdown_on": "2027-10-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+      },
+      "title": "gpt-4.1 stops working",
+      "updated_at": "2026-11-04T05:15:38.033Z"
+    },
+    "gpt-4.1-mini": {
+      "model": "gpt-4.1-mini",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:24.179Z",
+      "quote": "Model: gpt-4.1-mini; Version: 2025-04-14; Training retirement date: No earlier than 2027-04-14 1; Deployment retirement date: 2027-10-14",
+      "shutdown_on": "2027-10-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+      },
+      "title": "gpt-4.1-mini stops working",
+      "updated_at": "2026-11-04T05:15:38.033Z"
+    },
+    "gpt-4.1-nano": {
+      "model": "gpt-4.1-nano",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:24.179Z",
+      "quote": "Model: gpt-4.1-nano; Version: 2025-04-14; Training retirement date: No earlier than 2027-04-14 1; Deployment retirement date: 2028-04-13",
+      "shutdown_on": "2028-04-13",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+      },
+      "title": "gpt-4.1-nano stops working",
+      "updated_at": "2026-11-19T16:49:16.561Z"
+    },
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:24.179Z",
+      "quote": "Model: gpt-4o; Version: 2024-08-06; Training retirement date: No earlier than 2027-04-01 1; Deployment retirement date: 2027-10-01",
+      "shutdown_on": "2027-10-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+      },
+      "title": "gpt-4o stops working",
+      "updated_at": "2026-11-04T05:15:38.033Z"
+    },
+    "gpt-4o-mini": {
+      "model": "gpt-4o-mini",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:24.179Z",
+      "quote": "Model: gpt-4o-mini; Version: 2024-07-18; Training retirement date: No earlier than 2027-04-01 1; Deployment retirement date: 2027-10-01",
+      "shutdown_on": "2027-10-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+      },
+      "title": "gpt-4o-mini stops working",
+      "updated_at": "2026-11-04T05:15:38.033Z"
+    },
+    "ministral-3b": {
+      "model": "ministral-3b",
+      "outcome": "fails",
+      "published_at": "2026-11-25T22:49:13.730Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "ministral-3b is deprecated",
+      "updated_at": "2026-11-25T22:49:13.730Z"
+    },
+    "mistral-medium-2505": {
+      "model": "mistral-medium-2505",
+      "outcome": "fails",
+      "published_at": "2026-11-25T22:49:13.730Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "mistral-medium-2505 is deprecated",
+      "updated_at": "2026-11-25T22:49:13.730Z"
+    },
+    "mistral-small-2503": {
+      "model": "mistral-small-2503",
+      "outcome": "fails",
+      "published_at": "2026-11-25T22:49:13.730Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "mistral-small-2503 is deprecated",
+      "updated_at": "2026-11-25T22:49:13.730Z"
+    },
+    "o4-mini": {
+      "model": "o4-mini",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:24.179Z",
+      "quote": "Model: o4-mini; Version: 2025-04-16; Training retirement date: No earlier than 2027-04-16 1; Deployment retirement date: 2027-10-16",
+      "shutdown_on": "2027-10-16",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+      },
+      "title": "o4-mini stops working",
+      "updated_at": "2026-11-04T05:15:38.033Z"
+    }
+  },
+  "provider": {
+    "category": "cloud",
+    "host": "*.openai.azure.com",
+    "name": "Azure OpenAI",
+    "site": "https://azure.com",
+    "sources": [
+      {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      }
+    ]
+  }
+}

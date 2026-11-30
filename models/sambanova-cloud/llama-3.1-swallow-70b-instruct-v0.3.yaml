@@ -1,0 +1,18 @@
+model: llama-3.1-swallow-70b-instruct-v0.3
+title: llama-3.1-swallow-70b-instruct-v0.3 stops working
+outcome: fails
+shutdown_on: 2025-04-14
+replacement: Move to Llama-3.3-Swallow-70B-Instruct-v0.4, recommended by SambaNova.
+summary: >-
+  On April 14, 2025, SambaNova Cloud retired the model llama-3.1-swallow-70b-instruct-v0.3. API
+  requests targeting model llama-3.1-swallow-70b-instruct-v0.3 fail since that date.
+migration_guide: Switch to Llama-3.3-Swallow-70B-Instruct-v0.4, which is the replacement recommended by SambaNova.
+text_by: writer
+quote: >-
+  Model ID: Llama-3.1-Swallow-70B-Instruct-v0.3; Removal date: 4/14/2025; Recommended replacement:
+  Llama-3.3-Swallow-70B-Instruct-v0.4
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-07T03:33:58.821Z

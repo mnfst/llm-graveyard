@@ -1,0 +1,20 @@
+model: qwen/qwen3-reranker-8b
+title: qwen/qwen3-reranker-8b stops working
+outcome: fails
+shutdown_on: 2026-01-08
+replacement: >-
+  baai/bge-reranker-v2-m3, named first, stops working on 2026-11-26. No replacement that holds is
+  named yet.
+summary: >-
+  Calls to model qwen/qwen3-reranker-8b fail since January 8, 2026. Novita AI retired the model on
+  that day, and subsequent requests to it are no longer served.
+migration_guide: >-
+  The recommended alternative baai/bge-reranker-v2-m3 stops working on November 26, 2026. No
+  replacement that holds is named yet.
+text_by: writer
+quote: "Deprecated model: qwen/qwen3-reranker-8b; Recommended alternatives: baai/bge-reranker-v2-m3"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T17:02:14.724Z

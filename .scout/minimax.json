@@ -1,0 +1,115 @@
+{
+  "logo": "b56a9594c74534fa4ff335965fdb6f22c59723dabbe8fecededdc21193bb354d",
+  "models": {
+    "minimax-m2": {
+      "model": "minimax-m2",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:48:34.892Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#minimax"
+      },
+      "title": "minimax-m2 is deprecated",
+      "updated_at": "2026-10-20T19:48:34.892Z"
+    },
+    "minimax-m2.1": {
+      "model": "minimax-m2.1",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:48:34.892Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#minimax"
+      },
+      "title": "minimax-m2.1 is deprecated",
+      "updated_at": "2026-10-20T19:48:34.892Z"
+    },
+    "minimax-m2.5": {
+      "model": "minimax-m2.5",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:48:34.892Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#minimax"
+      },
+      "title": "minimax-m2.5 is deprecated",
+      "updated_at": "2026-10-20T19:48:34.892Z"
+    },
+    "minimax-m2.5-highspeed": {
+      "model": "minimax-m2.5-highspeed",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:48:34.892Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#minimax"
+      },
+      "title": "minimax-m2.5-highspeed is deprecated",
+      "updated_at": "2026-10-20T19:48:34.892Z"
+    },
+    "minimax-m2.7": {
+      "model": "minimax-m2.7",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:48:34.892Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#minimax"
+      },
+      "title": "minimax-m2.7 is deprecated",
+      "updated_at": "2026-10-20T19:48:34.892Z"
+    },
+    "minimax-m2.7-highspeed": {
+      "model": "minimax-m2.7-highspeed",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:48:34.892Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#minimax"
+      },
+      "title": "minimax-m2.7-highspeed is deprecated",
+      "updated_at": "2026-10-20T19:48:34.892Z"
+    }
+  },
+  "provider": {
+    "category": "identity",
+    "host": "api.minimax.io",
+    "name": "MiniMax",
+    "site": "https://minimax.io",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://platform.minimax.io/docs/release-notes/apis"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://platform.minimax.io/docs/api-reference/file/management/api/openapi.json"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://platform.minimax.io/docs/api-reference/models/anthropic/api/list-models.json"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://platform.minimax.io/docs/api-reference/speech/t2a/api/openapi.json"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://platform.minimax.io/docs/api-reference/speech/t2a-async/api/openapi.json"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://platform.minimax.io/docs/api-reference/speech/voice-management/api/openapi.json"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://platform.minimax.io/docs/api-reference/text/api/openapi-chat-anthropic.json"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://platform.minimax.io/docs/api-reference/text/api/openapi-chat-openai.json"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#minimax"
+      }
+    ]
+  }
+}

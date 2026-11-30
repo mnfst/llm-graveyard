@@ -1,0 +1,14 @@
+model: Anthropic's Claude 3 Sonnet
+title: Anthropic's Claude 3 Sonnet is deprecated
+outcome: fails
+announced_on: 2025-01-21
+quote: >-
+  Anthropic's Claude 3 Sonnet that is offered as a Model as a Service (MaaS) model in Model Garden
+  is deprecated.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/docs/release-notes
+shortfall:
+  - no_migration
+published_at: 2026-10-23T15:40:48.165Z
+updated_at: 2026-10-23T15:40:48.165Z

@@ -1,0 +1,8 @@
+model: zai-org/glm-4.7-maas
+title: zai-org/glm-4.7-maas is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#google-vertex
+published_at: 2026-10-19T18:50:20.608Z
+updated_at: 2026-10-19T18:50:20.608Z

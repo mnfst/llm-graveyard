@@ -1,0 +1,18 @@
+model: text-similarity-curie-001
+title: text-similarity-curie-001 stops working
+outcome: fails
+shutdown_on: 2024-01-04
+replacement: Move to text-embedding-3-small, recommended by OpenAI.
+summary: >-
+  On January 4, 2024, OpenAI shut down the text-similarity-curie-001 model. Requests using model
+  text-similarity-curie-001 fail since that date.
+migration_guide: Move to text-embedding-3-small, recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 4, 2024; Affected model or feature: text-similarity-curie-001 Historical price
+  $20.00 / 1M tokens; Listed replacement: text-embedding-3-small; Notice date: Jul 6, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T22:11:58.039Z

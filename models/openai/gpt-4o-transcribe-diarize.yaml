@@ -1,0 +1,18 @@
+model: gpt-4o-transcribe-diarize
+title: gpt-4o-transcribe-diarize stops working
+outcome: fails
+shutdown_on: 2027-02-26
+replacement: Move to gpt-live-transcribe or gpt-transcribe, recommended by OpenAI.
+summary: >-
+  On February 26, 2027, OpenAI will retire the model gpt-4o-transcribe-diarize. Calls targeting
+  model gpt-4o-transcribe-diarize will fail after that date.
+migration_guide: Move to gpt-live-transcribe or gpt-transcribe, recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Feb 26, 2027; Affected model: gpt-4o-transcribe-diarize; Status: Deprecated;
+  Recommended replacement: gpt-live-transcribe or gpt-transcribe; Notice date: Aug 26, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T18:13:31.190Z

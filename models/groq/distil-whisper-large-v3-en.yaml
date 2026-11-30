@@ -1,0 +1,18 @@
+model: distil-whisper-large-v3-en
+title: distil-whisper-large-v3-en stops working
+outcome: fails
+shutdown_on: 2025-08-23
+replacement: Move to whisper-large-v3-turbo, recommended by Groq.
+summary: >-
+  On August 23, 2025, Groq shut down model distil-whisper-large-v3-en. Requests specifying model
+  distil-whisper-large-v3-en fail since that date.
+migration_guide: Move to whisper-large-v3-turbo, recommended by Groq.
+text_by: writer
+quote: >-
+  Deprecated Model: distil-whisper-large-v3-en; Shutdown Date: 08/23/25; Recommended Replacement
+  Model ID: whisper-large-v3-turbo
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T00:33:52.497Z

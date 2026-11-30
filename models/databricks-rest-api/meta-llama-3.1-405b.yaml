@@ -1,0 +1,11 @@
+model: Meta Llama 3.1 405B
+title: The Meta Llama 3.1 405B model family is retired on Foundation Model Fine-tuning
+outcome: fails
+quote: The Meta Llama 3.1 405B model family is retired on Foundation Model Fine-tuning
+source:
+  kind: changelog
+  url: https://docs.databricks.com/aws/en/release-notes/product/
+shortfall:
+  - no_migration
+published_at: 2026-11-03T17:30:11.346Z
+updated_at: 2026-11-03T17:30:11.346Z

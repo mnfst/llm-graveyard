@@ -1,0 +1,7 @@
+name: Volces
+host: ark.cn-beijing.volces.com
+site: https://volces.com
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#volcengine

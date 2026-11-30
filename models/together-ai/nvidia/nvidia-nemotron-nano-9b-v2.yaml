@@ -1,0 +1,19 @@
+model: nvidia/nvidia-nemotron-nano-9b-v2
+title: nvidia/nvidia-nemotron-nano-9b-v2 stops working
+outcome: fails
+shutdown_on: 2026-02-25
+replacement: Move to Qwen/Qwen3.5-9B, recommended by Together AI.
+summary: >-
+  Together AI retired model nvidia/nvidia-nemotron-nano-9b-v2 on February 25, 2026. Requests
+  specifying this model fail since that date. The model is also no longer supported by on-demand
+  dedicated endpoints.
+migration_guide: Move to Qwen/Qwen3.5-9B, as recommended by Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-02-25; Model: nvidia/Nvidia-Nemotron-Nano-9B-v2; Supported by on-demand
+  dedicated endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-06T15:02:30.143Z

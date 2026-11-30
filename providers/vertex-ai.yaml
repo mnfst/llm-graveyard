@@ -1,0 +1,29 @@
+name: Vertex AI
+host: aiplatform.googleapis.com
+site: https://googleapis.com
+category: inference
+aliases:
+  - vertex
+sources:
+  - kind: changelog
+    url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
+  - kind: discovery
+    url: https://aiplatform.googleapis.com/$discovery/rest?version=v1
+  - kind: discovery
+    url: https://aiplatform.googleapis.com/$discovery/rest?version=v1beta1
+  - kind: model_deprecations
+    url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+  - kind: model_deprecations
+    url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
+  - kind: model_deprecations
+    url: >-
+      https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models
+  - kind: models_dev
+    url: https://models.dev/api.json#google-vertex
+errors:
+  - body: >-
+      {"error":{"code":404,"message":"Publisher model
+      `projects/{project}/locations/{region}/publishers/google/models/{model}` was not found or your
+      project does not have access to it. Ensure you are using a valid model name and that the model
+      is available in the specified region.","status":"NOT_FOUND"}}
+    status: 404

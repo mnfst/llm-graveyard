@@ -1,0 +1,23 @@
+model: llama-3.2-90b-vision-preview
+title: llama-3.2-90b-vision-preview stops working
+outcome: fails
+shutdown_on: 2025-04-14
+replacement: >-
+  Move to openai/gpt-oss-120b. meta-llama/llama-4-scout-17b-16e-instruct, named first, stopped
+  working on 2026-07-17.
+summary: >-
+  Groq shut down model llama-3.2-90b-vision-preview on April 14, 2025. Requests directed to this
+  model fail since that date. The deprecation affects all calls utilizing the
+  llama-3.2-90b-vision-preview identifier.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. The originally recommended replacement,
+  meta-llama/llama-4-scout-17b-16e-instruct, stopped working on July 17, 2026.
+text_by: writer
+quote: >-
+  Deprecated Model: llama-3.2-90b-vision-preview; Shutdown Date: 04/14/25; Recommended Replacement
+  Model ID: meta-llama/llama-4-scout-17b-16e-instruct
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T03:33:55.286Z

@@ -1,0 +1,18 @@
+model: gemma-7b-it
+title: gemma-7b-it stops working
+outcome: fails
+shutdown_on: 2024-12-18
+replacement: Move to openai/gpt-oss-20b. gemma2-9b-it, named first, stopped working on 2025-10-08.
+summary: >-
+  Calls to model gemma-7b-it fail since December 18, 2024, when Groq shut down the model. Requests
+  targeting this identifier are no longer served.
+migration_guide: >-
+  Move to openai/gpt-oss-20b. Note that gemma2-9b-it, which was named first as the replacement,
+  stopped working on October 8, 2025.
+text_by: writer
+quote: "Model ID: gemma-7b-it; Shutdown Date: 12/18/24; Recommended Replacement Model ID: gemma2-9b-it"
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T05:33:53.668Z

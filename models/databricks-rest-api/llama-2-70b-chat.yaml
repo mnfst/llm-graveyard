@@ -1,0 +1,11 @@
+model: Llama 2 70B Chat
+title: Llama 2 70B Chat model retirement in Foundation Model APIs pay-per-token
+outcome: fails
+quote: Llama 2 70B Chat model retirement in Foundation Model APIs pay-per-token
+source:
+  kind: changelog
+  url: https://docs.databricks.com/aws/en/release-notes/product/
+shortfall:
+  - no_migration
+published_at: 2026-11-03T17:30:11.346Z
+updated_at: 2026-11-03T17:30:11.346Z

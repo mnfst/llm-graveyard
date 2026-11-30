@@ -1,0 +1,34 @@
+{
+  "logo": null,
+  "models": {
+    "qwen4-max-preview": {
+      "migration_guide": "Use Qwen4-Max instead.",
+      "model": "qwen4-max-preview",
+      "outcome": "redirected",
+      "published_at": "2026-11-25T16:52:28.589Z",
+      "quote": "This model was retired on November 25, 2026. The original model ID is automatically routed to [Qwen4-Max](/help/en/model-studio/qwen4-max) and billed at the standard qwen4-max rate; the preview limited-time discount no longer applies.",
+      "replacement": "Use Qwen4-Max instead.",
+      "shutdown_on": "2026-11-25",
+      "source": {
+        "kind": "changelog",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+      },
+      "summary": "On November 25, 2026, the model qwen4-max-preview was retired. Calls targeting this model are now automatically redirected to Qwen4-Max rather than failing. Requests are answered by the newer model and billed at standard rates.",
+      "text_by": "writer",
+      "title": "qwen4-max-preview is redirected to a newer model",
+      "updated_at": "2026-11-25T17:48:41.665Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "dashscope-us.aliyuncs.com",
+    "name": "dashscope-us.aliyuncs.com",
+    "site": "https://aliyuncs.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+name: Nebius
+host: api.studio.nebius.ai
+site: https://nebius.ai
+category: inference
+sources:
+  - kind: model_index
+    url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+  - kind: models_dev
+    url: https://models.dev/api.json#nebius

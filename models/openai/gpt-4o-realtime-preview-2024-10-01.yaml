@@ -1,24 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-4o-realtime-preview-2024-10-01
-name: GPT-4o Realtime preview (2024-10-01)
-description: >-
-  The original realtime snapshot from the October 2024 launch, deprecated eight
-  months later on a four-month notice. Realtime previews were versioned by date
-  and turned over faster than anything else on the platform at the time.
-released_on: 2024-10-01
-deprecated_on: 2025-06-10
+title: gpt-4o-realtime-preview-2024-10-01 stops working
+outcome: fails
 shutdown_on: 2025-10-10
-status: retired
-replacements:
-  - provider: openai
-    model: gpt-realtime-1.5
-    recommended: true
-    note: >-
-      Two protocol revisions separate this snapshot from the current realtime
-      model; treat the voice pipeline as a rewrite.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-realtime-1.5, recommended by OpenAI.
+summary: >-
+  Calls to model gpt-4o-realtime-preview-2024-10-01 fail since October 10, 2025. The provider shut
+  down the model on that day, and requests specifying it no longer succeed.
+migration_guide: Move to gpt-realtime-1.5, which is recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Oct 10, 2025; Affected model or feature: gpt-4o-realtime-preview-2024-10-01; Listed
+  replacement: gpt-realtime-1.5; Notice date: Jun 10, 2025
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T21:11:58.320Z

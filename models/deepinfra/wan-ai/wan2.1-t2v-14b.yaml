@@ -1,0 +1,15 @@
+model: wan-ai/wan2.1-t2v-14b
+title: wan-ai/wan2.1-t2v-14b stops working
+outcome: fails
+shutdown_on: 2026-04-09
+replacement: Move to Wan-AI/Wan2.2-T2V-A14B, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model wan-ai/wan2.1-t2v-14b on April 9, 2026. Calls specifying model
+  wan-ai/wan2.1-t2v-14b fail since that date.
+migration_guide: Move to Wan-AI/Wan2.2-T2V-A14B, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T12:02:24.163Z

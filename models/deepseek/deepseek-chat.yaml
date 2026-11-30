@@ -1,43 +1,24 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: deepseek
 model: deepseek-chat
-name: DeepSeek Chat
-description: >-
-  For two years this was the DeepSeek API: a single moving id that always pointed
-  at whatever the current chat model happened to be. It carried V2 in May 2024,
-  then V2.5, V3, V3.1 and V3.2, so code written in 2024 kept working through five
-  model generations without an edit. V4 ended that. DeepSeek shipped explicit
-  ids, gave the alias three months, and switched it off on 24 July 2026.
-deprecated_on: 2026-04-24
+title: deepseek-chat stops working
+outcome: fails
+announced_on: 2026-04-24
 shutdown_on: 2026-07-24
-status: retired
-replacements:
-  - provider: deepseek
-    model: deepseek-v4-flash
-    recommended: true
-    note: >-
-      Through the transition deepseek-chat routed to V4-Flash with thinking off.
-      Swapping the id alone is not equivalent: on deepseek-v4-flash the
-      `thinking.type` parameter defaults to `enabled`, so you get reasoning
-      tokens, slower responses and a larger bill unless you send
-      `"thinking": {"type": "disabled"}`.
-  - provider: deepseek
-    model: deepseek-flash
-    note: >-
-      Where the path ends today: deepseek-v4-flash was itself retired on
-      September 10, 2026 and is only routed to V4.1 Flash for now. Call
-      deepseek-flash, with the same thinking settings.
-sources:
-  - url: https://api-docs.deepseek.com/news/news260424/
-    title: DeepSeek V4 Preview Release
-    accessed: 2026-08-03
-  - url: https://api-docs.deepseek.com/updates/
-    title: DeepSeek API change log
-    accessed: 2026-10-19
-  - url: https://api-docs.deepseek.com/api/create-chat-completion
-    title: DeepSeek Create Chat Completion
-    accessed: 2026-08-03
-  - url: https://api-docs.deepseek.com/guides/thinking_mode
-    title: DeepSeek thinking mode guide
-    accessed: 2026-10-19
-last_verified: 2026-10-19
+replacement: >-
+  Move to deepseek-flash. deepseek-chat, also named, stopped working on 2026-07-24.
+  deepseek-v4-flash, also named, is answered by a newer model already.
+summary: >-
+  DeepSeek discontinued the legacy model deepseek-chat on July 24, 2026. Calls specifying model
+  deepseek-chat fail since that date. The retirement was announced on April 24, 2026, alongside
+  deepseek-reasoner.
+migration_guide: >-
+  Move to deepseek-flash. The model deepseek-v4-flash is also available and is answered by a newer
+  model already.
+text_by: writer
+quote: >-
+  The two legacy API model names, deepseek-chat and deepseek-reasoner, will be discontinued in three
+  months (2026-07-24).
+source:
+  kind: archive
+  url: https://api-docs.deepseek.com/updates/#date-2026-04-24
+published_at: 2026-10-14T20:16:05.222Z
+updated_at: 2026-11-05T22:49:51.306Z

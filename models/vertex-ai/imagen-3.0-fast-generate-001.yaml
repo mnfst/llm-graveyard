@@ -1,0 +1,20 @@
+model: imagen-3.0-fast-generate-001
+title: imagen-3.0-fast-generate-001 is deprecated
+outcome: fails
+announced_on: 2026-03-24
+replacement: We recommend updating your model endpoints before June 30, 2026, to avoid service disruption.
+summary: >-
+  Google deprecated the model imagen-3.0-fast-generate-001 on March 24, 2026, without a shutdown
+  date. Calls targeting this model are set to fail once the retirement takes effect. This change
+  affects any request relying on model imagen-3.0-fast-generate-001.
+migration_guide: >-
+  Update your model endpoints before June 30, 2026, using gemini-2.5-flash-image instead to avoid
+  service disruption.
+text_by: writer
+quote: imagen-3.0-fast-generate-001 | gemini-2.5-flash-image |
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/docs/release-notes
+shortfall: []
+published_at: 2026-10-23T15:40:48.165Z
+updated_at: 2026-10-26T23:37:31.867Z

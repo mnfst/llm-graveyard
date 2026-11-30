@@ -1,0 +1,19 @@
+model: claude-instant-1.2
+title: claude-instant-1.2 is deprecated
+outcome: fails
+replacement: any existing integrations should migrate to current models like claude-3.5-haiku-latest
+summary: >-
+  Support for model claude-instant-1.2 has been deprecated without a shutdown date. Calls
+  referencing this model will fail once retirement takes effect. This deprecation impacts all
+  requests made to api.hume.ai that specify claude-instant-1.2.
+migration_guide: Existing integrations should migrate to current models such as claude-3.5-haiku-latest.
+text_by: writer
+quote: >-
+  Deprecated support for `claude-instant-1.2` (any existing integrations should migrate to current
+  models like `claude-3.5-haiku-latest`)
+source:
+  kind: changelog
+  url: https://dev.hume.ai/changelog
+shortfall: []
+published_at: 2026-10-23T08:53:39.152Z
+updated_at: 2026-10-25T13:33:08.443Z

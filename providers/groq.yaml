@@ -1,0 +1,21 @@
+name: Groq
+host: api.groq.com
+site: https://groq.com
+category: inference
+changelog_url: https://console.groq.com/docs/changelog
+aliases:
+  - groq
+sources:
+  - kind: changelog
+    url: https://github.com/groq/groq-changelog/commits/main.atom
+  - kind: archive
+    url: https://console.groq.com/docs/api-reference
+  - kind: model_deprecations
+    url: https://console.groq.com/docs/deprecations
+  - kind: models_dev
+    url: https://models.dev/api.json#groq
+errors:
+  - body: >-
+      {"error":{"message":"The model `{model}` does not exist or you do not have access to
+      it.","type":"invalid_request_error","code":"model_not_found"}}
+    status: 404

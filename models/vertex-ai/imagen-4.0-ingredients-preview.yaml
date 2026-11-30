@@ -1,0 +1,18 @@
+model: imagen-4.0-ingredients-preview
+title: imagen-4.0-ingredients-preview is deprecated
+outcome: fails
+announced_on: 2026-02-17
+shutdown_on: 2026-03-19
+replacement: We recommend updating your model endpoints before March 19, 2026, to avoid service disruption.
+summary: >-
+  On March 19, 2026, the model imagen-4.0-ingredients-preview was retired. Calls targeting model
+  imagen-4.0-ingredients-preview fail since that date. The change took effect following an earlier
+  deprecation announcement on February 17, 2026.
+migration_guide: Update your model endpoints to use gemini-2.5-flash-image instead.
+text_by: writer
+quote: "| `imagen-4.0-ingredients-preview` | `gemini-2.5-flash-image` |"
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/docs/release-notes
+published_at: 2026-11-02T22:42:58.131Z
+updated_at: 2026-11-06T14:02:30.342Z

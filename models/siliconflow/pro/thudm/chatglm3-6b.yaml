@@ -1,0 +1,19 @@
+model: Pro/THUDM/chatglm3-6b
+title: Pro/THUDM/chatglm3-6b stops working
+outcome: fails
+announced_on: 2024-10-09
+shutdown_on: 2024-11-22
+replacement: Please migrate to other models available on the platform as soon as possible.
+summary: >-
+  SiliconFlow took the model Pro/THUDM/chatglm3-6b offline on November 22, 2024. Requests specifying
+  model Pro/THUDM/chatglm3-6b fail since that date. The change was announced on October 9, 2024.
+migration_guide: Migrate to other models available on the platform as soon as possible.
+text_by: writer
+quote: >-
+  To provide more stable, high-quality, and sustainable services, the following models will be
+  offline on November 22, 2024: - Pro/THUDM/chatglm3-6b
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-11-24T07:56:45.566Z
+updated_at: 2026-11-24T08:48:38.550Z

@@ -1,0 +1,16 @@
+model: allam-7b
+title: allam-7b stops working
+outcome: fails
+shutdown_on: 2026-03-09
+replacement: "Recommended by SambaNova: SambaStack."
+summary: >-
+  Calls to model allam-7b fail since March 9, 2026. SambaNova Cloud retired the model on that day
+  and stopped serving requests sent to it.
+migration_guide: SambaNova recommends migrating to SambaStack as the replacement.
+text_by: writer
+quote: "Model ID: ALLaM-7B; Removal date: 3/9/2026; Recommended replacement: SambaStack"
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-06T15:02:11.147Z

@@ -1,0 +1,84 @@
+{
+  "logo": "71aa441c198fa7623792944547f9df19244a7885cf99acdb6c0791c35ca0af7f",
+  "models": {
+    "google/gemini-2.5-flash-lite": {
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:24:55.826Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#llmtr"
+      },
+      "title": "google/gemini-2.5-flash-lite is deprecated",
+      "updated_at": "2026-10-21T20:24:55.826Z"
+    },
+    "medgemma-4b": {
+      "model": "medgemma-4b",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.991Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#llmtr"
+      },
+      "title": "medgemma-4b is deprecated",
+      "updated_at": "2026-10-19T18:50:20.991Z"
+    },
+    "mimo/mimo-v2.5": {
+      "model": "mimo/mimo-v2.5",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:24:55.826Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#llmtr"
+      },
+      "title": "mimo/mimo-v2.5 is deprecated",
+      "updated_at": "2026-10-21T20:24:55.826Z"
+    },
+    "mimo/mimo-v2.5-pro": {
+      "model": "mimo/mimo-v2.5-pro",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:24:55.826Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#llmtr"
+      },
+      "title": "mimo/mimo-v2.5-pro is deprecated",
+      "updated_at": "2026-10-21T20:24:55.826Z"
+    },
+    "qwen/qwen3-coder-plus": {
+      "model": "qwen/qwen3-coder-plus",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:24:55.826Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#llmtr"
+      },
+      "title": "qwen/qwen3-coder-plus is deprecated",
+      "updated_at": "2026-10-21T20:24:55.826Z"
+    },
+    "qwen/qwen3-max": {
+      "model": "qwen/qwen3-max",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:24:55.826Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#llmtr"
+      },
+      "title": "qwen/qwen3-max is deprecated",
+      "updated_at": "2026-10-21T20:24:55.826Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://llmtr.com/docs/",
+    "host": "llmtr.com",
+    "name": "Llmtr",
+    "site": "https://llmtr.com",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#llmtr"
+      }
+    ]
+  }
+}

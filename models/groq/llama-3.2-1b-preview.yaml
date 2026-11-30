@@ -1,0 +1,21 @@
+model: llama-3.2-1b-preview
+title: llama-3.2-1b-preview stops working
+outcome: fails
+shutdown_on: 2025-04-14
+replacement: Move to openai/gpt-oss-20b. llama-3.1-8b-instant, named first, stopped working on 2026-08-16.
+summary: >-
+  Calls to model llama-3.2-1b-preview fail since April 14, 2025. Groq retired the model on that
+  date, permanently shutting it down. Any requests still specifying this model identifier are no
+  longer served.
+migration_guide: >-
+  Move to openai/gpt-oss-20b. The originally recommended replacement, llama-3.1-8b-instant, stopped
+  working on August 16, 2026.
+text_by: writer
+quote: >-
+  Deprecated Model: llama-3.2-1b-preview; Shutdown Date: 04/14/25; Recommended Replacement Model ID:
+  llama-3.1-8b-instant
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T03:33:53.954Z

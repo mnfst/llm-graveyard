@@ -1,0 +1,8 @@
+model: agnes-2.0-flash
+title: agnes-2.0-flash is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#agnes
+published_at: 2026-10-26T09:36:12.362Z
+updated_at: 2026-10-26T09:36:12.362Z

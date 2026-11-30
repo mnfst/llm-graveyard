@@ -1,0 +1,16 @@
+model: ft-babbage-002
+title: ft-babbage-002 stops working
+outcome: fails
+shutdown_on: 2026-10-23
+replacement: Move to gpt-5.6-terra, recommended by OpenAI.
+summary: >-
+  Calls to model ft-babbage-002 stopped working on October 23, 2026. The model was retired on that
+  date, and any requests sent to it fail. Applications attempting to use model ft-babbage-002 must
+  be updated to avoid errors.
+migration_guide: Move to gpt-5.6-terra, recommended by OpenAI.
+text_by: writer
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-05T00:07:39.956Z

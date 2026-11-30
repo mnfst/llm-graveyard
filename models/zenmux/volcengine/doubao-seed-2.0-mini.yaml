@@ -1,0 +1,8 @@
+model: volcengine/doubao-seed-2.0-mini
+title: volcengine/doubao-seed-2.0-mini is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#zenmux
+published_at: 2026-10-21T20:25:36.337Z
+updated_at: 2026-10-21T20:25:36.337Z

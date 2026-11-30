@@ -1,0 +1,19 @@
+model: claude-haiku-4-5
+title: claude-haiku-4-5 stops working
+outcome: fails
+shutdown_on: 2027-02-22
+replacement: Move to claude-haiku-5-5, recommended by Microsoft.
+summary: >-
+  On February 22, 2027, the model claude-haiku-4-5 will be retired in Azure AI Foundry. Calls
+  specifying model claude-haiku-4-5 will fail after that date. The retirement applies to version 1
+  of the model.
+migration_guide: Move to claude-haiku-5-5, which is recommended by Microsoft as the replacement.
+text_by: writer
+quote: >-
+  Model: claude-haiku-4-5; Version: 1; Lifecycle: GA; Retirement date: 2027-02-22; Replacement:
+  claude-haiku-5-5
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-14T10:28:23.679Z

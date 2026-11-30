@@ -1,0 +1,160 @@
+{
+  "logo": "48830209284c7db389a0b1a86ea4720e0a9ab54db54c0155c64dc4006e14aaf6",
+  "models": {
+    "sonic-2": {
+      "model": "sonic-2",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:13.173Z",
+      "quote": "Model: sonic-2; Snapshots affected: All; Sunset date: October 20, 2026",
+      "shutdown_on": "2026-10-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic-2 stops working",
+      "updated_at": "2026-11-04T14:03:30.963Z"
+    },
+    "sonic-2-2025-03-07": {
+      "model": "sonic-2-2025-03-07",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:13.173Z",
+      "quote": "Model: sonic-2; Snapshots affected: sonic-2-2025-03-07; Sunsetted languages: All; Sunset date: June 1, 2026",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic-2-2025-03-07 stops working",
+      "updated_at": "2026-11-04T14:03:30.963Z"
+    },
+    "sonic-2-2025-04-16": {
+      "model": "sonic-2-2025-04-16",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:13.173Z",
+      "quote": "Model: sonic-2; Snapshots affected: sonic-2-2025-04-16 , sonic-2-2025-05-08 , sonic-2-2025-06-11; Sunsetted languages: it, nl, pl, ru, sv, tr, hi; Sunset date: June 1, 2026",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic-2-2025-04-16 stops working",
+      "updated_at": "2026-11-04T14:03:30.963Z"
+    },
+    "sonic-2-2025-05-08": {
+      "model": "sonic-2-2025-05-08",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:13.173Z",
+      "quote": "Model: sonic-2; Snapshots affected: sonic-2-2025-04-16 , sonic-2-2025-05-08 , sonic-2-2025-06-11; Sunsetted languages: it, nl, pl, ru, sv, tr, hi; Sunset date: June 1, 2026",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic-2-2025-05-08 stops working",
+      "updated_at": "2026-11-04T14:03:30.963Z"
+    },
+    "sonic-2-2025-06-11": {
+      "model": "sonic-2-2025-06-11",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:13.173Z",
+      "quote": "Model: sonic-2; Snapshots affected: sonic-2-2025-04-16 , sonic-2-2025-05-08 , sonic-2-2025-06-11; Sunsetted languages: it, nl, pl, ru, sv, tr, hi; Sunset date: June 1, 2026",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic-2-2025-06-11 stops working",
+      "updated_at": "2026-11-04T14:03:30.963Z"
+    },
+    "sonic-3-2025-10-27": {
+      "model": "sonic-3-2025-10-27",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:13.173Z",
+      "quote": "Model: sonic-3; Snapshots affected: sonic-3-2025-10-27; Sunset date: October 20, 2026",
+      "shutdown_on": "2026-10-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic-3-2025-10-27 stops working",
+      "updated_at": "2026-11-04T14:03:30.963Z"
+    },
+    "sonic-english": {
+      "model": "sonic-english",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:13.173Z",
+      "quote": "Model: sonic-english; Snapshots affected: —; Sunsetted languages: All; Sunset date: June 1, 2026",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic-english stops working",
+      "updated_at": "2026-11-04T14:03:30.963Z"
+    },
+    "sonic-multilingual": {
+      "model": "sonic-multilingual",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:13.173Z",
+      "quote": "Model: sonic-multilingual; Snapshots affected: —; Sunsetted languages: All; Sunset date: June 1, 2026",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic-multilingual stops working",
+      "updated_at": "2026-11-04T14:03:30.963Z"
+    },
+    "sonic-turbo": {
+      "model": "sonic-turbo",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:13.173Z",
+      "quote": "Model: sonic-turbo; Snapshots affected: All; Sunset date: October 20, 2026",
+      "shutdown_on": "2026-10-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic-turbo stops working",
+      "updated_at": "2026-11-04T14:03:30.963Z"
+    },
+    "sonic-turbo-2025-03-07": {
+      "model": "sonic-turbo-2025-03-07",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:13.173Z",
+      "quote": "Model: sonic-turbo; Snapshots affected: sonic-turbo-2025-03-07; Sunsetted languages: All; Sunset date: June 1, 2026",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic-turbo-2025-03-07 stops working",
+      "updated_at": "2026-11-04T14:03:30.963Z"
+    },
+    "sonic-turbo-2025-06-04": {
+      "model": "sonic-turbo-2025-06-04",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:13.173Z",
+      "quote": "Model: sonic-turbo; Snapshots affected: sonic-turbo-2025-06-04; Sunsetted languages: it, nl, pl, ru, sv, tr; Sunset date: June 1, 2026",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic-turbo-2025-06-04 stops working",
+      "updated_at": "2026-11-04T14:03:30.963Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.cartesia.ai",
+    "name": "Cartesia",
+    "site": "https://cartesia.ai",
+    "sources": [
+      {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      }
+    ]
+  }
+}

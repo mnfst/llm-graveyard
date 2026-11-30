@@ -1,0 +1,18 @@
+model: cohere-rerank-v3.5
+title: cohere-rerank-v3.5 stops working
+outcome: fails
+shutdown_on: 2026-05-14
+replacement: "Recommended by Microsoft: Cohere-rerank-v4.0-pro, Cohere-rerank-v4.0-fast."
+summary: >-
+  On May 14, 2026, Azure AI Foundry retired model cohere-rerank-v3.5. Requests targeting this model
+  fail since that date. The change affects all calls relying on version 1 of the model.
+migration_guide: Microsoft recommends migrating to Cohere-rerank-v4.0-pro or Cohere-rerank-v4.0-fast.
+text_by: writer
+quote: >-
+  Model: Cohere-rerank-v3.5; Version: 1; Lifecycle: Retired; Retirement date: 2026-05-14;
+  Replacement: Cohere-rerank-v4.0-pro, Cohere-rerank-v4.0-fast
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-06T07:50:15.816Z

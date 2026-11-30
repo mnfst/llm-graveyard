@@ -1,0 +1,18 @@
+model: o3-deep-research-2025-06-26
+title: o3-deep-research-2025-06-26 stops working
+outcome: fails
+shutdown_on: 2026-07-23
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  Calls to model o3-deep-research-2025-06-26 fail since July 23, 2026, when OpenAI shut down the
+  model. Requests specifying this model identifier are no longer served.
+migration_guide: Move to gpt-5.6-sol, which is recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jul 23, 2026; Affected model or feature: o3-deep-research-2025-06-26 ,
+  o3-deep-research; Listed replacement: gpt-5.6-sol; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:12:03.720Z

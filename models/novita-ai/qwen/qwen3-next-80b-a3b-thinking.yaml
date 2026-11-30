@@ -1,0 +1,19 @@
+model: qwen/qwen3-next-80b-a3b-thinking
+title: qwen/qwen3-next-80b-a3b-thinking stops working
+outcome: fails
+shutdown_on: 2026-07-01
+replacement: Move to qwen/qwen3.6-35b-a3b, recommended by Novita.
+summary: >-
+  On July 1, 2026, Novita AI retired model qwen/qwen3-next-80b-a3b-thinking. Requests targeting this
+  model fail since that date. The change directly affects any application configured to send traffic
+  to model qwen/qwen3-next-80b-a3b-thinking.
+migration_guide: Move to qwen/qwen3.6-35b-a3b, recommended by Novita.
+text_by: writer
+quote: >-
+  Model ID: qwen/qwen3-next-80b-a3b-thinking; Retirement time: Jul 1, 2026, 00:00 UTC; Replacement
+  model: qwen/qwen3.6-35b-a3b
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T01:49:53.803Z

@@ -1,0 +1,12 @@
+model: gpt-4o
+title: gpt-4o stops working
+outcome: fails
+shutdown_on: 2027-10-01
+quote: >-
+  Model: gpt-4o; Version: 2024-08-06; Training retirement date: No earlier than 2027-04-01 1;
+  Deployment retirement date: 2027-10-01
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements
+published_at: 2026-10-19T18:50:24.179Z
+updated_at: 2026-11-04T05:15:38.033Z

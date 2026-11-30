@@ -1,0 +1,15 @@
+model: microsoft/phi-4-multimodal-instruct
+title: microsoft/phi-4-multimodal-instruct stops working
+outcome: fails
+shutdown_on: 2025-08-11
+replacement: Move to google/gemma-3-12b-it, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model microsoft/phi-4-multimodal-instruct on August 11, 2025. Calls using
+  model microsoft/phi-4-multimodal-instruct fail since that date.
+migration_guide: Move to google/gemma-3-12b-it, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-07T00:34:00.956Z

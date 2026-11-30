@@ -1,0 +1,8 @@
+model: moonshotai/kimi-k2-thinking-maas
+title: moonshotai/kimi-k2-thinking-maas is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#google-vertex
+published_at: 2026-10-19T18:50:20.608Z
+updated_at: 2026-10-19T18:50:20.608Z

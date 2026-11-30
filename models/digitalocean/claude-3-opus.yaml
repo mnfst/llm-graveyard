@@ -1,0 +1,19 @@
+model: Claude 3 Opus
+title: Claude 3 Opus is deprecated
+outcome: fails
+replacement: Migrate to a supported active model to avoid service disruption.
+summary: >-
+  DigitalOcean deprecated model Claude 3 Opus on the Gradient AI Platform without a shutdown date.
+  Calls referencing model Claude 3 Opus will fail once the deprecation takes full effect.
+migration_guide: Migrate to a supported active model to avoid service disruption.
+text_by: writer
+quote: |-
+  The following Anthropic model is deprecated from DigitalOcean Gradient™ AI Platform:
+
+  - Claude 3 Opus
+source:
+  kind: changelog
+  url: https://docs.digitalocean.com/release-notes/ai-platform/
+shortfall: []
+published_at: 2026-10-23T08:54:10.585Z
+updated_at: 2026-10-25T13:33:12.665Z

@@ -1,0 +1,12 @@
+model: deepseek/deepseek-r1-distill-llama-70b
+title: deepseek/deepseek-r1-distill-llama-70b stops working
+outcome: fails
+shutdown_on: 2026-09-29
+quote: >-
+  Model ID: deepseek/deepseek-r1-distill-llama-70b; Retirement date: Sep 29, 2026; Replacement
+  model: —
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-04T05:15:39.960Z

@@ -1,0 +1,16 @@
+model: bria/fibo
+title: bria/fibo stops working
+outcome: fails
+shutdown_on: 2026-10-27
+replacement: Move to Bria/fibo-2.0, recommended by DeepInfra.
+summary: >-
+  On October 27, 2026, the model bria/fibo was retired on DeepInfra. Requests targeting model
+  bria/fibo fail since that date. Any application still sending calls to this identifier receives
+  errors rather than responses.
+migration_guide: Move to Bria/fibo-2.0, recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-20T19:47:45.736Z
+updated_at: 2026-11-04T23:07:42.382Z

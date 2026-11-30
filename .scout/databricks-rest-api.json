@@ -1,0 +1,246 @@
+{
+  "logo": "366913e62530f467d21bcd55cda952d5f03389c46b80c82c8474563b8d0a78b9",
+  "models": {
+    "anthropic-claude-sonnet-4": {
+      "model": "Anthropic Claude Sonnet 4",
+      "outcome": "fails",
+      "published_at": "2026-10-27T12:39:40.643Z",
+      "quote": "Anthropic Claude Sonnet 4 is retired",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "Anthropic Claude Sonnet 4 stops working",
+      "updated_at": "2026-10-27T12:39:40.643Z"
+    },
+    "dbrx-and-mixtral": {
+      "model": "DBRX and Mixtral",
+      "outcome": "fails",
+      "published_at": "2026-11-03T17:30:11.346Z",
+      "quote": "The DBRX and Mixtral models are retired on Foundation Model APIs pay-per-token",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "The DBRX and Mixtral models are retired on Foundation Model APIs pay-per-token",
+      "updated_at": "2026-11-03T17:30:11.346Z"
+    },
+    "deepseek-v4-flash-0731": {
+      "model": "DeepSeek V4 Flash (0731)",
+      "outcome": "fails",
+      "published_at": "2026-10-28T13:11:24.331Z",
+      "quote": "DeepSeek V4 Flash (0731) is scheduled for retirement",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "DeepSeek V4 Flash (0731) is scheduled for retirement",
+      "updated_at": "2026-10-28T13:11:24.331Z"
+    },
+    "deepseek-v4-pro-0813": {
+      "model": "DeepSeek V4 Pro (0813)",
+      "outcome": "fails",
+      "published_at": "2026-10-28T13:11:24.331Z",
+      "quote": "DeepSeek V4 Pro (0813) is scheduled for retirement",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "DeepSeek V4 Pro (0813) is scheduled for retirement",
+      "updated_at": "2026-10-28T13:11:24.331Z"
+    },
+    "deepseek-v4.1-flash": {
+      "model": "DeepSeek V4.1 Flash",
+      "outcome": "fails",
+      "published_at": "2026-11-04T18:05:51.078Z",
+      "quote": "DeepSeek V4.1 Flash is scheduled for retirement",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "DeepSeek V4.1 Flash stops working",
+      "updated_at": "2026-11-04T18:05:51.078Z"
+    },
+    "google-gemini-2.5-flash": {
+      "model": "Google Gemini 2.5 Flash",
+      "outcome": "fails",
+      "published_at": "2026-10-27T12:39:40.643Z",
+      "quote": "Google Gemini 2.5 Flash is retired",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "Google Gemini 2.5 Flash stops working",
+      "updated_at": "2026-10-27T12:39:40.643Z"
+    },
+    "google-gemini-2.5-flash-and-pro": {
+      "model": "Google Gemini 2.5 Flash and Pro",
+      "outcome": "fails",
+      "published_at": "2026-10-28T13:11:24.331Z",
+      "quote": "Google Gemini 2.5 Flash and Pro are scheduled for retirement",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "Google Gemini 2.5 Flash and Pro are scheduled for retirement",
+      "updated_at": "2026-10-28T13:11:24.331Z"
+    },
+    "google-gemini-2.5-pro": {
+      "model": "Google Gemini 2.5 Pro",
+      "outcome": "fails",
+      "published_at": "2026-10-27T12:39:40.643Z",
+      "quote": "Google Gemini 2.5 Pro is retired",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "Google Gemini 2.5 Pro stops working",
+      "updated_at": "2026-10-27T12:39:40.643Z"
+    },
+    "google-gemini-3-pro": {
+      "model": "Google Gemini 3 Pro",
+      "outcome": "fails",
+      "published_at": "2026-10-27T12:39:40.643Z",
+      "quote": "Google Gemini 3 Pro is retired",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "Google Gemini 3 Pro stops working",
+      "updated_at": "2026-10-27T12:39:40.643Z"
+    },
+    "llama-2-70b-chat": {
+      "model": "Llama 2 70B Chat",
+      "outcome": "fails",
+      "published_at": "2026-11-03T17:30:11.346Z",
+      "quote": "Llama 2 70B Chat model retirement in Foundation Model APIs pay-per-token",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "Llama 2 70B Chat model retirement in Foundation Model APIs pay-per-token",
+      "updated_at": "2026-11-03T17:30:11.346Z"
+    },
+    "meta-llama-2-3-and-code-llama": {
+      "model": "Meta Llama 2, 3 and Code Llama",
+      "outcome": "fails",
+      "published_at": "2026-11-03T17:30:11.346Z",
+      "quote": "Meta Llama 2, 3 and Code Llama model family retirements on Foundation Model Fine-tuning",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "Meta Llama 2, 3 and Code Llama model family retirements on Foundation Model Fine-tuning",
+      "updated_at": "2026-11-03T17:30:11.346Z"
+    },
+    "meta-llama-3.1-405b": {
+      "model": "Meta Llama 3.1 405B",
+      "outcome": "fails",
+      "published_at": "2026-11-03T17:30:11.346Z",
+      "quote": "The Meta Llama 3.1 405B model family is retired on Foundation Model Fine-tuning",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "The Meta Llama 3.1 405B model family is retired on Foundation Model Fine-tuning",
+      "updated_at": "2026-11-03T17:30:11.346Z"
+    },
+    "moonshot-ai-kimi-k2.7": {
+      "model": "Moonshot AI Kimi K2.7",
+      "outcome": "fails",
+      "published_at": "2026-10-28T13:11:24.331Z",
+      "quote": "Moonshot AI Kimi K2.7 is scheduled for retirement",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "Moonshot AI Kimi K2.7 is scheduled for retirement",
+      "updated_at": "2026-10-28T13:11:24.331Z"
+    },
+    "thinking-machine-labs-inkling": {
+      "model": "Thinking Machine Labs Inkling",
+      "outcome": "fails",
+      "published_at": "2026-10-28T13:11:24.331Z",
+      "quote": "Thinking Machine Labs Inkling is scheduled for retirement",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "Thinking Machine Labs Inkling is scheduled for retirement",
+      "updated_at": "2026-10-28T13:11:24.331Z"
+    },
+    "zhipu-ai-glm-5.2": {
+      "model": "Zhipu AI GLM 5.2",
+      "outcome": "fails",
+      "published_at": "2026-10-27T12:39:40.643Z",
+      "quote": "Zhipu AI GLM 5.2 is now a legacy model",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      "title": "Zhipu AI GLM 5.2 is deprecated",
+      "updated_at": "2026-10-27T12:39:40.643Z"
+    }
+  },
+  "provider": {
+    "category": "data",
+    "host": "*.cloud.databricks.com",
+    "name": "Databricks REST API",
+    "site": "https://databricks.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.databricks.com/aws/en/release-notes/product/"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.databricks.com/aws/en/sql/dbsql-api-latest"
+      }
+    ]
+  }
+}

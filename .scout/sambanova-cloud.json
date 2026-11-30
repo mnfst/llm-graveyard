@@ -1,0 +1,558 @@
+{
+  "logo": "2a5ec17e4115fdd06300df878bb15b5b6ff8d4d001916f9640b462fa8f09d251",
+  "models": {
+    "allam-7b": {
+      "migration_guide": "SambaNova recommends migrating to SambaStack as the replacement.",
+      "model": "allam-7b",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: ALLaM-7B; Removal date: 3/9/2026; Recommended replacement: SambaStack",
+      "replacement": "Recommended by SambaNova: SambaStack.",
+      "shutdown_on": "2026-03-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "Calls to model allam-7b fail since March 9, 2026. SambaNova Cloud retired the model on that day and stopped serving requests sent to it.",
+      "text_by": "writer",
+      "title": "allam-7b stops working",
+      "updated_at": "2026-11-06T15:02:11.147Z"
+    },
+    "deepseek-r1-0528": {
+      "migration_guide": "Move to gpt-oss-120b, which is recommended by SambaNova as the replacement.",
+      "model": "deepseek-r1-0528",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: DeepSeek-R1-0528; Removal date: 4/14/2026; Recommended replacement: gpt-oss-120b",
+      "replacement": "Move to gpt-oss-120b, recommended by SambaNova.",
+      "shutdown_on": "2026-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On April 14, 2026, SambaNova Cloud retired the model deepseek-r1-0528. Requests specifying this model fail since that date. The removal affects all calls directed to api.sambanova.ai using this model ID.",
+      "text_by": "writer",
+      "title": "deepseek-r1-0528 stops working",
+      "updated_at": "2026-11-06T11:02:20.413Z"
+    },
+    "deepseek-r1-distill-llama-70b": {
+      "migration_guide": "Move to gpt-oss-120b, which is recommended by SambaNova.",
+      "model": "deepseek-r1-distill-llama-70b",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: DeepSeek-R1-Distill-Llama-70B; Removal date: 3/20/2026; Recommended replacement: gpt-oss-120b",
+      "replacement": "Move to gpt-oss-120b, recommended by SambaNova.",
+      "shutdown_on": "2026-03-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On March 20, 2026, SambaNova Cloud retired model deepseek-r1-distill-llama-70b. Calls specifying this model fail since that date.",
+      "text_by": "writer",
+      "title": "deepseek-r1-distill-llama-70b stops working",
+      "updated_at": "2026-11-06T14:02:22.081Z"
+    },
+    "deepseek-v3-0324": {
+      "migration_guide": "Move to glm-5.3. The previously recommended replacement, deepseek-v3.1, stopped working on November 3, 2026.",
+      "model": "deepseek-v3-0324",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: DeepSeek-V3-0324; Removal date: 4/14/2026; Recommended replacement: DeepSeek-V3.1",
+      "replacement": "Move to glm-5.3. deepseek-v3.1, named first, stopped working on 2026-11-03.",
+      "shutdown_on": "2026-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On April 14, 2026, SambaNova Cloud retired model deepseek-v3-0324. Calls using this model fail since that date. The removal took effect on April 14, 2026.",
+      "text_by": "writer",
+      "title": "deepseek-v3-0324 stops working",
+      "updated_at": "2026-11-20T01:49:25.035Z"
+    },
+    "deepseek-v3.1": {
+      "migration_guide": "Move to GLM-5.3, which is recommended by SambaNova as the replacement.",
+      "model": "deepseek-v3.1",
+      "outcome": "fails",
+      "published_at": "2026-11-20T00:52:42.631Z",
+      "quote": "Model ID: DeepSeek-V3.1; Removal date: 11/3/2026; Recommended replacement: GLM-5.3",
+      "replacement": "Move to GLM-5.3, recommended by SambaNova.",
+      "shutdown_on": "2026-11-03",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "Calls to model deepseek-v3.1 fail since November 3, 2026. The model was retired on that date, and requests using it no longer succeed.",
+      "text_by": "writer",
+      "title": "deepseek-v3.1 stops working",
+      "updated_at": "2026-11-20T01:49:19.020Z"
+    },
+    "deepseek-v3.1-terminus": {
+      "migration_guide": "Move to glm-5.3. The first recommended replacement, deepseek-v3.1, stopped working on November 3, 2026.",
+      "model": "deepseek-v3.1-terminus",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: DeepSeek-V3.1-Terminus; Removal date: 4/6/2026; Recommended replacement: DeepSeek-V3.1",
+      "replacement": "Move to glm-5.3. deepseek-v3.1, named first, stopped working on 2026-11-03.",
+      "shutdown_on": "2026-04-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On April 6, 2026, SambaNova Cloud retired the model deepseek-v3.1-terminus. Calls specifying this model fail since that date.",
+      "text_by": "writer",
+      "title": "deepseek-v3.1-terminus stops working",
+      "updated_at": "2026-11-20T01:49:37.105Z"
+    },
+    "deepseek-v3.2": {
+      "migration_guide": "Move to GLM-5.3, recommended by SambaNova.",
+      "model": "deepseek-v3.2",
+      "outcome": "fails",
+      "published_at": "2026-11-20T00:52:42.631Z",
+      "quote": "Model ID: DeepSeek-V3.2; Removal date: 11/3/2026; Recommended replacement: GLM-5.3",
+      "replacement": "Move to GLM-5.3, recommended by SambaNova.",
+      "shutdown_on": "2026-11-03",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On November 3, 2026, SambaNova Cloud retired the model deepseek-v3.2. Requests specifying model deepseek-v3.2 fail since that date.",
+      "text_by": "writer",
+      "title": "deepseek-v3.2 stops working",
+      "updated_at": "2026-11-20T01:49:19.234Z"
+    },
+    "e5-mistral-7b-instruct": {
+      "migration_guide": "SambaNova recommends migrating to SambaStack as the replacement.",
+      "model": "e5-mistral-7b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: E5-Mistral-7B-Instruct; Removal date: 4/6/2026; Recommended replacement: SambaStack",
+      "replacement": "Recommended by SambaNova: SambaStack.",
+      "shutdown_on": "2026-04-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On April 6, 2026, SambaNova Cloud retired model e5-mistral-7b-instruct. Calls targeting this model fail since that date. The removal affects all requests using model e5-mistral-7b-instruct on api.sambanova.ai.",
+      "text_by": "writer",
+      "title": "e5-mistral-7b-instruct stops working",
+      "updated_at": "2026-11-06T12:02:30.918Z"
+    },
+    "gemma-3-12b-it": {
+      "migration_guide": "Move to gemma-4-31B-it, which is recommended by SambaNova as the replacement.",
+      "model": "gemma-3-12b-it",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: gemma-3-12b-it; Removal date: 6/9/2026; Recommended replacement: gemma-4-31B-it",
+      "replacement": "Move to gemma-4-31B-it, recommended by SambaNova.",
+      "shutdown_on": "2026-06-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On June 9, 2026, SambaNova Cloud retired model gemma-3-12b-it. Calls targeting this model fail since that date. The removal affects all requests using model gemma-3-12b-it on api.sambanova.ai.",
+      "text_by": "writer",
+      "title": "gemma-3-12b-it stops working",
+      "updated_at": "2026-11-06T05:50:10.929Z"
+    },
+    "llama-3.1-swallow-70b-instruct-v0.3": {
+      "migration_guide": "Switch to Llama-3.3-Swallow-70B-Instruct-v0.4, which is the replacement recommended by SambaNova.",
+      "model": "llama-3.1-swallow-70b-instruct-v0.3",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Llama-3.1-Swallow-70B-Instruct-v0.3; Removal date: 4/14/2025; Recommended replacement: Llama-3.3-Swallow-70B-Instruct-v0.4",
+      "replacement": "Move to Llama-3.3-Swallow-70B-Instruct-v0.4, recommended by SambaNova.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On April 14, 2025, SambaNova Cloud retired the model llama-3.1-swallow-70b-instruct-v0.3. API requests targeting model llama-3.1-swallow-70b-instruct-v0.3 fail since that date.",
+      "text_by": "writer",
+      "title": "llama-3.1-swallow-70b-instruct-v0.3 stops working",
+      "updated_at": "2026-11-07T03:33:58.821Z"
+    },
+    "llama-3.1-tulu-3-405b": {
+      "migration_guide": "Update your requests to use one of the recommended replacements: DeepSeek-V3-0324 or Meta-Llama-3.1-405B-Instruct.",
+      "model": "llama-3.1-tulu-3-405b",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Llama-3.1-Tulu-3-405B; Removal date: 4/14/2025; Recommended replacement: DeepSeek-V3-0324 , Meta-Llama-3.1-405B-Instruct",
+      "replacement": "Recommended by SambaNova: DeepSeek-V3-0324, Meta-Llama-3.1-405B-Instruct.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On April 14, 2025, SambaNova Cloud retired the model llama-3.1-tulu-3-405b. Calls using model llama-3.1-tulu-3-405b fail since that date. The removal affects all requests directed to this model identifier.",
+      "text_by": "writer",
+      "title": "llama-3.1-tulu-3-405b stops working",
+      "updated_at": "2026-11-07T03:34:00.369Z"
+    },
+    "llama-3.2-11b-vision-instruct": {
+      "migration_guide": "Move to gemma-4-31b-it. Note that llama-4-maverick-17b-128e-instruct, which was named first, stopped working on June 9, 2026.",
+      "model": "llama-3.2-11b-vision-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Llama-3.2-11B-Vision-Instruct; Removal date: 4/14/2025; Recommended replacement: Llama-4-Maverick-17B-128E-Instruct",
+      "replacement": "Move to gemma-4-31b-it. llama-4-maverick-17b-128e-instruct, named first, stopped working on 2026-06-09.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On April 14, 2025, SambaNova Cloud retired model llama-3.2-11b-vision-instruct. Calls specifying model llama-3.2-11b-vision-instruct fail since that day.",
+      "text_by": "writer",
+      "title": "llama-3.2-11b-vision-instruct stops working",
+      "updated_at": "2026-11-07T03:33:58.709Z"
+    },
+    "llama-3.2-90b-vision-instruct": {
+      "migration_guide": "Move to gemma-4-31b-it. The model llama-4-maverick-17b-128e-instruct was named first, but it stopped working on June 9, 2026.",
+      "model": "llama-3.2-90b-vision-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Llama-3.2-90B-Vision-Instruct; Removal date: 4/14/2025; Recommended replacement: Llama-4-Maverick-17B-128E-Instruct",
+      "replacement": "Move to gemma-4-31b-it. llama-4-maverick-17b-128e-instruct, named first, stopped working on 2026-06-09.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "Model llama-3.2-90b-vision-instruct stopped working on April 14, 2025. API requests targeting this model fail since that day.",
+      "text_by": "writer",
+      "title": "llama-3.2-90b-vision-instruct stops working",
+      "updated_at": "2026-11-07T03:34:00.499Z"
+    },
+    "llama-4-maverick-17b-128e-instruct": {
+      "migration_guide": "Move to gemma-4-31B-it, which is recommended by SambaNova.",
+      "model": "llama-4-maverick-17b-128e-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Llama-4-Maverick-17B-128E-Instruct; Removal date: 6/9/2026; Recommended replacement: gemma-4-31B-it",
+      "replacement": "Move to gemma-4-31B-it, recommended by SambaNova.",
+      "shutdown_on": "2026-06-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On June 9, 2026, SambaNova Cloud retired model llama-4-maverick-17b-128e-instruct. Calls targeting this model fail since that day. Requests are not redirected to a newer version.",
+      "text_by": "writer",
+      "title": "llama-4-maverick-17b-128e-instruct stops working",
+      "updated_at": "2026-11-06T05:50:09.968Z"
+    },
+    "llama-4-scout-17b-16e-instruct": {
+      "migration_guide": "Move to gemma-4-31b-it. The originally recommended replacement, llama-4-maverick-17b-128e-instruct, stopped working on June 9, 2026.",
+      "model": "llama-4-scout-17b-16e-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Llama-4-Scout-17B-16E-Instruct; Removal date: 6/19/2025; Recommended replacement: Llama-4-Maverick-17B-128E-Instruct",
+      "replacement": "Move to gemma-4-31b-it. llama-4-maverick-17b-128e-instruct, named first, stopped working on 2026-06-09.",
+      "shutdown_on": "2025-06-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On June 19, 2025, SambaNova Cloud retired the model llama-4-scout-17b-16e-instruct. Requests specifying model llama-4-scout-17b-16e-instruct fail since that date.",
+      "text_by": "writer",
+      "title": "llama-4-scout-17b-16e-instruct stops working",
+      "updated_at": "2026-11-07T01:34:07.890Z"
+    },
+    "meta-llama-3.1-405b-instruct": {
+      "migration_guide": "Switch calls to the recommended replacements DeepSeek-V3-0324 or Meta-Llama-3.3-70B-Instruct.",
+      "model": "meta-llama-3.1-405b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Meta-Llama-3.1-405B-Instruct; Removal date: 6/25/2025; Recommended replacement: DeepSeek-V3-0324 , Meta-Llama-3.3-70B-Instruct",
+      "replacement": "Recommended by SambaNova: DeepSeek-V3-0324, Meta-Llama-3.3-70B-Instruct.",
+      "shutdown_on": "2025-06-25",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "SambaNova Cloud retired the model meta-llama-3.1-405b-instruct on June 25, 2025. API requests targeting this model fail since that day.",
+      "text_by": "writer",
+      "title": "meta-llama-3.1-405b-instruct stops working",
+      "updated_at": "2026-11-07T01:34:06.773Z"
+    },
+    "meta-llama-3.1-70b-instruct": {
+      "migration_guide": "Migrate your requests to minimax-m3.1-flash. Note that meta-llama-3.3-70b-instruct was recommended first but stopped working on November 17, 2026.",
+      "model": "meta-llama-3.1-70b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Meta-Llama-3.1-70B-Instruct; Removal date: 4/14/2025; Recommended replacement: Meta-Llama-3.3-70B-Instruct",
+      "replacement": "Move to minimax-m3.1-flash. meta-llama-3.3-70b-instruct, named first, stopped working on 2026-11-17.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On April 14, 2025, SambaNova Cloud retired the model meta-llama-3.1-70b-instruct. Calls specifying this model fail since that date. The removal took effect without redirection to another model.",
+      "text_by": "writer",
+      "title": "meta-llama-3.1-70b-instruct stops working",
+      "updated_at": "2026-11-20T01:50:14.712Z"
+    },
+    "meta-llama-3.1-8b-instruct": {
+      "migration_guide": "Move to minimax-m3.1-flash. Note that meta-llama-3.3-70b-instruct, named first as the replacement, stopped working on November 17, 2026.",
+      "model": "meta-llama-3.1-8b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Meta-Llama-3.1-8B-Instruct; Removal date: 4/14/2026; Recommended replacement: Meta-Llama-3.3-70B-Instruct",
+      "replacement": "Move to minimax-m3.1-flash. meta-llama-3.3-70b-instruct, named first, stopped working on 2026-11-17.",
+      "shutdown_on": "2026-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On April 14, 2026, SambaNova Cloud retired model meta-llama-3.1-8b-instruct. Requests using model meta-llama-3.1-8b-instruct fail since that day.",
+      "text_by": "writer",
+      "title": "meta-llama-3.1-8b-instruct stops working",
+      "updated_at": "2026-11-20T01:50:29.333Z"
+    },
+    "meta-llama-3.2-1b-instruct": {
+      "migration_guide": "Move to minimax-m3.1-flash. The originally recommended replacement meta-llama-3.1-8b-instruct stopped working on April 14, 2026.",
+      "model": "meta-llama-3.2-1b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Meta-Llama-3.2-1B-Instruct; Removal date: 6/25/2025; Recommended replacement: Meta-Llama-3.1-8B-Instruct",
+      "replacement": "Move to minimax-m3.1-flash. meta-llama-3.1-8b-instruct, named first, stopped working on 2026-04-14.",
+      "shutdown_on": "2025-06-25",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On June 25, 2025, SambaNova Cloud retired meta-llama-3.2-1b-instruct. Calls specifying model meta-llama-3.2-1b-instruct fail since that date.",
+      "text_by": "writer",
+      "title": "meta-llama-3.2-1b-instruct stops working",
+      "updated_at": "2026-11-20T01:50:36.207Z"
+    },
+    "meta-llama-3.2-3b-instruct": {
+      "migration_guide": "Move to minimax-m3.1-flash. The initial replacement, meta-llama-3.1-8b-instruct, stopped working on April 14, 2026.",
+      "model": "meta-llama-3.2-3b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Meta-Llama-3.2-3B-Instruct; Removal date: 6/25/2025; Recommended replacement: Meta-Llama-3.1-8B-Instruct",
+      "replacement": "Move to minimax-m3.1-flash. meta-llama-3.1-8b-instruct, named first, stopped working on 2026-04-14.",
+      "shutdown_on": "2025-06-25",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On June 25, 2025, SambaNova Cloud retired meta-llama-3.2-3b-instruct. Requests using model meta-llama-3.2-3b-instruct fail since that day.",
+      "text_by": "writer",
+      "title": "meta-llama-3.2-3b-instruct stops working",
+      "updated_at": "2026-11-20T01:50:12.454Z"
+    },
+    "meta-llama-3.3-70b-instruct": {
+      "migration_guide": "Move to MiniMax-M3.1-Flash, which is the recommended replacement from SambaNova.",
+      "model": "meta-llama-3.3-70b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-20T00:52:42.631Z",
+      "quote": "Model ID: Meta-Llama-3.3-70B-Instruct; Removal date: 11/17/2026; Recommended replacement: MiniMax-M3.1-Flash",
+      "replacement": "Move to MiniMax-M3.1-Flash, recommended by SambaNova.",
+      "shutdown_on": "2026-11-17",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On November 17, 2026, model meta-llama-3.3-70b-instruct was retired from SambaNova Cloud. Calls targeting this model fail since that date. Requests must be directed to a supported model to avoid interruptions.",
+      "text_by": "writer",
+      "title": "meta-llama-3.3-70b-instruct stops working",
+      "updated_at": "2026-11-20T01:49:36.686Z"
+    },
+    "meta-llama-guard-3-8b": {
+      "model": "meta-llama-guard-3-8b",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Meta-Llama-Guard-3-8B; Removal date: 6/25/2025; Recommended replacement: N/A",
+      "shutdown_on": "2025-06-25",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "title": "meta-llama-guard-3-8b stops working",
+      "updated_at": "2026-11-04T14:03:38.485Z"
+    },
+    "minimax-m2.5": {
+      "migration_guide": "Move to minimax-m3.1-flash. While minimax-m2.7 was initially named as the replacement, it also stopped working on October 1, 2026.",
+      "model": "minimax-m2.5",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: MiniMax-M2.5; Removal date: 5/18/2026; Recommended replacement: MiniMax-M2.7",
+      "replacement": "Move to minimax-m3.1-flash. minimax-m2.7, named first, stopped working on 2026-10-01.",
+      "shutdown_on": "2026-05-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On May 18, 2026, SambaNova Cloud retired the model minimax-m2.5. Calls specifying model minimax-m2.5 fail since that date. The removal took effect across all requests to api.sambanova.ai targeting this identifier.",
+      "text_by": "writer",
+      "title": "minimax-m2.5 stops working",
+      "updated_at": "2026-11-20T01:49:22.872Z"
+    },
+    "minimax-m2.7": {
+      "migration_guide": "Move to minimax-m3.1-flash. The originally recommended replacement, minimax-m3, stopped working on October 23, 2026.",
+      "model": "minimax-m2.7",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: MiniMax-M2.7; Removal date: 10/1/2026; Recommended replacement: MiniMax-M3",
+      "replacement": "Move to minimax-m3.1-flash. minimax-m3, named first, stopped working on 2026-10-23.",
+      "shutdown_on": "2026-10-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "SambaNova Cloud retired the model minimax-m2.7 on October 1, 2026. Calls specifying model minimax-m2.7 fail since that date. The provider listed MiniMax-M2.7 for removal on 10/1/2026.",
+      "text_by": "writer",
+      "title": "minimax-m2.7 stops working",
+      "updated_at": "2026-11-20T01:49:22.400Z"
+    },
+    "minimax-m3": {
+      "migration_guide": "Move to the recommended replacement MiniMax-M3.1-Flash.",
+      "model": "minimax-m3",
+      "outcome": "fails",
+      "published_at": "2026-11-20T00:52:42.631Z",
+      "quote": "Model ID: MiniMax-M3; Removal date: 10/23/2026; Recommended replacement: MiniMax-M3.1-Flash",
+      "replacement": "Move to MiniMax-M3.1-Flash, recommended by SambaNova.",
+      "shutdown_on": "2026-10-23",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On October 23, 2026, SambaNova Cloud retired the model minimax-m3. Requests specifying this model fail since that date. Calls targeting this model identifier are no longer served.",
+      "text_by": "writer",
+      "title": "minimax-m3 stops working",
+      "updated_at": "2026-11-20T01:49:20.986Z"
+    },
+    "qwen2-audio-7b-instruct": {
+      "migration_guide": "The initially recommended replacement, whisper-large-v3, stopped working on March 9, 2026. No replacement that holds is named yet.",
+      "model": "qwen2-audio-7b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Qwen2-Audio-7B-Instruct; Removal date: 6/19/2025; Recommended replacement: Whisper-Large-v3",
+      "replacement": "whisper-large-v3, named first, stopped working on 2026-03-09. No replacement that holds is named yet.",
+      "shutdown_on": "2025-06-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On June 19, 2025, model qwen2-audio-7b-instruct was removed from SambaNova Cloud. Calls using this model fail since that date. The change affects all requests referencing the model ID.",
+      "text_by": "writer",
+      "title": "qwen2-audio-7b-instruct stops working",
+      "updated_at": "2026-11-07T01:34:08.776Z"
+    },
+    "qwen2.5-72b-instruct": {
+      "migration_guide": "Update your requests to use Meta-Llama-3.3-70B-Instruct or DeepSeek-V3-0324 as recommended replacements.",
+      "model": "qwen2.5-72b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Qwen2.5-72B-Instruct; Removal date: 4/14/2025; Recommended replacement: Meta-Llama-3.3-70B-Instruct , DeepSeek-V3-0324",
+      "replacement": "Recommended by SambaNova: Meta-Llama-3.3-70B-Instruct, DeepSeek-V3-0324.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On SambaNova Cloud, model qwen2.5-72b-instruct was retired on April 14, 2025. Any requests sent to api.sambanova.ai specifying this model fail since that day. This change affects all calls targeting the retired model ID.",
+      "text_by": "writer",
+      "title": "qwen2.5-72b-instruct stops working",
+      "updated_at": "2026-11-07T03:34:01.317Z"
+    },
+    "qwen2.5-coder-32b-instruct": {
+      "migration_guide": "Update requests to use DeepSeek-V3-0324 or Llama-4-Maverick-17B-128E-Instruct, which SambaNova recommends as replacements.",
+      "model": "qwen2.5-coder-32b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Qwen2.5-Coder-32B-Instruct; Removal date: 4/14/2025; Recommended replacement: DeepSeek-V3-0324 , Llama-4-Maverick-17B-128E-Instruct",
+      "replacement": "Recommended by SambaNova: DeepSeek-V3-0324, Llama-4-Maverick-17B-128E-Instruct.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On April 14, 2025, model qwen2.5-coder-32b-instruct was removed from SambaNova Cloud. Calls targeting this model fail since that date. The change affects all requests specifying this identifier on api.sambanova.ai.",
+      "text_by": "writer",
+      "title": "qwen2.5-coder-32b-instruct stops working",
+      "updated_at": "2026-11-07T03:33:57.976Z"
+    },
+    "qwen3-235b-a22b-instruct-2507": {
+      "migration_guide": "Move to minimax-m3.1-flash. The originally recommended replacement, minimax-m2.5, stopped working on May 18, 2026.",
+      "model": "qwen3-235b-a22b-instruct-2507",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Qwen3-235B-A22B-Instruct-2507; Removal date: 4/6/2026; Recommended replacement: MiniMax-M2.5",
+      "replacement": "Move to minimax-m3.1-flash. minimax-m2.5, named first, stopped working on 2026-05-18.",
+      "shutdown_on": "2026-04-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On April 6, 2026, SambaNova Cloud retired model qwen3-235b-a22b-instruct-2507. Requests targeting this model fail since that day.",
+      "text_by": "writer",
+      "title": "qwen3-235b-a22b-instruct-2507 stops working",
+      "updated_at": "2026-11-20T01:49:33.313Z"
+    },
+    "qwen3-32b": {
+      "model": "qwen3-32b",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Qwen3-32B; Removal date: 4/6/2026; Recommended replacement: MiniMax-M2.5",
+      "replacement": "Move to minimax-m3.1-flash. minimax-m2.5, named first, stopped working on 2026-05-18.",
+      "shutdown_on": "2026-04-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "title": "qwen3-32b stops working",
+      "updated_at": "2026-11-20T00:52:42.631Z"
+    },
+    "qwq-32b": {
+      "migration_guide": "Update your requests to use one of the recommended replacements: DeepSeek-V3-0324 or Llama-4-Maverick-17B-128E-Instruct.",
+      "model": "qwq-32b",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: QwQ-32B; Removal date: 6/25/2025; Recommended replacement: DeepSeek-V3-0324 , Llama-4-Maverick-17B-128E-Instruct",
+      "replacement": "Recommended by SambaNova: DeepSeek-V3-0324, Llama-4-Maverick-17B-128E-Instruct.",
+      "shutdown_on": "2025-06-25",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On June 25, 2025, SambaNova Cloud retired the model qwq-32b. Calls specifying model qwq-32b fail since that date. The change took effect on the removal date with no automatic redirection.",
+      "text_by": "writer",
+      "title": "qwq-32b stops working",
+      "updated_at": "2026-11-14T02:28:21.491Z"
+    },
+    "whisper-large-v3": {
+      "migration_guide": "SambaNova recommends migrating to SambaStack as the replacement.",
+      "model": "whisper-large-v3",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:35:30.193Z",
+      "quote": "Model ID: Whisper-Large-v3; Removal date: 3/9/2026; Recommended replacement: SambaStack",
+      "replacement": "Recommended by SambaNova: SambaStack.",
+      "shutdown_on": "2026-03-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      "summary": "On March 9, 2026, SambaNova Cloud retired model whisper-large-v3. Calls specifying this model fail since that date and are no longer processed.",
+      "text_by": "writer",
+      "title": "whisper-large-v3 stops working",
+      "updated_at": "2026-11-06T15:02:10.781Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.sambanova.ai",
+    "name": "SambaNova Cloud",
+    "site": "https://sambanova.ai",
+    "sources": [
+      {
+        "kind": "model_deprecations",
+        "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#sambanova"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+model: meta-llama-3.3-70b-instruct
+title: meta-llama-3.3-70b-instruct stops working
+outcome: fails
+shutdown_on: 2026-11-17
+replacement: Move to MiniMax-M3.1-Flash, recommended by SambaNova.
+summary: >-
+  On November 17, 2026, model meta-llama-3.3-70b-instruct was retired from SambaNova Cloud. Calls
+  targeting this model fail since that date. Requests must be directed to a supported model to avoid
+  interruptions.
+migration_guide: Move to MiniMax-M3.1-Flash, which is the recommended replacement from SambaNova.
+text_by: writer
+quote: >-
+  Model ID: Meta-Llama-3.3-70B-Instruct; Removal date: 11/17/2026; Recommended replacement:
+  MiniMax-M3.1-Flash
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-11-20T00:52:42.631Z
+updated_at: 2026-11-20T01:49:36.686Z

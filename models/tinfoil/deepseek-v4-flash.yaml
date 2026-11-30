@@ -1,0 +1,19 @@
+model: deepseek-v4-flash
+title: deepseek-v4-flash model stops working
+outcome: fails
+replacement: Use DeepSeek V4.1 Flash (`deepseek-v4-1-flash`) instead.
+summary: >-
+  The deepseek-v4-flash model has been deprecated and retired without a shutdown date announced in
+  advance. Calls requesting model deepseek-v4-flash on inference.tinfoil.sh fail because the
+  provider removed it from the catalog.
+migration_guide: Switch to DeepSeek V4.1 Flash (deepseek-v4-1-flash) instead.
+text_by: writer
+quote: >-
+  DeepSeek V4 Flash (`deepseek-v4-flash`) has been removed from the catalog. Use DeepSeek V4.1 Flash
+  (`deepseek-v4-1-flash`) instead.
+source:
+  kind: changelog
+  url: https://docs.tinfoil.sh/resources/changelog
+shortfall: []
+published_at: 2026-10-23T08:55:12.768Z
+updated_at: 2026-10-25T14:32:51.209Z

@@ -1,0 +1,12 @@
+model: mistral-medium-3-5
+title: mistral-medium-3-5 stops working
+outcome: fails
+shutdown_on: 2027-10-01
+quote: >-
+  Model: mistral-medium-3-5; Version: 1; Lifecycle: Preview; Retirement date: 2027-10-01;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-11-19T12:53:03.610Z

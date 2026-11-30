@@ -1,0 +1,11 @@
+model: qwen3-32b
+title: qwen3-32b stops working
+outcome: fails
+shutdown_on: 2026-04-06
+replacement: Move to minimax-m3.1-flash. minimax-m2.5, named first, stopped working on 2026-05-18.
+quote: "Model ID: Qwen3-32B; Removal date: 4/6/2026; Recommended replacement: MiniMax-M2.5"
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-20T00:52:42.631Z

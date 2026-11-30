@@ -1,23 +1,20 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-4o-mini-realtime-preview
-name: GPT-4o mini Realtime preview
-description: >-
-  The cheaper realtime preview, which made always-on voice affordable enough for
-  consumer products — realtime audio is billed per minute, so the tier below the
-  flagship mattered more here than anywhere else.
-deprecated_on: 2025-09-15
+title: gpt-4o-mini-realtime-preview stops working
+outcome: fails
 shutdown_on: 2026-05-07
-status: retired
-replacements:
-  - provider: openai
-    model: gpt-realtime-mini
-    recommended: true
-    note: >-
-      Note that gpt-realtime-mini is itself deprecated with a January 2027
-      shutdown; gpt-realtime-2.1-mini is the target that lasts.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-realtime-2.1-mini. gpt-realtime-mini, named first, stops working on 2027-01-20.
+summary: >-
+  Calls to model gpt-4o-mini-realtime-preview fail since May 7, 2026. The model was retired on that
+  date, and requests using it are no longer served.
+migration_guide: >-
+  Move to gpt-realtime-2.1-mini. Note that gpt-realtime-mini, which was named first, stops working
+  on January 20, 2027.
+text_by: writer
+quote: >-
+  Shutdown date: May 7, 2026; Affected model or feature: gpt-4o-mini-realtime-preview; Listed
+  replacement: gpt-realtime-mini; Notice date: Sep 15, 2025
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:12:22.514Z

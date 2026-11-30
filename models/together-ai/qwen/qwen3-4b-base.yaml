@@ -1,0 +1,17 @@
+model: qwen/qwen3-4b-base
+title: qwen/qwen3-4b-base stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to Qwen/Qwen3.5-4B, recommended by Together AI.
+summary: >-
+  Together AI retired model qwen/qwen3-4b-base on July 29, 2026. Requests specifying this model fail
+  since that date. The removal affects all calls relying on Qwen/Qwen3-4B-Base through
+  api.together.xyz.
+migration_guide: Switch your requests to use Qwen/Qwen3.5-4B, which Together AI recommends as the replacement.
+text_by: writer
+quote: "Removal date: 2026-07-29; Model: Qwen/Qwen3-4B-Base; Suggested replacement: Qwen/Qwen3.5-4B"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T19:37:36.824Z

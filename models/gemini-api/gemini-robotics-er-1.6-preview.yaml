@@ -1,0 +1,18 @@
+model: gemini-robotics-er-1.6-preview
+title: gemini-robotics-er-1.6-preview stops working
+outcome: fails
+shutdown_on: 2026-08-31
+replacement: Move to gemini-robotics-er-2-preview, recommended by Google.
+summary: >-
+  On August 31, 2026, the model gemini-robotics-er-1.6-preview reached its shutdown date and stopped
+  working. Calls targeting model gemini-robotics-er-1.6-preview fail since that date.
+migration_guide: Move to gemini-robotics-er-2-preview, recommended by Google.
+text_by: writer
+quote: >-
+  Model: gemini-robotics-er-1.6-preview; Release date: April 14, 2026; Shutdown date: August 31,
+  2026; Recommended replacement: gemini-robotics-er-2-preview
+source:
+  kind: model_deprecations
+  url: https://ai.google.dev/gemini-api/docs/deprecations
+published_at: 2026-10-14T20:15:59.464Z
+updated_at: 2026-11-05T09:59:34.419Z

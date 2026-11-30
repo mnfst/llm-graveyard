@@ -1,0 +1,15 @@
+model: nvidia/nemotron-content-safety-3.5
+title: nvidia/nemotron-content-safety-3.5 stops working
+outcome: fails
+shutdown_on: 2026-11-30
+replacement: "DeepInfra stops serving it: move to another model it lists."
+summary: >-
+  DeepInfra will retire the model nvidia/nemotron-content-safety-3.5 on November 30, 2026. Any calls
+  specifying this model will fail after that day.
+migration_guide: DeepInfra stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-11-23T18:49:20.253Z
+updated_at: 2026-11-23T19:48:39.583Z

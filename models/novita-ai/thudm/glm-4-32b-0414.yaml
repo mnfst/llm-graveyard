@@ -1,0 +1,18 @@
+model: thudm/glm-4-32b-0414
+title: thudm/glm-4-32b-0414 stops working
+outcome: fails
+shutdown_on: 2026-10-09
+replacement: Move to zai-org/glm-5.3-flash, recommended by Novita.
+summary: >-
+  Model thudm/glm-4-32b-0414 was retired on October 9, 2026. Calls specifying this model fail since
+  that day. The change affects all requests directed to this model identifier.
+migration_guide: Move to zai-org/glm-5.3-flash, recommended by Novita.
+text_by: writer
+quote: >-
+  Model ID: thudm/glm-4-32b-0414; Retirement date: Oct 9, 2026; Replacement model:
+  zai-org/glm-5.3-flash
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-05T04:07:37.674Z

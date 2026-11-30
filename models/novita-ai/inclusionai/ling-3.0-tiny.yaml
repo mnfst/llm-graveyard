@@ -1,0 +1,12 @@
+model: inclusionai/ling-3.0-tiny
+title: inclusionai/ling-3.0-tiny stops working
+outcome: fails
+shutdown_on: 2026-08-13
+quote: >-
+  Model ID: inclusionai/ling-3.0-tiny; Retirement time: Aug 13, 2026, 15:00 UTC; Replacement model:
+  None; Notes: Time-limited free trial model; released on Aug 5, 2026
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-04T05:15:39.960Z

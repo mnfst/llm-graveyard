@@ -1,25 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: anthropic
 model: claude-3-7-sonnet-20250219
-name: Claude Sonnet 3.7
-aliases: [claude-3-7-sonnet-latest]
-description: >-
-  The first Claude with extended thinking, and the release that made a visible
-  reasoning budget a mainstream API feature. It was retired in February 2026,
-  almost exactly a year after launch.
-released_on: 2025-02-19
-deprecated_on: 2025-10-28
+title: claude-3-7-sonnet-20250219 stops working
+outcome: fails
+announced_on: 2025-10-28
 shutdown_on: 2026-02-19
-status: retired
-replacements:
-  - provider: anthropic
-    model: claude-sonnet-5-5
-    recommended: true
-    note: >-
-      Sonnet 5.5 uses adaptive thinking steered by effort and does not accept the
-      thinking.budget_tokens mode Sonnet 3.7 introduced.
-sources:
-  - url: https://platform.claude.com/docs/en/about-claude/model-deprecations
-    title: Anthropic model deprecations
-    accessed: 2026-10-16
-last_verified: 2026-10-16
+replacement: Move to claude-sonnet-5-5, recommended by Anthropic.
+summary: >-
+  Model claude-3-7-sonnet-20250219 was retired on February 19, 2026, following its deprecation on
+  October 28, 2025. API requests specifying model claude-3-7-sonnet-20250219 fail since that date.
+migration_guide: Move to claude-sonnet-5-5, recommended by Anthropic.
+text_by: writer
+quote: >-
+  API model name: claude-3-7-sonnet-20250219; Current state: Retired; Deprecated: October 28, 2025;
+  Tentative retirement date: February 19, 2026
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-10-14T20:16:04.245Z
+updated_at: 2026-11-06T15:02:39.321Z

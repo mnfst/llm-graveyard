@@ -1,0 +1,9 @@
+name: Databricks REST API
+host: "*.cloud.databricks.com"
+site: https://databricks.com
+category: data
+sources:
+  - kind: changelog
+    url: https://docs.databricks.com/aws/en/release-notes/product/
+  - kind: archive
+    url: https://docs.databricks.com/aws/en/sql/dbsql-api-latest

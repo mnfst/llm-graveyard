@@ -1,0 +1,11 @@
+model: stable-diffusion-xl-beta-v2-2-2
+title: stable-diffusion-xl-beta-v2-2-2 is deprecated
+outcome: fails
+quote: "* stable-diffusion-xl-beta-v2-2-2"
+source:
+  kind: changelog
+  url: https://docs.stability.ai/release-notes.md
+shortfall:
+  - no_migration
+published_at: 2026-10-22T20:24:58.138Z
+updated_at: 2026-10-22T20:24:58.138Z

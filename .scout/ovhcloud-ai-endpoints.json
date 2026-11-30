@@ -1,0 +1,245 @@
+{
+  "logo": "96afe2ce5c3f74ec317f528b836b10ccb259998a99bd65cd6dff86abdfc360b4",
+  "models": {
+    "baai/bge-multilingual-gemma2": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it, so you must move to another model it lists.",
+      "model": "baai/bge-multilingual-gemma2",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:34:38.920Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-21",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "On January 21, 2027, model baai/bge-multilingual-gemma2 will be retired. Calls targeting this model after this date will fail. Any integrations relying on this identifier must be updated prior to the shutdown.",
+      "text_by": "writer",
+      "title": "baai/bge-multilingual-gemma2 stops working",
+      "updated_at": "2026-10-26T10:48:23.714Z"
+    },
+    "bge-multilingual-gemma2": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "model": "bge-multilingual-gemma2",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:34:38.920Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-21",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "On January 21, 2027, OVHcloud AI Endpoints will retire model bge-multilingual-gemma2. Calls targeting this model will fail after that date.",
+      "text_by": "writer",
+      "title": "bge-multilingual-gemma2 stops working",
+      "updated_at": "2026-10-26T10:48:24.268Z"
+    },
+    "meta-llama-3_3-70b-instruct": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it, so move your calls to another model it lists.",
+      "model": "meta-llama-3_3-70b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-10T18:13:27.389Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-02-10",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "OVHcloud AI Endpoints will retire the model meta-llama-3_3-70b-instruct on February 10, 2027. Requests specifying model meta-llama-3_3-70b-instruct will fail after that date.",
+      "text_by": "writer",
+      "title": "meta-llama-3_3-70b-instruct stops working",
+      "updated_at": "2026-11-10T19:12:02.242Z"
+    },
+    "meta-llama/llama-3.3-70b-instruct": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it, so you must move to another model it lists.",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-10T18:13:27.389Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-02-10",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "On February 10, 2027, OVHcloud AI Endpoints will retire model meta-llama/llama-3.3-70b-instruct. Requests using this model will fail after that date.",
+      "text_by": "writer",
+      "title": "meta-llama/llama-3.3-70b-instruct stops working",
+      "updated_at": "2026-11-10T19:12:04.290Z"
+    },
+    "mistral-nemo-instruct-2407": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving this model, so update your configuration to move to another model it lists.",
+      "model": "mistral-nemo-instruct-2407",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:34:38.920Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-11-04",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "On November 4, 2026, OVHcloud AI Endpoints retired the model mistral-nemo-instruct-2407. Requests specifying model mistral-nemo-instruct-2407 now fail. Calls to this model are no longer answered by the provider.",
+      "text_by": "writer",
+      "title": "mistral-nemo-instruct-2407 stops working",
+      "updated_at": "2026-11-04T22:07:24.321Z"
+    },
+    "mistral-small-3.2-24b-instruct-2506": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it, so update your applications to move to another model it lists.",
+      "model": "mistral-small-3.2-24b-instruct-2506",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:34:38.920Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-11-04",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "On November 4, 2026, the model mistral-small-3.2-24b-instruct-2506 was retired on OVHcloud AI Endpoints. Calls targeting this model fail as of that date. Requests sent to the endpoint are no longer served under this identifier.",
+      "text_by": "writer",
+      "title": "mistral-small-3.2-24b-instruct-2506 stops working",
+      "updated_at": "2026-11-04T22:07:26.903Z"
+    },
+    "mistralai/mistral-nemo-instruct-2407": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving this model, so you must move to another model it lists.",
+      "model": "mistralai/mistral-nemo-instruct-2407",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:34:38.920Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-11-04",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "On November 4, 2026, OVHcloud AI Endpoints retired the model mistralai/mistral-nemo-instruct-2407. Requests sent to this model fail since that day.",
+      "text_by": "writer",
+      "title": "mistralai/mistral-nemo-instruct-2407 stops working",
+      "updated_at": "2026-11-04T22:07:24.220Z"
+    },
+    "mistralai/mistral-small-3.2-24b-instruct-2506": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it, so update your applications to move to another model it lists.",
+      "model": "mistralai/mistral-small-3.2-24b-instruct-2506",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:34:38.920Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-11-04",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "On November 4, 2026, the model mistralai/mistral-small-3.2-24b-instruct-2506 was retired on OVHcloud AI Endpoints. Calls targeting this model fail starting on this date.",
+      "text_by": "writer",
+      "title": "mistralai/mistral-small-3.2-24b-instruct-2506 stops working",
+      "updated_at": "2026-11-04T22:07:24.206Z"
+    },
+    "qwen/qwen2.5-vl-72b-instruct": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it, so you must move to another model it lists.",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-10T18:13:27.389Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-02-10",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "On February 10, 2027, OVHcloud AI Endpoints will retire model qwen/qwen2.5-vl-72b-instruct. Calls targeting this model will fail after that day.",
+      "text_by": "writer",
+      "title": "qwen/qwen2.5-vl-72b-instruct stops working",
+      "updated_at": "2026-11-10T19:12:53.266Z"
+    },
+    "qwen/qwen3.6-27b": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it, so you must move to another model it lists.",
+      "model": "qwen/qwen3.6-27b",
+      "outcome": "fails",
+      "published_at": "2026-11-10T18:13:27.389Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-02-10",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "On February 10, 2027, OVHcloud AI Endpoints will retire model qwen/qwen3.6-27b. Calls referencing this model identifier will fail after that day.",
+      "text_by": "writer",
+      "title": "qwen/qwen3.6-27b stops working",
+      "updated_at": "2026-11-10T19:12:00.562Z"
+    },
+    "qwen2.5-vl-72b-instruct": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it, so you must move to another model it lists.",
+      "model": "qwen2.5-vl-72b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-10T18:13:27.389Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-02-10",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "OVHcloud AI Endpoints will retire the model qwen2.5-vl-72b-instruct on February 10, 2027. Requests sent to model qwen2.5-vl-72b-instruct will fail after that date.",
+      "text_by": "writer",
+      "title": "qwen2.5-vl-72b-instruct stops working",
+      "updated_at": "2026-11-10T19:11:50.167Z"
+    },
+    "qwen3.6-27b": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it, so you must move to another model it lists.",
+      "model": "qwen3.6-27b",
+      "outcome": "fails",
+      "published_at": "2026-11-10T18:13:27.389Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-02-10",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "OVHcloud AI Endpoints will retire model qwen3.6-27b on February 10, 2027. Calls targeting this model will fail after that day. Ensure you update any integrations using model qwen3.6-27b before the retirement date to avoid service disruptions.",
+      "text_by": "writer",
+      "title": "qwen3.6-27b stops working",
+      "updated_at": "2026-11-10T19:11:58.148Z"
+    },
+    "stabilityai/stable-diffusion-xl-base-1.0": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it, so move to another model it lists.",
+      "model": "stabilityai/stable-diffusion-xl-base-1.0",
+      "outcome": "fails",
+      "published_at": "2026-11-10T18:13:27.389Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-02-10",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "On February 10, 2027, OVHcloud AI Endpoints will retire model stabilityai/stable-diffusion-xl-base-1.0. Any calls targeting model stabilityai/stable-diffusion-xl-base-1.0 will fail after that day.",
+      "text_by": "writer",
+      "title": "stabilityai/stable-diffusion-xl-base-1.0 stops working",
+      "updated_at": "2026-11-10T19:12:02.930Z"
+    },
+    "stable-diffusion-xl-base-v10": {
+      "migration_guide": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "model": "stable-diffusion-xl-base-v10",
+      "outcome": "fails",
+      "published_at": "2026-11-10T18:13:27.389Z",
+      "replacement": "OVHcloud AI Endpoints stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-02-10",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      "summary": "On February 10, 2027, OVHcloud AI Endpoints will retire model stable-diffusion-xl-base-v10. Any calls targeting this model after that date will fail. Applications relying on this model must be updated before the shutdown date to avoid service disruptions.",
+      "text_by": "writer",
+      "title": "stable-diffusion-xl-base-v10 stops working",
+      "updated_at": "2026-11-10T19:11:50.318Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "oai.endpoints.kepler.ai.cloud.ovh.net",
+    "name": "OVHcloud AI Endpoints",
+    "site": "https://ovh.net",
+    "sources": [
+      {
+        "kind": "gateway_models",
+        "url": "https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#ovhcloud"
+      }
+    ]
+  }
+}

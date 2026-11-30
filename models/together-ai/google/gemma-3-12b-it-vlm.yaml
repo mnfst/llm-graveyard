@@ -1,0 +1,21 @@
+model: google/gemma-3-12b-it-vlm
+title: google/gemma-3-12b-it-vlm stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to google/gemma-4-31B-it-VLM, recommended by Together AI.
+summary: >-
+  Together AI retired model google/gemma-3-12b-it-vlm on July 29, 2026. Calls specifying this model
+  fail since that day. The provider marked it for removal and ceased processing requests sent to the
+  identifier.
+migration_guide: >-
+  Switch your requests to google/gemma-4-31B-it-VLM, which is the replacement recommended by
+  Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: google/gemma-3-12b-it-VLM; Suggested replacement:
+  google/gemma-4-31B-it-VLM
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T19:37:38.155Z

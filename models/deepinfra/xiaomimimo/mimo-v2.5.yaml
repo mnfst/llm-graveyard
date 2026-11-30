@@ -1,0 +1,15 @@
+model: xiaomimimo/mimo-v2.5
+title: xiaomimimo/mimo-v2.5 stops working
+outcome: fails
+shutdown_on: 2026-09-29
+replacement: Move to XiaomiMiMo/MiMo-V2.6-Flash, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model xiaomimimo/mimo-v2.5 on September 29, 2026. Calls specifying this
+  model fail since that day.
+migration_guide: Move to XiaomiMiMo/MiMo-V2.6-Flash, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T06:07:44.539Z

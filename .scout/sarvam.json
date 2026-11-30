@@ -1,0 +1,55 @@
+{
+  "logo": "b234089a39d2ce19098f0a597def021579d976734dc3cb025e4fd1f7046f4265",
+  "models": {
+    "mimo-v2.6-flash": {
+      "migration_guide": "For the lowest per-token price, switch to glm5.3-flash.",
+      "model": "mimo-v2.6-flash",
+      "outcome": "fails",
+      "published_at": "2026-11-07T18:18:55.504Z",
+      "quote": "kimi-k3, mimo-v2.6-flash, and mimo-v2.6-pro are no longer offered.",
+      "replacement": "For the lowest per-token price, use glm5.3-flash.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.sarvam.ai/changelog"
+      },
+      "summary": "Sarvam has retired model mimo-v2.6-flash without a published shutdown date. The provider announced that the model is no longer offered. Requests sent to model mimo-v2.6-flash fail.",
+      "text_by": "writer",
+      "title": "mimo-v2.6-flash model stops working",
+      "updated_at": "2026-11-07T19:16:16.448Z"
+    },
+    "mimo-v2.6-pro": {
+      "migration_guide": "For the lowest per-token price, switch to glm5.3-flash.",
+      "model": "mimo-v2.6-pro",
+      "outcome": "fails",
+      "published_at": "2026-11-06T18:05:58.124Z",
+      "quote": "kimi-k3, mimo-v2.6-flash, and mimo-v2.6-pro are no longer offered.",
+      "replacement": "For the lowest per-token price, use glm5.3-flash.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.sarvam.ai/changelog"
+      },
+      "summary": "Sarvam retired the model mimo-v2.6-pro without a shutdown date. The provider announced that it is no longer offered, and calls targeting model mimo-v2.6-pro fail.",
+      "text_by": "writer",
+      "title": "mimo-v2.6-pro model stops working",
+      "updated_at": "2026-11-07T09:34:14.189Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.sarvam.ai",
+    "name": "Sarvam",
+    "site": "https://sarvam.ai",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.sarvam.ai/changelog"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#sarvam"
+      }
+    ]
+  }
+}

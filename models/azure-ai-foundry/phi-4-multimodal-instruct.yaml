@@ -1,0 +1,18 @@
+model: phi-4-multimodal-instruct
+title: phi-4-multimodal-instruct stops working
+outcome: fails
+shutdown_on: 2027-01-17
+replacement: Move to microsoft--phi-4 (Foundry Managed Compute), recommended by Microsoft.
+summary: >-
+  On January 17, 2027, model phi-4-multimodal-instruct will be retired on Azure AI Foundry. Calls
+  targeting this model after this date will fail.
+migration_guide: Move to microsoft--phi-4 (Foundry Managed Compute), which is recommended by Microsoft.
+text_by: writer
+quote: >-
+  Model: Phi-4-multimodal-instruct; Version: —; Lifecycle: GA; Retirement date: 2027-01-17;
+  Replacement: microsoft--phi-4 (Foundry Managed Compute)
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-04T02:15:43.388Z

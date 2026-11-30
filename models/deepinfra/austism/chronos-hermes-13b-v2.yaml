@@ -1,0 +1,15 @@
+model: austism/chronos-hermes-13b-v2
+title: austism/chronos-hermes-13b-v2 stops working
+outcome: fails
+shutdown_on: 2026-10-29
+replacement: Move to Sao10K/L3-8B-Lunaris-v1-Turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model austism/chronos-hermes-13b-v2 on October 29, 2026. Any requests
+  targeting this model fail since that date.
+migration_guide: Move to Sao10K/L3-8B-Lunaris-v1-Turbo, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-04T23:07:33.472Z

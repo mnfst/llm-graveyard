@@ -1,0 +1,11 @@
+model: DeepSeek V4 Pro (0813)
+title: DeepSeek V4 Pro (0813) is scheduled for retirement
+outcome: fails
+quote: DeepSeek V4 Pro (0813) is scheduled for retirement
+source:
+  kind: changelog
+  url: https://docs.databricks.com/aws/en/release-notes/product/
+shortfall:
+  - no_migration
+published_at: 2026-10-28T13:11:24.331Z
+updated_at: 2026-10-28T13:11:24.331Z

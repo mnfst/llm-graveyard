@@ -1,0 +1,8 @@
+model: osmosis/osmosis-structure-0.6b
+title: osmosis/osmosis-structure-0.6b is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#inference
+published_at: 2026-10-29T10:24:36.758Z
+updated_at: 2026-10-29T10:24:36.758Z

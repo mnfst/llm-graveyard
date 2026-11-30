@@ -1,0 +1,18 @@
+model: text-davinci-edit-001
+title: text-davinci-edit-001 stops working
+outcome: fails
+shutdown_on: 2024-01-04
+replacement: Move to gpt-6-luna. gpt-4o, named first, stops working on 2027-01-14.
+summary: >-
+  On January 4, 2024, OpenAI retired model text-davinci-edit-001. Calls targeting this model fail
+  since that day. Requests to api.openai.com using this model are no longer processed.
+migration_guide: Move to gpt-6-luna. Note that gpt-4o, named first, stops working on January 14, 2027.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 4, 2024; Affected model or feature: text-davinci-edit-001; Listed replacement:
+  gpt-4o; Notice date: Jul 6, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T21:12:12.528Z

@@ -1,0 +1,28 @@
+{
+  "logo": null,
+  "models": {
+    "doubao-seed-2-0-pro-260215": {
+      "model": "doubao-seed-2-0-pro-260215",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:26:27.180Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#volcengine"
+      },
+      "title": "doubao-seed-2-0-pro-260215 is deprecated",
+      "updated_at": "2026-10-21T20:26:27.180Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "ark.cn-beijing.volces.com",
+    "name": "Volces",
+    "site": "https://volces.com",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#volcengine"
+      }
+    ]
+  }
+}

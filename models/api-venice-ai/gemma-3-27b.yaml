@@ -1,0 +1,17 @@
+model: Gemma 3 27B
+title: Gemma 3 27B is deprecated
+outcome: fails
+replacement: Use Gemma 4 26B A4B Uncensored instead.
+summary: >-
+  The provider has deprecated the Gemma 3 27B model without specifying a shutdown date. Calls
+  referencing model Gemma 3 27B will eventually fail. The provider notes that Gemma 3 27B is
+  replaced by Gemma 4 26B A4B Uncensored.
+migration_guide: Use Gemma 4 26B A4B Uncensored instead.
+text_by: writer
+quote: Gemma 3 27B→replaced by Gemma 4 26B A4B Uncensored
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-10-23T15:36:13.936Z
+updated_at: 2026-10-26T23:37:28.192Z

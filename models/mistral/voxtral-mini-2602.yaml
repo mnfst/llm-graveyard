@@ -1,0 +1,16 @@
+model: voxtral-mini-2602
+title: voxtral-mini-2602 stops working
+outcome: fails
+announced_on: 2026-10-31
+shutdown_on: 2027-04-30
+replacement: "Recommended by Mistral: Voxtral Mini Transcribe 3."
+summary: >-
+  Mistral will retire the model voxtral-mini-2602 on April 30, 2027. Calls targeting this model will
+  fail after that date. The change was announced on October 31, 2026.
+migration_guide: Mistral recommends migrating to Voxtral Mini Transcribe 3.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-10-31T02:21:02.793Z
+updated_at: 2026-11-01T07:42:10.751Z

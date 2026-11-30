@@ -1,0 +1,15 @@
+model: deepinfra/airoboros-70b
+title: deepinfra/airoboros-70b stops working
+outcome: fails
+shutdown_on: 2025-11-06
+replacement: Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model deepinfra/airoboros-70b on November 6, 2025. Calls using this model fail
+  since that date. Requests targeting this identifier are no longer served.
+migration_guide: Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T20:02:16.438Z

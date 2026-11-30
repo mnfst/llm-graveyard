@@ -1,0 +1,18 @@
+model: nvidia/nemotron-3-nano-omni
+title: nvidia/nemotron-3-nano-omni stops working
+outcome: fails
+shutdown_on: 2026-08-31
+replacement: Move to nvidia/Nemotron-3_5-Lightning, recommended by Nebius.
+summary: >-
+  Nebius retired the nvidia/nemotron-3-nano-omni model on August 31, 2026. Calls specifying model
+  nvidia/nemotron-3-nano-omni fail since that date.
+migration_guide: Switch your requests to nvidia/Nemotron-3_5-Lightning, which Nebius recommends as the replacement.
+text_by: writer
+quote: >-
+  Deprecating Model: nvidia/Nemotron-3-Nano-Omni; Recommended Replacement:
+  nvidia/Nemotron-3_5-Lightning
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-26T09:36:56.483Z
+updated_at: 2026-11-05T11:45:37.244Z

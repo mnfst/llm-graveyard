@@ -1,0 +1,20 @@
+model: gemma2-9b-it
+title: gemma2-9b-it stops working
+outcome: fails
+shutdown_on: 2025-10-08
+replacement: Move to openai/gpt-oss-20b. llama-3.1-8b-instant, named first, stopped working on 2026-08-16.
+summary: >-
+  Groq shut down model gemma2-9b-it on October 8, 2025. Requests using this model fail since that
+  day. This retirement directly impacts any workloads targeting the gemma2-9b-it identifier.
+migration_guide: >-
+  Move to openai/gpt-oss-20b. The originally recommended replacement, llama-3.1-8b-instant, stopped
+  working on August 16, 2026.
+text_by: writer
+quote: >-
+  Deprecated Model: gemma2-9b-it; Shutdown Date: 10/08/25; Recommended Replacement Model ID:
+  llama-3.1-8b-instant
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-06T21:34:04.272Z

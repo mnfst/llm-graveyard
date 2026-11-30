@@ -1,26 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: anthropic
 model: claude-3-5-sonnet-20241022
-name: Claude Sonnet 3.5 v2
-aliases: [claude-3-5-sonnet-latest]
-description: >-
-  The October 2024 Sonnet — confusingly the second model to carry the 3.5 name,
-  which is why the dated id matters here more than anywhere else in the Claude
-  lineup. It introduced computer use and was, for months, the model developers
-  preferred over anything else on the market. Retired October 2025.
-released_on: 2024-10-22
-deprecated_on: 2025-08-13
+title: claude-3-5-sonnet-20241022 stops working
+outcome: fails
 shutdown_on: 2025-10-28
-status: retired
-replacements:
-  - provider: anthropic
-    model: claude-sonnet-5-5
-    recommended: true
-    note: >-
-      The computer-use tool this model introduced has changed shape since;
-      re-read the tool docs rather than porting the 2024 schema.
-sources:
-  - url: https://platform.claude.com/docs/en/about-claude/model-deprecations
-    title: Anthropic model deprecations
-    accessed: 2026-10-16
-last_verified: 2026-10-16
+replacement: Move to claude-sonnet-5-5, recommended by Anthropic.
+summary: >-
+  Model claude-3-5-sonnet-20241022 stopped working on October 28, 2025. Calls using model
+  claude-3-5-sonnet-20241022 fail since that date. The model was retired and is no longer available.
+migration_guide: Move to claude-sonnet-5-5, recommended by Anthropic.
+text_by: writer
+quote: >-
+  Retirement date: October 28, 2025; Deprecated model: claude-3-5-sonnet-20241022; Recommended
+  replacement: claude-sonnet-5-5
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-10-14T20:16:04.245Z
+updated_at: 2026-11-06T20:02:29.110Z

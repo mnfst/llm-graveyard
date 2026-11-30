@@ -1,27 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-4
-name: GPT-4
-aliases: [gpt-4-0613, gpt-4-completions, gpt-4-0613-completions]
-description: >-
-  The model that started the current era, and still the id people type when they
-  mean "the good one". OpenAI kept it alive for three and a half years — far
-  longer than anything released since — and set its shutdown for October 2026.
-released_on: 2023-03-14
-deprecated_on: 2026-04-22
+title: gpt-4 stops working
+outcome: fails
 shutdown_on: 2026-10-23
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-5.6-sol
-    recommended: true
-    note: >-
-      Sol is a reasoning model, so it is not a behavioural drop-in: swap
-      max_tokens for max_completion_tokens and expect reasoning tokens on the
-      bill. Prompts written to coax GPT-4 into thinking step by step are now
-      counterproductive.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  On October 23, 2026, the model gpt-4 was retired. Requests targeting model gpt-4 fail since that
+  date. The change affects calls directed to this model identifier.
+migration_guide: Move to gpt-5.6-sol, which is recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Oct 23, 2026; Affected model or feature: gpt-4-0613 , gpt-4 ,
+  gpt-4-0613-completions , gpt-4-completions; Listed replacement: gpt-5.6-sol; Notice date: Apr 22,
+  2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T19:12:28.570Z

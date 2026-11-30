@@ -1,0 +1,17 @@
+model: e5-mistral-7b-instruct
+title: e5-mistral-7b-instruct stops working
+outcome: fails
+shutdown_on: 2026-04-06
+replacement: "Recommended by SambaNova: SambaStack."
+summary: >-
+  On April 6, 2026, SambaNova Cloud retired model e5-mistral-7b-instruct. Calls targeting this model
+  fail since that date. The removal affects all requests using model e5-mistral-7b-instruct on
+  api.sambanova.ai.
+migration_guide: SambaNova recommends migrating to SambaStack as the replacement.
+text_by: writer
+quote: "Model ID: E5-Mistral-7B-Instruct; Removal date: 4/6/2026; Recommended replacement: SambaStack"
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-06T12:02:30.918Z

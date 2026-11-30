@@ -1,0 +1,7 @@
+name: iFlow
+host: apis.iflow.cn
+site: https://iflow.cn
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#iflowcn

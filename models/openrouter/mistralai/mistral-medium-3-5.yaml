@@ -1,0 +1,16 @@
+model: mistralai/mistral-medium-3-5
+title: mistralai/mistral-medium-3-5 stops working
+outcome: fails
+shutdown_on: 2027-01-31
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On January 31, 2027, OpenRouter will retire model mistralai/mistral-medium-3-5. Calls specifying
+  this model will fail after that date. The change affects all requests targeting this specific
+  model identifier.
+migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-11-17T17:12:20.058Z
+updated_at: 2026-11-17T17:36:14.978Z

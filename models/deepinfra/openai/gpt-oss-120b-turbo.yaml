@@ -1,0 +1,15 @@
+model: openai/gpt-oss-120b-turbo
+title: openai/gpt-oss-120b-turbo stops working
+outcome: fails
+shutdown_on: 2026-10-20
+replacement: Move to openai/gpt-oss-120b, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model openai/gpt-oss-120b-turbo on October 20, 2026. Calls specifying this
+  model fail since that date. Any applications still targeting this identifier are affected.
+migration_guide: Move to openai/gpt-oss-120b, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T02:07:51.823Z

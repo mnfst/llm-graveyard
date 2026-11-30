@@ -1,0 +1,8 @@
+model: google/gemma-3-12b-it
+title: google/gemma-3-12b-it is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#nvidia
+published_at: 2026-10-21T20:23:32.340Z
+updated_at: 2026-10-21T20:23:32.340Z

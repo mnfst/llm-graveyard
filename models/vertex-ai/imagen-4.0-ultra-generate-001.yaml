@@ -1,0 +1,23 @@
+model: imagen-4.0-ultra-generate-001
+title: imagen-4.0-ultra-generate-001 stops working
+outcome: fails
+shutdown_on: 2026-06-30
+replacement: >-
+  Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on
+  2027-03-15.
+summary: >-
+  Vertex AI retired model imagen-4.0-ultra-generate-001 on June 30, 2026. Requests sent to this
+  model fail since that date. The change affects all calls targeting the model
+  imagen-4.0-ultra-generate-001 identifier.
+migration_guide: >-
+  Move to gemini-3.1-flash-lite-image. The earlier recommended upgrade, gemini-2.5-flash-image,
+  stops working on March 15, 2027.
+text_by: writer
+quote: >-
+  Model ID: imagen-4.0-ultra-generate-001; Release date: August 14, 2025; Retirement date: June 30,
+  2026; Recommended upgrade: gemini-2.5-flash-image
+source:
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-10-23T21:51:08.034Z
+updated_at: 2026-11-06T02:50:00.579Z

@@ -1,0 +1,15 @@
+model: google/veo-3.0-fast
+title: google/veo-3.0-fast stops working
+outcome: fails
+shutdown_on: 2026-05-20
+replacement: Move to google/veo-3.1-fast, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model google/veo-3.0-fast on May 20, 2026. Calls specifying this model fail
+  since that date. The change took effect across api.deepinfra.com requests targeting the model.
+migration_guide: Move to google/veo-3.1-fast, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T07:50:03.068Z

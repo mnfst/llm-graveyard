@@ -1,0 +1,19 @@
+model: qwen/qwen2.5-32b-instruct
+title: qwen/qwen2.5-32b-instruct stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to Qwen/Qwen3.5-27B, recommended by Together AI.
+summary: >-
+  Together AI retired model qwen/qwen2.5-32b-instruct on July 29, 2026. Requests targeting this
+  model fail since that date. The change affects all calls specifying model
+  qwen/qwen2.5-32b-instruct.
+migration_guide: Move to Qwen/Qwen3.5-27B, which is recommended by Together AI as the replacement.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: Qwen/Qwen2.5-32B-Instruct; Suggested replacement:
+  Qwen/Qwen3.5-27B
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T14:00:19.070Z

@@ -1,0 +1,19 @@
+model: text-search-davinci-doc-001
+title: text-search-davinci-doc-001 stops working
+outcome: fails
+shutdown_on: 2024-01-04
+replacement: Move to text-embedding-3-small, recommended by OpenAI.
+summary: >-
+  On January 4, 2024, OpenAI shut down the model text-search-davinci-doc-001. Calls targeting this
+  model fail since that date. The change affects all requests relying on text-search-davinci-doc-001
+  across the API.
+migration_guide: Move to text-embedding-3-small, as recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 4, 2024; Affected model or feature: text-search-davinci-doc-001 Historical
+  price $200.00 / 1M tokens; Listed replacement: text-embedding-3-small; Notice date: Jul 6, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T22:11:54.892Z

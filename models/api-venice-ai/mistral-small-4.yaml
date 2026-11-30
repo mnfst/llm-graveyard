@@ -1,0 +1,17 @@
+model: Mistral Small 4
+title: Mistral Small 4 is deprecated
+outcome: fails
+replacement: Use Mistral Small 3.2 24B Instruct instead.
+summary: >-
+  Mistral Small 4 has been deprecated without an announced shutdown date. This deprecation affects
+  API requests using model Mistral Small 4. After the retirement takes effect, calls targeting this
+  model fail.
+migration_guide: Use Mistral Small 3.2 24B Instruct instead.
+text_by: writer
+quote: Mistral Small 4→replaced by Mistral Small 3.2 24B Instruct
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-10-23T15:36:13.936Z
+updated_at: 2026-10-26T23:37:27.276Z

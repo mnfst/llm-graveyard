@@ -1,0 +1,16 @@
+model: mimo-v2.6-pro
+title: mimo-v2.6-pro model stops working
+outcome: fails
+replacement: For the lowest per-token price, use glm5.3-flash.
+summary: >-
+  Sarvam retired the model mimo-v2.6-pro without a shutdown date. The provider announced that it is
+  no longer offered, and calls targeting model mimo-v2.6-pro fail.
+migration_guide: For the lowest per-token price, switch to glm5.3-flash.
+text_by: writer
+quote: kimi-k3, mimo-v2.6-flash, and mimo-v2.6-pro are no longer offered.
+source:
+  kind: changelog
+  url: https://docs.sarvam.ai/changelog
+shortfall: []
+published_at: 2026-11-06T18:05:58.124Z
+updated_at: 2026-11-07T09:34:14.189Z

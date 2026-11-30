@@ -1,0 +1,17 @@
+model: ibm-granite/granite-4.2-30b
+title: ibm-granite/granite-4.2-30b stops working
+outcome: fails
+shutdown_on: 2026-10-18
+replacement: Move to qwen/qwen3.5-9b. ibm-granite/granite-4.2-8b, named first, stops working on 2026-12-03.
+summary: >-
+  Calls to model ibm-granite/granite-4.2-30b fail since October 18, 2026. DeepInfra retired this
+  model on that date, and requests targeting it no longer succeed.
+migration_guide: >-
+  Move to qwen/qwen3.5-9b instead. Note that ibm-granite/granite-4.2-8b, which was named first,
+  stops working on December 3, 2026.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-26T21:50:33.592Z

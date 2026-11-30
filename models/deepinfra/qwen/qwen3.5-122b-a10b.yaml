@@ -1,0 +1,15 @@
+model: qwen/qwen3.5-122b-a10b
+title: qwen/qwen3.5-122b-a10b stops working
+outcome: fails
+shutdown_on: 2026-10-01
+replacement: Move to Qwen/Qwen3.5-397B-A17B, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model qwen/qwen3.5-122b-a10b on October 1, 2026. Requests specifying this
+  model fail since that date. Any calls targeting model qwen/qwen3.5-122b-a10b are affected.
+migration_guide: Move to Qwen/Qwen3.5-397B-A17B, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T05:07:45.914Z

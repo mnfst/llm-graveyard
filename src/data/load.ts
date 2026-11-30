@@ -1,136 +1,145 @@
-import fs from "node:fs/promises";
-import path from "node:path";
-import yaml from "js-yaml";
-import { z } from "zod";
-import { Model, modelId, type Model as ModelType } from "../schema/model.js";
-import { MODELS_DIR } from "./paths.js";
+// The whole catalogue read from disk and checked: every file against its
+// schema, every model under a provider that has a file. Errors name the file,
+// so a contributor knows where to look. Two files may name the same model:
+// the scout sometimes holds two notices for one (src/build/catalog.ts picks).
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+import type { ZodError, ZodTypeAny, z } from "zod";
+import {
+  CatalogConfig,
+  isModelSlug,
+  ModelEntry,
+  PROVIDER_SLUG,
+  ProviderEntry,
+} from "../schema/model.js";
+import { CONFIG_FILE, DIRS, listFiles, readYaml } from "./files.js";
+import { type Intro, parseIntro } from "./intros.js";
 
-export interface LoadIssue {
+export interface LoadedModel {
+  provider: string;
+  slug: string;
+  /** The file, from the repo's root: what a contributor edits. */
   file: string;
-  message: string;
+  entry: ModelEntry;
 }
 
-export interface LoadResult {
-  models: ModelType[];
-  issues: LoadIssue[];
+export interface LoadedProvider {
+  slug: string;
+  file: string;
+  entry: ProviderEntry;
+  intro: Intro | null;
+  /** The logo's file from the root, or null without one. */
+  logo: string | null;
 }
 
-async function walkYamlFiles(dir: string): Promise<string[]> {
-  const found: string[] = [];
-  let entries: import("node:fs").Dirent[];
-  try {
-    entries = await fs.readdir(dir, { withFileTypes: true });
-  } catch (err) {
-    if ((err as NodeJS.ErrnoException).code === "ENOENT") return [];
-    throw err;
+export interface Catalog {
+  config: CatalogConfig;
+  providers: Map<string, LoadedProvider>;
+  models: LoadedModel[];
+}
+
+export class CatalogError extends Error {
+  constructor(public readonly problems: string[]) {
+    super(
+      `${problems.length} problem${problems.length === 1 ? "" : "s"} in the catalogue:\n${problems.map((p) => `  - ${p}`).join("\n")}`,
+    );
   }
-  for (const entry of entries) {
-    const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) found.push(...(await walkYamlFiles(full)));
-    else if (entry.isFile() && /\.(ya?ml)$/i.test(entry.name)) found.push(full);
-  }
-  return found.sort();
 }
 
-function formatZodIssue(error: z.ZodError): string {
-  return error.issues
-    .map((issue) => `${issue.path.join(".") || "<root>"}: ${issue.message}`)
-    .join("; ");
-}
+const issues = (file: string, err: ZodError) =>
+  err.issues.map((i) => `${file}: ${i.path.join(".") || "(file)"}: ${i.message}`);
 
-function expectedIdFromPath(file: string, modelsDir: string): string {
-  const rel = path.relative(modelsDir, file);
-  const parts = rel.split(path.sep);
-  if (parts.length < 2) return "";
-  return `${parts[0]!}/${parts
-    .slice(1)
-    .join("/")
-    .replace(/\.(ya?ml)$/i, "")}`;
-}
-
-function validateOne(
+function parseFile<S extends ZodTypeAny>(
+  root: string,
   file: string,
-  raw: unknown,
-  modelsDir: string,
-): { model?: ModelType; issue?: LoadIssue } {
-  const parsed = Model.safeParse(raw);
-  if (!parsed.success) return { issue: { file, message: formatZodIssue(parsed.error) } };
-
-  const model = parsed.data;
-  const expectedId = expectedIdFromPath(file, modelsDir);
-  const derivedId = modelId(model);
-  if (expectedId && derivedId !== expectedId) {
-    return {
-      issue: {
-        file,
-        message: `derived id "${derivedId}" does not match "${expectedId}" from the file path. Expected models/${model.provider}/${model.model}.yaml.`,
-      },
-    };
+  schema: S,
+  problems: string[],
+): z.infer<S> | null {
+  let raw: unknown;
+  try {
+    raw = readYaml(join(root, file));
+  } catch (err) {
+    problems.push(`${file}: ${(err as Error).message.split("\n")[0]}`);
+    return null;
   }
-  return { model };
+  const parsed = schema.safeParse(raw);
+  if (!parsed.success) problems.push(...issues(file, parsed.error));
+  return parsed.success ? parsed.data : null;
 }
 
-/**
- * Checks that need the whole catalog: ids and aliases must be globally
- * unambiguous, and every replacement that claims to have a page must have one.
- */
-export function crossCheck(models: ModelType[]): LoadIssue[] {
-  const issues: LoadIssue[] = [];
-  const ids = new Set(models.map((model) => modelId(model)));
-  const seenAlias = new Map<string, string>();
-
-  for (const model of models) {
-    const id = modelId(model);
-    const file = `models/${id}.yaml`;
-
-    for (const alias of model.aliases) {
-      const aliasId = `${model.provider}/${alias}`;
-      if (ids.has(aliasId)) {
-        issues.push({
-          file,
-          message: `alias "${alias}" is also a canonical model id — one of the two must go`,
-        });
-      }
-      const owner = seenAlias.get(aliasId);
-      if (owner && owner !== id) {
-        issues.push({ file, message: `alias "${alias}" is already claimed by ${owner}` });
-      }
-      seenAlias.set(aliasId, id);
-    }
-
-    for (const replacement of model.replacements) {
-      if (replacement.external) continue;
-      const target = `${replacement.provider}/${replacement.model}`;
-      if (!ids.has(target)) {
-        issues.push({
-          file,
-          message: `replacement "${target}" has no page. Add one, or mark the replacement external: true.`,
-        });
-      }
-    }
-  }
-  return issues;
+export function loadConfig(root: string): CatalogConfig {
+  const problems: string[] = [];
+  const config = parseFile(root, CONFIG_FILE, CatalogConfig, problems);
+  if (!config) throw new CatalogError(problems);
+  return config;
 }
 
-export async function loadAllModels(modelsDir: string = MODELS_DIR): Promise<LoadResult> {
-  const files = await walkYamlFiles(modelsDir);
-  const models: ModelType[] = [];
-  const issues: LoadIssue[] = [];
+const LOGO_TYPES = ["svg", "png", "jpg", "webp"] as const;
 
-  for (const file of files) {
-    let raw: unknown;
+export function logoOf(root: string, slug: string): string | null {
+  const found = LOGO_TYPES.map((ext) => `${DIRS.logos}/${slug}.${ext}`).find((f) =>
+    existsSync(join(root, f)),
+  );
+  return found ?? null;
+}
+
+function loadProviders(root: string, problems: string[]): Map<string, LoadedProvider> {
+  const providers = new Map<string, LoadedProvider>();
+  for (const name of listFiles(join(root, DIRS.providers), ".yaml")) {
+    const slug = name.replace(/\.yaml$/, "");
+    const file = `${DIRS.providers}/${name}`;
+    if (!PROVIDER_SLUG.test(slug))
+      problems.push(`${file}: a provider's file is named <slug>.yaml, lower case`);
+    const entry = parseFile(root, file, ProviderEntry, problems);
+    if (!entry) continue;
+    const introFile = join(root, DIRS.intros, `${slug}.md`);
+    let intro: Intro | null = null;
     try {
-      raw = yaml.load(await fs.readFile(file, "utf8"), { schema: yaml.JSON_SCHEMA });
+      intro = existsSync(introFile) ? parseIntro(readFileSync(introFile, "utf8")) : null;
     } catch (err) {
-      issues.push({ file, message: `failed to parse YAML: ${(err as Error).message}` });
+      problems.push(`${DIRS.intros}/${slug}.md: ${(err as Error).message}`);
+    }
+    providers.set(slug, { slug, file, entry, intro, logo: logoOf(root, slug) });
+  }
+  return providers;
+}
+
+/** `openai/gpt-4o.yaml` → provider `openai`, slug `gpt-4o`; null for a file that is no model's. */
+export function modelPath(name: string): { provider: string; slug: string } | null {
+  const at = name.indexOf("/");
+  if (at < 0 || !name.endsWith(".yaml")) return null;
+  const provider = name.slice(0, at);
+  const slug = name.slice(at + 1, -".yaml".length);
+  return PROVIDER_SLUG.test(provider) && isModelSlug(slug) ? { provider, slug } : null;
+}
+
+function loadModels(
+  root: string,
+  providers: Map<string, LoadedProvider>,
+  problems: string[],
+): LoadedModel[] {
+  const models: LoadedModel[] = [];
+  for (const name of listFiles(join(root, DIRS.models), ".yaml")) {
+    const file = `${DIRS.models}/${name}`;
+    const at = modelPath(name);
+    if (!at) {
+      problems.push(`${file}: a model's file is ${DIRS.models}/<provider>/<slug>.yaml, lower case`);
       continue;
     }
-    const result = validateOne(file, raw, modelsDir);
-    if (result.issue) issues.push(result.issue);
-    else models.push(result.model!);
+    if (!providers.has(at.provider))
+      problems.push(`${file}: no ${DIRS.providers}/${at.provider}.yaml for its provider`);
+    const entry = parseFile(root, file, ModelEntry, problems);
+    if (entry) models.push({ ...at, file, entry });
   }
+  return models;
+}
 
-  models.sort((a, b) => modelId(a).localeCompare(modelId(b)));
-  issues.push(...crossCheck(models));
-  return { models, issues };
+/** The catalogue, or a CatalogError listing everything wrong with it. */
+export function loadCatalog(root: string): Catalog {
+  const problems: string[] = [];
+  const config = parseFile(root, CONFIG_FILE, CatalogConfig, problems);
+  const providers = loadProviders(root, problems);
+  const models = loadModels(root, providers, problems);
+  if (problems.length || !config) throw new CatalogError(problems);
+  return { config, providers, models };
 }

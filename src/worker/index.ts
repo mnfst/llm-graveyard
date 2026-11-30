@@ -1,22 +1,23 @@
-// modeldeprecations.dev's Worker: every page redirects for good to the
-// okapi.bot page answering the same question (src/redirects/okapi.ts); the
-// JSON API, the badges, the images, robots.txt and the sitemap are still
-// served from the static files.
-import map from "../redirects/okapi-map.json";
-import { redirectTarget, servedAsIs } from "../redirects/okapi.js";
+// modeldeprecations.dev's Worker: every URL redirects for good to its page on
+// the catalogue's site (src/redirects/legacy.ts). Only robots.txt is answered
+// here, so crawlers are free to follow the redirects.
+import settled from "../../dist/redirects.json";
+import { redirectPath } from "../redirects/legacy.js";
 
-interface Env {
-  ASSETS: { fetch(request: Request): Promise<Response> };
-}
+const { site, map } = settled as { site: string; map: Record<string, string> };
 
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request): Promise<Response> {
     const { pathname } = new URL(request.url);
-    if (servedAsIs(pathname)) return env.ASSETS.fetch(request);
+    if (pathname === "/robots.txt") {
+      return new Response("User-agent: *\nAllow: /\n", {
+        headers: { "content-type": "text/plain; charset=utf-8" },
+      });
+    }
     return new Response(null, {
       status: 301,
       headers: {
-        location: redirectTarget(pathname, map),
+        location: `${site}${redirectPath(pathname, map)}`,
         "cache-control": "public, max-age=86400",
       },
     });

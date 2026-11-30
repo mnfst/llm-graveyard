@@ -1,0 +1,19 @@
+model: qwen/qwen3-vl-8b-instruct
+title: qwen/qwen3-vl-8b-instruct stops working
+outcome: fails
+shutdown_on: 2026-07-01
+replacement: Move to qwen/qwen3.6-27b, recommended by Novita.
+summary: >-
+  Novita AI retired the model qwen/qwen3-vl-8b-instruct on July 1, 2026. Calls specifying this model
+  fail after this retirement time. Requests sent to api.novita.ai using this model ID are no longer
+  served.
+migration_guide: Update your requests to use the recommended replacement model qwen/qwen3.6-27b.
+text_by: writer
+quote: >-
+  Model ID: qwen/qwen3-vl-8b-instruct; Retirement time: Jul 1, 2026, 00:00 UTC; Replacement model:
+  qwen/qwen3.6-27b
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T00:50:16.136Z

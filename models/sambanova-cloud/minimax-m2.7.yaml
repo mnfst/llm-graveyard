@@ -1,0 +1,18 @@
+model: minimax-m2.7
+title: minimax-m2.7 stops working
+outcome: fails
+shutdown_on: 2026-10-01
+replacement: Move to minimax-m3.1-flash. minimax-m3, named first, stopped working on 2026-10-23.
+summary: >-
+  SambaNova Cloud retired the model minimax-m2.7 on October 1, 2026. Calls specifying model
+  minimax-m2.7 fail since that date. The provider listed MiniMax-M2.7 for removal on 10/1/2026.
+migration_guide: >-
+  Move to minimax-m3.1-flash. The originally recommended replacement, minimax-m3, stopped working on
+  October 23, 2026.
+text_by: writer
+quote: "Model ID: MiniMax-M2.7; Removal date: 10/1/2026; Recommended replacement: MiniMax-M3"
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-20T01:49:22.400Z

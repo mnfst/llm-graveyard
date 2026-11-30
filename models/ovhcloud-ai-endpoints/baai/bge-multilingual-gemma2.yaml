@@ -1,0 +1,16 @@
+model: baai/bge-multilingual-gemma2
+title: baai/bge-multilingual-gemma2 stops working
+outcome: fails
+shutdown_on: 2027-01-21
+replacement: "OVHcloud AI Endpoints stops serving it: move to another model it lists."
+summary: >-
+  On January 21, 2027, model baai/bge-multilingual-gemma2 will be retired. Calls targeting this
+  model after this date will fail. Any integrations relying on this identifier must be updated prior
+  to the shutdown.
+migration_guide: OVHcloud AI Endpoints stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2
+published_at: 2026-10-26T09:34:38.920Z
+updated_at: 2026-10-26T10:48:23.714Z

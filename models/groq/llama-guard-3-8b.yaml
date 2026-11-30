@@ -1,0 +1,23 @@
+model: llama-guard-3-8b
+title: llama-guard-3-8b stops working
+outcome: fails
+shutdown_on: 2025-06-06
+replacement: >-
+  Move to openai/gpt-oss-safeguard-20b. meta-llama/llama-guard-4-12b, named first, stopped working
+  on 2026-03-05.
+summary: >-
+  Groq shut down model llama-guard-3-8b on June 6, 2025. Requests using this model ID fail since
+  that date. The retirement affects all callers sending requests to model llama-guard-3-8b on
+  api.groq.com.
+migration_guide: >-
+  Move to openai/gpt-oss-safeguard-20b. The originally recommended replacement
+  meta-llama/llama-guard-4-12b stopped working on March 5, 2026.
+text_by: writer
+quote: >-
+  Deprecated Model: llama-guard-3-8b; Shutdown Date: 06/06/25; Recommended Replacement Model ID:
+  meta-llama/llama-guard-4-12b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T01:34:14.215Z

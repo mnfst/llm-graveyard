@@ -1,0 +1,16 @@
+model: ft-gpt-3.5-turbo
+title: ft-gpt-3.5-turbo stops working
+outcome: fails
+shutdown_on: 2026-10-23
+replacement: Move to gpt-5.6-terra, recommended by OpenAI.
+summary: >-
+  On October 23, 2026, the model ft-gpt-3.5-turbo was retired. Requests targeting model
+  ft-gpt-3.5-turbo fail since that date. Any calls made using this identifier no longer return
+  completions.
+migration_guide: Move to gpt-5.6-terra, recommended by OpenAI.
+text_by: writer
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-05T00:07:42.051Z

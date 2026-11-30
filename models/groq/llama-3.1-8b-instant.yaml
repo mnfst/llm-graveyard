@@ -1,0 +1,20 @@
+model: llama-3.1-8b-instant
+title: llama-3.1-8b-instant stops working on free and developer tiers
+outcome: fails
+shutdown_on: 2026-08-16
+scope: free and developer tiers
+replacement: Move to openai/gpt-oss-20b, recommended by Groq.
+summary: >-
+  On August 16, 2026, the model llama-3.1-8b-instant was retired for free and developer tiers.
+  Requests to this model fail since that date. The change affects all callers using this model
+  identifier on those tiers.
+migration_guide: Move to openai/gpt-oss-20b, which is the replacement model recommended by Groq.
+text_by: writer
+quote: >-
+  Deprecated Model: llama-3.1-8b-instant; Shutdown Date: 08/16/26; Recommended Replacement Model ID:
+  openai/gpt-oss-20b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-05T12:45:44.516Z

@@ -1,0 +1,15 @@
+model: eu.anthropic.claude-3-haiku-20240307-v1:0
+title: eu.anthropic.claude-3-haiku-20240307-v1:0 stops working
+outcome: fails
+announced_on: 2026-03-10
+shutdown_on: 2026-09-10
+quote: >-
+  Model provider: Anthropic; Model name: Claude 3 Haiku; Model ID:
+  anthropic.claude-3-haiku-20240307-v1:0; Regions: ap-northeast-1, ap-southeast-2, eu-central-1,
+  eu-west-1, eu-west-2, eu-west-3, us-east-1, us-east-2, us-west-2; Legacy date: March 10, 2026; EOL
+  date: September 10, 2026; Public extended access start date: June 10, 2026
+source:
+  kind: model_deprecations
+  url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
+published_at: 2026-10-19T18:50:00.843Z
+updated_at: 2026-11-04T04:15:31.652Z

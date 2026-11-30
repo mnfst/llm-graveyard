@@ -1,0 +1,521 @@
+{
+  "logo": "67c6bfe36168f1ace84ed760c5bb07c32e0e99cb618b67f773755d1942231277",
+  "models": {
+    "deepseek-ai/deepseek-v3.2": {
+      "model": "deepseek-ai/deepseek-v3.2",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecated Models: deepseek-ai/DeepSeek-V3.2",
+      "shutdown_on": "2026-06-22",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "title": "deepseek-ai/deepseek-v3.2 stops working",
+      "updated_at": "2026-11-04T14:03:41.470Z"
+    },
+    "deepseek-ai/deepseek-v3.2-fast": {
+      "model": "deepseek-ai/deepseek-v3.2-fast",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecated Models: deepseek-ai/DeepSeek-V3.2-fast",
+      "shutdown_on": "2026-06-22",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "title": "deepseek-ai/deepseek-v3.2-fast stops working",
+      "updated_at": "2026-11-04T14:03:41.470Z"
+    },
+    "deepseek-ai/deepseek-v4-flash": {
+      "migration_guide": "Move to deepseek-ai/deepseek-v4.1-flash-1017. The first recommended replacement, deepseek-ai/deepseek-v4-flash-0731, stopped working on November 9, 2026.",
+      "model": "deepseek-ai/deepseek-v4-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecating Model: deepseek-ai/DeepSeek-V4-Flash; Recommended Replacement: deepseek-ai/DeepSeek-V4-Flash-0731",
+      "replacement": "Move to deepseek-ai/deepseek-v4.1-flash-1017. deepseek-ai/deepseek-v4-flash-0731, named first, stopped working on 2026-11-09.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Nebius retired the deepseek-ai/deepseek-v4-flash model on August 31, 2026. Calls to model deepseek-ai/deepseek-v4-flash fail since that day. The provider originally announced deepseek-ai/DeepSeek-V4-Flash as deprecated in favor of a newer version.",
+      "text_by": "writer",
+      "title": "deepseek-ai/deepseek-v4-flash stops working",
+      "updated_at": "2026-11-10T19:12:42.500Z"
+    },
+    "deepseek-ai/deepseek-v4-flash-0731": {
+      "migration_guide": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, which Nebius recommends as the replacement.",
+      "model": "deepseek-ai/deepseek-v4-flash-0731",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:45.875Z",
+      "quote": "Deprecating Model: deepseek-ai/DeepSeek-V4-Flash-0731; Recommended Replacement: deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "replacement": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, recommended by Nebius.",
+      "shutdown_on": "2026-11-09",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Nebius retired model deepseek-ai/deepseek-v4-flash-0731 on November 9, 2026. Calls to this model fail since that date. The change affects any requests sent to api.studio.nebius.ai using the retired identifier.",
+      "text_by": "writer",
+      "title": "deepseek-ai/deepseek-v4-flash-0731 stops working",
+      "updated_at": "2026-11-10T15:12:20.359Z"
+    },
+    "deepseek-ai/deepseek-v4-pro": {
+      "migration_guide": "Update your requests to use the recommended replacement model deepseek-ai/DeepSeek-V4-Pro-0813.",
+      "model": "deepseek-ai/deepseek-v4-pro",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:45.875Z",
+      "quote": "Deprecating Model: deepseek-ai/DeepSeek-V4-Pro; Recommended Replacement: deepseek-ai/DeepSeek-V4-Pro-0813",
+      "replacement": "Move to deepseek-ai/DeepSeek-V4-Pro-0813, recommended by Nebius.",
+      "shutdown_on": "2026-11-09",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "On November 9, 2026, the model deepseek-ai/deepseek-v4-pro was retired on api.studio.nebius.ai. Requests specifying this model fail since that day. Nebius deprecated the model and stopped serving traffic to it.",
+      "text_by": "writer",
+      "title": "deepseek-ai/deepseek-v4-pro stops working",
+      "updated_at": "2026-11-10T15:12:12.473Z"
+    },
+    "deepseek-ai/deepseek-v4.1-flash": {
+      "migration_guide": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, which is the replacement recommended by Nebius.",
+      "model": "deepseek-ai/deepseek-v4.1-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:45.875Z",
+      "quote": "Deprecating Model: deepseek-ai/DeepSeek-V4.1-Flash; Recommended Replacement: deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "replacement": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, recommended by Nebius.",
+      "shutdown_on": "2026-11-09",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Nebius retired model deepseek-ai/deepseek-v4.1-flash on November 9, 2026. Any requests targeting this model fail since that date. The change affects all API calls routed to the deepseek-ai/deepseek-v4.1-flash model identifier.",
+      "text_by": "writer",
+      "title": "deepseek-ai/deepseek-v4.1-flash stops working",
+      "updated_at": "2026-11-10T15:13:01.525Z"
+    },
+    "meta-llama/llama-3.3-70b-instruct": {
+      "migration_guide": "Move to nvidia/Nemotron-3_5-Lightning, which is recommended by Nebius.",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecating Model: meta-llama/Llama-3.3-70B-Instruct; Recommended Replacement: nvidia/Nemotron-3_5-Lightning",
+      "replacement": "Move to nvidia/Nemotron-3_5-Lightning, recommended by Nebius.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "On August 31, 2026, Nebius retired model meta-llama/llama-3.3-70b-instruct. Requests using this model identifier fail since that date.",
+      "text_by": "writer",
+      "title": "meta-llama/llama-3.3-70b-instruct stops working",
+      "updated_at": "2026-11-05T11:45:42.014Z"
+    },
+    "minimaxai/minimax-m2.5": {
+      "migration_guide": "Move to MiniMaxAI/MiniMax-M3, which is the replacement recommended by Nebius.",
+      "model": "minimaxai/minimax-m2.5",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecating Model: MiniMaxAI/MiniMax-M2.5; Recommended Replacement: MiniMaxAI/MiniMax-M3",
+      "replacement": "Move to MiniMaxAI/MiniMax-M3, recommended by Nebius.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Nebius retired the model minimaxai/minimax-m2.5 on August 31, 2026. Calls specifying model minimaxai/minimax-m2.5 fail since that date. The deprecation took effect immediately on the shutdown day.",
+      "text_by": "writer",
+      "title": "minimaxai/minimax-m2.5 stops working",
+      "updated_at": "2026-11-05T11:45:37.514Z"
+    },
+    "minimaxai/minimax-m2.5-fast": {
+      "model": "minimaxai/minimax-m2.5-fast",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecated Models: MiniMaxAI/MiniMax-M2.5-fast",
+      "shutdown_on": "2026-06-22",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "title": "minimaxai/minimax-m2.5-fast stops working",
+      "updated_at": "2026-11-04T14:03:41.470Z"
+    },
+    "moonshotai/kimi-k2.5": {
+      "model": "moonshotai/kimi-k2.5",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecated Models: moonshotai/Kimi-K2.5",
+      "shutdown_on": "2026-06-22",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "title": "moonshotai/kimi-k2.5 stops working",
+      "updated_at": "2026-11-04T14:03:41.470Z"
+    },
+    "moonshotai/kimi-k2.5-fast": {
+      "model": "moonshotai/kimi-k2.5-fast",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecated Models: moonshotai/Kimi-K2.5-fast",
+      "shutdown_on": "2026-06-22",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "title": "moonshotai/kimi-k2.5-fast stops working",
+      "updated_at": "2026-11-04T14:03:41.470Z"
+    },
+    "moonshotai/kimi-k2.6": {
+      "migration_guide": "Move to the recommended replacement, moonshotai/Kimi-K3.",
+      "model": "moonshotai/kimi-k2.6",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:45.875Z",
+      "quote": "Deprecating Model: moonshotai/Kimi-K2.6; Recommended Replacement: moonshotai/Kimi-K3",
+      "replacement": "Move to moonshotai/Kimi-K3, recommended by Nebius.",
+      "shutdown_on": "2026-11-09",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Nebius retired the model moonshotai/kimi-k2.6 on November 9, 2026. Calls to this model fail since that date. The deprecation took effect immediately without redirection to a newer version.",
+      "text_by": "writer",
+      "title": "moonshotai/kimi-k2.6 stops working",
+      "updated_at": "2026-11-10T15:12:49.317Z"
+    },
+    "moonshotai/kimi-k2.7-code": {
+      "migration_guide": "Move to moonshotai/Kimi-K3, which Nebius recommends as the replacement.",
+      "model": "moonshotai/kimi-k2.7-code",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:45.875Z",
+      "quote": "Deprecating Model: moonshotai/Kimi-K2.7-Code; Recommended Replacement: moonshotai/Kimi-K3",
+      "replacement": "Move to moonshotai/Kimi-K3, recommended by Nebius.",
+      "shutdown_on": "2026-11-09",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Requests specifying model moonshotai/kimi-k2.7-code fail since November 9, 2026. Nebius retired the model on that date, and calls using this identifier no longer succeed.",
+      "text_by": "writer",
+      "title": "moonshotai/kimi-k2.7-code stops working",
+      "updated_at": "2026-11-10T15:12:51.745Z"
+    },
+    "nousresearch/hermes-4-70b": {
+      "migration_guide": "Move to nvidia/Nemotron-3_5-Lightning, which is recommended by Nebius.",
+      "model": "nousresearch/hermes-4-70b",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecating Model: NousResearch/Hermes-4-70B; Recommended Replacement: nvidia/Nemotron-3_5-Lightning",
+      "replacement": "Move to nvidia/Nemotron-3_5-Lightning, recommended by Nebius.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "On August 31, 2026, Nebius retired model nousresearch/hermes-4-70b. Calls using this model fail since that date. The deprecation applies to requests directed to the api.studio.nebius.ai host.",
+      "text_by": "writer",
+      "title": "nousresearch/hermes-4-70b stops working",
+      "updated_at": "2026-11-05T11:45:44.083Z"
+    },
+    "nvidia/cosmos3-super-reasoner": {
+      "migration_guide": "Move to MiniMaxAI/MiniMax-M3, which is the replacement recommended by Nebius.",
+      "model": "nvidia/cosmos3-super-reasoner",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecating Model: nvidia/Cosmos3-Super-Reasoner; Recommended Replacement: MiniMaxAI/MiniMax-M3",
+      "replacement": "Move to MiniMaxAI/MiniMax-M3, recommended by Nebius.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Nebius retired the model nvidia/cosmos3-super-reasoner on August 31, 2026. Calls to model nvidia/cosmos3-super-reasoner fail since that date.",
+      "text_by": "writer",
+      "title": "nvidia/cosmos3-super-reasoner stops working",
+      "updated_at": "2026-11-05T11:45:34.870Z"
+    },
+    "nvidia/llama-3_1-nemotron-ultra-253b-v1": {
+      "migration_guide": "Move to nvidia/nemotron-3.5-super-vl. The initially named replacement, nvidia/nemotron-3-super-120b-a12b, stops working on December 24, 2026.",
+      "model": "nvidia/llama-3_1-nemotron-ultra-253b-v1",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecating Model: nvidia/Llama-3_1-Nemotron-Ultra-253B-v1; Recommended Replacement: nvidia/nemotron-3-super-120b-a12b",
+      "replacement": "Move to nvidia/nemotron-3.5-super-vl. nvidia/nemotron-3-super-120b-a12b, named first, stops working on 2026-12-24.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "On August 31, 2026, Nebius retired model nvidia/llama-3_1-nemotron-ultra-253b-v1. Calls targeting this model fail since that date.",
+      "text_by": "writer",
+      "title": "nvidia/llama-3_1-nemotron-ultra-253b-v1 stops working",
+      "updated_at": "2026-11-17T00:05:46.254Z"
+    },
+    "nvidia/nemotron-3-nano-omni": {
+      "migration_guide": "Switch your requests to nvidia/Nemotron-3_5-Lightning, which Nebius recommends as the replacement.",
+      "model": "nvidia/nemotron-3-nano-omni",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecating Model: nvidia/Nemotron-3-Nano-Omni; Recommended Replacement: nvidia/Nemotron-3_5-Lightning",
+      "replacement": "Move to nvidia/Nemotron-3_5-Lightning, recommended by Nebius.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Nebius retired the nvidia/nemotron-3-nano-omni model on August 31, 2026. Calls specifying model nvidia/nemotron-3-nano-omni fail since that date.",
+      "text_by": "writer",
+      "title": "nvidia/nemotron-3-nano-omni stops working",
+      "updated_at": "2026-11-05T11:45:37.244Z"
+    },
+    "nvidia/nemotron-3-super-120b-a12b": {
+      "migration_guide": "Move to nvidia/Nemotron-3.5-Super-VL, which is the recommended replacement from Nebius.",
+      "model": "nvidia/nemotron-3-super-120b-a12b",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:45.875Z",
+      "quote": "Deprecating Model: nvidia/nemotron-3-super-120b-a12b; Recommended Replacement: nvidia/Nemotron-3.5-Super-VL",
+      "replacement": "Move to nvidia/Nemotron-3.5-Super-VL, recommended by Nebius.",
+      "shutdown_on": "2026-12-24",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "On December 24, 2026, Nebius will retire the nvidia/nemotron-3-super-120b-a12b model. API calls targeting model nvidia/nemotron-3-super-120b-a12b will fail after this date. Nebius has marked the model as deprecated.",
+      "text_by": "writer",
+      "title": "nvidia/nemotron-3-super-120b-a12b stops working",
+      "updated_at": "2026-11-17T00:05:43.453Z"
+    },
+    "nvidia/nvidia-nemotron-3-nano-30b-a3b": {
+      "migration_guide": "Switch to the recommended replacement nvidia/Nemotron-3_5-Lightning.",
+      "model": "nvidia/nvidia-nemotron-3-nano-30b-a3b",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:45.875Z",
+      "quote": "Deprecating Model: nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B; Recommended Replacement: nvidia/Nemotron-3_5-Lightning",
+      "replacement": "Move to nvidia/Nemotron-3_5-Lightning, recommended by Nebius.",
+      "shutdown_on": "2026-12-24",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "On December 24, 2026, Nebius will shut down the model nvidia/nvidia-nemotron-3-nano-30b-a3b. Calls targeting this model identifier will fail after that date.",
+      "text_by": "writer",
+      "title": "nvidia/nvidia-nemotron-3-nano-30b-a3b stops working",
+      "updated_at": "2026-11-17T00:05:41.858Z"
+    },
+    "openai/gpt-oss-120b-fast": {
+      "model": "openai/gpt-oss-120b-fast",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecated Models: openai/gpt-oss-120b-fast",
+      "shutdown_on": "2026-06-22",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "title": "openai/gpt-oss-120b-fast stops working",
+      "updated_at": "2026-11-04T14:03:41.470Z"
+    },
+    "openbmb/minicpm-v-4_5": {
+      "migration_guide": "Move to nvidia/Nemotron-3.5-Super-VL, which Nebius recommends as the replacement.",
+      "model": "openbmb/minicpm-v-4_5",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:45.875Z",
+      "quote": "Deprecating Model: openbmb/MiniCPM-V-4_5; Recommended Replacement: nvidia/Nemotron-3.5-Super-VL",
+      "replacement": "Move to nvidia/Nemotron-3.5-Super-VL, recommended by Nebius.",
+      "shutdown_on": "2026-11-09",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "On November 9, 2026, Nebius retired model openbmb/minicpm-v-4_5. Requests sent to this model fail since that date. The change affects all calls targeting model openbmb/minicpm-v-4_5 on api.studio.nebius.ai.",
+      "text_by": "writer",
+      "title": "openbmb/minicpm-v-4_5 stops working",
+      "updated_at": "2026-11-10T15:12:09.736Z"
+    },
+    "primeintellect/intellect-3": {
+      "model": "primeintellect/intellect-3",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecated Models: PrimeIntellect/INTELLECT-3",
+      "shutdown_on": "2026-06-22",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "title": "primeintellect/intellect-3 stops working",
+      "updated_at": "2026-11-04T14:03:41.470Z"
+    },
+    "qwen/qwen2.5-vl-72b-instruct": {
+      "migration_guide": "Move to MiniMaxAI/MiniMax-M3, which is the replacement recommended by Nebius.",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecating Model: Qwen/Qwen2.5-VL-72B-Instruct; Recommended Replacement: MiniMaxAI/MiniMax-M3",
+      "replacement": "Move to MiniMaxAI/MiniMax-M3, recommended by Nebius.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Nebius retired model qwen/qwen2.5-vl-72b-instruct on August 31, 2026. Calls specifying this model fail since that date. The retirement affects requests sent to the host api.studio.nebius.ai.",
+      "text_by": "writer",
+      "title": "qwen/qwen2.5-vl-72b-instruct stops working",
+      "updated_at": "2026-11-05T11:45:39.183Z"
+    },
+    "qwen/qwen3-235b-a22b-instruct-2507": {
+      "migration_guide": "Update your requests to use Qwen/Qwen3-30B-A3B-Instruct-2507, which is the replacement recommended by Nebius.",
+      "model": "qwen/qwen3-235b-a22b-instruct-2507",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:45.875Z",
+      "quote": "Deprecating Model: Qwen/Qwen3-235B-A22B-Instruct-2507; Recommended Replacement: Qwen/Qwen3-30B-A3B-Instruct-2507",
+      "replacement": "Move to Qwen/Qwen3-30B-A3B-Instruct-2507, recommended by Nebius.",
+      "shutdown_on": "2026-11-09",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Nebius retired model qwen/qwen3-235b-a22b-instruct-2507 on November 9, 2026. Requests calling this model fail since that date. The change affects any integration sending traffic to api.studio.nebius.ai using this specific model identifier.",
+      "text_by": "writer",
+      "title": "qwen/qwen3-235b-a22b-instruct-2507 stops working",
+      "updated_at": "2026-11-10T15:13:54.948Z"
+    },
+    "qwen/qwen3-235b-a22b-thinking-2507-fast": {
+      "model": "qwen/qwen3-235b-a22b-thinking-2507-fast",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecated Models: Qwen/Qwen3-235B-A22B-Thinking-2507-fast",
+      "shutdown_on": "2026-06-22",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "title": "qwen/qwen3-235b-a22b-thinking-2507-fast stops working",
+      "updated_at": "2026-11-04T14:03:41.470Z"
+    },
+    "qwen/qwen3-32b": {
+      "migration_guide": "Move to nvidia/Nemotron-3_5-Lightning, which is the recommended replacement from Nebius.",
+      "model": "qwen/qwen3-32b",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecating Model: Qwen/Qwen3-32B; Recommended Replacement: nvidia/Nemotron-3_5-Lightning",
+      "replacement": "Move to nvidia/Nemotron-3_5-Lightning, recommended by Nebius.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Nebius retired model qwen/qwen3-32b on August 31, 2026. Calls to this model fail since that date. The deprecation affects requests made to api.studio.nebius.ai targeting this specific identifier.",
+      "text_by": "writer",
+      "title": "qwen/qwen3-32b stops working",
+      "updated_at": "2026-11-05T11:45:37.054Z"
+    },
+    "qwen/qwen3-next-80b-a3b-thinking": {
+      "migration_guide": "Move to qwen/qwen3.8-27b. Note that qwen/qwen3.5-397b-a17b, which was named first as the recommended replacement, stopped working on November 9, 2026.",
+      "model": "qwen/qwen3-next-80b-a3b-thinking",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecating Model: Qwen/Qwen3-Next-80B-A3B-Thinking; Recommended Replacement: Qwen/Qwen3.5-397B-A17B",
+      "replacement": "Move to qwen/qwen3.8-27b. qwen/qwen3.5-397b-a17b, named first, stopped working on 2026-11-09.",
+      "shutdown_on": "2026-08-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "On August 31, 2026, Nebius retired model qwen/qwen3-next-80b-a3b-thinking. Requests targeting this model fail since that date. The deprecation notice designated the model as retired and initially suggested an alternate model.",
+      "text_by": "writer",
+      "title": "qwen/qwen3-next-80b-a3b-thinking stops working",
+      "updated_at": "2026-11-10T19:12:06.576Z"
+    },
+    "qwen/qwen3-next-80b-a3b-thinking-fast": {
+      "model": "qwen/qwen3-next-80b-a3b-thinking-fast",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecated Models: Qwen/Qwen3-Next-80B-A3B-Thinking-fast",
+      "shutdown_on": "2026-06-22",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "title": "qwen/qwen3-next-80b-a3b-thinking-fast stops working",
+      "updated_at": "2026-11-04T14:03:41.470Z"
+    },
+    "qwen/qwen3.5-397b-a17b": {
+      "migration_guide": "Move to Qwen/Qwen3.8-27B, which Nebius recommends as the replacement.",
+      "model": "qwen/qwen3.5-397b-a17b",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:45.875Z",
+      "quote": "Deprecating Model: Qwen/Qwen3.5-397B-A17B; Recommended Replacement: Qwen/Qwen3.8-27B",
+      "replacement": "Move to Qwen/Qwen3.8-27B, recommended by Nebius.",
+      "shutdown_on": "2026-11-09",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "On November 9, 2026, the model qwen/qwen3.5-397b-a17b was retired on api.studio.nebius.ai. Calls targeting this model fail since that day.",
+      "text_by": "writer",
+      "title": "qwen/qwen3.5-397b-a17b stops working",
+      "updated_at": "2026-11-10T15:13:04.077Z"
+    },
+    "qwen/qwen3.5-397b-a17b-fast": {
+      "model": "qwen/qwen3.5-397b-a17b-fast",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecated Models: Qwen/Qwen3.5-397B-A17B-fast",
+      "shutdown_on": "2026-06-22",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "title": "qwen/qwen3.5-397b-a17b-fast stops working",
+      "updated_at": "2026-11-04T14:03:41.470Z"
+    },
+    "zai-org/glm-5": {
+      "model": "zai-org/glm-5",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:56.483Z",
+      "quote": "Deprecated Models: zai-org/GLM-5",
+      "shutdown_on": "2026-06-22",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "title": "zai-org/glm-5 stops working",
+      "updated_at": "2026-11-04T14:03:41.470Z"
+    },
+    "zai-org/glm-5.1": {
+      "migration_guide": "Move to zai-org/GLM-5.3, which is the recommended replacement from Nebius.",
+      "model": "zai-org/glm-5.1",
+      "outcome": "fails",
+      "published_at": "2026-10-27T09:37:45.875Z",
+      "quote": "Deprecating Model: zai-org/GLM-5.1; Recommended Replacement: zai-org/GLM-5.3",
+      "replacement": "Move to zai-org/GLM-5.3, recommended by Nebius.",
+      "shutdown_on": "2026-11-09",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      "summary": "Requests using model zai-org/glm-5.1 fail since November 9, 2026. Nebius retired this model on that date, and calls referencing it no longer succeed.",
+      "text_by": "writer",
+      "title": "zai-org/glm-5.1 stops working",
+      "updated_at": "2026-11-10T15:13:37.209Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.studio.nebius.ai",
+    "name": "Nebius",
+    "site": "https://nebius.ai",
+    "sources": [
+      {
+        "kind": "model_index",
+        "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#nebius"
+      }
+    ]
+  }
+}

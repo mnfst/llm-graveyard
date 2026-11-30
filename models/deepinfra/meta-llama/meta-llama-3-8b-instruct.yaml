@@ -1,0 +1,15 @@
+model: meta-llama/meta-llama-3-8b-instruct
+title: meta-llama/meta-llama-3-8b-instruct stops working
+outcome: fails
+shutdown_on: 2026-05-07
+replacement: Move to meta-llama/Llama-4-Scout-17B-16E-Instruct, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model meta-llama/meta-llama-3-8b-instruct on May 7, 2026. Calls specifying
+  this model fail since that date.
+migration_guide: Move to meta-llama/Llama-4-Scout-17B-16E-Instruct, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T08:56:47.521Z

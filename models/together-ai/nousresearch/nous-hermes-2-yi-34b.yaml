@@ -1,0 +1,12 @@
+model: nousresearch/nous-hermes-2-yi-34b
+title: nousresearch/nous-hermes-2-yi-34b stops working
+outcome: fails
+shutdown_on: 2024-10-07
+quote: >-
+  Removal date: 2024-10-07; Model: NousResearch/Nous-Hermes-2-Yi-34B; Supported by on-demand
+  dedicated endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

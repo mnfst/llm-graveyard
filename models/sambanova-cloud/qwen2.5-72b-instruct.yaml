@@ -1,0 +1,21 @@
+model: qwen2.5-72b-instruct
+title: qwen2.5-72b-instruct stops working
+outcome: fails
+shutdown_on: 2025-04-14
+replacement: "Recommended by SambaNova: Meta-Llama-3.3-70B-Instruct, DeepSeek-V3-0324."
+summary: >-
+  On SambaNova Cloud, model qwen2.5-72b-instruct was retired on April 14, 2025. Any requests sent to
+  api.sambanova.ai specifying this model fail since that day. This change affects all calls
+  targeting the retired model ID.
+migration_guide: >-
+  Update your requests to use Meta-Llama-3.3-70B-Instruct or DeepSeek-V3-0324 as recommended
+  replacements.
+text_by: writer
+quote: >-
+  Model ID: Qwen2.5-72B-Instruct; Removal date: 4/14/2025; Recommended replacement:
+  Meta-Llama-3.3-70B-Instruct , DeepSeek-V3-0324
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-07T03:34:01.317Z

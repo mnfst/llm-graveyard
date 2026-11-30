@@ -1,0 +1,18 @@
+model: gpt-realtime-2025-08-28
+title: gpt-realtime-2025-08-28 stops working
+outcome: fails
+shutdown_on: 2027-01-20
+replacement: Move to gpt-realtime-2.1, recommended by OpenAI.
+summary: >-
+  OpenAI will retire the model gpt-realtime-2025-08-28 on January 20, 2027. Requests sent to model
+  gpt-realtime-2025-08-28 will fail after that date.
+migration_guide: Move to gpt-realtime-2.1, recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 20, 2027; Affected model: gpt-realtime , gpt-realtime-2025-08-28; Status:
+  Deprecated; Recommended replacement: gpt-realtime-2.1; Notice date: Jul 20, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-24T01:56:21.417Z
+updated_at: 2026-11-13T18:12:29.879Z

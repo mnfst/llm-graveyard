@@ -1,0 +1,20 @@
+model: mistral-saba-24b
+title: mistral-saba-24b stops working
+outcome: fails
+shutdown_on: 2025-07-30
+replacement: Move to openai/gpt-oss-120b. qwen/qwen3-32b, named first, stopped working on 2026-07-17.
+summary: >-
+  On July 30, 2025, Groq retired the model mistral-saba-24b. Calls specifying model mistral-saba-24b
+  fail since that date. The provider shut down the model permanently on api.groq.com.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. The originally recommended replacement, qwen/qwen3-32b, stopped
+  working on July 17, 2026.
+text_by: writer
+quote: >-
+  Deprecated Model: mistral-saba-24b; Shutdown Date: 07/30/25; Recommended Replacement Model ID:
+  qwen/qwen3-32b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T00:34:06.444Z

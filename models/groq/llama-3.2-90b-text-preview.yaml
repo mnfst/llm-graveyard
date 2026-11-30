@@ -1,0 +1,23 @@
+model: llama-3.2-90b-text-preview
+title: llama-3.2-90b-text-preview stops working
+outcome: fails
+shutdown_on: 2024-11-25
+replacement: >-
+  Move to text-only. llama-3.2-90b-vision-preview, also named, stopped working on 2025-04-14.
+  llama-3.1-70b-versatile, also named, stopped working on 2025-01-24.
+summary: >-
+  Calls to model llama-3.2-90b-text-preview fail since November 25, 2024. The model was shut down on
+  that date and requests targeting it are no longer served.
+migration_guide: >-
+  Move to text-only workloads. The recommended replacements included llama-3.2-90b-vision-preview
+  and llama-3.1-70b-versatile, which stopped working on April 14, 2025, and January 24, 2025,
+  respectively.
+text_by: writer
+quote: >-
+  Model ID: llama-3.2-90b-text-preview; Shutdown Date: 11/25/24; Recommended Replacement Model ID:
+  llama-3.2-90b-vision-preview llama-3.1-70b-versatile (text-only workloads)
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T05:34:00.962Z

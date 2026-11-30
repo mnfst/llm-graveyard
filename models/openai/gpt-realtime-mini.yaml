@@ -1,23 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-realtime-mini
-name: GPT Realtime mini
-description: >-
-  The cost tier of the first GA realtime generation, and the successor to
-  gpt-4o-mini-realtime-preview. It was deprecated in July 2026, which puts
-  anyone who migrated off the preview on their second voice migration in a year.
-deprecated_on: 2026-07-20
+title: gpt-realtime-mini stops working
+outcome: fails
 shutdown_on: 2027-01-20
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-realtime-2.1-mini
-    recommended: true
-    note: >-
-      A same-family upgrade, so session events should carry over more cleanly
-      than the preview-to-GA move did.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-realtime-2.1-mini, recommended by OpenAI.
+summary: >-
+  On January 20, 2027, model gpt-realtime-mini will be retired. Calls using this model will fail
+  after that date. The shutdown also affects gpt-realtime-mini-2025-12-15.
+migration_guide: Move to gpt-realtime-2.1-mini, which is recommended by OpenAI as the replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 20, 2027; Affected model: gpt-realtime-mini , gpt-realtime-mini-2025-12-15;
+  Status: Deprecated; Recommended replacement: gpt-realtime-2.1-mini; Notice date: Jul 20, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T18:12:23.589Z

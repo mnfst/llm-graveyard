@@ -1,0 +1,18 @@
+model: inclusionai/ling-2.6-flash
+title: inclusionai/ling-2.6-flash stops working
+outcome: fails
+shutdown_on: 2026-08-24
+replacement: Move to inclusionai/ling-3.0-flash, recommended by Novita.
+summary: >-
+  On August 24, 2026, the model inclusionai/ling-2.6-flash was retired on Novita AI. Calls targeting
+  model inclusionai/ling-2.6-flash fail since that date.
+migration_guide: Move to inclusionai/ling-3.0-flash, which is recommended by Novita.
+text_by: writer
+quote: >-
+  Model ID: inclusionai/ling-2.6-flash; Retirement time: Aug 24, 2026, 09:00 UTC; Replacement model:
+  inclusionai/ling-3.0-flash; Notes: Released on Apr 23, 2026
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-05T12:45:35.038Z

@@ -1,19 +1,19 @@
 name: Incorrect or missing date
-description: A deprecation or shutdown date on the site is wrong, stale, or missing.
+description: A deprecation or shutdown date in the catalogue is wrong, stale or missing.
 title: "[data] "
 labels: ["data"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for catching this. A wrong date here is worse than no date, so
-        these reports get priority.
+        Thanks for catching this. A wrong date here is worse than no date, so these reports get priority.
+        You can also fix it yourself: each page links its file ("Edit on GitHub").
   - type: input
     id: model
     attributes:
       label: Model page
-      description: The URL or the model id.
-      placeholder: https://modeldeprecations.dev/openai/gpt-4-32k
+      description: The URL or the provider and model id.
+      placeholder: https://manifest.build/models/openai/gpt-4o-mini-tts/
     validations:
       required: true
   - type: dropdown
@@ -21,12 +21,10 @@ body:
     attributes:
       label: Which field is wrong?
       options:
-        - deprecated_on (when the provider announced it)
-        - shutdown_on (when API access ends)
-        - earliest_shutdown_on (a soft, provider-estimated date)
-        - released_on
-        - status
+        - shutdown_on (the day calls stop working)
+        - announced_on (the day the provider announced it)
         - replacement
+        - outcome (fails or redirected)
         - something else
     validations:
       required: true
@@ -34,16 +32,13 @@ body:
     id: correct
     attributes:
       label: What is the correct value?
-      placeholder: "2026-10-23"
+      placeholder: "2027-01-06"
     validations:
       required: true
   - type: input
     id: source
     attributes:
-      label: Source URL
-      description: >-
-        A provider documentation page, changelog entry, or announcement that
-        states it. We cannot ship a date without one.
-      placeholder: https://developers.openai.com/api/docs/deprecations
+      label: Where does the provider say so?
+      description: A link to the provider's own page.
     validations:
       required: true

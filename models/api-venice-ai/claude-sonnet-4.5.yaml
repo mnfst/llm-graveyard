@@ -1,0 +1,19 @@
+model: Claude Sonnet 4.5
+title: Claude Sonnet 4.5 is deprecated
+outcome: fails
+replacement: Use Claude Sonnet 5.5 instead.
+summary: >-
+  The provider has deprecated model Claude Sonnet 4.5 without a shutdown date. Calls specifying this
+  model will fail once the retirement takes effect. This change impacts any integrations targeting
+  the model Claude Sonnet 4.5 on api.venice.ai.
+migration_guide: Use Claude Sonnet 5.5 instead.
+text_by: writer
+quote: >-
+  Claude Sonnet 4.5→replaced by [Claude Sonnet
+  5.5](https://basehub.venice.ai/models/claude-sonnet-5-5)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:08.000Z

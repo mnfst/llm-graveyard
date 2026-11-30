@@ -1,0 +1,18 @@
+model: text-moderation-latest
+title: text-moderation-latest stops working
+outcome: fails
+shutdown_on: 2025-10-27
+replacement: Move to omni-moderation, recommended by OpenAI.
+summary: >-
+  Calls to model text-moderation-latest fail since October 27, 2025. OpenAI shut down the model on
+  that day, causing requests targeting it to stop working.
+migration_guide: Move to omni-moderation, which is recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Oct 27, 2025; Affected model or feature: text-moderation-latest; Listed
+  replacement: omni-moderation; Notice date: Apr 28, 2025
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T21:11:57.587Z

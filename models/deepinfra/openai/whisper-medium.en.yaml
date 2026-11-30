@@ -1,0 +1,15 @@
+model: openai/whisper-medium.en
+title: openai/whisper-medium.en stops working
+outcome: fails
+shutdown_on: 2024-07-26
+replacement: Move to openai/whisper-large-v3, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model openai/whisper-medium.en on July 26, 2024. Requests using this model
+  fail after this date. This change affects all calls directed to model openai/whisper-medium.en.
+migration_guide: Move to openai/whisper-large-v3, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-10-25T05:32:59.436Z

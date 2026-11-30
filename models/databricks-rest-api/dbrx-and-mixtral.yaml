@@ -1,0 +1,11 @@
+model: DBRX and Mixtral
+title: The DBRX and Mixtral models are retired on Foundation Model APIs pay-per-token
+outcome: fails
+quote: The DBRX and Mixtral models are retired on Foundation Model APIs pay-per-token
+source:
+  kind: changelog
+  url: https://docs.databricks.com/aws/en/release-notes/product/
+shortfall:
+  - no_migration
+published_at: 2026-11-03T17:30:11.346Z
+updated_at: 2026-11-03T17:30:11.346Z

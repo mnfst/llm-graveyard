@@ -1,0 +1,22 @@
+model: llava-v1.5-7b-4096-preview
+title: llava-v1.5-7b-4096-preview stops working
+outcome: fails
+shutdown_on: 2024-10-28
+replacement: >-
+  Move to openai/gpt-oss-120b. llama-3.2-11b-vision-preview, named first, stopped working on
+  2025-04-14.
+summary: >-
+  On October 28, 2024, Groq retired the model llava-v1.5-7b-4096-preview. Calls targeting this model
+  fail since that date.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. The originally recommended replacement, llama-3.2-11b-vision-preview,
+  stopped working on April 14, 2025.
+text_by: writer
+quote: >-
+  Model ID: llava-v1.5-7b-4096-preview; Shutdown Date: 10/28/24; Recommended Replacement Model ID:
+  llama-3.2-11b-vision-preview
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T05:34:10.185Z

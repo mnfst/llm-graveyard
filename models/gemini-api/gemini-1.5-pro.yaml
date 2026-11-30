@@ -1,0 +1,18 @@
+model: gemini-1.5-pro
+title: gemini-1.5-pro stops working
+outcome: fails
+shutdown_on: 2025-09-29
+replacement: Move to a current Gemini model.
+summary: >-
+  On September 29, 2025, model gemini-1.5-pro was shut down. Calls specifying model gemini-1.5-pro
+  fail since that day. This retirement directly affects all requests directed to this model.
+migration_guide: Move to a current Gemini model.
+text_by: writer
+quote: >-
+  The following Gemini 1.5 models are now shut down: gemini-1.5-pro gemini-1.5-flash-8b
+  gemini-1.5-flash
+source:
+  kind: archive
+  url: https://ai.google.dev/gemini-api/docs/changelog#09-29-2025
+published_at: 2026-10-14T20:16:01.039Z
+updated_at: 2026-11-06T21:34:14.972Z

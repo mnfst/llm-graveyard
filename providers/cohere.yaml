@@ -1,0 +1,16 @@
+name: Cohere
+host: api.cohere.ai
+site: https://cohere.ai
+category: inference
+sources:
+  - kind: changelog
+    url: https://docs.cohere.com/changelog
+  - kind: openapi
+    url: >-
+      https://raw.githubusercontent.com/cohere-ai/cohere-developer-experience/main/cohere-openapi.yaml
+  - kind: model_deprecations
+    url: https://docs.cohere.com/docs/deprecations
+  - kind: archive
+    url: https://docs.cohere.com/docs/deprecations.md
+  - kind: models_dev
+    url: https://models.dev/api.json#cohere

@@ -1,0 +1,10 @@
+model: claude-opus-4-7
+title: claude-opus-4-7 stops working
+outcome: fails
+shutdown_on: 2027-04-06
+quote: "Model: claude-opus-4-7; Version: 1; Lifecycle: GA; Retirement date: 2027-04-06; Replacement: —"
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-04T01:19:54.141Z

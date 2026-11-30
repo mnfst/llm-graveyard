@@ -1,0 +1,12 @@
+model: sao10k/l3-70b-euryale-v2.1
+title: sao10k/l3-70b-euryale-v2.1 stops working
+outcome: fails
+shutdown_on: 2026-05-22
+quote: >-
+  Deprecated model: sao10k/l3-70b-euryale-v2.1; Recommended alternatives: —; Notes: Available on
+  Dedicated Endpoints only
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-04T05:15:39.960Z

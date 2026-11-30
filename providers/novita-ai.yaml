@@ -1,0 +1,11 @@
+name: Novita AI
+host: api.novita.ai
+site: https://novita.ai
+category: inference
+sources:
+  - kind: changelog
+    url: https://novita.ai/docs/changelog
+  - kind: models_dev
+    url: https://models.dev/api.json#novita-ai
+  - kind: model_index
+    url: https://novita.ai/docs/llms-full.txt#deprecation-notice

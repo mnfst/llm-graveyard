@@ -1,0 +1,11 @@
+model: Zhipu AI GLM 5.2
+title: Zhipu AI GLM 5.2 is deprecated
+outcome: fails
+quote: Zhipu AI GLM 5.2 is now a legacy model
+source:
+  kind: changelog
+  url: https://docs.databricks.com/aws/en/release-notes/product/
+shortfall:
+  - no_migration
+published_at: 2026-10-27T12:39:40.643Z
+updated_at: 2026-10-27T12:39:40.643Z

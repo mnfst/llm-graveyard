@@ -1,0 +1,19 @@
+model: gemini-3-pro-image-preview
+title: gemini-3-pro-image-preview stops working
+outcome: fails
+announced_on: 2026-07-17
+shutdown_on: 2026-07-17
+replacement: Update your code to use either gemini-3.1-flash-image or gemini-3-flash-image instead.
+summary: >-
+  On July 17, 2026, the model gemini-3-pro-image-preview was retired. Calls targeting this model
+  fail and are no longer accessible. The change took effect immediately upon announcement.
+migration_guide: Update your code to use either gemini-3.1-flash-image or gemini-3-flash-image instead.
+text_by: writer
+quote: >-
+  The Nano Banana preview models gemini-3.1-flash-image-preview and gemini-3-pro-image-preview have
+  been retired and are no longer accessible.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
+published_at: 2026-11-05T16:54:41.031Z
+updated_at: 2026-11-05T23:50:09.915Z

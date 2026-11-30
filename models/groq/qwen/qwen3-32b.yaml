@@ -1,0 +1,19 @@
+model: qwen/qwen3-32b
+title: qwen/qwen3-32b stops working on free and developer tiers
+outcome: fails
+shutdown_on: 2026-07-17
+scope: free and developer tiers
+replacement: Move to openai/gpt-oss-120b, recommended by Groq.
+summary: >-
+  On July 17, 2026, the model qwen/qwen3-32b was retired. This change affects calls using model
+  qwen/qwen3-32b on free and developer tiers. Requests sent to this model fail since that date.
+migration_guide: Move to openai/gpt-oss-120b, which is recommended by Groq.
+text_by: writer
+quote: >-
+  Deprecated Model: qwen/qwen3-32b; Shutdown Date: 07/17/26; Recommended Replacement Model ID:
+  openai/gpt-oss-120b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-05T23:49:55.532Z

@@ -1,0 +1,22 @@
+model: gpt-5.2-chat
+title: gpt-5.2-chat stops working
+outcome: fails
+shutdown_on: 2026-05-13
+replacement: >-
+  gpt-chat-latest, named first, stopped working on 2026-11-17. No replacement that holds is named
+  yet.
+summary: >-
+  On May 13, 2026, Azure AI Foundry retired the model gpt-5.2-chat, version 2025-12-11. Calls
+  targeting model gpt-5.2-chat fail since that date rather than being redirected to a newer version.
+migration_guide: >-
+  The replacement model gpt-chat-latest, named first, stopped working on November 17, 2026. No
+  replacement that holds is named yet.
+text_by: writer
+quote: >-
+  Model: gpt-5.2-chat; Version: 2025-12-11; Lifecycle: Retired; Retirement date: 2026-05-13;
+  Replacement: gpt-chat-latest
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-18T13:25:17.980Z

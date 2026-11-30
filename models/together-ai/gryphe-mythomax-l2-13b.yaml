@@ -1,0 +1,12 @@
+model: gryphe-mythomax-l2-13b
+title: gryphe-mythomax-l2-13b stops working
+outcome: fails
+shutdown_on: 2025-06-13
+quote: >-
+  Removal date: 2025-06-13; Model: gryphe-mythomax-l2-13b; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

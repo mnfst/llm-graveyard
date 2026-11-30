@@ -1,0 +1,15 @@
+model: qwen/qwen3-coder-30b-a3b-instruct
+title: qwen/qwen3-coder-30b-a3b-instruct stops working
+outcome: fails
+shutdown_on: 2025-11-15
+replacement: Move to Qwen/Qwen3-30B-A3B, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model qwen/qwen3-coder-30b-a3b-instruct on November 15, 2025. Calls using
+  this model fail since that date.
+migration_guide: Move to Qwen/Qwen3-30B-A3B, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T19:02:22.174Z

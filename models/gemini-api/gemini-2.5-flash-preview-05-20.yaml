@@ -1,0 +1,19 @@
+model: gemini-2.5-flash-preview-05-20
+title: gemini-2.5-flash-preview-05-20 stops working
+outcome: fails
+shutdown_on: 2025-11-18
+replacement: Move to gemini-3.6-flash, recommended by Google.
+summary: >-
+  On November 18, 2025, the Gemini API shut down model gemini-2.5-flash-preview-05-20. Calls sent to
+  this model fail since that date. The retirement affects all requests targeting the retired preview
+  model.
+migration_guide: Move to the recommended replacement gemini-3.6-flash.
+text_by: writer
+quote: >-
+  Model: gemini-2.5-flash-preview-05-20; Release date: May 20, 2025; Shutdown date: November 18,
+  2025; Recommended replacement: gemini-3.6-flash
+source:
+  kind: model_deprecations
+  url: https://ai.google.dev/gemini-api/docs/deprecations
+published_at: 2026-10-14T20:15:59.464Z
+updated_at: 2026-11-06T19:02:22.261Z

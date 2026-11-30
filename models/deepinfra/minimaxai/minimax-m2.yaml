@@ -1,0 +1,15 @@
+model: minimaxai/minimax-m2
+title: minimaxai/minimax-m2 stops working
+outcome: fails
+shutdown_on: 2026-09-10
+replacement: Move to MiniMaxAI/MiniMax-M3, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model minimaxai/minimax-m2 on September 10, 2026. Calls specifying model
+  minimaxai/minimax-m2 fail since that day.
+migration_guide: Move to MiniMaxAI/MiniMax-M3, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T09:59:22.945Z

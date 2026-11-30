@@ -1,0 +1,10 @@
+model: jamba-1.5-mini
+title: jamba-1.5-mini stops working
+outcome: fails
+shutdown_on: 2026-02-27
+source:
+  kind: model_deprecations
+  url: >-
+    https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models
+published_at: 2026-10-19T18:50:20.259Z
+updated_at: 2026-10-19T18:50:20.259Z

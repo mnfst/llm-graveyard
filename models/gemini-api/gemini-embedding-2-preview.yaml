@@ -1,0 +1,26 @@
+model: gemini-embedding-2-preview
+title: gemini-embedding-2-preview is redirected to a newer model
+outcome: redirected
+shutdown_on: 2026-11-06
+replacement: Move to gemini-embedding-2. gemini-embedding-2-preview, also named, stopped working on 2026-11-06.
+replacement_change: >-
+  Embeddings from another model are not comparable with this one's: vectors the code stores must all
+  be computed again with the new model.
+summary: >-
+  On November 6, 2026, the provider retired model gemini-embedding-2-preview. Calls targeting this
+  model are now redirected to gemini-embedding-2. Requests continue to be answered rather than
+  failing, but they are served by the newer model.
+migration_guide: >-
+  Update requests to use gemini-embedding-2 instead. Moving requires more than updating the model
+  id, as embeddings from another model are not comparable, so all stored vectors must be recomputed
+  with the new model.
+text_by: writer
+quote: >-
+  Model: gemini-embedding-2-preview; Release date: March 10, 2026; Shutdown date: November 6, 2026;
+  Recommended replacement: gemini-embedding-2 (effective November 6, 2026, API requests to
+  gemini-embedding-2-preview route to gemini-embedding-2)
+source:
+  kind: model_deprecations
+  url: https://ai.google.dev/gemini-api/docs/deprecations
+published_at: 2026-11-04T09:04:40.047Z
+updated_at: 2026-11-07T13:16:16.780Z

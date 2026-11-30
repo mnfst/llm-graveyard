@@ -1,0 +1,15 @@
+model: google/gemini-2.5-flash:batch
+title: google/gemini-2.5-flash:batch stops working
+outcome: fails
+shutdown_on: 2026-10-20
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On October 20, 2026, OpenRouter retired the model google/gemini-2.5-flash:batch. Requests sent to
+  this model fail since that day.
+migration_guide: OpenRouter stopped serving it, so move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-10-14T20:15:45.292Z
+updated_at: 2026-11-05T02:07:44.993Z

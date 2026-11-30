@@ -1,0 +1,15 @@
+model: stabilityai/sd3.5-medium
+title: stabilityai/sd3.5-medium stops working
+outcome: fails
+shutdown_on: 2025-10-23
+replacement: Move to stabilityai/sdxl-turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model stabilityai/sd3.5-medium on October 23, 2025. Calls using model
+  stabilityai/sd3.5-medium fail since that date.
+migration_guide: Move to stabilityai/sdxl-turbo, recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T21:33:46.988Z

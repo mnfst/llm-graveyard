@@ -1,0 +1,22 @@
+model: gemini-2.5-flash-preview-05-2025
+title: gemini-2.5-flash-preview-05-2025 stops working
+outcome: fails
+announced_on: 2026-07-09
+shutdown_on: 2026-07-09
+replacement: See Migrate to the latest Google models for information on how to migrate your project.
+summary: >-
+  On July 9, 2026, Vertex AI retired model gemini-2.5-flash-preview-05-2025. Calls targeting this
+  model are no longer accessible and fail since that day.
+migration_guide: See Migrate to the latest Google models for information on how to migrate your project.
+text_by: writer
+quote: |-
+  The following preview model endpoints have been retired and are no longer accessible:
+
+  - gemini-2.5-flash-lite-preview-09-2025
+  - gemini-2.5-flash-preview-05-2025
+  - gemini-3.1-flash-lite-preview
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
+published_at: 2026-11-05T16:54:41.031Z
+updated_at: 2026-11-06T00:50:09.609Z

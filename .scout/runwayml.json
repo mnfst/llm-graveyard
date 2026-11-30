@@ -1,0 +1,57 @@
+{
+  "logo": "4c318cf0eade0685cf9a32f7e07ac36116b2087eb822c7e3403a050aa03ff8d2",
+  "models": {
+    "gen3a_turbo": {
+      "announced_on": "2026-07-30",
+      "migration_guide": "Upgrade from Gen-3 Alpha Turbo to Gen-4.5 for best quality or Gen-4 Turbo for fastest processing. For Gen-4 Aleph, migrate to Aleph 2.0 ( aleph2 ).",
+      "model": "gen3a_turbo",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:52:15.610Z",
+      "quote": "Gen-3 Alpha Turbo ( gen3a_turbo ) and Gen-4 Aleph ( gen4_aleph ) are no longer available on Runway Dev. Requests that use these model identifiers will fail.",
+      "replacement": "Upgrade from Gen-3 Alpha Turbo to Gen-4.5 (best quality) or Gen-4 Turbo (fastest), and from Gen-4 Aleph to Aleph 2.0 ( aleph2 ).",
+      "shutdown_on": "2026-07-30",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.dev.runwayml.com/api-details/api_changelog/"
+      },
+      "summary": "On July 30, 2026, the model gen3a_turbo was retired on Runway Dev. Requests using model gen3a_turbo fail since that date. The provider also discontinued gen4_aleph at the same time.",
+      "text_by": "writer",
+      "title": "gen3a_turbo stops working",
+      "updated_at": "2026-11-05T13:59:57.885Z"
+    },
+    "gen4_aleph": {
+      "announced_on": "2026-07-30",
+      "migration_guide": "Upgrade from Gen-4 Aleph to Aleph 2.0 (aleph2), or switch from Gen-3 Alpha Turbo to Gen-4.5 for best quality or Gen-4 Turbo for fastest processing.",
+      "model": "gen4_aleph",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:52:15.610Z",
+      "quote": "Gen-3 Alpha Turbo ( gen3a_turbo ) and Gen-4 Aleph ( gen4_aleph ) are no longer available on Runway Dev. Requests that use these model identifiers will fail.",
+      "replacement": "Upgrade from Gen-3 Alpha Turbo to Gen-4.5 (best quality) or Gen-4 Turbo (fastest), and from Gen-4 Aleph to Aleph 2.0 ( aleph2 ).",
+      "shutdown_on": "2026-07-30",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.dev.runwayml.com/api-details/api_changelog/"
+      },
+      "summary": "On July 30, 2026, the model gen4_aleph stopped working and is no longer available on Runway Dev. Calls using the model gen4_aleph fail after this date. This change affects all requests relying on that model identifier.",
+      "text_by": "writer",
+      "title": "gen4_aleph stops working",
+      "updated_at": "2026-10-23T22:51:03.443Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.dev.runwayml.com",
+    "name": "Runwayml",
+    "site": "https://runwayml.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.dev.runwayml.com/api-details/api_changelog/"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://docs.dev.runwayml.com/openapi.json"
+      }
+    ]
+  }
+}

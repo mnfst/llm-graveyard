@@ -1,0 +1,15 @@
+model: qwen/qwq-32b
+title: qwen/qwq-32b stops working
+outcome: fails
+shutdown_on: 2025-11-05
+replacement: Move to Qwen/Qwen3-32B, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model qwen/qwq-32b on November 5, 2025. Requests using this model fail since
+  that date. The change directly impacts any integrations calling model qwen/qwq-32b.
+migration_guide: DeepInfra recommends moving to Qwen/Qwen3-32B as a replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T20:02:21.127Z

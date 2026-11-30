@@ -1,0 +1,39 @@
+{
+  "logo": "151a63bc6800929c2040118d590416f4c8da2a9f03a3fcef3ac25496b378eaa0",
+  "models": {
+    "gemini-3-6-flash": {
+      "model": "gemini-3-6-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-26T16:26:57.221Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#kenari"
+      },
+      "title": "gemini-3-6-flash is deprecated",
+      "updated_at": "2026-10-26T16:26:57.221Z"
+    },
+    "gemini-3-7-flash": {
+      "model": "gemini-3-7-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-26T16:26:57.221Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#kenari"
+      },
+      "title": "gemini-3-7-flash is deprecated",
+      "updated_at": "2026-10-26T16:26:57.221Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "kenari.id",
+    "name": "Kenari",
+    "site": "https://kenari.id",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#kenari"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+model: google/gemma-1.1-7b-it
+title: google/gemma-1.1-7b-it stops working
+outcome: fails
+shutdown_on: 2025-04-01
+replacement: Move to google/gemma-3-12b-it, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model google/gemma-1.1-7b-it on April 1, 2025. Requests targeting this model
+  fail since that date. Developers sending traffic to this identifier are directly affected by the
+  shutdown.
+migration_guide: DeepInfra recommends moving to google/gemma-3-12b-it as a replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-07T03:34:02.538Z

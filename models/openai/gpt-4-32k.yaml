@@ -1,30 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-4-32k
-name: GPT-4 32k
-aliases:
-  - gpt-4-32k-0613
-  - gpt-4-32k-0314
-description: >-
-  The 32,000-token variant of the original GPT-4, sold at twice the price of the
-  8k model when a long context was still a premium feature. Access was gated
-  behind a waitlist for most of its life, so it never had the reach of plain
-  gpt-4. GPT-4o made it redundant: 128k of context, faster, and cheaper than the
-  8k model it replaced.
-released_on: 2023-06-13
-deprecated_on: 2024-06-06
+title: gpt-4-32k stops working
+outcome: fails
 shutdown_on: 2025-06-06
-status: retired
-replacements:
-  - provider: openai
-    model: gpt-4o
-    recommended: true
-    note: >-
-      GPT-4o was the named successor, but it shuts down on January 14, 2027
-      with gpt-6-luna as its named successor, so go straight to gpt-6-luna.
-      Both take far more than 32k of context, so nothing needs chunking.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-10-19
-last_verified: 2026-10-19
+replacement: Move to gpt-6-luna. gpt-4o, named first, stops working on 2027-01-14.
+summary: >-
+  On June 6, 2025, the model gpt-4-32k reached its shutdown date and was retired. Calls specifying
+  model gpt-4-32k fail since that day. Requests sent to this model are no longer served.
+migration_guide: Move to gpt-6-luna. Note that gpt-4o was named first, but it stops working on January 14, 2027.
+text_by: writer
+quote: >-
+  Shutdown date: Jun 6, 2025; Affected model or feature: gpt-4-32k Historical price $60.00 / 1M
+  input tokens + $120 / 1M output tokens; Listed replacement: gpt-4o; Notice date: Jun 6, 2024
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T21:12:01.684Z

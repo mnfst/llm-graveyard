@@ -1,0 +1,16 @@
+model: glm-5-2
+title: glm-5-2 model stops working
+outcome: fails
+replacement: Use GLM-5.3 (`glm-5-3`) instead.
+summary: >-
+  Tinfoil has retired the model glm-5-2 without a shutdown date. The provider removed it from the
+  catalog, so calls targeting this model now fail.
+migration_guide: Use GLM-5.3 (glm-5-3) instead.
+text_by: writer
+quote: GLM-5.2 (`glm-5-2`) has been removed from the catalog. Use GLM-5.3 (`glm-5-3`) instead.
+source:
+  kind: changelog
+  url: https://docs.tinfoil.sh/resources/changelog
+shortfall: []
+published_at: 2026-10-23T08:55:12.768Z
+updated_at: 2026-10-25T14:32:50.201Z

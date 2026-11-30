@@ -1,0 +1,21 @@
+model: Kimi K2.5
+title: Kimi K2.5 is deprecated
+outcome: fails
+announced_on: 2026-09-08
+replacement: Migrate Kimi K2.5 to Kimi K3 ( kimi-k3 ) to avoid service disruption.
+summary: >-
+  DigitalOcean deprecated model Kimi K2.5 as of September 8, 2026, without a shutdown date. Calls
+  using this model will fail once retirement takes effect. This deprecation affects all requests
+  sent to model Kimi K2.5.
+migration_guide: Migrate Kimi K2.5 to Kimi K3 ( kimi-k3 ) to avoid service disruption.
+text_by: writer
+quote: |-
+  The following models are deprecated from DigitalOcean Inference as of 8 September 2026:
+
+  - Kimi K2.5
+source:
+  kind: changelog
+  url: https://docs.digitalocean.com/release-notes/ai-platform/
+shortfall: []
+published_at: 2026-10-23T08:54:10.585Z
+updated_at: 2026-10-25T13:33:10.747Z

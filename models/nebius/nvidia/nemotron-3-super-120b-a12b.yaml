@@ -1,0 +1,19 @@
+model: nvidia/nemotron-3-super-120b-a12b
+title: nvidia/nemotron-3-super-120b-a12b stops working
+outcome: fails
+shutdown_on: 2026-12-24
+replacement: Move to nvidia/Nemotron-3.5-Super-VL, recommended by Nebius.
+summary: >-
+  On December 24, 2026, Nebius will retire the nvidia/nemotron-3-super-120b-a12b model. API calls
+  targeting model nvidia/nemotron-3-super-120b-a12b will fail after this date. Nebius has marked the
+  model as deprecated.
+migration_guide: Move to nvidia/Nemotron-3.5-Super-VL, which is the recommended replacement from Nebius.
+text_by: writer
+quote: >-
+  Deprecating Model: nvidia/nemotron-3-super-120b-a12b; Recommended Replacement:
+  nvidia/Nemotron-3.5-Super-VL
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-27T09:37:45.875Z
+updated_at: 2026-11-17T00:05:43.453Z

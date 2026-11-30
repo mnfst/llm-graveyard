@@ -1,0 +1,14 @@
+model: jp.meta.llama3-1-405b-instruct-v1:0
+title: jp.meta.llama3-1-405b-instruct-v1:0 stops working
+outcome: fails
+announced_on: 2026-01-07
+shutdown_on: 2026-07-07
+quote: >-
+  Model provider: Meta; Model name: Llama 3.1 405B Instruct; Model ID:
+  meta.llama3-1-405b-instruct-v1:0; Regions: us-east-2, us-west-2; Legacy date: January 7, 2026; EOL
+  date: July 7, 2026; Public extended access start date: April 7, 2026
+source:
+  kind: model_deprecations
+  url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
+published_at: 2026-10-19T18:50:00.843Z
+updated_at: 2026-11-04T04:15:31.652Z

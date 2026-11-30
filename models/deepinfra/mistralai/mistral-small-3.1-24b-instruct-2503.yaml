@@ -1,0 +1,15 @@
+model: mistralai/mistral-small-3.1-24b-instruct-2503
+title: mistralai/mistral-small-3.1-24b-instruct-2503 stops working
+outcome: fails
+shutdown_on: 2025-09-11
+replacement: Move to mistralai/Mistral-Small-3.2-24B-Instruct-2506, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model mistralai/mistral-small-3.1-24b-instruct-2503 on September 11, 2025.
+  Requests directed to this model fail since that date.
+migration_guide: Move to mistralai/Mistral-Small-3.2-24B-Instruct-2506, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T23:34:01.351Z

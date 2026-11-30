@@ -1,43 +1,27 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-4o-transcribe
-name: GPT-4o Transcribe
-description: >-
-  The full-size speech-to-text model of the GPT-4o generation. OpenAI's own
-  guidance pointed at the mini model instead, which left this id the larger,
-  more expensive option the docs did not recommend. Both went in the August
-  2026 transcription deprecation, shutting down on February 26, 2027.
-deprecated_on: 2026-08-26
+title: gpt-4o-transcribe stops working
+outcome: fails
 shutdown_on: 2027-02-26
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-transcribe
-    recommended: true
-    note: >-
-      Same /v1/audio/transcriptions call. Send `languages` (a list of hints)
-      instead of `language`, never both; the response lists the detected
-      languages.
-  - provider: openai
-    model: gpt-live-transcribe
-    api_change: >-
-      gpt-live-transcribe only runs in Realtime transcription sessions
-      (/v1/realtime/transcription_sessions): audio is streamed in and transcript
-      deltas come back, with no file upload to /v1/audio/transcriptions.
-    note: >-
-      The other replacement OpenAI names, for live audio rather than recorded
-      files.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-10-19
-  - url: https://developers.openai.com/api/docs/guides/speech-to-text
-    title: OpenAI file transcription guide
-    accessed: 2026-10-19
-  - url: https://developers.openai.com/api/docs/models/gpt-transcribe
-    title: GPT Transcribe model page
-    accessed: 2026-10-19
-  - url: https://developers.openai.com/api/docs/models/gpt-live-transcribe
-    title: GPT Live Transcribe model page
-    accessed: 2026-10-19
-last_verified: 2026-10-19
+replacement: Move to gpt-live-transcribe or gpt-transcribe, recommended by OpenAI.
+replacement_change: >-
+  gpt-live-transcribe only runs in Realtime transcription sessions
+  (/v1/realtime/transcription_sessions): audio is streamed in and transcript deltas come back, with
+  no file upload to /v1/audio/transcriptions.
+summary: >-
+  Requests using model gpt-4o-transcribe will fail starting on February 26, 2027. OpenAI has
+  deprecated the model and scheduled its shutdown for that date. Any calls targeting this model
+  after the deadline will no longer work.
+migration_guide: >-
+  Migrate to gpt-live-transcribe or gpt-transcribe. Switching to gpt-live-transcribe requires more
+  than updating an identifier, as it only runs in Realtime transcription sessions
+  (/v1/realtime/transcription_sessions) where audio is streamed in and transcript deltas are
+  returned rather than uploading files to /v1/audio/transcriptions.
+text_by: writer
+quote: >-
+  Shutdown date: Feb 26, 2027; Affected model: gpt-4o-transcribe; Status: Deprecated; Recommended
+  replacement: gpt-live-transcribe or gpt-transcribe; Notice date: Aug 26, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T18:13:18.149Z

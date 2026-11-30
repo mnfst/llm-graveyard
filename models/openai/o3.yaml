@@ -1,27 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: o3
-name: o3
-aliases: [o3-2025-04-16]
-description: >-
-  The reasoning model that made chain-of-thought a product feature rather than a
-  prompting trick, and the last o-series flagship before the line was folded into
-  GPT-5. It outlived o1 by more than a year and is still widely referenced in
-  evaluation code and papers.
-released_on: 2025-04-16
-deprecated_on: 2026-06-11
+title: o3 stops working
+outcome: fails
 shutdown_on: 2026-12-11
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-5.6-sol
-    recommended: true
-    note: >-
-      Both are reasoning models, so max_completion_tokens and reasoning_effort
-      carry over. Reasoning tokens are billed as output on both, which is the
-      line item to compare.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-6.1-sol, recommended by OpenAI.
+summary: >-
+  On December 11, 2026, OpenAI will shut down the o3 model. Requests specifying model o3 will fail
+  after this date. This change affects calls targeting the deprecated model directly.
+migration_guide: Move to gpt-6.1-sol, which is the replacement recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Dec 11, 2026; Affected model: o3 , o3-2025-04-16; Status: Deprecated; Recommended
+  replacement: gpt-6.1-sol; Notice date: Jun 11, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-19T22:50:15.565Z
+updated_at: 2026-11-13T17:12:24.493Z

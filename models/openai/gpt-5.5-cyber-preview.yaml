@@ -1,0 +1,19 @@
+model: gpt-5.5-cyber-preview
+title: gpt-5.5-cyber-preview stops working
+outcome: fails
+shutdown_on: 2027-02-01
+replacement: "Recommended by OpenAI: The most capable cyber model available to you."
+summary: >-
+  On February 1, 2027, model gpt-5.5-cyber-preview will be shut down and fully retired. Requests
+  targeting this model will fail after that day. The model has been marked as deprecated ahead of
+  the permanent shutdown.
+migration_guide: Switch to the most capable cyber model available to you as recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Feb 1, 2027; Affected model: gpt-5.5-cyber-preview; Status: Deprecated; Recommended
+  replacement: The most capable cyber model available to you.; Notice date: Nov 5, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-11-06T11:03:46.698Z
+updated_at: 2026-11-13T18:12:36.144Z

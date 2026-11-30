@@ -1,15 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-image-2
-name: GPT Image 2
-description: >-
-  The image model OpenAI names as the replacement for DALL·E 2 and 3. The
-  gpt-image-1 family that came between them was deprecated in 2026 and points
-  past it, to the GPT Image 2.5 pair, so the whole image line turned over inside
-  eighteen months.
-status: active
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-10-16
-last_verified: 2026-10-16
+title: gpt-image-2 stops working
+outcome: fails
+shutdown_on: 2027-02-10
+replacement: Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.
+summary: >-
+  On February 10, 2027, the gpt-image-2 model will be shut down and retired. Calls using model
+  gpt-image-2 will fail after this date.
+migration_guide: Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Feb 10, 2027; Affected model: gpt-image-2 , gpt-image-2-2026-04-21; Status:
+  Deprecated; Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date:
+  Nov 10, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-11-10T13:41:35.414Z
+updated_at: 2026-11-13T18:12:51.034Z

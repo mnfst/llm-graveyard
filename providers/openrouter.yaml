@@ -1,0 +1,17 @@
+name: OpenRouter
+host: openrouter.ai
+site: https://openrouter.ai
+category: inference
+changelog_url: https://openrouter.ai/docs/changelog
+aliases:
+  - openrouter
+sources:
+  - kind: gateway_models
+    url: https://openrouter.ai/api/v1/models
+  - kind: openapi
+    url: https://openrouter.ai/openapi.json
+  - kind: archive
+    url: https://openrouter.ai/docs/cookbook/administration/crypto-api
+errors:
+  - body: "{\"error\":{\"message\":\"No endpoints found for {model}.\",\"code\":404}}"
+    status: 404

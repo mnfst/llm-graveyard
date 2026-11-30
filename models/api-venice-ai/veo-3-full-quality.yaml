@@ -1,0 +1,19 @@
+model: Veo 3 Full Quality
+title: Veo 3 Full Quality is deprecated
+outcome: fails
+replacement: Use Veo 3.1 Full Quality instead.
+summary: >-
+  The provider has deprecated the model Veo 3 Full Quality without announcing a shutdown date. Calls
+  targeting this model will fail once retirement takes effect. This change specifically affects any
+  requests configured to use Veo 3 Full Quality.
+migration_guide: Use Veo 3.1 Full Quality instead.
+text_by: writer
+quote: >-
+  Veo 3 Full Quality→replaced by [Veo 3.1 Full
+  Quality](https://basehub.venice.ai/models/veo3-1-full)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:08.252Z

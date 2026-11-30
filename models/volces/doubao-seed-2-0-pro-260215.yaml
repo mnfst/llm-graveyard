@@ -1,0 +1,8 @@
+model: doubao-seed-2-0-pro-260215
+title: doubao-seed-2-0-pro-260215 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#volcengine
+published_at: 2026-10-21T20:26:27.180Z
+updated_at: 2026-10-21T20:26:27.180Z

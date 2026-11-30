@@ -1,0 +1,19 @@
+model: qwen/qwen3-30b-a3b-instruct-2507
+title: qwen/qwen3-30b-a3b-instruct-2507 stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to Qwen/Qwen3.6-35B-A3B, recommended by Together AI.
+summary: >-
+  On July 29, 2026, Together AI retired model qwen/qwen3-30b-a3b-instruct-2507. Calls requesting
+  this model fail since that date. The removal took effect across all endpoints targeting the
+  identifier.
+migration_guide: Move to Qwen/Qwen3.6-35B-A3B, recommended by Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: Qwen/Qwen3-30B-A3B-Instruct-2507; Suggested replacement:
+  Qwen/Qwen3.6-35B-A3B
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T15:15:01.110Z

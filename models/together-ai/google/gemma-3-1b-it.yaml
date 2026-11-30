@@ -1,0 +1,21 @@
+model: google/gemma-3-1b-it
+title: google/gemma-3-1b-it stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to google/gemma-4-26B-A4B-it, recommended by Together AI.
+summary: >-
+  Together AI retired model google/gemma-3-1b-it on July 29, 2026. Calls specifying this model fail
+  since that date. Any application still targeting this identifier receives errors rather than
+  completions.
+migration_guide: >-
+  Update your requests to use google/gemma-4-26B-A4B-it, which is the replacement recommended by
+  Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: google/gemma-3-1b-it; Suggested replacement:
+  google/gemma-4-26B-A4B-it
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T15:15:11.605Z

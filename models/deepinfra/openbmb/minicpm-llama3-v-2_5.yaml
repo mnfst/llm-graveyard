@@ -1,0 +1,16 @@
+model: openbmb/minicpm-llama3-v-2_5
+title: openbmb/minicpm-llama3-v-2_5 stops working
+outcome: fails
+shutdown_on: 2026-07-17
+replacement: Move to google/gemma-4-31B-it, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model openbmb/minicpm-llama3-v-2_5 on July 17, 2026. Calls specifying this
+  model fail since that date. The change affects all requests targeting the retired model identifier
+  on api.deepinfra.com.
+migration_guide: Move to google/gemma-4-31B-it, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T23:50:03.195Z

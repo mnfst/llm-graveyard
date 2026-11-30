@@ -1,0 +1,15 @@
+model: qwen/qwen3-vl-8b-instruct
+title: qwen/qwen3-vl-8b-instruct stops working
+outcome: fails
+shutdown_on: 2025-11-10
+replacement: Move to Qwen/Qwen3-VL-235B-A22B-Instruct, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model qwen/qwen3-vl-8b-instruct on November 10, 2025. Calls targeting this model
+  fail since that date.
+migration_guide: Move to Qwen/Qwen3-VL-235B-A22B-Instruct, recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T20:02:07.089Z

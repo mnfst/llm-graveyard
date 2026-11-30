@@ -1,0 +1,18 @@
+model: meta-llama/meta-llama-3.1-8b-131k-instruct-reference
+title: meta-llama/meta-llama-3.1-8b-131k-instruct-reference stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.
+summary: >-
+  Together AI retired model meta-llama/meta-llama-3.1-8b-131k-instruct-reference on July 29, 2026.
+  Calls targeting this model fail since that date.
+migration_guide: Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-8B-131k-Instruct-Reference; Suggested
+  replacement: meta-llama/Meta-Llama-3.1-8B-Instruct-Reference
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T15:15:06.018Z

@@ -1,0 +1,12 @@
+model: meta-llama/llama-3.3-70b-instruct-turbo
+title: meta-llama/llama-3.3-70b-instruct-turbo stops working
+outcome: fails
+shutdown_on: 2026-10-22
+quote: >-
+  Removal date: 2026-10-22; Model: meta-llama/Llama-3.3-70B-Instruct-Turbo; Supported by on-demand
+  dedicated endpoints: Yes
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

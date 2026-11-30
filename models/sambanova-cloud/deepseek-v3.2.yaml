@@ -1,0 +1,16 @@
+model: deepseek-v3.2
+title: deepseek-v3.2 stops working
+outcome: fails
+shutdown_on: 2026-11-03
+replacement: Move to GLM-5.3, recommended by SambaNova.
+summary: >-
+  On November 3, 2026, SambaNova Cloud retired the model deepseek-v3.2. Requests specifying model
+  deepseek-v3.2 fail since that date.
+migration_guide: Move to GLM-5.3, recommended by SambaNova.
+text_by: writer
+quote: "Model ID: DeepSeek-V3.2; Removal date: 11/3/2026; Recommended replacement: GLM-5.3"
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-11-20T00:52:42.631Z
+updated_at: 2026-11-20T01:49:19.234Z

@@ -1,0 +1,15 @@
+model: qwen/qwen3.5-9b
+title: qwen/qwen3.5-9b stops working
+outcome: fails
+shutdown_on: 2026-10-21
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On October 21, 2026, OpenRouter retired model qwen/qwen3.5-9b. Calls using this model fail since
+  that day. Any requests sent to model qwen/qwen3.5-9b no longer return responses from the provider.
+migration_guide: OpenRouter stopped serving this model, so you must update your requests to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-10-14T20:15:45.292Z
+updated_at: 2026-11-12T01:11:50.007Z

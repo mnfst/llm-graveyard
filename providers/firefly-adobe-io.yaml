@@ -1,0 +1,7 @@
+name: firefly.adobe.io
+host: firefly.adobe.io
+site: https://adobe.io
+category: inference
+sources:
+  - kind: changelog
+    url: https://developer.adobe.com/firefly-services/docs/firefly-api/getting-started/changelog/

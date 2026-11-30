@@ -1,0 +1,9 @@
+name: texttospeech.googleapis.com
+host: texttospeech.googleapis.com
+site: https://googleapis.com
+category: inference
+sources:
+  - kind: changelog
+    url: https://docs.cloud.google.com/text-to-speech/docs/release-notes
+  - kind: discovery
+    url: https://texttospeech.googleapis.com/$discovery/rest?version=v1

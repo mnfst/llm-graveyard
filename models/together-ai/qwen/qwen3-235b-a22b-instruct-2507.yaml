@@ -1,0 +1,24 @@
+model: qwen/qwen3-235b-a22b-instruct-2507
+title: qwen/qwen3-235b-a22b-instruct-2507 stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: >-
+  qwen/qwen3.5-397b-a17b, named first, stopped working on 2026-06-29. No replacement that holds is
+  named yet.
+summary: >-
+  Together AI retired model qwen/qwen3-235b-a22b-instruct-2507 on July 29, 2026. Calls targeting
+  this model fail since that date. The change affects all requests sent to the model on
+  api.together.xyz.
+migration_guide: >-
+  The provider initially suggested Qwen/Qwen3.5-397B-A17B, which corresponds to
+  qwen/qwen3.5-397b-a17b, but that model stopped working on June 29, 2026. No replacement that holds
+  is named yet.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: Qwen/Qwen3-235B-A22B-Instruct-2507; Suggested replacement:
+  Qwen/Qwen3.5-397B-A17B
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T14:00:04.713Z

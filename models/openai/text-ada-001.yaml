@@ -1,25 +1,13 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: text-ada-001
-name: text-ada-001
-description: >-
-  The smallest InstructGPT model, fast and nearly free, used for classification
-  and simple extraction where a wrong answer was cheap. It was the bottom rung
-  of the ladder that ran ada, babbage, curie, davinci — a naming scheme retired
-  along with the models themselves.
-deprecated_on: 2023-07-06
+title: text-ada-001 stops working
+outcome: fails
 shutdown_on: 2024-01-04
-status: retired
-replacements:
-  - provider: openai
-    model: gpt-3.5-turbo-instruct
-    recommended: true
-    note: >-
-      The named successor kept the completions endpoint alive, but it is
-      deprecated too, shutting down September 28, 2026. After that no
-      completions-style model remains on the platform.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-terra. gpt-3.5-turbo-instruct, named first, stopped working on 2026-09-28.
+quote: >-
+  Shutdown date: Jan 4, 2024; Affected model or feature: text-ada-001 Historical price $0.40 / 1M
+  tokens; Listed replacement: gpt-3.5-turbo-instruct; Notice date: Jul 6, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T16:14:20.196Z

@@ -1,0 +1,10 @@
+model: qwen/qwen3-vl-235b-a22b-instruct
+title: qwen/qwen3-vl-235b-a22b-instruct stops working
+outcome: fails
+shutdown_on: 2026-07-29
+quote: "Removal date: 2026-07-29; Model: Qwen/Qwen3-VL-235B-A22B-Instruct"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

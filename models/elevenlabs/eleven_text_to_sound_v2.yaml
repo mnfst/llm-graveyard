@@ -1,0 +1,18 @@
+model: eleven_text_to_sound_v2
+title: eleven_text_to_sound_v2 stops working
+outcome: fails
+shutdown_on: 2027-03-01
+replacement: Move to eleven_text_to_sound_v3, recommended by ElevenLabs.
+summary: >-
+  On March 1, 2027, model eleven_text_to_sound_v2 will be retired. Calls using this model will fail
+  after that date. The model is described as outclassed by v3.
+migration_guide: Move to eleven_text_to_sound_v3, which is recommended by ElevenLabs as the replacement model.
+text_by: writer
+quote: >-
+  Model ID: eleven_text_to_sound_v2; Description: Sound effects generation from text prompts
+  (outclassed by v3); Languages: N/A; Replacement model suggestion: eleven_text_to_sound_v3
+source:
+  kind: model_deprecations
+  url: https://elevenlabs.io/docs/models
+published_at: 2026-11-03T04:27:21.500Z
+updated_at: 2026-11-04T06:15:15.277Z

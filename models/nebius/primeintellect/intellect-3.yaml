@@ -1,0 +1,10 @@
+model: primeintellect/intellect-3
+title: primeintellect/intellect-3 stops working
+outcome: fails
+shutdown_on: 2026-06-22
+quote: "Deprecated Models: PrimeIntellect/INTELLECT-3"
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-26T09:36:56.483Z
+updated_at: 2026-11-04T14:03:41.470Z

@@ -1,0 +1,15 @@
+model: qwen/qwen3-max
+title: qwen/qwen3-max stops working
+outcome: fails
+shutdown_on: 2026-10-10
+replacement: Move to Qwen/Qwen3.8-Max, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model qwen/qwen3-max on October 10, 2026. Calls to this model fail since that
+  date. The change affects any requests targeting the retired model identifier directly.
+migration_guide: DeepInfra recommends moving to Qwen/Qwen3.8-Max.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T03:07:50.163Z

@@ -1,0 +1,20 @@
+model: glm-5-maas
+title: glm-5-maas stops working
+outcome: fails
+announced_on: 2026-07-21
+shutdown_on: 2026-10-21
+replacement: "Recommended by Google: Self-deploy GLM 5 on Model Garden."
+summary: >-
+  Google retired model glm-5-maas on October 21, 2026, following its deprecation on July 21, 2026.
+  Calls to model glm-5-maas fail since that day. This shutdown directly affects any requests sent to
+  this specific model.
+migration_guide: Google recommends to self-deploy GLM 5 on Model Garden as the replacement.
+text_by: writer
+quote: >-
+  Model ID: glm-5-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026;
+  Self-deploy alternative: Self-deploy GLM 5 on Model Garden
+source:
+  kind: model_deprecations
+  url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
+published_at: 2026-10-19T18:50:19.169Z
+updated_at: 2026-11-05T02:07:36.640Z

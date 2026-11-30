@@ -1,0 +1,18 @@
+model: veo-3.0-generate-preview
+title: veo-3.0-generate-preview stops working
+outcome: fails
+shutdown_on: 2025-11-12
+replacement: Move to gemini-omni-1.2-flash, recommended by Google.
+summary: >-
+  The veo-3.0-generate-preview model was retired on November 12, 2025. Calls using model
+  veo-3.0-generate-preview fail since that date.
+migration_guide: Move to gemini-omni-1.2-flash, recommended by Google.
+text_by: writer
+quote: >-
+  Model: veo-3.0-generate-preview; Release date: July 31, 2025; Shutdown date: November 12, 2025;
+  Recommended replacement: gemini-omni-1.2-flash
+source:
+  kind: model_deprecations
+  url: https://ai.google.dev/gemini-api/docs/deprecations
+published_at: 2026-10-14T20:15:59.464Z
+updated_at: 2026-11-06T19:02:27.410Z

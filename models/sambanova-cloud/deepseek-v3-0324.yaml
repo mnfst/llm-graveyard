@@ -1,0 +1,18 @@
+model: deepseek-v3-0324
+title: deepseek-v3-0324 stops working
+outcome: fails
+shutdown_on: 2026-04-14
+replacement: Move to glm-5.3. deepseek-v3.1, named first, stopped working on 2026-11-03.
+summary: >-
+  On April 14, 2026, SambaNova Cloud retired model deepseek-v3-0324. Calls using this model fail
+  since that date. The removal took effect on April 14, 2026.
+migration_guide: >-
+  Move to glm-5.3. The previously recommended replacement, deepseek-v3.1, stopped working on
+  November 3, 2026.
+text_by: writer
+quote: "Model ID: DeepSeek-V3-0324; Removal date: 4/14/2026; Recommended replacement: DeepSeek-V3.1"
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-20T01:49:25.035Z

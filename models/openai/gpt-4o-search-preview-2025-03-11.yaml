@@ -1,26 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-4o-search-preview-2025-03-11
-name: GPT-4o search-preview
-description: >-
-  A GPT-4o variant with web search wired in at the model level, so a single call
-  returned an answer with citations. OpenAI later moved search to a tool
-  available on every model, which made the dedicated id redundant.
-released_on: 2025-03-11
-deprecated_on: 2026-04-22
+title: gpt-4o-search-preview-2025-03-11 stops working
+outcome: fails
 shutdown_on: 2026-07-23
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-5.6-terra,
-      recommended: true,
-      note: "Enable the web_search tool on any current model. The response shape differs: citations arrive as tool output rather than inline annotations.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-terra, recommended by OpenAI.
+summary: >-
+  On July 23, 2026, the model gpt-4o-search-preview-2025-03-11 was retired and shut down. Calls
+  targeting model gpt-4o-search-preview-2025-03-11 fail since that date.
+migration_guide: Move to gpt-5.6-terra, recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jul 23, 2026; Affected model or feature: gpt-4o-search-preview-2025-03-11; Listed
+  replacement: gpt-5.6-terra; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:12:27.756Z

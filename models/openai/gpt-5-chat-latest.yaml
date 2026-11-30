@@ -1,25 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-5-chat-latest
-name: GPT-5 chat-latest
-description: >-
-  The first of the chat-latest pointers, tracking whatever non-reasoning model
-  ChatGPT was serving. It was retired in July 2026 with three months notice,
-  along with the entire first-generation Codex line.
-deprecated_on: 2026-04-22
+title: gpt-5-chat-latest stops working
+outcome: fails
 shutdown_on: 2026-07-23
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-5.6-sol,
-      recommended: true,
-      note: "Sol is pinned rather than floating, so behaviour stops changing underneath you between deploys.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  Requests using model gpt-5-chat-latest fail since July 23, 2026. OpenAI shut down the model on
+  that day, causing subsequent API calls directed to it to fail.
+migration_guide: Move to gpt-5.6-sol, which is the replacement recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jul 23, 2026; Affected model or feature: gpt-5-chat-latest; Listed replacement:
+  gpt-5.6-sol; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:11:53.481Z

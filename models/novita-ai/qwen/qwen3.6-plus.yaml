@@ -1,0 +1,17 @@
+model: qwen/qwen3.6-plus
+title: qwen/qwen3.6-plus stops working
+outcome: fails
+shutdown_on: 2026-10-09
+replacement: Move to qwen/qwen3.8-max, recommended by Novita.
+summary: >-
+  Novita AI retired model qwen/qwen3.6-plus on October 9, 2026. Calls specifying this model fail
+  since that date. The change affects all requests directed to the host api.novita.ai using this
+  model identifier.
+migration_guide: Move to the replacement model qwen/qwen3.8-max, recommended by Novita.
+text_by: writer
+quote: "Model ID: qwen/qwen3.6-plus; Retirement date: Oct 9, 2026; Replacement model: qwen/qwen3.8-max"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-05T04:07:40.632Z

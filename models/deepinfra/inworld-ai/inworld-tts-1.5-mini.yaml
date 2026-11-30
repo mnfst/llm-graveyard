@@ -1,0 +1,15 @@
+model: inworld-ai/inworld-tts-1.5-mini
+title: inworld-ai/inworld-tts-1.5-mini stops working
+outcome: fails
+shutdown_on: 2026-05-05
+replacement: Move to inworld-ai/realtime-tts-1.5-mini, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model inworld-ai/inworld-tts-1.5-mini on May 5, 2026. Calls specifying this
+  model fail since that date.
+migration_guide: Move to inworld-ai/realtime-tts-1.5-mini, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T08:56:52.360Z

@@ -1,0 +1,15 @@
+model: meta-llama/llama-3.3-70b-instruct
+title: meta-llama/llama-3.3-70b-instruct stops working
+outcome: fails
+shutdown_on: 2025-11-06
+replacement: Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model meta-llama/llama-3.3-70b-instruct on November 6, 2025. Any requests sent
+  to this model fail since that date. Calls targeting this model identifier are no longer processed.
+migration_guide: Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T20:02:20.773Z

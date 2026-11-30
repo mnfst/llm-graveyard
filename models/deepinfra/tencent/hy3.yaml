@@ -1,0 +1,10 @@
+model: tencent/hy3
+title: tencent/hy3 stops working
+outcome: fails
+shutdown_on: 2026-10-08
+replacement: Move to tencent/hy4. tencent/hy4-preview, named first, stops working on 2026-11-27.
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-22T17:49:44.006Z

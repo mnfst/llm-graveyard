@@ -1,21 +1,16 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: mistral
 model: mistral-large-2402
-name: Mistral Large 1.0
-description: >-
-  The model Mistral launched with its Microsoft partnership in February 2024,
-  available on Azure the same week it hit la Plateforme. It was the company's
-  first closed-weights flagship and the moment the open-source-only framing
-  stopped being accurate. Shut down 16 June 2025.
-deprecated_on: 2024-11-30
+title: mistral-large-2402 stops working
+outcome: fails
+announced_on: 2024-11-30
 shutdown_on: 2025-06-16
-status: retired
-replacements:
-  - provider: mistral
-    model: mistral-large-3-25-12
-    recommended: true
-sources:
-  - url: https://docs.mistral.ai/getting-started/models/models_overview/
-    title: Mistral models overview
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+replacement: "Recommended by Mistral: Mistral Large 3."
+summary: >-
+  On June 16, 2025, model mistral-large-2402 was retired. Requests using this model fail since that
+  date. The change affects all API calls specifying model mistral-large-2402 on api.mistral.ai.
+migration_guide: Mistral recommends migrating to Mistral Large 3.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-10-14T20:16:06.656Z
+updated_at: 2026-11-07T01:34:09.856Z

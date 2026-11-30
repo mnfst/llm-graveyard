@@ -1,0 +1,16 @@
+model: nousresearch/hermes-3-llama-3.1-70b
+title: nousresearch/hermes-3-llama-3.1-70b stops working
+outcome: fails
+shutdown_on: 2026-11-02
+replacement: Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model nousresearch/hermes-3-llama-3.1-70b on November 2, 2026. Calls
+  requesting model nousresearch/hermes-3-llama-3.1-70b fail since that date. Any requests sent to
+  this model are no longer processed.
+migration_guide: DeepInfra recommends moving to deepseek-ai/DeepSeek-V4.1-Flash-1017 as the replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-04T22:07:46.884Z

@@ -1,0 +1,17 @@
+model: openbmb/minicpm-v-4_5
+title: openbmb/minicpm-v-4_5 stops working
+outcome: fails
+shutdown_on: 2026-11-09
+replacement: Move to nvidia/Nemotron-3.5-Super-VL, recommended by Nebius.
+summary: >-
+  On November 9, 2026, Nebius retired model openbmb/minicpm-v-4_5. Requests sent to this model fail
+  since that date. The change affects all calls targeting model openbmb/minicpm-v-4_5 on
+  api.studio.nebius.ai.
+migration_guide: Move to nvidia/Nemotron-3.5-Super-VL, which Nebius recommends as the replacement.
+text_by: writer
+quote: "Deprecating Model: openbmb/MiniCPM-V-4_5; Recommended Replacement: nvidia/Nemotron-3.5-Super-VL"
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-27T09:37:45.875Z
+updated_at: 2026-11-10T15:12:09.736Z

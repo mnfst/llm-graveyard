@@ -1,26 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-4o-2024-11-20
-name: GPT-4o (2024-11-20)
-description: >-
-  The last GPT-4o snapshot, a November 2024 refresh. OpenAI deprecated it on
-  October 14, 2026 in the same wave as the August snapshot and GPT-4o mini,
-  with three months' notice where the GPT-5 deprecations two weeks earlier
-  had been given six.
-deprecated_on: 2026-10-14
+title: gpt-4o-2024-11-20 stops working
+outcome: fails
 shutdown_on: 2027-01-14
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-6-luna
-    recommended: true
-    note: >-
-      OpenAI names GPT-6 Luna for every snapshot in this wave. It is a
-      reasoning model: on Chat Completions, function calling works only with
-      reasoning_effort set to none. Luna cannot be fine-tuned, and a fine-tune
-      of this snapshot shuts down on the same day as its base.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-10-19
-last_verified: 2026-10-19
+replacement: Move to gpt-6-luna, recommended by OpenAI.
+summary: >-
+  On January 14, 2027, the gpt-4o-2024-11-20 model will be shut down. This change affects any API
+  calls requesting model gpt-4o-2024-11-20. After that date, these calls will fail.
+migration_guide: Update your calls to move to gpt-6-luna, which is recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 14, 2027; Affected model: GPT-4o ( gpt-4o-2024-08-06 , gpt-4o-2024-11-20 );
+  Status: Deprecated; Recommended replacement: gpt-6-luna; Notice date: Oct 14, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-19T22:50:15.565Z
+updated_at: 2026-11-13T17:12:56.020Z

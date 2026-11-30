@@ -1,0 +1,22 @@
+model: qwen2-audio-7b-instruct
+title: qwen2-audio-7b-instruct stops working
+outcome: fails
+shutdown_on: 2025-06-19
+replacement: >-
+  whisper-large-v3, named first, stopped working on 2026-03-09. No replacement that holds is named
+  yet.
+summary: >-
+  On June 19, 2025, model qwen2-audio-7b-instruct was removed from SambaNova Cloud. Calls using this
+  model fail since that date. The change affects all requests referencing the model ID.
+migration_guide: >-
+  The initially recommended replacement, whisper-large-v3, stopped working on March 9, 2026. No
+  replacement that holds is named yet.
+text_by: writer
+quote: >-
+  Model ID: Qwen2-Audio-7B-Instruct; Removal date: 6/19/2025; Recommended replacement:
+  Whisper-Large-v3
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-07T01:34:08.776Z

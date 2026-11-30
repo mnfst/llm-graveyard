@@ -1,0 +1,11 @@
+model: gemini-1.0-pro-vision
+title: Gemini 1.0 Pro Vision stops working
+outcome: fails
+announced_on: 2024-07-12
+shutdown_on: 2024-07-12
+quote: Support for Gemini 1.0 Pro Vision removed from Google AI services and tools.
+source:
+  kind: changelog
+  url: https://ai.google.dev/gemini-api/docs/changelog
+published_at: 2026-11-11T05:18:02.734Z
+updated_at: 2026-11-11T05:18:02.734Z

@@ -1,0 +1,20 @@
+model: Pro/internlm/internlm2_5-7b-chat
+title: Pro/internlm/internlm2_5-7b-chat stops working
+outcome: fails
+announced_on: 2024-10-09
+shutdown_on: 2024-11-22
+replacement: Please migrate to other models available on the platform as soon as possible.
+summary: >-
+  SiliconFlow took model Pro/internlm/internlm2_5-7b-chat offline on November 22, 2024. Requests
+  specifying model Pro/internlm/internlm2_5-7b-chat fail since that date. The retirement was
+  announced on October 9, 2024.
+migration_guide: Migrate your requests to other models available on the platform.
+text_by: writer
+quote: >-
+  To provide more stable, high-quality, and sustainable services, the following models will be
+  offline on November 22, 2024: - Pro/internlm/internlm2_5-7b-chat
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-11-24T07:56:45.566Z
+updated_at: 2026-11-24T08:48:46.376Z

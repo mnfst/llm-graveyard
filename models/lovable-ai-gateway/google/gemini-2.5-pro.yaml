@@ -1,0 +1,18 @@
+model: google/gemini-2.5-pro
+title: google/gemini-2.5-pro is redirected to a newer model
+outcome: redirected
+shutdown_on: 2026-10-20
+replacement: "Lovable AI Gateway sends its calls to a replacement model: move to another model it lists."
+summary: >-
+  Requests specifying model google/gemini-2.5-pro are redirected to a newer model starting on
+  October 20, 2026. Calls to this model no longer run on the original version, as the provider now
+  answers them from a replacement model instead.
+migration_guide: >-
+  Lovable AI Gateway sends these calls to a replacement model, so update your configuration to
+  another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://ai.gateway.lovable.dev/v1/models
+published_at: 2026-10-14T20:15:40.770Z
+updated_at: 2026-11-05T02:07:44.710Z

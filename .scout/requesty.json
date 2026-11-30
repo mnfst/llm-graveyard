@@ -1,0 +1,28 @@
+{
+  "logo": "f169421c0abefc57ffd67f1f8647f745345bcc9043f639263792afc8c11e398d",
+  "models": {
+    "glm-5.2-eu": {
+      "model": "glm-5.2@eu",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:38.194Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#requesty"
+      },
+      "title": "glm-5.2@eu is deprecated",
+      "updated_at": "2026-10-29T10:24:38.194Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "router.requesty.ai",
+    "name": "Requesty",
+    "site": "https://requesty.ai",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#requesty"
+      }
+    ]
+  }
+}

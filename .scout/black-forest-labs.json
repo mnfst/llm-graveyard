@@ -1,0 +1,81 @@
+{
+  "logo": "e80624e96102826142ac4a782c13ba76a3c4145329e70424ac98fc047933c8f6",
+  "models": {
+    "flux-pro-1.0-canny-finetuned": {
+      "announced_on": "2025-10-31",
+      "model": "flux-pro-1.0-canny-finetuned",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:33.070Z",
+      "quote": "flux-pro-1.0-canny-finetuned",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.bfl.ml/release-notes.md"
+      },
+      "title": "flux-pro-1.0-canny-finetuned is deprecated",
+      "updated_at": "2026-10-29T10:24:33.070Z"
+    },
+    "flux-pro-1.0-depth-finetuned": {
+      "announced_on": "2025-10-31",
+      "model": "flux-pro-1.0-depth-finetuned",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:33.070Z",
+      "quote": "flux-pro-1.0-depth-finetuned",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.bfl.ml/release-notes.md"
+      },
+      "title": "flux-pro-1.0-depth-finetuned is deprecated",
+      "updated_at": "2026-10-29T10:24:33.070Z"
+    },
+    "flux-pro-1.0-fill-finetuned": {
+      "announced_on": "2025-10-31",
+      "model": "flux-pro-1.0-fill-finetuned",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:33.070Z",
+      "quote": "flux-pro-1.0-fill-finetuned",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.bfl.ml/release-notes.md"
+      },
+      "title": "flux-pro-1.0-fill-finetuned is deprecated",
+      "updated_at": "2026-10-29T10:24:33.070Z"
+    },
+    "flux-pro-1.1-ultra-finetuned": {
+      "announced_on": "2025-10-31",
+      "model": "flux-pro-1.1-ultra-finetuned",
+      "outcome": "fails",
+      "published_at": "2026-10-29T10:24:33.070Z",
+      "quote": "flux-pro-1.1-ultra-finetuned",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.bfl.ml/release-notes.md"
+      },
+      "title": "flux-pro-1.1-ultra-finetuned is deprecated",
+      "updated_at": "2026-10-29T10:24:33.070Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.us1.bfl.ai",
+    "name": "Black Forest Labs",
+    "site": "https://bfl.ai",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.bfl.ml/release-notes.md"
+      }
+    ]
+  }
+}

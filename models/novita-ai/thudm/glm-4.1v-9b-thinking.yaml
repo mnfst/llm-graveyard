@@ -1,0 +1,17 @@
+model: thudm/glm-4.1v-9b-thinking
+title: thudm/glm-4.1v-9b-thinking stops working
+outcome: fails
+shutdown_on: 2026-01-08
+replacement: Move to zai-org/glm-4.6v, recommended by Novita.
+summary: >-
+  On January 8, 2026, Novita AI retired the model thudm/glm-4.1v-9b-thinking. Calls targeting this
+  model fail since that date. The change affects all requests directed to model
+  thudm/glm-4.1v-9b-thinking.
+migration_guide: Move to zai-org/glm-4.6v, which is recommended by Novita.
+text_by: writer
+quote: "Deprecated model: thudm/glm-4.1v-9b-thinking; Recommended alternatives: zai-org/glm-4.6v"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T17:02:19.295Z

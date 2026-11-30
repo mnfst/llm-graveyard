@@ -1,24 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: anthropic
 model: claude-instant-1.2
-name: Claude Instant 1.2
-description: >-
-  The last of the Instant line — Anthropic's cheap, fast tier before Haiku
-  existed. It was retired in November 2024 with two months notice, and the Haiku
-  models inherited its role.
-released_on: 2023-08-09
-deprecated_on: 2024-09-04
+title: claude-instant-1.2 stops working
+outcome: fails
 shutdown_on: 2024-11-06
-status: retired
-replacements:
-  - provider: anthropic
-    model: claude-haiku-4-5-20251001
-    recommended: true
-    note: >-
-      Haiku 4.5 is the modern equivalent of this tier. Like Claude 2, Instant
-      predates the Messages API, so the request format changes too.
-sources:
-  - url: https://platform.claude.com/docs/en/about-claude/model-deprecations
-    title: Anthropic model deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to claude-haiku-4-5-20251001, recommended by Anthropic.
+summary: >-
+  Calls to model claude-instant-1.2 fail since November 6, 2024. Anthropic retired the model on that
+  day, and subsequent requests specifying this model identifier are no longer served.
+migration_guide: Move to claude-haiku-4-5-20251001, which is recommended by Anthropic.
+text_by: writer
+quote: >-
+  Retirement date: November 6, 2024; Deprecated model: claude-instant-1.2; Recommended replacement:
+  claude-haiku-4-5-20251001
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-10-14T20:16:04.245Z
+updated_at: 2026-11-07T05:34:04.794Z

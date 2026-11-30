@@ -1,0 +1,17 @@
+model: Seedance 2.5 US
+title: Seedance 2.5 US is deprecated
+outcome: fails
+replacement: Use Flux 3 Max instead.
+summary: >-
+  The provider has deprecated model Seedance 2.5 US without announcing a shutdown date. Calls
+  targeting this model will fail once retirement takes effect. This change specifically affects any
+  requests specifying model Seedance 2.5 US.
+migration_guide: Use Flux 3 Max instead.
+text_by: writer
+quote: Seedance 2.5 US→replaced by [Flux 3 Max](https://basehub.venice.ai/models/flux-3-max)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:10.000Z

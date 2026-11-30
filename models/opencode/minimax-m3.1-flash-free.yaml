@@ -1,0 +1,8 @@
+model: minimax-m3.1-flash-free
+title: minimax-m3.1-flash-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-11-17T15:36:49.954Z
+updated_at: 2026-11-17T15:36:49.954Z

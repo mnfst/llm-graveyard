@@ -1,0 +1,16 @@
+model: inclusionai/ming-image-0.1-design-layer
+title: inclusionai/ming-image-0.1-design-layer stops working
+outcome: fails
+shutdown_on: 2026-11-13
+replacement: Move to black-forest-labs/FLUX-2-klein-4b, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model inclusionai/ming-image-0.1-design-layer on November 13, 2026. Calls to
+  this model fail as of that date. Requests referencing model
+  inclusionai/ming-image-0.1-design-layer are no longer served.
+migration_guide: Move to black-forest-labs/FLUX-2-klein-4b, which DeepInfra recommends as the replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-11-07T05:34:17.684Z
+updated_at: 2026-11-13T00:11:53.317Z

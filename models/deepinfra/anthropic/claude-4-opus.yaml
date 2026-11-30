@@ -1,0 +1,16 @@
+model: anthropic/claude-4-opus
+title: anthropic/claude-4-opus stops working
+outcome: fails
+shutdown_on: 2026-05-20
+replacement: Move to anthropic/claude-opus-4-7, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the anthropic/claude-4-opus model on May 20, 2026. Calls specifying model
+  anthropic/claude-4-opus fail since that date. The model is no longer available on
+  api.deepinfra.com.
+migration_guide: Move to anthropic/claude-opus-4-7, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T07:49:56.583Z

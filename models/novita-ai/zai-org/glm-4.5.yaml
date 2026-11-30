@@ -1,0 +1,16 @@
+model: zai-org/glm-4.5
+title: zai-org/glm-4.5 stops working
+outcome: fails
+shutdown_on: 2026-06-19
+replacement: Move to zai-org/glm-5.1, recommended by Novita.
+summary: >-
+  Novita AI retired the model zai-org/glm-4.5 on June 19, 2026. Calls requesting this model fail
+  since that date. The change affects any requests specifying model zai-org/glm-4.5.
+migration_guide: Move to zai-org/glm-5.1, which is recommended by Novita.
+text_by: writer
+quote: "Deprecated model: zai-org/glm-4.5; Recommended alternative: zai-org/glm-5.1"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T02:50:13.973Z

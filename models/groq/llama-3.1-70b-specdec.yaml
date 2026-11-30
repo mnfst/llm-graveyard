@@ -1,0 +1,21 @@
+model: llama-3.1-70b-specdec
+title: llama-3.1-70b-specdec stops working
+outcome: fails
+shutdown_on: 2025-01-24
+replacement: Move to openai/gpt-oss-120b. llama-3.3-70b-specdec, named first, stopped working on 2025-04-14.
+summary: >-
+  Calls to model llama-3.1-70b-specdec fail since January 24, 2025. Groq shut down the model on that
+  date, causing subsequent requests using this identifier to error rather than redirect to a newer
+  alternative.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. The originally recommended replacement llama-3.3-70b-specdec stopped
+  working on 2025-04-14.
+text_by: writer
+quote: >-
+  Model ID: llama-3.1-70b-specdec; Shutdown Date: 01/24/25; Recommended Replacement Model ID:
+  llama-3.3-70b-specdec
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T05:33:49.736Z

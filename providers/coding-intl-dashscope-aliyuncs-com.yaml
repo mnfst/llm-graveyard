@@ -1,0 +1,7 @@
+name: coding-intl.dashscope.aliyuncs.com
+host: coding-intl.dashscope.aliyuncs.com
+site: https://aliyuncs.com
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#alibaba-coding-plan

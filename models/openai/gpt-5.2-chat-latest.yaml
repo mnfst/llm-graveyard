@@ -1,25 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-5.2-chat-latest
-name: GPT-5.2 chat-latest
-description: >-
-  One of the non-reasoning chat pointers that mirrored the model behind ChatGPT
-  at a given moment. These ids exist for conversational parity, not for tool use,
-  and OpenAI retires them faster than the numbered API models — this one got a
-  three-month notice, not six.
-deprecated_on: 2026-05-08
+title: gpt-5.2-chat-latest stops working
+outcome: fails
 shutdown_on: 2026-08-10
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-5.6-sol
-    recommended: true
-    note: >-
-      The chat-latest pointers do not support the full tool-calling surface, so
-      moving to Sol is usually an upgrade rather than a like-for-like swap. Check
-      any prompt that was tuned against ChatGPT-flavoured output.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  Requests using model gpt-5.2-chat-latest fail since August 10, 2026. OpenAI shut down the model on
+  that date, causing any subsequent calls targeting it to fail.
+migration_guide: Update your requests to move to gpt-5.6-sol, which OpenAI lists as the replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Aug 10, 2026; Affected model or feature: gpt-5.2-chat-latest; Listed replacement:
+  gpt-5.6-sol; Notice date: May 8, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:11:51.066Z

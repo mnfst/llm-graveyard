@@ -1,0 +1,8 @@
+model: medgemma-4b
+title: medgemma-4b is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#llmtr
+published_at: 2026-10-19T18:50:20.991Z
+updated_at: 2026-10-19T18:50:20.991Z

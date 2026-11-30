@@ -1,0 +1,18 @@
+model: gpt-4-32k-0314
+title: gpt-4-32k-0314 stops working
+outcome: fails
+shutdown_on: 2025-06-06
+replacement: Move to gpt-6-luna. gpt-4o, named first, stops working on 2027-01-14.
+summary: >-
+  On June 6, 2025, the model gpt-4-32k-0314 was retired and stopped working. Requests calling model
+  gpt-4-32k-0314 fail since that date.
+migration_guide: Move to gpt-6-luna. The listed replacement gpt-4o, named first, stops working on January 14, 2027.
+text_by: writer
+quote: >-
+  Shutdown date: Jun 6, 2025; Affected model or feature: gpt-4-32k-0314 Historical price $60.00 / 1M
+  input tokens + $120 / 1M output tokens; Listed replacement: gpt-4o; Notice date: Jun 13, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T21:12:02.863Z

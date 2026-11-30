@@ -1,0 +1,17 @@
+model: GPT OSS 20B
+title: GPT OSS 20B is deprecated
+outcome: fails
+replacement: Use GPT OSS 120B instead.
+summary: >-
+  The provider has deprecated model GPT OSS 20B without a shutdown date. Calls specifying this model
+  will fail once retirement takes effect. This deprecation impacts any integration currently
+  requesting model GPT OSS 20B.
+migration_guide: Use GPT OSS 120B instead.
+text_by: writer
+quote: GPT OSS 20B→replaced by GPT OSS 120B
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-10-23T15:36:13.936Z
+updated_at: 2026-10-26T23:37:26.224Z

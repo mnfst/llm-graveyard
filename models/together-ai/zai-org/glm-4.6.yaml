@@ -1,0 +1,20 @@
+model: zai-org/glm-4.6
+title: zai-org/glm-4.6 stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: >-
+  zai-org/glm-5.1, named first, stopped working on 2026-07-10. No replacement that holds is named
+  yet.
+summary: >-
+  Together AI retired the model zai-org/glm-4.6 on July 29, 2026. Calls targeting this model fail
+  since that day. The change directly impacts all requests sent to model zai-org/glm-4.6.
+migration_guide: >-
+  The initially suggested replacement, zai-org/glm-5.1, stopped working on July 10, 2026. No
+  replacement that holds is named yet.
+text_by: writer
+quote: "Removal date: 2026-07-29; Model: zai-org/GLM-4.6; Suggested replacement: zai-org/GLM-5.1"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T15:15:00.784Z

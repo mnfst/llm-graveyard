@@ -1,0 +1,16 @@
+model: qwen/qwen3.5-4b
+title: qwen/qwen3.5-4b stops working
+outcome: fails
+shutdown_on: 2026-06-11
+replacement: Move to Qwen/Qwen3.5-9B, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model qwen/qwen3.5-4b on June 11, 2026. Calls targeting this model fail
+  since that date. Developers using this model must update their integration to continue processing
+  requests.
+migration_guide: Move to Qwen/Qwen3.5-9B, as recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T05:50:04.956Z

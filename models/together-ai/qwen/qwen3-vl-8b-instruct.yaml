@@ -1,0 +1,19 @@
+model: qwen/qwen3-vl-8b-instruct
+title: qwen/qwen3-vl-8b-instruct stops working
+outcome: fails
+shutdown_on: 2026-04-16
+replacement: Move to Qwen/Qwen3.5-9B, recommended by Together AI.
+summary: >-
+  On April 16, 2026, Together AI retired model qwen/qwen3-vl-8b-instruct. Calls targeting this model
+  fail since that date. The retirement affects requests made to api.together.xyz using this
+  identifier.
+migration_guide: Move to Qwen/Qwen3.5-9B, which is recommended by Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-04-16; Model: Qwen/Qwen3-VL-8B-Instruct; Supported by on-demand dedicated
+  endpoints: Yes
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-06T10:02:40.444Z

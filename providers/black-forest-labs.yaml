@@ -1,0 +1,7 @@
+name: Black Forest Labs
+host: api.us1.bfl.ai
+site: https://bfl.ai
+category: inference
+sources:
+  - kind: changelog
+    url: https://docs.bfl.ml/release-notes.md

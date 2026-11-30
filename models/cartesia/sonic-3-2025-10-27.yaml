@@ -1,0 +1,10 @@
+model: sonic-3-2025-10-27
+title: sonic-3-2025-10-27 stops working
+outcome: fails
+shutdown_on: 2026-10-20
+quote: "Model: sonic-3; Snapshots affected: sonic-3-2025-10-27; Sunset date: October 20, 2026"
+source:
+  kind: model_deprecations
+  url: https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes
+published_at: 2026-10-29T10:24:13.173Z
+updated_at: 2026-11-04T14:03:30.963Z

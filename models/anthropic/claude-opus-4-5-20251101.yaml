@@ -1,17 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: anthropic
 model: claude-opus-4-5-20251101
-name: Claude Opus 4.5
-aliases: [claude-opus-4-5]
-description: >-
-  The November 2025 Opus, and the oldest Opus still active. Its earliest
-  retirement date of November 2026 is the nearest of any active Anthropic model —
-  worth noting if it is still the default in your config.
-released_on: 2025-11-01
-earliest_shutdown_on: 2026-11-24
-status: active
-sources:
-  - url: https://platform.claude.com/docs/en/about-claude/model-deprecations
-    title: Anthropic model deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+title: claude-opus-4-5-20251101 stops working
+outcome: fails
+announced_on: 2026-11-23
+shutdown_on: 2027-01-22
+replacement: Move to claude-opus-5-5, recommended by Anthropic.
+summary: >-
+  On January 22, 2027, Anthropic will retire the model claude-opus-4-5-20251101, which was
+  deprecated on November 23, 2026. Calls specifying this model will fail after that date.
+migration_guide: Move to claude-opus-5-5, which is recommended by Anthropic.
+text_by: writer
+quote: >-
+  API model name: claude-opus-4-5-20251101; Current state: Deprecated; Deprecated: November 23,
+  2026; Tentative retirement date: January 22, 2027
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-11-23T23:50:39.222Z
+updated_at: 2026-11-24T00:48:38.656Z

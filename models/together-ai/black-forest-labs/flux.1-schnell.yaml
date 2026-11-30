@@ -1,0 +1,12 @@
+model: black-forest-labs/flux.1-schnell
+title: black-forest-labs/flux.1-schnell stops working
+outcome: fails
+shutdown_on: 2026-08-19
+quote: >-
+  Removal date: 2026-08-19; Model: black-forest-labs/FLUX.1-schnell; Supported by on-demand
+  dedicated endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

@@ -1,0 +1,17 @@
+model: minimax/minimax-m2.7
+title: minimax/minimax-m2.7 stops working
+outcome: fails
+shutdown_on: 2026-11-05
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  Calls to model minimax/minimax-m2.7 fail starting November 5, 2026. OpenRouter retired the model
+  on this day and stopped answering requests sent to it.
+migration_guide: >-
+  OpenRouter stopped serving minimax/minimax-m2.7, so update your configuration to another model it
+  lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-11-04T08:03:00.074Z
+updated_at: 2026-11-05T00:07:25.634Z

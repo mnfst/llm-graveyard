@@ -1,0 +1,10 @@
+model: baai/bge-reranker-v2-m3
+title: baai/bge-reranker-v2-m3 stops working
+outcome: fails
+shutdown_on: 2026-11-26
+quote: "Model ID: baai/bge-reranker-v2-m3; Retirement time: Nov 26, 2026, 16:00 UTC; Replacement model: —"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-11-05T06:08:06.697Z
+updated_at: 2026-11-05T06:08:06.697Z

@@ -1,0 +1,8 @@
+model: deepseek-v4-flash
+title: deepseek-v4-flash is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-10-26T23:37:37.037Z
+updated_at: 2026-10-26T23:37:37.037Z

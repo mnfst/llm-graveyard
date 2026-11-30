@@ -1,0 +1,9 @@
+name: SambaNova Cloud
+host: api.sambanova.ai
+site: https://sambanova.ai
+category: inference
+sources:
+  - kind: model_deprecations
+    url: https://docs.sambanova.ai/docs/en/models/deprecations
+  - kind: models_dev
+    url: https://models.dev/api.json#sambanova

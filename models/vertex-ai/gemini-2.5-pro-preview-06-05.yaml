@@ -1,0 +1,14 @@
+model: gemini-2.5-pro-preview-06-05
+title: gemini-2.5-pro-preview-06-05 stops working
+outcome: fails
+announced_on: 2025-06-17
+shutdown_on: 2025-07-15
+quote: >-
+  Preview endpoint availability and removal: All existing Gemini 2.5 Flash and Pro preview endpoints
+  (listed below) will continue to be available with their current preview pricing until July 15,
+  2025. After this date, these preview endpoints will be shut down.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/docs/release-notes
+published_at: 2026-10-23T15:40:48.165Z
+updated_at: 2026-10-23T15:40:48.165Z

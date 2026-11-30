@@ -1,0 +1,15 @@
+model: mistralai/mistral-nemo-instruct-2407
+title: mistralai/mistral-nemo-instruct-2407 stops working
+outcome: fails
+shutdown_on: 2026-11-04
+replacement: "OVHcloud AI Endpoints stops serving it: move to another model it lists."
+summary: >-
+  On November 4, 2026, OVHcloud AI Endpoints retired the model mistralai/mistral-nemo-instruct-2407.
+  Requests sent to this model fail since that day.
+migration_guide: OVHcloud AI Endpoints stops serving this model, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2
+published_at: 2026-10-26T09:34:38.920Z
+updated_at: 2026-11-04T22:07:24.220Z

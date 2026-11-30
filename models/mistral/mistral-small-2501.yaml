@@ -1,21 +1,17 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: mistral
 model: mistral-small-2501
-name: Mistral Small 3.0
-description: >-
-  The 24B rewrite that reset the Small line in January 2025, dropping the layer
-  count for latency and landing at roughly Llama 3.3 70B quality at a third of
-  the size. It was the model that made "small" mean 24B rather than 22B at
-  Mistral, and it lasted ten months.
-deprecated_on: 2025-11-06
+title: mistral-small-2501 stops working
+outcome: fails
+announced_on: 2025-11-06
 shutdown_on: 2025-11-30
-status: retired
-replacements:
-  - provider: mistral
-    model: mistral-small-4-0-26-03
-    recommended: true
-sources:
-  - url: https://docs.mistral.ai/getting-started/models/models_overview/
-    title: Mistral models overview
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+replacement: "Recommended by Mistral: Mistral Small 4."
+summary: >-
+  Mistral retired the mistral-small-2501 model on November 30, 2025. Calls using model
+  mistral-small-2501 fail since that date. The change took effect following an announcement on
+  November 6, 2025.
+migration_guide: Mistral recommends migrating to Mistral Small 4.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-10-14T20:16:06.656Z
+updated_at: 2026-11-06T19:02:07.897Z

@@ -1,0 +1,12 @@
+model: sonic-2-2025-04-16
+title: sonic-2-2025-04-16 stops working
+outcome: fails
+shutdown_on: 2026-06-01
+quote: >-
+  Model: sonic-2; Snapshots affected: sonic-2-2025-04-16 , sonic-2-2025-05-08 , sonic-2-2025-06-11;
+  Sunsetted languages: it, nl, pl, ru, sv, tr, hi; Sunset date: June 1, 2026
+source:
+  kind: model_deprecations
+  url: https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes
+published_at: 2026-10-29T10:24:13.173Z
+updated_at: 2026-11-04T14:03:30.963Z

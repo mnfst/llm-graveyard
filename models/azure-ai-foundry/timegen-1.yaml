@@ -1,0 +1,18 @@
+model: timegen-1
+title: timegen-1 stops working
+outcome: fails
+shutdown_on: 2026-08-31
+replacement: "Recommended by Microsoft: TimeGPT-1, TimegGPT-2.1."
+summary: >-
+  On August 31, 2026, the model timegen-1 was retired on Azure AI Foundry. Calls targeting this
+  model fail since that date. The retirement affects all requests made to model timegen-1.
+migration_guide: Microsoft recommends migrating to TimeGPT-1 or TimegGPT-2.1.
+text_by: writer
+quote: >-
+  Model: TimeGEN-1; Version: 1; Lifecycle: Deprecated; Retirement date: 2026-08-31; Replacement:
+  TimeGPT-1, TimegGPT-2.1
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-05T11:45:45.978Z

@@ -1,0 +1,8 @@
+model: longcat-2.5-preview-free
+title: longcat-2.5-preview-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-10-22T21:24:25.532Z
+updated_at: 2026-10-22T21:24:25.532Z

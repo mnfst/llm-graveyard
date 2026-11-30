@@ -1,0 +1,15 @@
+model: fastvideo/fastwan-qad-fp8-1.3b
+title: fastvideo/fastwan-qad-fp8-1.3b stops working
+outcome: fails
+shutdown_on: 2026-11-23
+replacement: Move to FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model fastvideo/fastwan-qad-fp8-1.3b on November 23, 2026. Calls specifying
+  this model fail starting on that day.
+migration_guide: Move to FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-11-17T13:36:40.813Z
+updated_at: 2026-11-23T00:48:38.610Z

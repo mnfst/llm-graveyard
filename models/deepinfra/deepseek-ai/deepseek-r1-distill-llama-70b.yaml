@@ -1,0 +1,16 @@
+model: deepseek-ai/deepseek-r1-distill-llama-70b
+title: deepseek-ai/deepseek-r1-distill-llama-70b stops working
+outcome: fails
+shutdown_on: 2026-06-11
+replacement: Move to deepseek-ai/DeepSeek-R1-0528, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model deepseek-ai/deepseek-r1-distill-llama-70b on June 11, 2026. Calls
+  specifying this model fail since that date. The change affects any request routed to that specific
+  model identifier.
+migration_guide: Move to deepseek-ai/DeepSeek-R1-0528, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T05:50:07.502Z

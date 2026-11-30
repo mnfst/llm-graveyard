@@ -1,0 +1,12 @@
+model: gpt-4o-mini
+title: gpt-4o-mini stops working
+outcome: fails
+shutdown_on: 2027-04-14
+quote: >-
+  Model: gpt-4o-mini; Version: 2024-07-18; Lifecycle: Deprecated; Retirement date: 2027-04-14 3;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:28.244Z
+updated_at: 2026-11-04T01:19:54.141Z

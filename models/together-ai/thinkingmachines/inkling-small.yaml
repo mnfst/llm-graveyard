@@ -1,0 +1,19 @@
+model: thinkingmachines/inkling-small
+title: thinkingmachines/inkling-small stops working
+outcome: fails
+shutdown_on: 2026-09-14
+replacement: Move to zai-org/GLM-5.3-Flash, recommended by Together AI.
+summary: >-
+  Together AI retired model thinkingmachines/inkling-small on September 14, 2026. Requests
+  specifying this model fail since that date. The change affects any calls targeting the
+  thinkingmachines/inkling-small model on api.together.xyz.
+migration_guide: Move to zai-org/GLM-5.3-Flash, which is the recommended replacement from Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-09-14; Model: thinkingmachines/Inkling-Small; Recommended replacement:
+  zai-org/GLM-5.3-Flash; Supported by on-demand dedicated endpoints: Yes
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T08:07:53.231Z

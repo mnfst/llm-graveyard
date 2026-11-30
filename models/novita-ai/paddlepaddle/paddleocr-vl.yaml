@@ -1,0 +1,19 @@
+model: paddlepaddle/paddleocr-vl
+title: paddlepaddle/paddleocr-vl stops working
+outcome: fails
+shutdown_on: 2026-01-08
+replacement: Move to qwen/qwen3.6-27b. qwen/qwen3-vl-8b-instruct, named first, stopped working on 2026-07-01.
+summary: >-
+  On January 8, 2026, Novita AI retired the model paddlepaddle/paddleocr-vl. Requests using this
+  model fail since that date. The change affects all calls targeting model paddlepaddle/paddleocr-vl
+  directly.
+migration_guide: >-
+  Move to qwen/qwen3.6-27b. Although qwen/qwen3-vl-8b-instruct was recommended initially, it stopped
+  working on July 1, 2026.
+text_by: writer
+quote: "Deprecated model: paddlepaddle/paddleocr-vl; Recommended alternatives: qwen/qwen3-vl-8b-instruct"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T17:02:19.959Z

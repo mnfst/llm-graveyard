@@ -1,0 +1,18 @@
+model: o4-mini-deep-research-2025-06-26
+title: o4-mini-deep-research-2025-06-26 stops working
+outcome: fails
+shutdown_on: 2026-07-23
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  On July 23, 2026, model o4-mini-deep-research-2025-06-26 was retired and stopped working. Any
+  requests sent to model o4-mini-deep-research-2025-06-26 fail since that date.
+migration_guide: Update your requests to use the recommended replacement, gpt-5.6-sol.
+text_by: writer
+quote: >-
+  Shutdown date: Jul 23, 2026; Affected model or feature: o4-mini-deep-research-2025-06-26 ,
+  o4-mini-deep-research; Listed replacement: gpt-5.6-sol; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:12:10.083Z

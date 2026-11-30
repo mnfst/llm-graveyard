@@ -1,0 +1,19 @@
+model: gpt-audio-2025-08-28
+title: gpt-audio-2025-08-28 stops working
+outcome: fails
+shutdown_on: 2027-01-20
+replacement: Move to gpt-audio-1.5, recommended by OpenAI.
+summary: >-
+  Requests to model gpt-audio-2025-08-28 will fail starting on January 20, 2027. OpenAI has
+  deprecated the model and scheduled it for shutdown on that day. Calls using this specific model
+  identifier will not be redirected and will stop working.
+migration_guide: Switch to gpt-audio-1.5, which OpenAI lists as the recommended replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 20, 2027; Affected model: gpt-audio , gpt-audio-2025-08-28; Status: Deprecated;
+  Recommended replacement: gpt-audio-1.5; Notice date: Jul 20, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-24T01:56:21.417Z
+updated_at: 2026-11-13T18:12:32.572Z

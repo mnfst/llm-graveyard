@@ -1,0 +1,19 @@
+model: o4-mini-2025-04-16
+title: o4-mini-2025-04-16 stops working
+outcome: fails
+shutdown_on: 2026-10-23
+replacement: Move to gpt-5.6-terra, recommended by OpenAI.
+summary: >-
+  On October 23, 2026, OpenAI retired model o4-mini-2025-04-16. Calls requesting this model fail
+  since that date. The change affects any requests sent to model o4-mini-2025-04-16, with the
+  shutdown also listing o4-mini.
+migration_guide: Move to gpt-5.6-terra, which is recommended by OpenAI as the replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Oct 23, 2026; Affected model or feature: o4-mini-2025-04-16 , o4-mini; Listed
+  replacement: gpt-5.6-terra; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T19:12:28.999Z

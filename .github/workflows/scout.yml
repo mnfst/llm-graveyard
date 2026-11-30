@@ -1,0 +1,75 @@
+name: Scout import
+
+# Every day: read the scout's snapshot, merge it into the catalogue without
+# overwriting a person's edits, and open a pull request. It merges by itself
+# when nothing needs a person's eye (no conflict, nothing left untouched).
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+    inputs:
+      allow_removals:
+        description: "Accept an import that removes many of a provider's models"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: scout-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # a token of its own lets the pull request run CI; the default one cannot
+          token: ${{ secrets.SCOUT_PR_TOKEN || github.token }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - run: npm ci
+
+      - name: Import the snapshot
+        env:
+          OKAPI_SNAPSHOT_TOKEN: ${{ secrets.OKAPI_SNAPSHOT_TOKEN }}
+          OKAPI_SNAPSHOT_URL: ${{ vars.OKAPI_SNAPSHOT_URL }}
+        run: |
+          npm run scout:import -- --report "$RUNNER_TEMP/report.md" --result "$RUNNER_TEMP/result.json" \
+            ${{ inputs.allow_removals && '--allow-removals' || '' }}
+          echo "needs_review=$(node -p "require('$RUNNER_TEMP/result.json').needsReview")" >> "$GITHUB_OUTPUT"
+        id: import
+
+      - run: npm run validate
+      - run: npm test
+      - run: npm run build
+
+      - name: Open or update the pull request
+        id: pr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.SCOUT_PR_TOKEN || github.token }}
+          branch: automation/scout-import
+          add-paths: |
+            models
+            providers
+            logos
+            .scout
+          commit-message: "data: scout import"
+          title: "data: scout import"
+          body-path: ${{ runner.temp }}/report.md
+          labels: data
+
+      - name: Merge when nothing needs a person
+        if: steps.pr.outputs.pull-request-number && steps.import.outputs.needs_review == 'false'
+        env:
+          GH_TOKEN: ${{ secrets.SCOUT_PR_TOKEN || github.token }}
+        run: gh pr merge "${{ steps.pr.outputs.pull-request-number }}" --squash --auto

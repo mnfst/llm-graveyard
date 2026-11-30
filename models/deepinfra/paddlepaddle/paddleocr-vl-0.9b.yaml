@@ -1,0 +1,15 @@
+model: paddlepaddle/paddleocr-vl-0.9b
+title: paddlepaddle/paddleocr-vl-0.9b stops working
+outcome: fails
+shutdown_on: 2026-05-07
+replacement: Move to google/gemma-4-31B-it, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the paddlepaddle/paddleocr-vl-0.9b model on May 7, 2026. Calls specifying model
+  paddlepaddle/paddleocr-vl-0.9b fail since that date.
+migration_guide: Move to google/gemma-4-31B-it, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T08:56:41.783Z

@@ -1,0 +1,15 @@
+model: nvidia/llama-3.3-nemotron-super-49b-v1.5
+title: nvidia/llama-3.3-nemotron-super-49b-v1.5 stops working
+outcome: fails
+shutdown_on: 2026-07-17
+replacement: Move to nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model nvidia/llama-3.3-nemotron-super-49b-v1.5 on July 17, 2026. Calls
+  targeting this model fail since that date.
+migration_guide: Move to nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T23:50:01.586Z

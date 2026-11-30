@@ -1,0 +1,17 @@
+model: google/gemma-3-270m
+title: google/gemma-3-270m stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to Qwen/Qwen3.5-4B, recommended by Together AI.
+summary: >-
+  On July 29, 2026, Together AI retired model google/gemma-3-270m. Calls targeting this model fail
+  since that date. The removal took effect on api.together.xyz across all integrations using this
+  identifier.
+migration_guide: Move to Qwen/Qwen3.5-4B, which is recommended by Together AI as the replacement.
+text_by: writer
+quote: "Removal date: 2026-07-29; Model: google/gemma-3-270m; Suggested replacement: Qwen/Qwen3.5-4B"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-19T15:50:15.695Z

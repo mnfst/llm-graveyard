@@ -1,0 +1,23 @@
+model: gpt-5.3-chat
+title: gpt-5.3-chat stops working
+outcome: fails
+shutdown_on: 2026-06-29
+replacement: >-
+  gpt-chat-latest, named first, stopped working on 2026-11-17. No replacement that holds is named
+  yet.
+summary: >-
+  Calls to model gpt-5.3-chat fail since June 29, 2026. The model reached its retirement date on
+  that day and was shut down. Requests targeting version 2026-03-03 of this model are no longer
+  answered.
+migration_guide: >-
+  The initial replacement gpt-chat-latest stopped working on November 17, 2026. No replacement that
+  holds is named yet.
+text_by: writer
+quote: >-
+  Model: gpt-5.3-chat; Version: 2026-03-03; Lifecycle: Retired; Retirement date: 2026-06-29;
+  Replacement: gpt-chat-latest
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-18T13:25:15.350Z

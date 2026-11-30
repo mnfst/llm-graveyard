@@ -1,0 +1,19 @@
+model: claude-opus-4-1-latest
+title: claude-opus-4-1-latest stops working
+outcome: fails
+announced_on: 2026-06-05
+shutdown_on: 2026-08-05
+replacement: Move to claude-opus-4-8, recommended by Anthropic.
+summary: >-
+  Requests using model claude-opus-4-1-latest fail since August 5, 2026. The model was deprecated on
+  June 5, 2026, and is now retired. Any API calls targeting this model identifier no longer succeed.
+migration_guide: Move to claude-opus-4-8, which Anthropic recommends as the replacement.
+text_by: writer
+quote: >-
+  API model name: claude-opus-4-1-20250805; Current state: Retired; Deprecated: June 5, 2026;
+  Tentative retirement date: August 5, 2026
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-10-19T22:50:11.676Z
+updated_at: 2026-11-05T12:45:56.513Z

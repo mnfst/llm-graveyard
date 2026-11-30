@@ -1,0 +1,20 @@
+model: imagen-4.0-fast-generate-preview-05-20
+title: imagen-4.0-fast-generate-preview-05-20 is deprecated
+outcome: fails
+announced_on: 2026-02-17
+shutdown_on: 2026-03-19
+replacement: We recommend updating your model endpoints before March 19, 2026, to avoid service disruption.
+summary: >-
+  On March 19, 2026, the model imagen-4.0-fast-generate-preview-05-20 was retired. Requests
+  targeting this model fail since that day. The deprecation was initially announced on February 17,
+  2026.
+migration_guide: Update your model endpoints to use imagen-4.0-generate-001 or gemini-2.5-flash-image.
+text_by: writer
+quote: >-
+  | `imagen-4.0-fast-generate-preview-05-20` | `imagen-4.0-generate-001` or `gemini-2.5-flash-image`
+  |
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/docs/release-notes
+published_at: 2026-11-02T22:42:58.131Z
+updated_at: 2026-11-06T14:02:27.151Z

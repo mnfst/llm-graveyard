@@ -1,0 +1,15 @@
+model: kimi-k2
+title: kimi-k2 stops working
+outcome: fails
+shutdown_on: 2026-05-25
+replacement: Move to kimi-k3.1-pro, recommended by Moonshot AI.
+summary: >-
+  Moonshot AI retired model kimi-k2 on May 25, 2026. Calls specifying model kimi-k2 fail since that
+  date. Any request using this identifier no longer receives responses.
+migration_guide: Move to kimi-k3.1-pro, as recommended by Moonshot AI.
+text_by: writer
+source:
+  kind: model_deprecations
+  url: https://platform.kimi.ai/docs/models.md
+published_at: 2026-10-19T18:50:21.972Z
+updated_at: 2026-11-06T06:49:59.667Z

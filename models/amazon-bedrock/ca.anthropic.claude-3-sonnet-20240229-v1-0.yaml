@@ -1,0 +1,15 @@
+model: ca.anthropic.claude-3-sonnet-20240229-v1:0
+title: ca.anthropic.claude-3-sonnet-20240229-v1:0 stops working
+outcome: fails
+announced_on: 2026-10-10
+shutdown_on: 2026-11-13
+quote: >-
+  Model provider: Anthropic; Model name: Claude 3 Sonnet; Model ID:
+  anthropic.claude-3-sonnet-20240229-v1:0; Regions: ap-south-1, ap-southeast-1, eu-west-2; Legacy
+  date: October 10, 2026; EOL date: November 13, 2026; Public extended access start date: October
+  10, 2026
+source:
+  kind: model_deprecations
+  url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
+published_at: 2026-10-19T18:50:00.843Z
+updated_at: 2026-11-04T04:15:31.652Z

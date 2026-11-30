@@ -1,0 +1,22 @@
+model: llama-3.3-70b-versatile
+title: llama-3.3-70b-versatile stops working on free and developer tiers
+outcome: fails
+shutdown_on: 2026-08-16
+scope: free and developer tiers
+replacement: Move to openai/gpt-oss-120b. qwen/qwen3.6-27b, also named, stopped working on 2026-09-14.
+summary: >-
+  Calls to model llama-3.3-70b-versatile fail on free and developer tiers since August 16, 2026.
+  Groq shut down access to the model on that day for these tiers, causing requests using it to fail
+  rather than redirect to a newer model.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. The other recommended replacement, qwen/qwen3.6-27b, stopped working
+  on September 14, 2026.
+text_by: writer
+quote: >-
+  Deprecated Model: llama-3.3-70b-versatile; Shutdown Date: 08/16/26; Recommended Replacement Model
+  ID: openai/gpt-oss-120b or qwen/qwen3.6-27b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-05T12:45:42.088Z

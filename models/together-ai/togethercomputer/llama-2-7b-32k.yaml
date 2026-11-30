@@ -1,0 +1,12 @@
+model: togethercomputer/llama-2-7b-32k
+title: togethercomputer/llama-2-7b-32k stops working
+outcome: fails
+shutdown_on: 2024-08-22
+quote: >-
+  Removal date: 2024-08-22; Model: togethercomputer/LLaMA-2-7B-32K; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

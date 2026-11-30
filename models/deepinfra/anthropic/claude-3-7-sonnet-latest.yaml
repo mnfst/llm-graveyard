@@ -1,0 +1,15 @@
+model: anthropic/claude-3-7-sonnet-latest
+title: anthropic/claude-3-7-sonnet-latest stops working
+outcome: fails
+shutdown_on: 2026-05-20
+replacement: Move to anthropic/claude-sonnet-4-6, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the anthropic/claude-3-7-sonnet-latest model on May 20, 2026. Calls specifying
+  model anthropic/claude-3-7-sonnet-latest fail since that date.
+migration_guide: Move to anthropic/claude-sonnet-4-6, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T07:49:57.990Z

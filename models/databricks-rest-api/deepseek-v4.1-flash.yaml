@@ -1,0 +1,11 @@
+model: DeepSeek V4.1 Flash
+title: DeepSeek V4.1 Flash stops working
+outcome: fails
+quote: DeepSeek V4.1 Flash is scheduled for retirement
+source:
+  kind: changelog
+  url: https://docs.databricks.com/aws/en/release-notes/product/
+shortfall:
+  - no_migration
+published_at: 2026-11-04T18:05:51.078Z
+updated_at: 2026-11-04T18:05:51.078Z

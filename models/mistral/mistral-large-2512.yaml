@@ -1,0 +1,16 @@
+model: mistral-large-2512
+title: mistral-large-2512 stops working
+outcome: fails
+announced_on: 2026-10-31
+shutdown_on: 2027-04-30
+replacement: "Recommended by Mistral: Mistral Large 4."
+summary: >-
+  On April 30, 2027, the mistral-large-2512 model will be retired. Calls targeting model
+  mistral-large-2512 will fail after this date. Mistral announced this change on October 31, 2026.
+migration_guide: Mistral recommends migrating to Mistral Large 4.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-10-31T02:21:02.793Z
+updated_at: 2026-11-01T07:42:09.791Z

@@ -1,0 +1,15 @@
+model: cognitivecomputations/dolphin-2.9.1-llama-3-70b
+title: cognitivecomputations/dolphin-2.9.1-llama-3-70b stops working
+outcome: fails
+shutdown_on: 2024-10-10
+replacement: Move to Qwen/Qwen2.5-72B-Instruct, recommended by DeepInfra.
+summary: >-
+  On October 10, 2024, DeepInfra retired model cognitivecomputations/dolphin-2.9.1-llama-3-70b.
+  Calls requesting this model now fail.
+migration_guide: Move to Qwen/Qwen2.5-72B-Instruct, recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-10-25T04:32:50.939Z

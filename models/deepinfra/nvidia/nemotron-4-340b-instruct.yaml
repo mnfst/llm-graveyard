@@ -1,0 +1,16 @@
+model: nvidia/nemotron-4-340b-instruct
+title: nvidia/nemotron-4-340b-instruct stops working
+outcome: fails
+shutdown_on: 2026-11-02
+replacement: Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model nvidia/nemotron-4-340b-instruct on November 2, 2026. Calls specifying
+  model nvidia/nemotron-4-340b-instruct fail since that day. Requests sent to this model no longer
+  receive responses.
+migration_guide: Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-04T22:07:45.817Z

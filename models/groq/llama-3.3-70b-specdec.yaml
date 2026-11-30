@@ -1,0 +1,22 @@
+model: llama-3.3-70b-specdec
+title: llama-3.3-70b-specdec stops working
+outcome: fails
+shutdown_on: 2025-04-14
+replacement: >-
+  Move to openai/gpt-oss-120b. meta-llama/llama-4-scout-17b-16e-instruct, named first, stopped
+  working on 2026-07-17. llama-3.3-70b-versatile, named first, stopped working on 2026-08-16.
+summary: >-
+  Calls to model llama-3.3-70b-specdec fail since April 14, 2025, when Groq shut down the model.
+  Requests targeting this identifier are no longer served.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. The earlier alternatives meta-llama/llama-4-scout-17b-16e-instruct
+  and llama-3.3-70b-versatile stopped working on July 17, 2026, and August 16, 2026, respectively.
+text_by: writer
+quote: >-
+  Deprecated Model: llama-3.3-70b-specdec; Shutdown Date: 04/14/25; Recommended Replacement Model
+  ID: meta-llama/llama-4-scout-17b-16e-instruct llama-3.3-70b-versatile
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T03:33:49.966Z

@@ -1,0 +1,18 @@
+model: grok-3
+title: grok-3 stops working
+outcome: fails
+shutdown_on: 2026-05-01
+replacement: grok-4, named first, stops working on 2027-01-31. No replacement that holds is named yet.
+summary: >-
+  The grok-3 model was retired on May 1, 2026. Calls specifying model grok-3 fail since that date.
+  The model lifecycle reached retired status on the specified retirement day.
+migration_guide: >-
+  Migrate to grok-4, which is named as the replacement. Note that grok-4 stops working on January
+  31, 2027, and no replacement that holds is named yet.
+text_by: writer
+quote: "Model: grok-3; Version: 1; Lifecycle: Retired; Retirement date: 2026-05-01; Replacement: grok-4"
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-06T08:56:54.906Z

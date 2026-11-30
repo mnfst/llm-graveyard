@@ -1,0 +1,22 @@
+model: moonshotai/kimi-k2-instruct-0905
+title: moonshotai/kimi-k2-instruct-0905 stops working
+outcome: fails
+shutdown_on: 2026-03-06
+replacement: >-
+  moonshotai/kimi-k2.6, named first, stopped working on 2026-08-19. No replacement that holds is
+  named yet.
+summary: >-
+  On March 6, 2026, Together AI retired model moonshotai/kimi-k2-instruct-0905. Requests specifying
+  this model fail since that date. Dedicated endpoints also do not support it.
+migration_guide: >-
+  The previously named replacement moonshotai/kimi-k2.6 stopped working on August 19, 2026. No
+  replacement that holds is named yet.
+text_by: writer
+quote: >-
+  Removal date: 2026-03-06; Model: moonshotai/Kimi-K2-Instruct-0905; Supported by on-demand
+  dedicated endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-06T15:02:12.557Z
