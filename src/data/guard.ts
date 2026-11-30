@@ -5,7 +5,7 @@
 // know the page changed. The scout's own import skips this (SCOUT_IMPORT=1).
 import { execFileSync } from "node:child_process";
 import yaml from "js-yaml";
-import { same } from "./files.js";
+import { META_FILE, same } from "./files.js";
 
 const git = (args: string[]) =>
   execFileSync("git", args, { encoding: "utf8", maxBuffer: 256 * 1024 * 1024 });
@@ -29,11 +29,21 @@ const facts = ({ updated_at: _stamp, ...rest }: Fields) => rest;
 export function staleStamp(path: string, before: string, after: string): string | null {
   const a = parse(before);
   const b = parse(after);
-  if (same(facts(a), facts(b))) return null;
+  // a file from before this schema has no stamp to move: nothing to hold it to
+  if (a.updated_at === undefined || same(facts(a), facts(b))) return null;
   const moved = Date.parse(String(b.updated_at)) > Date.parse(String(a.updated_at));
   return moved
     ? null
     : `${path}: its facts changed, so set updated_at to now (it still says ${String(a.updated_at)})`;
+}
+
+function exists(read: () => string): boolean {
+  try {
+    read();
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 /** Every problem of the changes since `base`. */
@@ -42,10 +52,12 @@ export function guard(
   read = (ref: string, path: string) => git(["show", `${ref}:${path}`]),
 ): string[] {
   const problems: string[] = [];
+  // a base without the scout's memory predates it: this change is the one that brings it
+  const hasMemory = exists(() => read(base, META_FILE));
   for (const { status, path } of changedFiles(base)) {
-    if (path.startsWith(".scout/"))
-      problems.push(`${path}: .scout/ is the scout's memory, never edited by hand`);
-    else if (status === "M" && /^models\/.+\.yaml$/.test(path)) {
+    if (path.startsWith(".scout/")) {
+      if (hasMemory) problems.push(`${path}: .scout/ is the scout's memory, never edited by hand`);
+    } else if (status === "M" && /^models\/.+\.yaml$/.test(path)) {
       const problem = staleStamp(path, read(base, path), read("HEAD", path));
       if (problem) problems.push(problem);
     }

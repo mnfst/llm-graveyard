@@ -23,6 +23,10 @@ describe("staleStamp", () => {
       ),
     ).toBeNull();
   });
+
+  it("does not judge a file written before the schema had updated_at", () => {
+    expect(staleStamp("f", "model: gpt-4\nstatus: retired\n", before)).toBeNull();
+  });
 });
 
 describe("parseIntro", () => {
