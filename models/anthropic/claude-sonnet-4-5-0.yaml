@@ -5,9 +5,10 @@ announced_on: 2026-09-30
 shutdown_on: 2026-11-30
 replacement: Move to claude-sonnet-5-5, recommended by Anthropic.
 summary: >-
-  On November 30, 2026, calls to model claude-sonnet-4-5-0 will fail. The model was deprecated on
-  September 30, 2026, and will be retired on that date.
-migration_guide: Move to claude-sonnet-5-5, recommended by Anthropic.
+  Model claude-sonnet-4-5-0 was retired on November 30, 2026. This change impacts calls using model
+  claude-sonnet-4-5-0, which was deprecated on September 30, 2026. Requests specifying this model
+  fail starting today.
+migration_guide: Move to claude-sonnet-5-5, which is recommended by Anthropic.
 text_by: writer
 quote: >-
   API model name: claude-sonnet-4-5-20250929; Current state: Deprecated; Deprecated: September 30,
@@ -16,4 +17,4 @@ source:
   kind: model_deprecations
   url: https://platform.claude.com/docs/en/about-claude/model-deprecations
 published_at: 2026-10-19T22:50:11.676Z
-updated_at: 2026-11-04T10:01:42.692Z
+updated_at: 2026-11-30T00:41:24.818Z

@@ -3,18 +3,18 @@ title: google/gemma-3-12b-it stops working
 outcome: fails
 shutdown_on: 2026-01-08
 replacement: >-
-  google/gemma-3-27b-it, named first, stops working on 2026-11-26. No replacement that holds is
+  google/gemma-3-27b-it, named first, stopped working on 2026-11-26. No replacement that holds is
   named yet.
 summary: >-
   Calls to model google/gemma-3-12b-it fail since January 8, 2026. Novita AI retired the model on
-  that day, causing requests targeting it to fail.
+  that date, meaning requests using this identifier no longer work and receive an error.
 migration_guide: >-
-  The recommended alternative google/gemma-3-27b-it stops working on November 26, 2026. No permanent
-  replacement has been named yet.
+  The recommended alternative google/gemma-3-27b-it stopped working on November 26, 2026. No
+  replacement that holds is named yet.
 text_by: writer
 quote: "Deprecated model: google/gemma-3-12b-it; Recommended alternatives: google/gemma-3-27b-it"
 source:
   kind: model_index
   url: https://novita.ai/docs/llms-full.txt#deprecation-notice
 published_at: 2026-10-19T18:50:26.292Z
-updated_at: 2026-11-06T17:02:16.971Z
+updated_at: 2026-11-28T00:41:25.662Z

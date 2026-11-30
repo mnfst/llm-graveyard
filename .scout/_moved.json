@@ -3768,14 +3768,6 @@
     "to": "/models/vertex-ai/codestral-24.05/"
   },
   {
-    "from": "/models/vertex-ai-2/deepseek-ai/deepseek-v3.1-maas/",
-    "to": "/models/vertex-ai/deepseek-ai/deepseek-v3.1-maas/"
-  },
-  {
-    "from": "/models/vertex-ai-2/deepseek-ai/deepseek-v3.2-maas/",
-    "to": "/models/vertex-ai/deepseek-ai/deepseek-v3.2-maas/"
-  },
-  {
     "from": "/models/vertex-ai-2/deepseek-ocr-maas/",
     "to": "/models/vertex-ai/deepseek-ocr-maas/"
   },
@@ -4012,10 +4004,6 @@
     "to": "/models/vertex-ai/medlm/"
   },
   {
-    "from": "/models/vertex-ai-2/meta/llama-3.3-70b-instruct-maas/",
-    "to": "/models/vertex-ai/meta/llama-3.3-70b-instruct-maas/"
-  },
-  {
     "from": "/models/vertex-ai-2/minimax-m2-maas/",
     "to": "/models/vertex-ai/minimax-m2-maas/"
   },
@@ -4028,24 +4016,12 @@
     "to": "/models/vertex-ai/mistral-nemo/"
   },
   {
-    "from": "/models/vertex-ai-2/moonshotai/kimi-k2-thinking-maas/",
-    "to": "/models/vertex-ai/moonshotai/kimi-k2-thinking-maas/"
-  },
-  {
     "from": "/models/vertex-ai-2/multilingual-e5-large-instruct-maas/",
     "to": "/models/vertex-ai/multilingual-e5-large-instruct-maas/"
   },
   {
     "from": "/models/vertex-ai-2/multilingual-e5-small-maas/",
     "to": "/models/vertex-ai/multilingual-e5-small-maas/"
-  },
-  {
-    "from": "/models/vertex-ai-2/openai/gpt-oss-20b-maas/",
-    "to": "/models/vertex-ai/openai/gpt-oss-20b-maas/"
-  },
-  {
-    "from": "/models/vertex-ai-2/qwen/qwen3-235b-a22b-instruct-2507-maas/",
-    "to": "/models/vertex-ai/qwen/qwen3-235b-a22b-instruct-2507-maas/"
   },
   {
     "from": "/models/vertex-ai-2/qwen3-235b-a22b-instruct-2507-maas/",
@@ -4114,13 +4090,5 @@
   {
     "from": "/models/vertex-ai-2/xai/grok-4.1-fast-reasoning/",
     "to": "/models/vertex-ai/xai/grok-4.1-fast-reasoning/"
-  },
-  {
-    "from": "/models/vertex-ai-2/zai-org/glm-4.7-maas/",
-    "to": "/models/vertex-ai/zai-org/glm-4.7-maas/"
-  },
-  {
-    "from": "/models/vertex-ai-2/zai-org/glm-5-maas/",
-    "to": "/models/vertex-ai/zai-org/glm-5-maas/"
   }
 ]

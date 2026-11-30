@@ -1,0 +1,18 @@
+model: Tencent/Hunyuan-A52B-Instruct
+title: Tencent/Hunyuan-A52B-Instruct model stops working
+outcome: fails
+announced_on: 2024-11-14
+shutdown_on: 2024-12-13
+replacement: It is recommended to migrate to other models available on the platform as soon as possible.
+summary: >-
+  On December 13, 2024, SiliconFlow retired the Tencent/Hunyuan-A52B-Instruct model. Calls targeting
+  model Tencent/Hunyuan-A52B-Instruct fail since that date. The change was previously announced on
+  November 14, 2024.
+migration_guide: Migrate your calls to other models available on the platform.
+text_by: writer
+quote: Tencent/Hunyuan-A52B-Instruct
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-11-28T11:42:41.519Z
+updated_at: 2026-11-28T12:41:23.344Z

@@ -1,0 +1,8 @@
+model: nvidia/cosmos-transfer2_5-2b
+title: nvidia/cosmos-transfer2_5-2b is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#nvidia
+published_at: 2026-11-29T23:42:10.768Z
+updated_at: 2026-11-29T23:42:10.768Z

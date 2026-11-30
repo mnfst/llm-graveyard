@@ -1,0 +1,18 @@
+model: deepseek-ai/DeepSeek-V2-Chat
+title: deepseek-ai/DeepSeek-V2-Chat stops working
+outcome: fails
+announced_on: 2024-12-05
+shutdown_on: 2024-12-19
+replacement: It is recommended to migrate to other models available on the platform as soon as possible.
+summary: >-
+  SiliconFlow retired the model deepseek-ai/DeepSeek-V2-Chat on December 19, 2024. Requests
+  targeting this model fail since that date. The change took effect following an announcement on
+  December 5, 2024.
+migration_guide: Migrate requests to other models available on the platform as soon as possible.
+text_by: writer
+quote: "- deepseek-ai/DeepSeek-V2-Chat"
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-11-30T13:25:02.210Z
+updated_at: 2026-11-30T14:23:35.291Z

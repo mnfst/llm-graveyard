@@ -1,0 +1,8 @@
+model: zai-org/glm-5.2-fast
+title: zai-org/glm-5.2-fast is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#baseten
+published_at: 2026-11-29T10:42:27.252Z
+updated_at: 2026-11-29T10:42:27.252Z

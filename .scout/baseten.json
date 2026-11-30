@@ -1,0 +1,87 @@
+{
+  "logo": "00f06ed2998f0896ff7d74f6162086a5b1bfec1f6aa0a415a5c3c81c0d1e112c",
+  "models": {
+    "deepseek-ai/deepseek-v4-flash-0731": {
+      "model": "deepseek-ai/deepseek-v4-flash-0731",
+      "outcome": "fails",
+      "published_at": "2026-11-29T10:42:27.252Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#baseten"
+      },
+      "title": "deepseek-ai/deepseek-v4-flash-0731 is deprecated",
+      "updated_at": "2026-11-29T10:42:27.252Z"
+    },
+    "deepseek-ai/deepseek-v4.1-flash": {
+      "model": "deepseek-ai/deepseek-v4.1-flash",
+      "outcome": "fails",
+      "published_at": "2026-11-29T10:42:27.252Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#baseten"
+      },
+      "title": "deepseek-ai/deepseek-v4.1-flash is deprecated",
+      "updated_at": "2026-11-29T10:42:27.252Z"
+    },
+    "deepseek-ai/deepseek-v4.1-flash-fast": {
+      "model": "deepseek-ai/deepseek-v4.1-flash-fast",
+      "outcome": "fails",
+      "published_at": "2026-11-29T10:42:27.252Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#baseten"
+      },
+      "title": "deepseek-ai/deepseek-v4.1-flash-fast is deprecated",
+      "updated_at": "2026-11-29T10:42:27.252Z"
+    },
+    "nvidia/nvidia-nemotron-3-ultra-550b-a55b": {
+      "model": "nvidia/nvidia-nemotron-3-ultra-550b-a55b",
+      "outcome": "fails",
+      "published_at": "2026-11-29T10:42:27.252Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#baseten"
+      },
+      "title": "nvidia/nvidia-nemotron-3-ultra-550b-a55b is deprecated",
+      "updated_at": "2026-11-29T10:42:27.252Z"
+    },
+    "openai/gpt-oss-120b": {
+      "model": "openai/gpt-oss-120b",
+      "outcome": "fails",
+      "published_at": "2026-11-29T10:42:27.252Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#baseten"
+      },
+      "title": "openai/gpt-oss-120b is deprecated",
+      "updated_at": "2026-11-29T10:42:27.252Z"
+    },
+    "zai-org/glm-5.2-fast": {
+      "model": "zai-org/glm-5.2-fast",
+      "outcome": "fails",
+      "published_at": "2026-11-29T10:42:27.252Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#baseten"
+      },
+      "title": "zai-org/glm-5.2-fast is deprecated",
+      "updated_at": "2026-11-29T10:42:27.252Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "inference.baseten.co",
+    "name": "Baseten",
+    "site": "https://baseten.co",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.baseten.co/inference/model-apis/deprecation"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#baseten"
+      }
+    ]
+  }
+}

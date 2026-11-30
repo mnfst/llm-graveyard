@@ -282,28 +282,6 @@
       "title": "Codestral (24.05) is deprecated",
       "updated_at": "2026-10-23T15:40:48.165Z"
     },
-    "deepseek-ai/deepseek-v3.1-maas": {
-      "model": "deepseek-ai/deepseek-v3.1-maas",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:20.608Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#google-vertex"
-      },
-      "title": "deepseek-ai/deepseek-v3.1-maas is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
-    },
-    "deepseek-ai/deepseek-v3.2-maas": {
-      "model": "deepseek-ai/deepseek-v3.2-maas",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:20.608Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#google-vertex"
-      },
-      "title": "deepseek-ai/deepseek-v3.2-maas is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
-    },
     "deepseek-ocr-maas": {
       "announced_on": "2026-07-21",
       "migration_guide": "Google recommends to Self-deploy DeepSeek-OCR on Model Garden.",
@@ -1292,17 +1270,6 @@
       "title": "MedLM stops working",
       "updated_at": "2026-10-29T19:29:55.482Z"
     },
-    "meta/llama-3.3-70b-instruct-maas": {
-      "model": "meta/llama-3.3-70b-instruct-maas",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:20.608Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#google-vertex"
-      },
-      "title": "meta/llama-3.3-70b-instruct-maas is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
-    },
     "minimax-m2-maas": {
       "announced_on": "2026-07-21",
       "migration_guide": "Google recommends that you self-deploy MiniMax M2 on Model Garden.",
@@ -1353,17 +1320,6 @@
       "title": "Mistral Nemo is deprecated",
       "updated_at": "2026-10-23T15:40:48.165Z"
     },
-    "moonshotai/kimi-k2-thinking-maas": {
-      "model": "moonshotai/kimi-k2-thinking-maas",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:20.608Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#google-vertex"
-      },
-      "title": "moonshotai/kimi-k2-thinking-maas is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
-    },
     "multilingual-e5-large-instruct-maas": {
       "announced_on": "2026-07-21",
       "migration_guide": "Google recommends using Self-deploy E5 Text Embedding on Model Garden as the alternative.",
@@ -1399,28 +1355,6 @@
       "text_by": "writer",
       "title": "multilingual-e5-small-maas stops working",
       "updated_at": "2026-11-05T02:07:28.400Z"
-    },
-    "openai/gpt-oss-20b-maas": {
-      "model": "openai/gpt-oss-20b-maas",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:20.608Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#google-vertex"
-      },
-      "title": "openai/gpt-oss-20b-maas is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
-    },
-    "qwen/qwen3-235b-a22b-instruct-2507-maas": {
-      "model": "qwen/qwen3-235b-a22b-instruct-2507-maas",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:20.608Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#google-vertex"
-      },
-      "title": "qwen/qwen3-235b-a22b-instruct-2507-maas is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
     },
     "qwen3-235b-a22b-instruct-2507-maas": {
       "announced_on": "2026-07-21",
@@ -1693,28 +1627,6 @@
         "url": "https://models.dev/api.json#google-vertex"
       },
       "title": "xai/grok-4.1-fast-reasoning is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
-    },
-    "zai-org/glm-4.7-maas": {
-      "model": "zai-org/glm-4.7-maas",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:20.608Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#google-vertex"
-      },
-      "title": "zai-org/glm-4.7-maas is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
-    },
-    "zai-org/glm-5-maas": {
-      "model": "zai-org/glm-5-maas",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:20.608Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#google-vertex"
-      },
-      "title": "zai-org/glm-5-maas is deprecated",
       "updated_at": "2026-10-19T18:50:20.608Z"
     }
   },

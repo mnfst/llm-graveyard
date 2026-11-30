@@ -122,6 +122,17 @@
       "title": "nvidia/cosmos-reason2-8b is deprecated",
       "updated_at": "2026-10-21T20:23:32.340Z"
     },
+    "nvidia/cosmos-transfer2_5-2b": {
+      "model": "nvidia/cosmos-transfer2_5-2b",
+      "outcome": "fails",
+      "published_at": "2026-11-29T23:42:10.768Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#nvidia"
+      },
+      "title": "nvidia/cosmos-transfer2_5-2b is deprecated",
+      "updated_at": "2026-11-29T23:42:10.768Z"
+    },
     "nvidia/llama-nemotron-embed-vl-1b-v2": {
       "model": "nvidia/llama-nemotron-embed-vl-1b-v2",
       "outcome": "fails",

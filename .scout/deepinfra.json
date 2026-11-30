@@ -1774,7 +1774,7 @@
       "updated_at": "2026-11-04T22:07:45.817Z"
     },
     "nvidia/nemotron-content-safety-3.5": {
-      "migration_guide": "DeepInfra stops serving it, so you must move to another model it lists.",
+      "migration_guide": "DeepInfra stopped serving nvidia/nemotron-content-safety-3.5. You must move to another model that DeepInfra lists.",
       "model": "nvidia/nemotron-content-safety-3.5",
       "outcome": "fails",
       "published_at": "2026-11-23T18:49:20.253Z",
@@ -1784,10 +1784,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire the model nvidia/nemotron-content-safety-3.5 on November 30, 2026. Any calls specifying this model will fail after that day.",
+      "summary": "DeepInfra retired model nvidia/nemotron-content-safety-3.5 on November 30, 2026. Calls targeting this model fail as of that date. Requests must point to an active offering to continue functioning.",
       "text_by": "writer",
       "title": "nvidia/nemotron-content-safety-3.5 stops working",
-      "updated_at": "2026-11-23T19:48:39.583Z"
+      "updated_at": "2026-11-30T00:41:27.312Z"
     },
     "nvidia/nvidia-nemotron-3-ultra-550b-a55b-bf16": {
       "migration_guide": "DeepInfra recommends moving to nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B.",
@@ -2737,17 +2737,20 @@
       "updated_at": "2026-11-04T23:07:34.366Z"
     },
     "tencent/hy3": {
+      "migration_guide": "Move to tencent/Hy4, which is recommended by DeepInfra.",
       "model": "tencent/hy3",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to tencent/hy4. tencent/hy4-preview, named first, stops working on 2026-11-27.",
-      "shutdown_on": "2026-10-08",
+      "replacement": "Move to tencent/Hy4, recommended by DeepInfra.",
+      "shutdown_on": "2026-11-27",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
+      "summary": "DeepInfra retired the model tencent/hy3 on November 27, 2026. Requests calling model tencent/hy3 fail starting today. Any integrations relying on this identifier must be updated to continue functioning.",
+      "text_by": "writer",
       "title": "tencent/hy3 stops working",
-      "updated_at": "2026-11-22T17:49:44.006Z"
+      "updated_at": "2026-11-27T22:41:22.902Z"
     },
     "tencent/hy4-preview": {
       "migration_guide": "DeepInfra recommends moving to tencent/Hy4.",

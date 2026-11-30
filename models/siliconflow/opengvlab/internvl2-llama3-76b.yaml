@@ -1,0 +1,18 @@
+model: OpenGVLab/InternVL2-Llama3-76B
+title: OpenGVLab/InternVL2-Llama3-76B stops working
+outcome: fails
+announced_on: 2024-12-05
+shutdown_on: 2024-12-19
+replacement: It is recommended to migrate to other models available on the platform as soon as possible.
+summary: >-
+  SiliconFlow retired the model OpenGVLab/InternVL2-Llama3-76B on December 19, 2024. Requests
+  targeting model OpenGVLab/InternVL2-Llama3-76B fail since that day. This retirement was originally
+  announced on December 5, 2024.
+migration_guide: Migrate your calls to other models available on the platform.
+text_by: writer
+quote: "- OpenGVLab/InternVL2-Llama3-76B"
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-11-30T13:25:02.210Z
+updated_at: 2026-11-30T14:24:22.335Z
