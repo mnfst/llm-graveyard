@@ -4,12 +4,12 @@ outcome: fails
 shutdown_on: 2026-11-30
 replacement: "OpenRouter stops serving it: move to another model it lists."
 summary: >-
-  On November 30, 2026, OpenRouter will retire model nvidia/nemotron-3.5-content-safety. Calls
-  targeting this model will fail after that date.
-migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
+  The model nvidia/nemotron-3.5-content-safety was retired on November 30, 2026. Calls specifying
+  this model fail starting on that day. OpenRouter no longer serves requests directed to it.
+migration_guide: OpenRouter stops serving this model, so you must switch to another model it lists.
 text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-11-23T22:50:05.218Z
-updated_at: 2026-11-23T23:48:38.596Z
+updated_at: 2026-11-30T00:41:28.527Z

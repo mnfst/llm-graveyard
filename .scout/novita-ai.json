@@ -360,21 +360,21 @@
       "updated_at": "2026-11-05T04:07:50.421Z"
     },
     "google/gemma-3-12b-it": {
-      "migration_guide": "The recommended alternative google/gemma-3-27b-it stops working on November 26, 2026. No permanent replacement has been named yet.",
+      "migration_guide": "The recommended alternative google/gemma-3-27b-it stopped working on November 26, 2026. No replacement that holds is named yet.",
       "model": "google/gemma-3-12b-it",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:26.292Z",
       "quote": "Deprecated model: google/gemma-3-12b-it; Recommended alternatives: google/gemma-3-27b-it",
-      "replacement": "google/gemma-3-27b-it, named first, stops working on 2026-11-26. No replacement that holds is named yet.",
+      "replacement": "google/gemma-3-27b-it, named first, stopped working on 2026-11-26. No replacement that holds is named yet.",
       "shutdown_on": "2026-01-08",
       "source": {
         "kind": "model_index",
         "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
       },
-      "summary": "Calls to model google/gemma-3-12b-it fail since January 8, 2026. Novita AI retired the model on that day, causing requests targeting it to fail.",
+      "summary": "Calls to model google/gemma-3-12b-it fail since January 8, 2026. Novita AI retired the model on that date, meaning requests using this identifier no longer work and receive an error.",
       "text_by": "writer",
       "title": "google/gemma-3-12b-it stops working",
-      "updated_at": "2026-11-06T17:02:16.971Z"
+      "updated_at": "2026-11-28T00:41:25.662Z"
     },
     "google/gemma-3-27b-it": {
       "model": "google/gemma-3-27b-it",
@@ -527,38 +527,38 @@
       "updated_at": "2026-11-04T05:15:39.960Z"
     },
     "meta-llama/llama-3-70b-instruct": {
-      "migration_guide": "The recommended alternative meta-llama/llama-3.3-70b-instruct stops working on November 26, 2026. No permanent replacement has been named yet.",
+      "migration_guide": "The recommended alternative meta-llama/llama-3.3-70b-instruct stopped working on November 26, 2026. No replacement that holds is named yet.",
       "model": "meta-llama/llama-3-70b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:26.292Z",
       "quote": "Deprecated model: meta-llama/llama-3-70b-instruct; Recommended alternative: meta-llama/llama-3.3-70b-instruct",
-      "replacement": "meta-llama/llama-3.3-70b-instruct, named first, stops working on 2026-11-26. No replacement that holds is named yet.",
+      "replacement": "meta-llama/llama-3.3-70b-instruct, named first, stopped working on 2026-11-26. No replacement that holds is named yet.",
       "shutdown_on": "2026-06-19",
       "source": {
         "kind": "model_index",
         "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
       },
-      "summary": "Calls to model meta-llama/llama-3-70b-instruct fail since June 19, 2026. Novita AI retired the model on that date, causing subsequent requests to fail rather than redirect.",
+      "summary": "Calls to model meta-llama/llama-3-70b-instruct fail since June 19, 2026. The model was retired on that date, and requests using it are no longer served.",
       "text_by": "writer",
       "title": "meta-llama/llama-3-70b-instruct stops working",
-      "updated_at": "2026-11-06T02:50:12.012Z"
+      "updated_at": "2026-11-28T00:41:23.037Z"
     },
     "meta-llama/llama-3-8b-instruct": {
-      "migration_guide": "The recommended alternative is meta-llama/llama-3.1-8b-instruct, but it stops working on November 26, 2026. No replacement that holds is named yet.",
+      "migration_guide": "The initial recommended alternative was meta-llama/llama-3.1-8b-instruct, but it stopped working on November 26, 2026. No replacement that holds is named yet.",
       "model": "meta-llama/llama-3-8b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:26.292Z",
       "quote": "Deprecated model: meta-llama/llama-3-8b-instruct; Recommended alternative: meta-llama/llama-3.1-8b-instruct",
-      "replacement": "meta-llama/llama-3.1-8b-instruct, named first, stops working on 2026-11-26. No replacement that holds is named yet.",
+      "replacement": "meta-llama/llama-3.1-8b-instruct, named first, stopped working on 2026-11-26. No replacement that holds is named yet.",
       "shutdown_on": "2026-06-19",
       "source": {
         "kind": "model_index",
         "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
       },
-      "summary": "Novita AI retired model meta-llama/llama-3-8b-instruct on June 19, 2026. Calls targeting this model fail since that date. The change impacts any requests relying on meta-llama/llama-3-8b-instruct across the provider's API.",
+      "summary": "On June 19, 2026, Novita AI retired the model meta-llama/llama-3-8b-instruct. Requests using model meta-llama/llama-3-8b-instruct fail since that day.",
       "text_by": "writer",
       "title": "meta-llama/llama-3-8b-instruct stops working",
-      "updated_at": "2026-11-06T02:50:13.392Z"
+      "updated_at": "2026-11-28T00:41:23.637Z"
     },
     "meta-llama/llama-3.1-8b-instruct": {
       "model": "meta-llama/llama-3.1-8b-instruct",
@@ -587,21 +587,21 @@
       "updated_at": "2026-11-04T05:15:39.960Z"
     },
     "meta-llama/llama-3.2-3b-instruct": {
-      "migration_guide": "The recommended alternative meta-llama/llama-3.3-70b-instruct stops working on November 26, 2026, and no replacement that holds is named yet.",
+      "migration_guide": "The recommended alternative meta-llama/llama-3.3-70b-instruct stopped working on November 26, 2026. No replacement that holds is named yet.",
       "model": "meta-llama/llama-3.2-3b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:26.292Z",
       "quote": "Deprecated model: meta-llama/llama-3.2-3b-instruct; Recommended alternatives: meta-llama/llama-3.3-70b-instruct",
-      "replacement": "meta-llama/llama-3.3-70b-instruct, named first, stops working on 2026-11-26. No replacement that holds is named yet.",
+      "replacement": "meta-llama/llama-3.3-70b-instruct, named first, stopped working on 2026-11-26. No replacement that holds is named yet.",
       "shutdown_on": "2026-01-08",
       "source": {
         "kind": "model_index",
         "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
       },
-      "summary": "On January 8, 2026, Novita AI retired the model meta-llama/llama-3.2-3b-instruct. Requests specifying model meta-llama/llama-3.2-3b-instruct fail since that date.",
+      "summary": "Calls to model meta-llama/llama-3.2-3b-instruct fail since January 8, 2026. Novita AI retired the model on that date, causing subsequent requests using this identifier to result in failure.",
       "text_by": "writer",
       "title": "meta-llama/llama-3.2-3b-instruct stops working",
-      "updated_at": "2026-11-06T17:02:23.370Z"
+      "updated_at": "2026-11-28T00:41:26.104Z"
     },
     "meta-llama/llama-3.3-70b-instruct": {
       "model": "meta-llama/llama-3.3-70b-instruct",
@@ -1176,21 +1176,21 @@
       "updated_at": "2026-11-05T06:08:06.697Z"
     },
     "qwen/qwen3-reranker-8b": {
-      "migration_guide": "The recommended alternative baai/bge-reranker-v2-m3 stops working on November 26, 2026. No replacement that holds is named yet.",
+      "migration_guide": "The recommended alternative baai/bge-reranker-v2-m3 stopped working on November 26, 2026. No replacement that holds is named yet.",
       "model": "qwen/qwen3-reranker-8b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:26.292Z",
       "quote": "Deprecated model: qwen/qwen3-reranker-8b; Recommended alternatives: baai/bge-reranker-v2-m3",
-      "replacement": "baai/bge-reranker-v2-m3, named first, stops working on 2026-11-26. No replacement that holds is named yet.",
+      "replacement": "baai/bge-reranker-v2-m3, named first, stopped working on 2026-11-26. No replacement that holds is named yet.",
       "shutdown_on": "2026-01-08",
       "source": {
         "kind": "model_index",
         "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
       },
-      "summary": "Calls to model qwen/qwen3-reranker-8b fail since January 8, 2026. Novita AI retired the model on that day, and subsequent requests to it are no longer served.",
+      "summary": "Calls to model qwen/qwen3-reranker-8b fail since January 8, 2026. The provider retired the model on that day, and subsequent requests to it are no longer served.",
       "text_by": "writer",
       "title": "qwen/qwen3-reranker-8b stops working",
-      "updated_at": "2026-11-06T17:02:14.724Z"
+      "updated_at": "2026-11-28T00:41:24.934Z"
     },
     "qwen/qwen3-vl-235b-a22b-instruct": {
       "migration_guide": "Move to qwen/qwen3.8-max, which is recommended by Novita.",

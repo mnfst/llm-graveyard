@@ -1,0 +1,18 @@
+name: Fireworks AI
+host: api.fireworks.ai
+site: https://fireworks.ai
+category: inference
+changelog_url: https://docs.fireworks.ai/updates/changelog.md
+sources:
+  - kind: openapi
+    url: https://docs.fireworks.ai/anthropic-messages.openapi.json
+  - kind: openapi
+    url: https://docs.fireworks.ai/gateway.openapi.yaml
+  - kind: openapi
+    url: https://docs.fireworks.ai/responses.openapi.yaml
+  - kind: openapi
+    url: https://docs.fireworks.ai/text-completion.openapi.yaml
+  - kind: archive
+    url: https://docs.fireworks.ai/updates/changelog
+  - kind: models_dev
+    url: https://models.dev/api.json#fireworks-ai

@@ -19,6 +19,42 @@
       "title": "deepseek-ai/DeepSeek-Coder-V2-Instruct stops working",
       "updated_at": "2026-11-24T08:49:16.375Z"
     },
+    "deepseek-ai/deepseek-v2-chat": {
+      "announced_on": "2024-12-05",
+      "migration_guide": "Migrate requests to other models available on the platform as soon as possible.",
+      "model": "deepseek-ai/DeepSeek-V2-Chat",
+      "outcome": "fails",
+      "published_at": "2026-11-30T13:25:02.210Z",
+      "quote": "- deepseek-ai/DeepSeek-V2-Chat",
+      "replacement": "It is recommended to migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-12-19",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow retired the model deepseek-ai/DeepSeek-V2-Chat on December 19, 2024. Requests targeting this model fail since that date. The change took effect following an announcement on December 5, 2024.",
+      "text_by": "writer",
+      "title": "deepseek-ai/DeepSeek-V2-Chat stops working",
+      "updated_at": "2026-11-30T14:23:35.291Z"
+    },
+    "opengvlab/internvl2-llama3-76b": {
+      "announced_on": "2024-12-05",
+      "migration_guide": "Migrate your calls to other models available on the platform.",
+      "model": "OpenGVLab/InternVL2-Llama3-76B",
+      "outcome": "fails",
+      "published_at": "2026-11-30T13:25:02.210Z",
+      "quote": "- OpenGVLab/InternVL2-Llama3-76B",
+      "replacement": "It is recommended to migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-12-19",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow retired the model OpenGVLab/InternVL2-Llama3-76B on December 19, 2024. Requests targeting model OpenGVLab/InternVL2-Llama3-76B fail since that day. This retirement was originally announced on December 5, 2024.",
+      "text_by": "writer",
+      "title": "OpenGVLab/InternVL2-Llama3-76B stops working",
+      "updated_at": "2026-11-30T14:24:22.335Z"
+    },
     "pro/01-ai/yi-1.5-6b-chat": {
       "announced_on": "2024-10-09",
       "migration_guide": "Migrate your requests to other models available on the platform.",
@@ -119,6 +155,78 @@
       "text_by": "writer",
       "title": "Qwen/Qwen2-57B-A14B-Instruct stops working",
       "updated_at": "2026-11-24T08:48:49.519Z"
+    },
+    "qwen/qwen2-72b-instruct": {
+      "announced_on": "2024-12-05",
+      "migration_guide": "Migrate your workloads to other models available on the platform.",
+      "model": "Qwen/Qwen2-72B-Instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-30T13:25:02.210Z",
+      "quote": "- Qwen/Qwen2-72B-Instruct",
+      "replacement": "It is recommended to migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-12-19",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow retired the model Qwen/Qwen2-72B-Instruct on December 19, 2024. Requests using this model fail since that date. The change affects all calls targeting the model Qwen/Qwen2-72B-Instruct endpoint.",
+      "text_by": "writer",
+      "title": "Qwen/Qwen2-72B-Instruct stops working",
+      "updated_at": "2026-11-30T14:24:20.551Z"
+    },
+    "qwen/qwen2.5-math-72b-instruct": {
+      "announced_on": "2024-11-14",
+      "migration_guide": "Migrate your calls to other models available on the platform.",
+      "model": "Qwen/Qwen2.5-Math-72B-Instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-28T11:42:41.519Z",
+      "quote": "Qwen/Qwen2.5-Math-72B-Instruct",
+      "replacement": "It is recommended to migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-12-13",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow retired the model Qwen/Qwen2.5-Math-72B-Instruct on December 13, 2024. Requests sent to this model fail since that day. The change affects all API calls specifying model Qwen/Qwen2.5-Math-72B-Instruct.",
+      "text_by": "writer",
+      "title": "Qwen/Qwen2.5-Math-72B-Instruct model stops working",
+      "updated_at": "2026-11-28T12:41:23.042Z"
+    },
+    "tencent/hunyuan-a52b-instruct": {
+      "announced_on": "2024-11-14",
+      "migration_guide": "Migrate your calls to other models available on the platform.",
+      "model": "Tencent/Hunyuan-A52B-Instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-28T11:42:41.519Z",
+      "quote": "Tencent/Hunyuan-A52B-Instruct",
+      "replacement": "It is recommended to migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-12-13",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "On December 13, 2024, SiliconFlow retired the Tencent/Hunyuan-A52B-Instruct model. Calls targeting model Tencent/Hunyuan-A52B-Instruct fail since that date. The change was previously announced on November 14, 2024.",
+      "text_by": "writer",
+      "title": "Tencent/Hunyuan-A52B-Instruct model stops working",
+      "updated_at": "2026-11-28T12:41:23.344Z"
+    },
+    "vendor-a/qwen/qwen2-72b-instruct": {
+      "announced_on": "2024-12-05",
+      "migration_guide": "Migrate your integrations to other models available on the platform.",
+      "model": "Vendor-A/Qwen/Qwen2-72B-Instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-30T13:25:02.210Z",
+      "quote": "- Vendor-A/Qwen/Qwen2-72B-Instruct",
+      "replacement": "It is recommended to migrate to other models available on the platform as soon as possible.",
+      "shutdown_on": "2024-12-19",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow retired the model Vendor-A/Qwen/Qwen2-72B-Instruct on December 19, 2024. Requests using this model fail since that date. The change affects all API calls specifying the retired model identifier.",
+      "text_by": "writer",
+      "title": "Vendor-A/Qwen/Qwen2-72B-Instruct stops working",
+      "updated_at": "2026-11-30T14:23:37.659Z"
     }
   },
   "provider": {

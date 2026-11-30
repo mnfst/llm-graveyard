@@ -3,14 +3,14 @@ title: meta-llama/llama-3.2-3b-instruct stops working
 outcome: fails
 shutdown_on: 2026-01-08
 replacement: >-
-  meta-llama/llama-3.3-70b-instruct, named first, stops working on 2026-11-26. No replacement that
+  meta-llama/llama-3.3-70b-instruct, named first, stopped working on 2026-11-26. No replacement that
   holds is named yet.
 summary: >-
-  On January 8, 2026, Novita AI retired the model meta-llama/llama-3.2-3b-instruct. Requests
-  specifying model meta-llama/llama-3.2-3b-instruct fail since that date.
+  Calls to model meta-llama/llama-3.2-3b-instruct fail since January 8, 2026. Novita AI retired the
+  model on that date, causing subsequent requests using this identifier to result in failure.
 migration_guide: >-
-  The recommended alternative meta-llama/llama-3.3-70b-instruct stops working on November 26, 2026,
-  and no replacement that holds is named yet.
+  The recommended alternative meta-llama/llama-3.3-70b-instruct stopped working on November 26,
+  2026. No replacement that holds is named yet.
 text_by: writer
 quote: >-
   Deprecated model: meta-llama/llama-3.2-3b-instruct; Recommended alternatives:
@@ -19,4 +19,4 @@ source:
   kind: model_index
   url: https://novita.ai/docs/llms-full.txt#deprecation-notice
 published_at: 2026-10-19T18:50:26.292Z
-updated_at: 2026-11-06T17:02:23.370Z
+updated_at: 2026-11-28T00:41:26.104Z

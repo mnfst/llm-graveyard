@@ -1,0 +1,9 @@
+name: Baseten
+host: inference.baseten.co
+site: https://baseten.co
+category: inference
+sources:
+  - kind: changelog
+    url: https://docs.baseten.co/inference/model-apis/deprecation
+  - kind: models_dev
+    url: https://models.dev/api.json#baseten

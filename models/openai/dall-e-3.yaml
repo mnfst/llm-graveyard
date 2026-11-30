@@ -6,6 +6,14 @@ replacement: >-
   Move to gpt-image-2.6-sunburst. gpt-image-2, named first, stops working on 2027-02-10.
   gpt-image-1, named first, stopped working on 2026-10-23. gpt-image-1-mini, named first, stops
   working on 2026-12-01.
+summary: >-
+  Calls to model dall-e-3 fail since May 12, 2026. The provider retired the model on that day,
+  causing requests targeting it to fail rather than redirecting to a newer alternative.
+migration_guide: >-
+  Move to gpt-image-2.6-sunburst. While gpt-image-2 stops working on February 10, 2027 and
+  gpt-image-1-mini stops working on December 1, 2026, gpt-image-1 already stopped working on October
+  23, 2026.
+text_by: writer
 quote: >-
   Shutdown date: May 12, 2026; Affected model or feature: dall-e-3; Listed replacement: gpt-image-2
   , gpt-image-1 , or gpt-image-1-mini; Notice date: Nov 14, 2025
@@ -13,4 +21,4 @@ source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-11-13T16:14:20.196Z
+updated_at: 2026-11-27T21:41:23.476Z

@@ -1,0 +1,18 @@
+model: Qwen/Qwen2.5-Math-72B-Instruct
+title: Qwen/Qwen2.5-Math-72B-Instruct model stops working
+outcome: fails
+announced_on: 2024-11-14
+shutdown_on: 2024-12-13
+replacement: It is recommended to migrate to other models available on the platform as soon as possible.
+summary: >-
+  SiliconFlow retired the model Qwen/Qwen2.5-Math-72B-Instruct on December 13, 2024. Requests sent
+  to this model fail since that day. The change affects all API calls specifying model
+  Qwen/Qwen2.5-Math-72B-Instruct.
+migration_guide: Migrate your calls to other models available on the platform.
+text_by: writer
+quote: Qwen/Qwen2.5-Math-72B-Instruct
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-11-28T11:42:41.519Z
+updated_at: 2026-11-28T12:41:23.042Z

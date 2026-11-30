@@ -3,6 +3,13 @@ title: text-ada-001 stops working
 outcome: fails
 shutdown_on: 2024-01-04
 replacement: Move to gpt-5.6-terra. gpt-3.5-turbo-instruct, named first, stopped working on 2026-09-28.
+summary: >-
+  OpenAI retired model text-ada-001 on January 4, 2024. Requests using this model fail since that
+  date. The change affects all calls targeting the model text-ada-001 identifier.
+migration_guide: >-
+  Move to gpt-5.6-terra. The original replacement, gpt-3.5-turbo-instruct, stopped working on
+  September 28, 2026.
+text_by: writer
 quote: >-
   Shutdown date: Jan 4, 2024; Affected model or feature: text-ada-001 Historical price $0.40 / 1M
   tokens; Listed replacement: gpt-3.5-turbo-instruct; Notice date: Jul 6, 2023
@@ -10,4 +17,4 @@ source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-11-13T16:14:20.196Z
+updated_at: 2026-11-27T23:41:22.180Z

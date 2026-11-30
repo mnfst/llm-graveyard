@@ -1,0 +1,8 @@
+model: accounts/fireworks/models/nemotron-3-ultra-nvfp4
+title: accounts/fireworks/models/nemotron-3-ultra-nvfp4 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#fireworks-ai
+published_at: 2026-11-27T23:41:58.340Z
+updated_at: 2026-11-27T23:41:58.340Z

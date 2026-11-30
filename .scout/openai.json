@@ -317,6 +317,7 @@
       "updated_at": "2026-11-13T20:12:20.988Z"
     },
     "dall-e-3": {
+      "migration_guide": "Move to gpt-image-2.6-sunburst. While gpt-image-2 stops working on February 10, 2027 and gpt-image-1-mini stops working on December 1, 2026, gpt-image-1 already stopped working on October 23, 2026.",
       "model": "dall-e-3",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
@@ -327,8 +328,10 @@
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
+      "summary": "Calls to model dall-e-3 fail since May 12, 2026. The provider retired the model on that day, causing requests targeting it to fail rather than redirecting to a newer alternative.",
+      "text_by": "writer",
       "title": "dall-e-3 stops working",
-      "updated_at": "2026-11-13T16:14:20.196Z"
+      "updated_at": "2026-11-27T21:41:23.476Z"
     },
     "davinci": {
       "announced_on": "2023-07-06",
@@ -2268,6 +2271,7 @@
       "updated_at": "2026-11-13T19:12:20.342Z"
     },
     "o1-mini": {
+      "migration_guide": "Move to gpt-5.6-terra. The original replacement o4-mini stopped working on October 23, 2026.",
       "model": "o1-mini",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
@@ -2278,8 +2282,10 @@
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
+      "summary": "The model o1-mini was shut down on October 27, 2025. API requests specifying model o1-mini fail since that date. The retirement affects any integration relying on this model on api.openai.com.",
+      "text_by": "writer",
       "title": "o1-mini stops working",
-      "updated_at": "2026-11-13T16:14:20.196Z"
+      "updated_at": "2026-11-27T22:41:24.921Z"
     },
     "o1-preview": {
       "migration_guide": "Move to gpt-6.1-sol. The provider originally listed o3, which stops working on December 11, 2026.",
@@ -2622,6 +2628,7 @@
       "updated_at": "2026-11-13T20:11:50.384Z"
     },
     "text-ada-001": {
+      "migration_guide": "Move to gpt-5.6-terra. The original replacement, gpt-3.5-turbo-instruct, stopped working on September 28, 2026.",
       "model": "text-ada-001",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
@@ -2632,8 +2639,10 @@
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
+      "summary": "OpenAI retired model text-ada-001 on January 4, 2024. Requests using this model fail since that date. The change affects all calls targeting the model text-ada-001 identifier.",
+      "text_by": "writer",
       "title": "text-ada-001 stops working",
-      "updated_at": "2026-11-13T16:14:20.196Z"
+      "updated_at": "2026-11-27T23:41:22.180Z"
     },
     "text-babbage-001": {
       "migration_guide": "Move to gpt-5.6-terra. The initially listed replacement, gpt-3.5-turbo-instruct, stopped working on September 28, 2026.",

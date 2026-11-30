@@ -1,0 +1,60 @@
+{
+  "logo": "a3b56b1a129f66ef28105a2ec87b0d245c8b0c535c30d8aea60bc42b9d399454",
+  "models": {
+    "accounts/fireworks/models/nemotron-3-ultra-nvfp4": {
+      "model": "accounts/fireworks/models/nemotron-3-ultra-nvfp4",
+      "outcome": "fails",
+      "published_at": "2026-11-27T23:41:58.340Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#fireworks-ai"
+      },
+      "title": "accounts/fireworks/models/nemotron-3-ultra-nvfp4 is deprecated",
+      "updated_at": "2026-11-27T23:41:58.340Z"
+    },
+    "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b": {
+      "model": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
+      "outcome": "fails",
+      "published_at": "2026-11-27T23:41:58.340Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#fireworks-ai"
+      },
+      "title": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b is deprecated",
+      "updated_at": "2026-11-27T23:41:58.340Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://docs.fireworks.ai/updates/changelog.md",
+    "host": "api.fireworks.ai",
+    "name": "Fireworks AI",
+    "site": "https://fireworks.ai",
+    "sources": [
+      {
+        "kind": "openapi",
+        "url": "https://docs.fireworks.ai/anthropic-messages.openapi.json"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://docs.fireworks.ai/gateway.openapi.yaml"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://docs.fireworks.ai/responses.openapi.yaml"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://docs.fireworks.ai/text-completion.openapi.yaml"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.fireworks.ai/updates/changelog"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#fireworks-ai"
+      }
+    ]
+  }
+}

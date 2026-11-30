@@ -1,0 +1,8 @@
+model: nvidia/nvidia-nemotron-3-ultra-550b-a55b
+title: nvidia/nvidia-nemotron-3-ultra-550b-a55b is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#baseten
+published_at: 2026-11-29T10:42:27.252Z
+updated_at: 2026-11-29T10:42:27.252Z
