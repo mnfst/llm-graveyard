@@ -1,27 +1,21 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: text-davinci-003
-name: text-davinci-003
-description: >-
-  The InstructGPT model that powered the first ChatGPT preview and most of the
-  original prompt-engineering literature. It was a completions model — you sent a
-  prompt string and got a continuation — and its retirement in January 2024 is
-  what forced a generation of code onto the chat API.
-released_on: 2022-11-28
-deprecated_on: 2023-07-06
+title: text-davinci-003 stops working
+outcome: fails
 shutdown_on: 2024-01-04
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-3.5-turbo-instruct,
-      recommended: true,
-      note: "The named successor kept the completions endpoint alive; it is now deprecated too, shutting down September 2026. After that, no completions-style model remains.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-terra. gpt-3.5-turbo-instruct, named first, stopped working on 2026-09-28.
+summary: >-
+  On January 4, 2024, OpenAI shut down the text-davinci-003 model. Requests sent to model
+  text-davinci-003 fail since that date. The retirement affects all callers relying on this model
+  identifier.
+migration_guide: >-
+  Move to gpt-5.6-terra. The original replacement, gpt-3.5-turbo-instruct, stopped working on
+  September 28, 2026.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 4, 2024; Affected model or feature: text-davinci-003 Historical price $20.00 /
+  1M tokens; Listed replacement: gpt-3.5-turbo-instruct; Notice date: Jul 6, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T22:12:03.049Z

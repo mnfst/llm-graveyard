@@ -1,0 +1,11 @@
+model: MedLM
+title: MedLM stops working
+outcome: fails
+announced_on: 2025-05-14
+shutdown_on: 2025-09-29
+quote: Access to MedLM will no longer be available on or after September 29, 2025.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes
+published_at: 2026-10-29T19:29:55.482Z
+updated_at: 2026-10-29T19:29:55.482Z

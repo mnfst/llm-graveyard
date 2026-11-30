@@ -1,0 +1,12 @@
+model: text-embedding-ada-002
+title: text-embedding-ada-002 stops working
+outcome: fails
+shutdown_on: 2028-02-09
+quote: >-
+  Model: text-embedding-ada-002; Version: 1; Lifecycle: GA; Retirement date: 2028-02-09;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-04T01:19:54.141Z

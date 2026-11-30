@@ -1,0 +1,19 @@
+model: inclusionai/ling-3.0-flash-fast
+title: inclusionai/ling-3.0-flash-fast stops working
+outcome: fails
+shutdown_on: 2026-08-28
+replacement: Move to inclusionai/ling-3.0-flash, recommended by Novita.
+summary: >-
+  On August 28, 2026, Novita AI retired the model inclusionai/ling-3.0-flash-fast. Requests calling
+  model inclusionai/ling-3.0-flash-fast fail after this date. This shutdown affects all traffic
+  relying on that specific model identifier.
+migration_guide: Move to inclusionai/ling-3.0-flash, which Novita recommends as the replacement.
+text_by: writer
+quote: >-
+  Model ID: inclusionai/ling-3.0-flash-fast; Retirement time: Aug 28, 2026, 03:30 UTC; Replacement
+  model: inclusionai/ling-3.0-flash
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-05T11:46:00.743Z

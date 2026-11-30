@@ -1,0 +1,714 @@
+{
+  "logo": "c76c2913b058e2fde9a694d305356bc3bb48e68f46f73169d20e7ce2d3aafc41",
+  "models": {
+    "cat-jam-free": {
+      "model": "cat-jam-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "cat-jam-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "claude-3-5-haiku": {
+      "model": "claude-3-5-haiku",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "claude-3-5-haiku is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "claude-opus-4-1": {
+      "model": "claude-opus-4-1",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "claude-opus-4-1 is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "claude-sonnet-4": {
+      "model": "claude-sonnet-4",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:25:30.095Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "claude-sonnet-4 is deprecated",
+      "updated_at": "2026-10-21T20:25:30.095Z"
+    },
+    "crouton-alpha-free": {
+      "model": "crouton-alpha-free",
+      "outcome": "fails",
+      "published_at": "2026-11-10T10:12:46.619Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "crouton-alpha-free is deprecated",
+      "updated_at": "2026-11-10T10:12:46.619Z"
+    },
+    "deepseek-v4-flash": {
+      "model": "deepseek-v4-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-26T23:37:37.037Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "deepseek-v4-flash is deprecated",
+      "updated_at": "2026-10-26T23:37:37.037Z"
+    },
+    "deepseek-v4-flash-free": {
+      "model": "deepseek-v4-flash-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "deepseek-v4-flash-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "deepseek-v4-flash-vision-exp": {
+      "model": "deepseek-v4-flash-vision-exp",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:25:30.095Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "deepseek-v4-flash-vision-exp is deprecated",
+      "updated_at": "2026-10-21T20:25:30.095Z"
+    },
+    "exo-free": {
+      "model": "exo-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "exo-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "fledge-alpha-free": {
+      "model": "fledge-alpha-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "fledge-alpha-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "gemini-3-flash": {
+      "model": "gemini-3-flash",
+      "outcome": "fails",
+      "published_at": "2026-11-20T17:49:23.908Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "gemini-3-flash is deprecated",
+      "updated_at": "2026-11-20T17:49:23.908Z"
+    },
+    "gemini-3-pro": {
+      "model": "gemini-3-pro",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "gemini-3-pro is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "gemini-3.1-pro": {
+      "model": "gemini-3.1-pro",
+      "outcome": "fails",
+      "published_at": "2026-11-20T17:49:23.908Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "gemini-3.1-pro is deprecated",
+      "updated_at": "2026-11-20T17:49:23.908Z"
+    },
+    "glm-4.6": {
+      "model": "glm-4.6",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "glm-4.6 is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "glm-4.7": {
+      "model": "glm-4.7",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "glm-4.7 is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "glm-4.7-free": {
+      "model": "glm-4.7-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "glm-4.7-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "glm-5": {
+      "model": "glm-5",
+      "outcome": "fails",
+      "published_at": "2026-11-19T16:49:15.260Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "glm-5 is deprecated",
+      "updated_at": "2026-11-19T16:49:15.260Z"
+    },
+    "glm-5-free": {
+      "model": "glm-5-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "glm-5-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "glm-5.1": {
+      "model": "glm-5.1",
+      "outcome": "fails",
+      "published_at": "2026-11-19T16:49:15.260Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "glm-5.1 is deprecated",
+      "updated_at": "2026-11-19T16:49:15.260Z"
+    },
+    "glm-5.2": {
+      "model": "glm-5.2",
+      "outcome": "fails",
+      "published_at": "2026-11-19T16:49:15.260Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "glm-5.2 is deprecated",
+      "updated_at": "2026-11-19T16:49:15.260Z"
+    },
+    "glm-5.3-flash-free": {
+      "model": "glm-5.3-flash-free",
+      "outcome": "fails",
+      "published_at": "2026-11-18T15:49:23.326Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "glm-5.3-flash-free is deprecated",
+      "updated_at": "2026-11-18T15:49:23.326Z"
+    },
+    "grok-code": {
+      "model": "grok-code",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "grok-code is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "hy3-free": {
+      "model": "hy3-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "hy3-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "hy3-preview-free": {
+      "model": "hy3-preview-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "hy3-preview-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "inkling-2-small-free": {
+      "model": "inkling-2-small-free",
+      "outcome": "fails",
+      "published_at": "2026-11-20T17:49:23.908Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "inkling-2-small-free is deprecated",
+      "updated_at": "2026-11-20T17:49:23.908Z"
+    },
+    "kimi-k2": {
+      "model": "kimi-k2",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "kimi-k2 is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "kimi-k2-thinking": {
+      "model": "kimi-k2-thinking",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "kimi-k2-thinking is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "kimi-k2.5": {
+      "model": "kimi-k2.5",
+      "outcome": "fails",
+      "published_at": "2026-11-24T21:49:18.339Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "kimi-k2.5 is deprecated",
+      "updated_at": "2026-11-24T21:49:18.339Z"
+    },
+    "kimi-k2.5-free": {
+      "model": "kimi-k2.5-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "kimi-k2.5-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "kimi-k2.6": {
+      "model": "kimi-k2.6",
+      "outcome": "fails",
+      "published_at": "2026-11-24T21:49:18.339Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "kimi-k2.6 is deprecated",
+      "updated_at": "2026-11-24T21:49:18.339Z"
+    },
+    "laguna-s-2.1-free": {
+      "model": "laguna-s-2.1-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "laguna-s-2.1-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "ling-2.6-flash-free": {
+      "model": "ling-2.6-flash-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "ling-2.6-flash-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "ling-3.0-flash-fin-free": {
+      "model": "ling-3.0-flash-fin-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "ling-3.0-flash-fin-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "ling-3.0-flash-free": {
+      "model": "ling-3.0-flash-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "ling-3.0-flash-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "ling-3.0-tiny-free": {
+      "model": "ling-3.0-tiny-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "ling-3.0-tiny-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "ling-3.1-flash-free": {
+      "model": "ling-3.1-flash-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "ling-3.1-flash-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "ll-alpha-free": {
+      "model": "ll-alpha-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "ll-alpha-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "longcat-2.0-free": {
+      "model": "longcat-2.0-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "longcat-2.0-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "longcat-2.5-free": {
+      "model": "longcat-2.5-free",
+      "outcome": "fails",
+      "published_at": "2026-11-22T19:49:27.809Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "longcat-2.5-free is deprecated",
+      "updated_at": "2026-11-22T19:49:27.809Z"
+    },
+    "longcat-2.5-preview-free": {
+      "model": "longcat-2.5-preview-free",
+      "outcome": "fails",
+      "published_at": "2026-10-22T21:24:25.532Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "longcat-2.5-preview-free is deprecated",
+      "updated_at": "2026-10-22T21:24:25.532Z"
+    },
+    "mimo-v2-flash-free": {
+      "model": "mimo-v2-flash-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "mimo-v2-flash-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "mimo-v2-omni-free": {
+      "model": "mimo-v2-omni-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "mimo-v2-omni-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "mimo-v2-pro-free": {
+      "model": "mimo-v2-pro-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "mimo-v2-pro-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "mimo-v2.5-free": {
+      "model": "mimo-v2.5-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "mimo-v2.5-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "minimax-m2.1": {
+      "model": "minimax-m2.1",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "minimax-m2.1 is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "minimax-m2.1-free": {
+      "model": "minimax-m2.1-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "minimax-m2.1-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "minimax-m2.5-free": {
+      "model": "minimax-m2.5-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "minimax-m2.5-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "minimax-m3-free": {
+      "model": "minimax-m3-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "minimax-m3-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "minimax-m3.1-flash-free": {
+      "model": "minimax-m3.1-flash-free",
+      "outcome": "fails",
+      "published_at": "2026-11-17T15:36:49.954Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "minimax-m3.1-flash-free is deprecated",
+      "updated_at": "2026-11-17T15:36:49.954Z"
+    },
+    "muse-spark-1.2-contributor-free": {
+      "model": "muse-spark-1.2-contributor-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "muse-spark-1.2-contributor-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "muse-spark-1.3-contributor-free": {
+      "model": "muse-spark-1.3-contributor-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "muse-spark-1.3-contributor-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "nemotron-3-super-free": {
+      "model": "nemotron-3-super-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "nemotron-3-super-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "nemotron-3-ultra-free": {
+      "model": "nemotron-3-ultra-free",
+      "outcome": "fails",
+      "published_at": "2026-10-29T01:17:47.499Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "nemotron-3-ultra-free is deprecated",
+      "updated_at": "2026-10-29T01:17:47.499Z"
+    },
+    "north-mini-code-free": {
+      "model": "north-mini-code-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "north-mini-code-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "pulse-alpha-free": {
+      "model": "pulse-alpha-free",
+      "outcome": "fails",
+      "published_at": "2026-11-07T07:34:20.235Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "pulse-alpha-free is deprecated",
+      "updated_at": "2026-11-07T07:34:20.235Z"
+    },
+    "qwen3-coder": {
+      "model": "qwen3-coder",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "qwen3-coder is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "qwen3.6-plus-free": {
+      "model": "qwen3.6-plus-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "qwen3.6-plus-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "qwen4-max-free": {
+      "model": "qwen4-max-free",
+      "outcome": "fails",
+      "published_at": "2026-11-23T20:49:14.450Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "qwen4-max-free is deprecated",
+      "updated_at": "2026-11-23T20:49:14.450Z"
+    },
+    "ring-2.6-1t-free": {
+      "model": "ring-2.6-1t-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "ring-2.6-1t-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "space-bunny-free": {
+      "model": "space-bunny-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "space-bunny-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "step-5-preview-free": {
+      "model": "step-5-preview-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "step-5-preview-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "trinity-large-preview-free": {
+      "model": "trinity-large-preview-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "trinity-large-preview-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    },
+    "x-preview-f-free": {
+      "model": "x-preview-f-free",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:22.396Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "x-preview-f-free is deprecated",
+      "updated_at": "2026-10-19T18:50:22.396Z"
+    }
+  },
+  "provider": {
+    "category": "devtools",
+    "host": "opencode.ai",
+    "name": "OpenCode",
+    "site": "https://opencode.ai",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://opencode.ai/docs"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      }
+    ]
+  }
+}

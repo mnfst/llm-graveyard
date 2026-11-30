@@ -1,0 +1,8 @@
+model: devstral-2512
+title: devstral-2512 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#llmgateway
+published_at: 2026-10-28T14:11:15.218Z
+updated_at: 2026-10-28T14:11:15.218Z

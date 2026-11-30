@@ -1,0 +1,22 @@
+model: meta-llama/llama-4-scout-17b-16e-instruct
+title: meta-llama/llama-4-scout-17b-16e-instruct stops working on free and developer tiers
+outcome: fails
+shutdown_on: 2026-07-17
+scope: free and developer tiers
+replacement: Move to openai/gpt-oss-120b. qwen/qwen3.6-27b, also named, stopped working on 2026-09-14.
+summary: >-
+  On July 17, 2026, the model meta-llama/llama-4-scout-17b-16e-instruct was retired for users on
+  free and developer tiers. Requests specifying this model fail since that date. The change affects
+  calls targeting model meta-llama/llama-4-scout-17b-16e-instruct on these tiers.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. The alternative replacement qwen/qwen3.6-27b also stopped working on
+  September 14, 2026.
+text_by: writer
+quote: >-
+  Deprecated Model: meta-llama/llama-4-scout-17b-16e-instruct; Shutdown Date: 07/17/26; Recommended
+  Replacement Model ID: openai/gpt-oss-120b or qwen/qwen3.6-27b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-05T23:49:57.484Z

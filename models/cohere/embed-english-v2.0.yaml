@@ -1,26 +1,21 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: cohere
 model: embed-english-v2.0
-name: Embed English v2
-description: >-
-  Cohere's 4096-dimension English embedder from 2022, and one of the first
-  embedding APIs anybody built a vector database on. It was retired effective 4
-  April 2026 - the same date as the announcement, so there was no notice period
-  at all, which for an embedding model means re-indexing your entire corpus with
-  no warning.
-deprecated_on: 2026-04-04
+title: embed-english-v2.0 stops working
+outcome: fails
 shutdown_on: 2026-04-04
-status: retired
-replacements:
-  - provider: cohere
-    model: embed-v4.0
-    recommended: true
-    note: >-
-      Cohere also names embed-english-v3.0. Either way the vectors are not
-      comparable with v2.0's, so this is a full re-embed of every document you
-      have stored, not a config change.
-sources:
-  - url: https://docs.cohere.com/docs/deprecations
-    title: Cohere deprecations
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+replacement: Move to embed-english-v3.0 or embed-multilingual-v3.0 or embed-v4.0, recommended by Cohere.
+replacement_change: >-
+  Embeddings from another model are not comparable with this one's: vectors the code stores must all
+  be computed again with the new model.
+summary: >-
+  Cohere retired model embed-english-v2.0 on April 4, 2026. Calls specifying model
+  embed-english-v2.0 fail since that date.
+migration_guide: >-
+  Cohere recommends moving to embed-english-v3.0, embed-multilingual-v3.0, or embed-v4.0. Because
+  embeddings from another model are not comparable, all stored vectors must be recomputed with the
+  replacement model.
+text_by: writer
+source:
+  kind: model_deprecations
+  url: https://docs.cohere.com/docs/deprecations
+published_at: 2026-10-15T08:22:36.859Z
+updated_at: 2026-11-20T13:48:39.254Z

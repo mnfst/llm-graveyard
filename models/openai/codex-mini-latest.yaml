@@ -1,25 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: codex-mini-latest
-name: codex-mini-latest
-description: >-
-  The small coding model behind the first Codex CLI, and a floating pointer
-  rather than a pinned snapshot. Retired February 2026, a day short of three
-  months after the announcement.
-deprecated_on: 2025-11-17
+title: codex-mini-latest stops working
+outcome: fails
 shutdown_on: 2026-02-12
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-5-codex-mini,
-      recommended: true,
-      note: "gpt-5-codex-mini keeps the shell-tool integration this model was built around, so agent scaffolding usually transfers unchanged.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5-codex-mini, recommended by OpenAI.
+summary: >-
+  On February 12, 2026, the model codex-mini-latest was retired. Requests sent to model
+  codex-mini-latest fail since that day. Any integration relying on this model identifier no longer
+  receives responses.
+migration_guide: Move to gpt-5-codex-mini, which OpenAI recommends as the replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Feb 12, 2026; Affected model or feature: codex-mini-latest; Listed replacement:
+  gpt-5-codex-mini; Notice date: Nov 17, 2025
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T21:11:58.783Z

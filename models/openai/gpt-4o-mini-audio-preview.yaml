@@ -1,22 +1,20 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-4o-mini-audio-preview
-name: GPT-4o mini Audio preview
-description: >-
-  The cost tier for audio on Chat Completions, aimed at transcription-adjacent
-  work at volume. Retired in May 2026 with the rest of the gpt-4o audio family.
-deprecated_on: 2025-09-15
+title: gpt-4o-mini-audio-preview stops working
+outcome: fails
 shutdown_on: 2026-05-07
-status: retired
-replacements:
-  - provider: openai
-    model: gpt-audio-mini
-    recommended: true
-    note: >-
-      gpt-audio-mini is deprecated in turn, shutting down January 2027. If you
-      are migrating now, gpt-audio-1.5 avoids doing this twice.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-audio-1.5. gpt-audio-mini, named first, stops working on 2027-01-20.
+summary: >-
+  On May 7, 2026, OpenAI retired model gpt-4o-mini-audio-preview. Calls targeting model
+  gpt-4o-mini-audio-preview fail since that date.
+migration_guide: >-
+  Move to gpt-audio-1.5 instead. The originally listed replacement, gpt-audio-mini, stops working on
+  January 20, 2027.
+text_by: writer
+quote: >-
+  Shutdown date: May 7, 2026; Affected model or feature: gpt-4o-mini-audio-preview; Listed
+  replacement: gpt-audio-mini; Notice date: Sep 15, 2025
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:12:28.886Z

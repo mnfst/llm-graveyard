@@ -1,0 +1,13 @@
+model: kimi-k2.7-code
+title: kimi-k2.7-code is deprecated
+outcome: fails
+quote: >-
+  Model Name: kimi-k2.7-code; Description: No longer available to newly registered users; users
+  registered before November 1 can continue using it. Deprecation expected in late December 2026.
+source:
+  kind: model_deprecations
+  url: https://platform.kimi.ai/docs/models.md
+shortfall:
+  - no_migration
+published_at: 2026-11-05T06:08:02.191Z
+updated_at: 2026-11-05T06:08:02.191Z

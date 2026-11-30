@@ -1,0 +1,8 @@
+model: ibm-granite/granite-4.2-8b
+title: ibm-granite/granite-4.2-8b is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#deepinfra
+published_at: 2026-11-26T22:51:03.818Z
+updated_at: 2026-11-26T22:51:03.818Z

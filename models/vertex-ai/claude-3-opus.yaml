@@ -1,0 +1,10 @@
+model: claude-3-opus
+title: claude-3-opus stops working
+outcome: fails
+shutdown_on: 2025-08-01
+source:
+  kind: model_deprecations
+  url: >-
+    https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models
+published_at: 2026-10-19T18:50:20.259Z
+updated_at: 2026-10-19T18:50:20.259Z

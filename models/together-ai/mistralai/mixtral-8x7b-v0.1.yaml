@@ -1,0 +1,23 @@
+model: mistralai/mixtral-8x7b-v0.1
+title: mistralai/mixtral-8x7b-v0.1 stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: >-
+  mistralai/mixtral-8x7b-instruct-v0.1, named first, stopped working on 2026-04-16. No replacement
+  that holds is named yet.
+summary: >-
+  Calls to model mistralai/mixtral-8x7b-v0.1 fail since July 29, 2026. Together AI retired the model
+  on that day, and subsequent requests to api.together.xyz using this identifier are no longer
+  served.
+migration_guide: >-
+  The suggested replacement mistralai/mixtral-8x7b-instruct-v0.1 stopped working on April 16, 2026.
+  No replacement that holds is named yet.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: mistralai/Mixtral-8x7B-v0.1; Suggested replacement:
+  mistralai/Mixtral-8x7B-Instruct-v0.1
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T15:15:03.268Z

@@ -1,0 +1,21 @@
+model: google/embeddinggemma-300m
+title: google/embeddinggemma-300m stops working
+outcome: fails
+shutdown_on: 2026-11-23
+replacement: Move to google/embeddinggemma-2, recommended by DeepInfra.
+replacement_change: >-
+  Embeddings from another model are not comparable with this one's: vectors the code stores must all
+  be computed again with the new model.
+summary: >-
+  DeepInfra retired the model google/embeddinggemma-300m on November 23, 2026. Calls specifying
+  model google/embeddinggemma-300m fail since that date.
+migration_guide: >-
+  Move to google/embeddinggemma-2, which DeepInfra recommends as the replacement. The transition
+  requires more than updating an identifier, as embeddings from another model are not comparable,
+  meaning all stored vectors must be computed again with the new model.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-11-17T13:36:40.813Z
+updated_at: 2026-11-23T00:48:38.905Z

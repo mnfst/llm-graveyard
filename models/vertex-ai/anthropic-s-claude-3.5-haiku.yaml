@@ -1,0 +1,14 @@
+model: Anthropic's Claude 3.5 Haiku
+title: Anthropic's Claude 3.5 Haiku is deprecated
+outcome: fails
+announced_on: 2026-01-05
+quote: >-
+  Anthropic's Claude 3.5 Haiku is deprecated as of January 5, 2026 and will be shut down on July 5,
+  2026.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/docs/release-notes
+shortfall:
+  - no_migration
+published_at: 2026-10-23T15:40:48.165Z
+updated_at: 2026-10-23T15:40:48.165Z

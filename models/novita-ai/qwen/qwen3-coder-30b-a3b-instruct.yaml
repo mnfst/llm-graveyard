@@ -1,0 +1,18 @@
+model: qwen/qwen3-coder-30b-a3b-instruct
+title: qwen/qwen3-coder-30b-a3b-instruct stops working
+outcome: fails
+shutdown_on: 2026-10-09
+replacement: Move to qwen/qwen3.8-max, recommended by Novita.
+summary: >-
+  On October 9, 2026, Novita AI retired the model qwen/qwen3-coder-30b-a3b-instruct. Requests using
+  this model fail since that date.
+migration_guide: Switch your requests to the replacement model qwen/qwen3.8-max, as recommended by Novita.
+text_by: writer
+quote: >-
+  Model ID: qwen/qwen3-coder-30b-a3b-instruct; Retirement date: Oct 9, 2026; Replacement model:
+  qwen/qwen3.8-max
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-05T04:07:40.105Z

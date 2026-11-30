@@ -1,0 +1,16 @@
+model: cognitivecomputations/dolphin-2.6-mixtral-8x7b
+title: cognitivecomputations/dolphin-2.6-mixtral-8x7b stops working
+outcome: fails
+shutdown_on: 2024-10-10
+replacement: Move to Qwen/Qwen2.5-72B-Instruct, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model cognitivecomputations/dolphin-2.6-mixtral-8x7b on October 10, 2024.
+  Requests using this model stopped working on that date. Any calls targeting
+  cognitivecomputations/dolphin-2.6-mixtral-8x7b now fail.
+migration_guide: DeepInfra recommends moving to Qwen/Qwen2.5-72B-Instruct as a replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-10-25T04:32:50.045Z

@@ -1,0 +1,22 @@
+model: imagen-4.0-fast-generate-preview-06-06
+title: imagen-4.0-fast-generate-preview-06-06 stops working
+outcome: fails
+announced_on: 2025-10-14
+shutdown_on: 2025-11-30
+replacement: |-
+  To avoid service disruption, migrate all workflows that use Imagen 4 preview models before
+  November 30, 2025, 2025, to the following Imagen 4 Generally
+  Available models: imagen-4.0-fast-generate-001
+summary: >-
+  Calls to model imagen-4.0-fast-generate-preview-06-06 fail since November 30, 2025. The preview
+  model was retired on that date and no longer processes requests.
+migration_guide: >-
+  Migrate workflows that rely on the preview model to the generally available model
+  imagen-4.0-fast-generate-001.
+text_by: writer
+quote: imagen-4.0-fast-generate-preview-06-06
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes
+published_at: 2026-10-29T19:29:55.482Z
+updated_at: 2026-11-06T19:02:18.216Z

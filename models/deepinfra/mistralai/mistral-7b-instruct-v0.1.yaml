@@ -1,0 +1,15 @@
+model: mistralai/mistral-7b-instruct-v0.1
+title: mistralai/mistral-7b-instruct-v0.1 stops working
+outcome: fails
+shutdown_on: 2025-09-15
+replacement: Move to mistralai/Mistral-Small-3.2-24B-Instruct-2506, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model mistralai/mistral-7b-instruct-v0.1 on September 15, 2025. Requests
+  directed to this model fail since that date.
+migration_guide: Move to mistralai/Mistral-Small-3.2-24B-Instruct-2506, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T22:34:08.388Z

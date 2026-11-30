@@ -1,0 +1,17 @@
+model: Inkling
+title: Inkling is deprecated
+outcome: fails
+replacement: Use Muse Spark Open instead.
+summary: >-
+  The provider has deprecated the Inkling model without publishing a specific shutdown date.
+  Requests specifying this model will eventually fail. The change applies across calls targeting
+  model Inkling.
+migration_guide: Use Muse Spark Open instead.
+text_by: writer
+quote: Inkling→replaced by [Muse Spark Open](https://basehub.venice.ai/models/muse-spark-open)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:12.311Z

@@ -1,0 +1,18 @@
+model: deepseek-v3-0324
+title: deepseek-v3-0324 stops working
+outcome: fails
+shutdown_on: 2026-07-13
+replacement: Move to DeepSeek-V4-Flash, recommended by Microsoft.
+summary: >-
+  Model deepseek-v3-0324 was retired on July 13, 2026. Calls to this model fail since that date. The
+  retirement affects workloads targeting this deployment on Azure AI Foundry.
+migration_guide: Move to DeepSeek-V4-Flash, which is recommended by Microsoft.
+text_by: writer
+quote: >-
+  Model: DeepSeek-V3-0324; Version: 1; Lifecycle: Retired; Retirement date: 2026-07-13; Replacement:
+  DeepSeek-V4-Flash
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-06T00:50:07.770Z

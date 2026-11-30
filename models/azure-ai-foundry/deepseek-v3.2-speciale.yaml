@@ -1,0 +1,18 @@
+model: deepseek-v3.2-speciale
+title: deepseek-v3.2-speciale stops working
+outcome: fails
+shutdown_on: 2027-11-01
+replacement: Move to DeepSeek-V4-Pro, recommended by Microsoft.
+summary: >-
+  On November 1, 2027, model deepseek-v3.2-speciale will be retired. Calls made using model
+  deepseek-v3.2-speciale will fail after that date.
+migration_guide: Move to DeepSeek-V4-Pro, as recommended by Microsoft.
+text_by: writer
+quote: >-
+  Model: DeepSeek-V3.2-Speciale; Version: 1; Lifecycle: GA; Retirement date: 2027-11-01;
+  Replacement: DeepSeek-V4-Pro
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-04T02:15:54.705Z

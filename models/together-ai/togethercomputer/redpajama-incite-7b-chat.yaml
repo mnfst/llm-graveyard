@@ -1,0 +1,12 @@
+model: togethercomputer/redpajama-incite-7b-chat
+title: togethercomputer/redpajama-incite-7b-chat stops working
+outcome: fails
+shutdown_on: 2024-08-22
+quote: >-
+  Removal date: 2024-08-22; Model: togethercomputer/RedPajama-INCITE-7B-Chat; Supported by on-demand
+  dedicated endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

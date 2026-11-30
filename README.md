@@ -1,124 +1,124 @@
-<div align="center">
-  <img width="900" alt="modeldeprecations.dev" src="docs/screenshots/banner.png" />
-</div>
-<hr>
+# Model deprecations
 
-# modeldeprecations.dev
+An open catalogue of AI model deprecations: which models are going away, on which provider, when, and what to use
+instead. Every date comes from the provider's own page, which each entry links.
 
-> An open, community-maintained catalog of AI model deprecations.
+Browse it at [manifest.build/models](https://manifest.build/models/). This repository is the source of truth behind
+those pages: one YAML file per model, MIT licensed, open to corrections.
 
-> **Moved to [okapi.bot](https://www.okapi.bot/models/).** Every page of this site redirects (301) to the okapi.bot page answering the same question: a model to the same model there, a provider to its models, the rest to okapi.bot's hubs (`src/redirects/okapi.ts`, served by `src/worker/index.ts`). The JSON API, the badges, the images, `robots.txt` and the sitemap are still served from here. `npm run redirects:generate` reads okapi.bot's model pages again and rewrites the map (`src/redirects/okapi-map.json`); the Okapi redirects workflow runs it every day and opens a pull request when the map changes, and `npm run redirects:check` checks that every target of the committed map is still a page okapi.bot lists.
-
-[![CI](https://github.com/mnfst/modeldeprecations.dev/actions/workflows/ci.yml/badge.svg)](https://github.com/mnfst/modeldeprecations.dev/actions/workflows/ci.yml)
+[![CI](https://github.com/mnfst/model-deprecations/actions/workflows/ci.yml/badge.svg)](https://github.com/mnfst/model-deprecations/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-One page per model, answering the same three questions: is it deprecated, when does it shut down, and what replaces it. OpenAI, Anthropic, Google, DeepSeek, Mistral, xAI, Cohere, Moonshot AI, MiniMax, Z.ai, Qwen, Amazon and Xiaomi MiMo. Every date is cited to the provider's own docs and stamped with the day we last checked it.
+Made by [Manifest](https://manifest.build/), the open source LLM gateway. Manifest reads this catalogue to warn you
+when a model you route to is about to stop working.
 
-Browse it by provider ([`/openai`](https://modeldeprecations.dev/openai)), by lifecycle ([`/deprecated`](https://modeldeprecations.dev/deprecated), [`/retired`](https://modeldeprecations.dev/retired)) or by the year a model stops answering ([`/shutdowns/2026`](https://modeldeprecations.dev/shutdowns/2026)). How the sourcing works is on [`/about`](https://modeldeprecations.dev/about).
+## Use the data
 
-Sibling of [modelparams.dev](https://modelparams.dev), which catalogues the parameters each model accepts. We use both at [Manifest](https://manifest.build/).
-
-## Badges
-
-Put a model's status in your own README. Green while it works, amber once the provider announces it is going away, red once it stops answering.
-
-```markdown
-![](https://img.shields.io/endpoint?url=https://modeldeprecations.dev/badge/openai/gpt-4-32k.json)
-```
-
-Status is recomputed against the build date, so the badge turns red on the day the shutdown actually lands. Nobody has to remember to edit a file.
-
-## API
-
-Prefer raw JSON?
+One small JSON file lists every model, with its dates and the page that explains it:
 
 ```bash
-curl https://modeldeprecations.dev/api/v1/models.json
-curl https://modeldeprecations.dev/api/v1/models/openai/gpt-4-32k.json
-curl https://modeldeprecations.dev/openai/gpt-4-32k.md   # the same page, as Markdown
+curl https://manifest.build/models/catalog.json
 ```
 
-Static files off the edge, CORS enabled, no key and no rate limit. Schema at `https://modeldeprecations.dev/api/v1/schema.json`. Ids are `provider/model`, and dated snapshots like `gpt-4-32k-0613` resolve as aliases of their canonical entry rather than duplicate records.
+```json
+{
+  "version": 1,
+  "generated_at": "2026-11-27T21:00:12.419Z",
+  "imminent_days": 30,
+  "providers": [
+    {
+      "slug": "openai",
+      "name": "OpenAI",
+      "aliases": ["openai"],
+      "url": "https://manifest.build/models/openai/"
+    }
+  ],
+  "models": [
+    {
+      "provider": "openai",
+      "model": "gpt-4o-mini-tts",
+      "outcome": "fails",
+      "announced_on": null,
+      "shutdown_on": "2027-01-06",
+      "replacement": "Move to gpt-realtime-2.1-mini, recommended by OpenAI.",
+      "url": "https://manifest.build/models/openai/gpt-4o-mini-tts/"
+    }
+  ]
+}
+```
 
-There is also a [shutdown calendar](https://modeldeprecations.dev/calendar.ics) you can subscribe to in your own calendar app, and a [changelog feed](https://modeldeprecations.dev/changelog.xml).
+- `model` is the id you send to that provider.
+- `outcome` is `fails` (calls stop working on `shutdown_on`) or `redirected` (the provider routes calls to a newer model).
+- `shutdown_on` is `null` when the provider has announced the deprecation without a day.
+- Fields are only ever added to version 1.
 
-## For agents
+The same files are on this repository's `dist` branch, with `snapshot.json` (everything the pages show) and
+`schema.json` (the JSON Schema of the YAML files).
 
-`llms.txt` and `llms-full.txt` live at the site root, every model page is also served as Markdown (append `.md`), and the site exposes four [WebMCP](https://github.com/webmachinelearning/webmcp) tools in the browser: `check_model_deprecation`, `list_shutdowns`, `find_replacement` and `get_usage_guide`.
+## How the data gets here
 
-## Lifecycle
+Two hands write this catalogue:
 
-The three states use the same words the providers do.
+- **A scout.** Every day a program reads the providers' deprecation pages, changelogs and model lists, and opens a
+  pull request here with what changed.
+- **People.** Anyone can correct a date, add a replacement or add a model the scout missed. See
+  [CONTRIBUTING.md](CONTRIBUTING.md).
 
-| Status       | Meaning                                                        |
-| ------------ | -------------------------------------------------------------- |
-| `active`     | Still supported. No deprecation announced.                     |
-| `deprecated` | The provider has announced it is going away. It still answers. |
-| `retired`    | API access is gone. Requests fail.                             |
+The scout never overwrites a person's edit. It remembers what it last said about each field (`.scout/`); a field
+someone has changed since is left alone, and when the scout later disagrees with it, the pull request says so
+instead of changing the file.
 
-A model can be active and still carry a shutdown date. Anthropic publishes a "not sooner than" date, and Google publishes an earliest possible retirement date, for models that are current and fully supported. Those go in `earliest_shutdown_on` and render as a scheduled shutdown rather than a deprecation, because that is what the provider actually committed to. A firm date goes in `shutdown_on`.
+## Layout
 
-## Adding a model
+| Path                            | What it holds                                                                  |
+| ------------------------------- | ------------------------------------------------------------------------------ |
+| `models/<provider>/<slug>.yaml` | One model's retirement. Its page is `manifest.build/models/<provider>/<slug>/` |
+| `providers/<slug>.yaml`         | A provider: name, host, sources, the error its API returns for a retired model |
+| `intros/<slug>.md`              | A provider's deprecation policy in plain words                                 |
+| `logos/<slug>.png`              | A provider's logo                                                              |
+| `catalog.config.yaml`           | Settings: the site's address, what "imminent" means, providers left out        |
+| `.scout/`                       | What the scout last said. Never edited by hand                                 |
+| `redirects/legacy-map.json`     | The URLs of modeldeprecations.dev, this catalogue's first address              |
 
-One YAML file per model under `models/<provider>/`, then open a PR. CI validates it against the schema.
+## A model's file
 
 ```yaml
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
-model: gpt-4-32k
-name: GPT-4 32k
-aliases: [gpt-4-32k-0613, gpt-4-32k-0314]
-description: >-
-  Two to four sentences on what it was, what it was known for, and why it went
-  away. Never templated.
-released_on: 2023-06-13
-deprecated_on: 2024-06-06 # the provider announced it
-shutdown_on: 2025-06-06 # API access removed
-status: retired
-replacements:
-  - provider: openai
-    model: gpt-4o
-    recommended: true # the successor the provider itself names
-    note: Migration hint, including any parameter differences.
-    api_change: Only when more than the id changes (another endpoint, output or data to redo).
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+model: gpt-4o-mini-tts
+title: gpt-4o-mini-tts stops working
+outcome: fails
+shutdown_on: 2027-01-06
+replacement: Move to gpt-realtime-2.1-mini, recommended by OpenAI.
+summary: >-
+  On January 6, 2027, OpenAI will shut down the model gpt-4o-mini-tts. Calls targeting this model
+  will fail after that day.
+quote: >-
+  Shutdown date: Jan 6, 2027; Affected model: gpt-4o-mini-tts; Recommended replacement:
+  gpt-realtime-2.1-mini
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-19T22:50:15.565Z
+updated_at: 2026-11-13T17:12:48.742Z
 ```
 
-**Never invent a date.** Every `deprecated_on`, `shutdown_on` and `earliest_shutdown_on` has to be verifiable at a URL you list in `sources`. If you cannot find the date, leave the field out and the page will say so honestly. A page that admits it has no shutdown date is useful; a page with a plausible wrong date is worse than nothing, because someone will plan a migration around it.
+Every field is described in [`src/schema/model.ts`](src/schema/model.ts).
 
-CI enforces that, and a second workflow guards against quieter regressions: deleting a page, dropping an alias that used to resolve, pulling sources out from under a date, or changing a date without moving `last_verified` forward. Maintainers can override it with the `allow-data-regression` label.
-
-Sources are the provider's own deprecation pages. Gemini 1.0 Flash is the one exception: Google deleted its row from its tables and its release notes never mention it, so it also cites the community [`llm-model-deprecation`](https://github.com/techdevsynergy/llm-model-deprecation) registry, and the page says so. Where that registry and a provider page disagree, the provider page wins.
-
-Found a wrong date? [File an issue](https://github.com/mnfst/modeldeprecations.dev/issues/new/choose) with the provider URL that proves it, or edit the YAML directly. There is a link to it on every model page. Full conventions are in [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Local development
+## Commands
 
 ```bash
-npm install
-npm run dev          # http://localhost:3000, reloads on changes to models/ and views/
-npm run build        # → dist/
-npm run validate     # check every YAML
+npm ci
+npm run validate       # every file against its schema
 npm test
-npm run check:deploy # crawl the deployed site: 404s, redirects, robots headers
+npm run build          # writes dist/catalog.json, dist/snapshot.json, dist/schema.json, dist/redirects.json
+npm run scout:import -- --snapshot <file or URL>   # bring in the scout's data (maintainers)
+npm run worker:dev     # the redirects of the old domain, locally
 ```
 
-`check:deploy` runs against production by default and asserts the things only the
-edge can get wrong — that an unknown URL really 404s, that `/api` and the `.md`
-twins send `noindex`, that `.html` and trailing slashes redirect to one canonical
-address, and that the deployed build has not gone stale. Pass an origin to point
-it at a preview deployment. It runs daily in CI, separately from the pull-request
-checks, because a failure there is a deployment problem rather than a problem
-with the branch.
+## modeldeprecations.dev
 
-Countdowns are a pure function of the build date, so the site redeploys on a
-daily timer and the client re-derives each one from the reader's clock. See
-[CONTRIBUTING.md](CONTRIBUTING.md#freshness).
+The catalogue started at modeldeprecations.dev. Every URL of that site now redirects for good to its page on
+manifest.build, through a small Cloudflare Worker in this repository (`src/worker/`).
 
 ## License
 
-MIT. The data is free to use, including commercially.
+MIT. Cite a page when you quote it; the providers' own pages remain the authority on their dates.

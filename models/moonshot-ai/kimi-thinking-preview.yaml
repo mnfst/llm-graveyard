@@ -1,0 +1,11 @@
+model: kimi-thinking-preview
+title: kimi-thinking-preview is deprecated
+outcome: fails
+quote: "Model Name: kimi-thinking-preview; Description: Deprecated"
+source:
+  kind: model_deprecations
+  url: https://platform.kimi.ai/docs/models.md
+shortfall:
+  - no_migration
+published_at: 2026-10-15T08:52:38.493Z
+updated_at: 2026-11-05T06:08:02.191Z

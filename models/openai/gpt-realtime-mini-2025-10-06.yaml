@@ -1,24 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-realtime-mini-2025-10-06
-name: GPT Realtime mini (2025-10-06)
-description: >-
-  The pinned October 2025 snapshot of the realtime mini model. It was retired in
-  July 2026, six months ahead of the floating gpt-realtime-mini id it sat
-  behind — pinning a snapshot bought less time here, not more.
-released_on: 2025-10-06
-deprecated_on: 2026-04-22
+title: gpt-realtime-mini-2025-10-06 stops working
+outcome: fails
 shutdown_on: 2026-07-23
-status: retired
-replacements:
-  - provider: openai
-    model: gpt-realtime-2.1-mini
-    recommended: true
-    note: >-
-      Skip the floating gpt-realtime-mini id, which is itself deprecated with a
-      January 2027 shutdown.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-realtime-2.1-mini, recommended by OpenAI.
+summary: >-
+  On July 23, 2026, the model gpt-realtime-mini-2025-10-06 was retired. Any requests directed to
+  model gpt-realtime-mini-2025-10-06 fail since that date.
+migration_guide: Move to gpt-realtime-2.1-mini, which is recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jul 23, 2026; Affected model or feature: gpt-realtime-mini-2025-10-06; Listed
+  replacement: gpt-realtime-2.1-mini; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:12:07.961Z

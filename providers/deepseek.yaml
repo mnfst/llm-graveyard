@@ -1,0 +1,12 @@
+name: DeepSeek
+host: api.deepseek.com
+site: https://deepseek.com
+category: inference
+changelog_url: https://api-docs.deepseek.com/updates/
+aliases:
+  - deepseek
+sources:
+  - kind: archive
+    url: https://api-docs.deepseek.com/updates/#date-2026-04-24
+  - kind: models_dev
+    url: https://models.dev/api.json#deepseek

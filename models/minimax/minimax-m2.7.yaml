@@ -1,0 +1,8 @@
+model: minimax-m2.7
+title: minimax-m2.7 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#minimax
+published_at: 2026-10-20T19:48:34.892Z
+updated_at: 2026-10-20T19:48:34.892Z

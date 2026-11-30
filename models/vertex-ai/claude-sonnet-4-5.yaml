@@ -1,0 +1,10 @@
+model: claude-sonnet-4-5
+title: claude-sonnet-4-5 stops working
+outcome: fails
+shutdown_on: 2026-11-30
+source:
+  kind: model_deprecations
+  url: >-
+    https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models
+published_at: 2026-11-05T06:08:00.532Z
+updated_at: 2026-11-05T06:08:00.532Z

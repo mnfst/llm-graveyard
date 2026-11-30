@@ -1,0 +1,353 @@
+{
+  "logo": null,
+  "models": {
+    "deepseek-r1": {
+      "model": "deepseek-r1",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "deepseek-r1 is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "deepseek-r1-0528": {
+      "model": "deepseek-r1-0528",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "deepseek-r1-0528 is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "deepseek-r1-distill-llama-8b": {
+      "model": "deepseek-r1-distill-llama-8b",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "deepseek-r1-distill-llama-8b is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "deepseek-r1-distill-qwen-14b": {
+      "model": "deepseek-r1-distill-qwen-14b",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "deepseek-r1-distill-qwen-14b is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "deepseek-r1-distill-qwen-32b": {
+      "model": "deepseek-r1-distill-qwen-32b",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "deepseek-r1-distill-qwen-32b is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "deepseek-r1-distill-qwen-7b": {
+      "model": "deepseek-r1-distill-qwen-7b",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "deepseek-r1-distill-qwen-7b is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "deepseek-v3": {
+      "model": "deepseek-v3",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "deepseek-v3 is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "deepseek-v3-1": {
+      "model": "deepseek-v3-1",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "deepseek-v3-1 is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "deepseek-v3-2-exp": {
+      "model": "deepseek-v3-2-exp",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "deepseek-v3-2-exp is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "deepseek-v4-flash": {
+      "model": "deepseek-v4-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "deepseek-v4-flash is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "gte-rerank": {
+      "model": "gte-rerank",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen3-rerank.",
+      "shutdown_on": "2026-05-30",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "gte-rerank stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "kimi-k2-thinking": {
+      "model": "kimi-k2-thinking",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "kimi-k2-thinking is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "moonshot-kimi-k2-instruct": {
+      "model": "moonshot-kimi-k2-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "moonshot-kimi-k2-instruct is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "qwen-math-turbo": {
+      "model": "qwen-math-turbo",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen-math-turbo is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "qwen-plus-2024-11-27": {
+      "model": "qwen-plus-2024-11-27",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen-plus-2025-12-01.",
+      "shutdown_on": "2026-01-30",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "qwen-plus-2024-11-27 stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen-turbo-2024-09-19": {
+      "model": "qwen-turbo-2024-09-19",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen-flash-2025-07-28.",
+      "shutdown_on": "2026-01-30",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "qwen-turbo-2024-09-19 stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen3-30b-a3b": {
+      "model": "qwen3-30b-a3b",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen3.7-plus.",
+      "shutdown_on": "2026-10-10",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "qwen3-30b-a3b stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen3-max-2025-09-23": {
+      "model": "qwen3-max-2025-09-23",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen3.7-max.",
+      "shutdown_on": "2026-10-10",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "qwen3-max-2025-09-23 stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen3-max-2026-01-23": {
+      "model": "qwen3-max-2026-01-23",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen3.7-max.",
+      "shutdown_on": "2026-10-10",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "qwen3-max-2026-01-23 stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen3-max-preview": {
+      "model": "qwen3-max-preview",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen3-max.",
+      "shutdown_on": "2026-10-10",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "qwen3-max-preview stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen3-vl-30b-a3b": {
+      "model": "qwen3-vl-30b-a3b",
+      "outcome": "fails",
+      "published_at": "2026-10-20T19:49:35.431Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen3-vl-30b-a3b is deprecated",
+      "updated_at": "2026-10-20T19:49:35.431Z"
+    },
+    "qwen3-vl-8b-instruct": {
+      "model": "qwen3-vl-8b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen3.6-flash.",
+      "shutdown_on": "2026-10-10",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "qwen3-vl-8b-instruct stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen3-vl-8b-thinking": {
+      "model": "qwen3-vl-8b-thinking",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen3.6-flash.",
+      "shutdown_on": "2026-10-10",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "qwen3-vl-8b-thinking stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen3-vl-flash": {
+      "model": "qwen3-vl-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen3.6-flash.",
+      "shutdown_on": "2026-10-10",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "qwen3-vl-flash stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen3-vl-flash-2025-10-15": {
+      "model": "qwen3-vl-flash-2025-10-15",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen3.6-flash.",
+      "shutdown_on": "2026-10-10",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "qwen3-vl-flash-2025-10-15 stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen3-vl-flash-2026-01-22": {
+      "model": "qwen3-vl-flash-2026-01-22",
+      "outcome": "fails",
+      "published_at": "2026-10-15T08:22:36.564Z",
+      "replacement": "Move to qwen3.6-flash.",
+      "shutdown_on": "2026-10-10",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=alibaba"
+      },
+      "title": "qwen3-vl-flash-2026-01-22 stops working",
+      "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen3.5-397b-a17b": {
+      "model": "qwen3.5-397b-a17b",
+      "outcome": "fails",
+      "published_at": "2026-11-24T21:49:12.588Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen3.5-397b-a17b is deprecated",
+      "updated_at": "2026-11-24T21:49:12.588Z"
+    },
+    "qwen3.5-plus": {
+      "model": "qwen3.5-plus",
+      "outcome": "fails",
+      "published_at": "2026-11-24T21:49:12.588Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen3.5-plus is deprecated",
+      "updated_at": "2026-11-24T21:49:12.588Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "dashscope.aliyuncs.com",
+    "name": "Alibaba Model Studio",
+    "site": "https://aliyuncs.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://help.aliyun.com/zh/model-studio/model-release-notes"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      }
+    ]
+  }
+}

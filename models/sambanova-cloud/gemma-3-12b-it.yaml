@@ -1,0 +1,16 @@
+model: gemma-3-12b-it
+title: gemma-3-12b-it stops working
+outcome: fails
+shutdown_on: 2026-06-09
+replacement: Move to gemma-4-31B-it, recommended by SambaNova.
+summary: >-
+  On June 9, 2026, SambaNova Cloud retired model gemma-3-12b-it. Calls targeting this model fail
+  since that date. The removal affects all requests using model gemma-3-12b-it on api.sambanova.ai.
+migration_guide: Move to gemma-4-31B-it, which is recommended by SambaNova as the replacement.
+text_by: writer
+quote: "Model ID: gemma-3-12b-it; Removal date: 6/9/2026; Recommended replacement: gemma-4-31B-it"
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-06T05:50:10.929Z

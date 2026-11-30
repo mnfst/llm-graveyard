@@ -1,0 +1,8 @@
+model: glm-5
+title: glm-5 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-11-19T16:49:15.260Z
+updated_at: 2026-11-19T16:49:15.260Z

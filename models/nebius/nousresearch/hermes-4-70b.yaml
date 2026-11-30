@@ -1,0 +1,18 @@
+model: nousresearch/hermes-4-70b
+title: nousresearch/hermes-4-70b stops working
+outcome: fails
+shutdown_on: 2026-08-31
+replacement: Move to nvidia/Nemotron-3_5-Lightning, recommended by Nebius.
+summary: >-
+  On August 31, 2026, Nebius retired model nousresearch/hermes-4-70b. Calls using this model fail
+  since that date. The deprecation applies to requests directed to the api.studio.nebius.ai host.
+migration_guide: Move to nvidia/Nemotron-3_5-Lightning, which is recommended by Nebius.
+text_by: writer
+quote: >-
+  Deprecating Model: NousResearch/Hermes-4-70B; Recommended Replacement:
+  nvidia/Nemotron-3_5-Lightning
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-26T09:36:56.483Z
+updated_at: 2026-11-05T11:45:44.083Z

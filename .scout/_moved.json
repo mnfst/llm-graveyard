@@ -1,0 +1,4126 @@
+[
+  {
+    "from": "/models/alibaba-model-studio-2/gte-rerank/",
+    "to": "/models/alibaba-model-studio/gte-rerank/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen-plus-2024-11-27/",
+    "to": "/models/alibaba-model-studio/qwen-plus-2024-11-27/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen-turbo-2024-09-19/",
+    "to": "/models/alibaba-model-studio/qwen-turbo-2024-09-19/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-30b-a3b/",
+    "to": "/models/alibaba-model-studio/qwen3-30b-a3b/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-max-2025-09-23/",
+    "to": "/models/alibaba-model-studio/qwen3-max-2025-09-23/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-max-2026-01-23/",
+    "to": "/models/alibaba-model-studio/qwen3-max-2026-01-23/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-max-preview/",
+    "to": "/models/alibaba-model-studio/qwen3-max-preview/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-vl-30b-a3b/",
+    "to": "/models/alibaba-model-studio/qwen3-vl-30b-a3b/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-vl-8b-instruct/",
+    "to": "/models/alibaba-model-studio/qwen3-vl-8b-instruct/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-vl-8b-thinking/",
+    "to": "/models/alibaba-model-studio/qwen3-vl-8b-thinking/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-vl-flash-2025-10-15/",
+    "to": "/models/alibaba-model-studio/qwen3-vl-flash-2025-10-15/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-vl-flash-2026-01-22/",
+    "to": "/models/alibaba-model-studio/qwen3-vl-flash-2026-01-22/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-vl-flash/",
+    "to": "/models/alibaba-model-studio/qwen3-vl-flash/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3.5-397b-a17b/",
+    "to": "/models/alibaba-model-studio/qwen3.5-397b-a17b/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3.5-plus/",
+    "to": "/models/alibaba-model-studio/qwen3.5-plus/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ai21.jamba-1-5-large-v1-0/",
+    "to": "/models/amazon-bedrock/ai21.jamba-1-5-large-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ai21.jamba-1-5-mini-v1-0/",
+    "to": "/models/amazon-bedrock/ai21.jamba-1-5-mini-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/amazon.nova-canvas-v1-0/",
+    "to": "/models/amazon-bedrock/amazon.nova-canvas-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/amazon.nova-reel-v1-0/",
+    "to": "/models/amazon-bedrock/amazon.nova-reel-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/amazon.nova-reel-v1-1/",
+    "to": "/models/amazon-bedrock/amazon.nova-reel-v1-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/amazon.nova-sonic-v1-0/",
+    "to": "/models/amazon-bedrock/amazon.nova-sonic-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/anthropic.claude-3-5-sonnet-20240620-v1-0/",
+    "to": "/models/amazon-bedrock/anthropic.claude-3-5-sonnet-20240620-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/anthropic.claude-3-5-sonnet-20241022-v2-0/",
+    "to": "/models/amazon-bedrock/anthropic.claude-3-5-sonnet-20241022-v2-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/anthropic.claude-3-7-sonnet-20250219-v1-0/",
+    "to": "/models/amazon-bedrock/anthropic.claude-3-7-sonnet-20250219-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/anthropic.claude-3-haiku-20240307-v1-0/",
+    "to": "/models/amazon-bedrock/anthropic.claude-3-haiku-20240307-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/anthropic.claude-3-sonnet-20240229-v1-0/",
+    "to": "/models/amazon-bedrock/anthropic.claude-3-sonnet-20240229-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/anthropic.claude-opus-4-1-20250805-v1-0/",
+    "to": "/models/amazon-bedrock/anthropic.claude-opus-4-1-20250805-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/anthropic.claude-opus-4-5-20251101-v1-0/",
+    "to": "/models/amazon-bedrock/anthropic.claude-opus-4-5-20251101-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/anthropic.claude-sonnet-4-20250514-v1-0/",
+    "to": "/models/amazon-bedrock/anthropic.claude-sonnet-4-20250514-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/anthropic.claude-sonnet-4-5-20250929-v1-0/",
+    "to": "/models/amazon-bedrock/anthropic.claude-sonnet-4-5-20250929-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.ai21.jamba-1-5-large-v1-0/",
+    "to": "/models/amazon-bedrock/apac.ai21.jamba-1-5-large-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.ai21.jamba-1-5-mini-v1-0/",
+    "to": "/models/amazon-bedrock/apac.ai21.jamba-1-5-mini-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.amazon.nova-canvas-v1-0/",
+    "to": "/models/amazon-bedrock/apac.amazon.nova-canvas-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.amazon.nova-reel-v1-0/",
+    "to": "/models/amazon-bedrock/apac.amazon.nova-reel-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.amazon.nova-reel-v1-1/",
+    "to": "/models/amazon-bedrock/apac.amazon.nova-reel-v1-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.amazon.nova-sonic-v1-0/",
+    "to": "/models/amazon-bedrock/apac.amazon.nova-sonic-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.anthropic.claude-3-5-sonnet-20240620-v1-0/",
+    "to": "/models/amazon-bedrock/apac.anthropic.claude-3-5-sonnet-20240620-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.anthropic.claude-3-5-sonnet-20241022-v2-0/",
+    "to": "/models/amazon-bedrock/apac.anthropic.claude-3-5-sonnet-20241022-v2-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.anthropic.claude-3-7-sonnet-20250219-v1-0/",
+    "to": "/models/amazon-bedrock/apac.anthropic.claude-3-7-sonnet-20250219-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.anthropic.claude-3-haiku-20240307-v1-0/",
+    "to": "/models/amazon-bedrock/apac.anthropic.claude-3-haiku-20240307-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.anthropic.claude-3-sonnet-20240229-v1-0/",
+    "to": "/models/amazon-bedrock/apac.anthropic.claude-3-sonnet-20240229-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.anthropic.claude-opus-4-1-20250805-v1-0/",
+    "to": "/models/amazon-bedrock/apac.anthropic.claude-opus-4-1-20250805-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.anthropic.claude-opus-4-5-20251101-v1-0/",
+    "to": "/models/amazon-bedrock/apac.anthropic.claude-opus-4-5-20251101-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.anthropic.claude-sonnet-4-20250514-v1-0/",
+    "to": "/models/amazon-bedrock/apac.anthropic.claude-sonnet-4-20250514-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.anthropic.claude-sonnet-4-5-20250929-v1-0/",
+    "to": "/models/amazon-bedrock/apac.anthropic.claude-sonnet-4-5-20250929-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.cohere.command-r-plus-v1-0/",
+    "to": "/models/amazon-bedrock/apac.cohere.command-r-plus-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.cohere.command-r-v1-0/",
+    "to": "/models/amazon-bedrock/apac.cohere.command-r-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.deepseek.r1-v1-0/",
+    "to": "/models/amazon-bedrock/apac.deepseek.r1-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.deepseek.v3-v1-0/",
+    "to": "/models/amazon-bedrock/apac.deepseek.v3-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.deepseek.v3.1/",
+    "to": "/models/amazon-bedrock/apac.deepseek.v3.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.google.gemma-3-12b-it/",
+    "to": "/models/amazon-bedrock/apac.google.gemma-3-12b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.google.gemma-3-27b-it/",
+    "to": "/models/amazon-bedrock/apac.google.gemma-3-27b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.google.gemma-3-4b-it/",
+    "to": "/models/amazon-bedrock/apac.google.gemma-3-4b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama3-1-405b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama3-1-405b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama3-1-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama3-1-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama3-1-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama3-1-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama3-2-11b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama3-2-11b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama3-2-1b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama3-2-1b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama3-2-3b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama3-2-3b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama3-2-90b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama3-2-90b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama3-3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama3-3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama3-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama3-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama4-maverick-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama4-maverick-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.meta.llama4-scout-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/apac.meta.llama4-scout-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.minimax.minimax-m2.1/",
+    "to": "/models/amazon-bedrock/apac.minimax.minimax-m2.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.minimax.minimax-m2/",
+    "to": "/models/amazon-bedrock/apac.minimax.minimax-m2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.mistral.devstral-2-123b/",
+    "to": "/models/amazon-bedrock/apac.mistral.devstral-2-123b/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.mistral.mistral-7b-instruct-v0-2/",
+    "to": "/models/amazon-bedrock/apac.mistral.mistral-7b-instruct-v0-2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.mistral.mixtral-8x7b-instruct-v0-1/",
+    "to": "/models/amazon-bedrock/apac.mistral.mixtral-8x7b-instruct-v0-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.mistral.voxtral-mini-3b-2507/",
+    "to": "/models/amazon-bedrock/apac.mistral.voxtral-mini-3b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.mistral.voxtral-small-24b-2507/",
+    "to": "/models/amazon-bedrock/apac.mistral.voxtral-small-24b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.moonshot.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/apac.moonshot.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.moonshotai.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/apac.moonshotai.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.nvidia.nemotron-nano-12b-v2/",
+    "to": "/models/amazon-bedrock/apac.nvidia.nemotron-nano-12b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.nvidia.nemotron-nano-9b-v2/",
+    "to": "/models/amazon-bedrock/apac.nvidia.nemotron-nano-9b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.qwen.qwen3-coder-30b-a3b-instruct/",
+    "to": "/models/amazon-bedrock/apac.qwen.qwen3-coder-30b-a3b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.qwen.qwen3-coder-30b-a3b-v1-0/",
+    "to": "/models/amazon-bedrock/apac.qwen.qwen3-coder-30b-a3b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.qwen.qwen3-coder-480b-a35b-instruct/",
+    "to": "/models/amazon-bedrock/apac.qwen.qwen3-coder-480b-a35b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.qwen.qwen3-coder-480b-a35b-v1-0/",
+    "to": "/models/amazon-bedrock/apac.qwen.qwen3-coder-480b-a35b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.twelvelabs.marengo-embed-2-7-v1-0/",
+    "to": "/models/amazon-bedrock/apac.twelvelabs.marengo-embed-2-7-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.twelvelabs.marengo-embed-3-0-v1-0/",
+    "to": "/models/amazon-bedrock/apac.twelvelabs.marengo-embed-3-0-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.twelvelabs.pegasus-1-2-v1-0/",
+    "to": "/models/amazon-bedrock/apac.twelvelabs.pegasus-1-2-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.writer.palmyra-x4-v1-0/",
+    "to": "/models/amazon-bedrock/apac.writer.palmyra-x4-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.writer.palmyra-x5-v1-0/",
+    "to": "/models/amazon-bedrock/apac.writer.palmyra-x5-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.zai.glm-4.7-flash/",
+    "to": "/models/amazon-bedrock/apac.zai.glm-4.7-flash/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/apac.zai.glm-4.7/",
+    "to": "/models/amazon-bedrock/apac.zai.glm-4.7/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.ai21.jamba-1-5-large-v1-0/",
+    "to": "/models/amazon-bedrock/au.ai21.jamba-1-5-large-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.ai21.jamba-1-5-mini-v1-0/",
+    "to": "/models/amazon-bedrock/au.ai21.jamba-1-5-mini-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.amazon.nova-canvas-v1-0/",
+    "to": "/models/amazon-bedrock/au.amazon.nova-canvas-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.amazon.nova-reel-v1-0/",
+    "to": "/models/amazon-bedrock/au.amazon.nova-reel-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.amazon.nova-reel-v1-1/",
+    "to": "/models/amazon-bedrock/au.amazon.nova-reel-v1-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.amazon.nova-sonic-v1-0/",
+    "to": "/models/amazon-bedrock/au.amazon.nova-sonic-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.anthropic.claude-3-5-sonnet-20240620-v1-0/",
+    "to": "/models/amazon-bedrock/au.anthropic.claude-3-5-sonnet-20240620-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.anthropic.claude-3-5-sonnet-20241022-v2-0/",
+    "to": "/models/amazon-bedrock/au.anthropic.claude-3-5-sonnet-20241022-v2-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.anthropic.claude-3-7-sonnet-20250219-v1-0/",
+    "to": "/models/amazon-bedrock/au.anthropic.claude-3-7-sonnet-20250219-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.anthropic.claude-3-haiku-20240307-v1-0/",
+    "to": "/models/amazon-bedrock/au.anthropic.claude-3-haiku-20240307-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.anthropic.claude-3-sonnet-20240229-v1-0/",
+    "to": "/models/amazon-bedrock/au.anthropic.claude-3-sonnet-20240229-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.anthropic.claude-opus-4-1-20250805-v1-0/",
+    "to": "/models/amazon-bedrock/au.anthropic.claude-opus-4-1-20250805-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.anthropic.claude-opus-4-5-20251101-v1-0/",
+    "to": "/models/amazon-bedrock/au.anthropic.claude-opus-4-5-20251101-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.anthropic.claude-sonnet-4-20250514-v1-0/",
+    "to": "/models/amazon-bedrock/au.anthropic.claude-sonnet-4-20250514-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.anthropic.claude-sonnet-4-5-20250929-v1-0/",
+    "to": "/models/amazon-bedrock/au.anthropic.claude-sonnet-4-5-20250929-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.cohere.command-r-plus-v1-0/",
+    "to": "/models/amazon-bedrock/au.cohere.command-r-plus-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.cohere.command-r-v1-0/",
+    "to": "/models/amazon-bedrock/au.cohere.command-r-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.deepseek.r1-v1-0/",
+    "to": "/models/amazon-bedrock/au.deepseek.r1-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.deepseek.v3-v1-0/",
+    "to": "/models/amazon-bedrock/au.deepseek.v3-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.deepseek.v3.1/",
+    "to": "/models/amazon-bedrock/au.deepseek.v3.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.google.gemma-3-12b-it/",
+    "to": "/models/amazon-bedrock/au.google.gemma-3-12b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.google.gemma-3-27b-it/",
+    "to": "/models/amazon-bedrock/au.google.gemma-3-27b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.google.gemma-3-4b-it/",
+    "to": "/models/amazon-bedrock/au.google.gemma-3-4b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama3-1-405b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama3-1-405b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama3-1-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama3-1-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama3-1-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama3-1-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama3-2-11b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama3-2-11b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama3-2-1b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama3-2-1b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama3-2-3b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama3-2-3b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama3-2-90b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama3-2-90b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama3-3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama3-3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama3-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama3-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama4-maverick-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama4-maverick-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.meta.llama4-scout-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/au.meta.llama4-scout-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.minimax.minimax-m2.1/",
+    "to": "/models/amazon-bedrock/au.minimax.minimax-m2.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.minimax.minimax-m2/",
+    "to": "/models/amazon-bedrock/au.minimax.minimax-m2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.mistral.devstral-2-123b/",
+    "to": "/models/amazon-bedrock/au.mistral.devstral-2-123b/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.mistral.mistral-7b-instruct-v0-2/",
+    "to": "/models/amazon-bedrock/au.mistral.mistral-7b-instruct-v0-2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.mistral.mixtral-8x7b-instruct-v0-1/",
+    "to": "/models/amazon-bedrock/au.mistral.mixtral-8x7b-instruct-v0-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.mistral.voxtral-mini-3b-2507/",
+    "to": "/models/amazon-bedrock/au.mistral.voxtral-mini-3b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.mistral.voxtral-small-24b-2507/",
+    "to": "/models/amazon-bedrock/au.mistral.voxtral-small-24b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.moonshot.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/au.moonshot.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.moonshotai.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/au.moonshotai.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.nvidia.nemotron-nano-12b-v2/",
+    "to": "/models/amazon-bedrock/au.nvidia.nemotron-nano-12b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.nvidia.nemotron-nano-9b-v2/",
+    "to": "/models/amazon-bedrock/au.nvidia.nemotron-nano-9b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.qwen.qwen3-coder-30b-a3b-instruct/",
+    "to": "/models/amazon-bedrock/au.qwen.qwen3-coder-30b-a3b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.qwen.qwen3-coder-30b-a3b-v1-0/",
+    "to": "/models/amazon-bedrock/au.qwen.qwen3-coder-30b-a3b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.qwen.qwen3-coder-480b-a35b-instruct/",
+    "to": "/models/amazon-bedrock/au.qwen.qwen3-coder-480b-a35b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.qwen.qwen3-coder-480b-a35b-v1-0/",
+    "to": "/models/amazon-bedrock/au.qwen.qwen3-coder-480b-a35b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.twelvelabs.marengo-embed-2-7-v1-0/",
+    "to": "/models/amazon-bedrock/au.twelvelabs.marengo-embed-2-7-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.twelvelabs.marengo-embed-3-0-v1-0/",
+    "to": "/models/amazon-bedrock/au.twelvelabs.marengo-embed-3-0-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.twelvelabs.pegasus-1-2-v1-0/",
+    "to": "/models/amazon-bedrock/au.twelvelabs.pegasus-1-2-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.writer.palmyra-x4-v1-0/",
+    "to": "/models/amazon-bedrock/au.writer.palmyra-x4-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.writer.palmyra-x5-v1-0/",
+    "to": "/models/amazon-bedrock/au.writer.palmyra-x5-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.zai.glm-4.7-flash/",
+    "to": "/models/amazon-bedrock/au.zai.glm-4.7-flash/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/au.zai.glm-4.7/",
+    "to": "/models/amazon-bedrock/au.zai.glm-4.7/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.ai21.jamba-1-5-large-v1-0/",
+    "to": "/models/amazon-bedrock/ca.ai21.jamba-1-5-large-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.ai21.jamba-1-5-mini-v1-0/",
+    "to": "/models/amazon-bedrock/ca.ai21.jamba-1-5-mini-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.amazon.nova-canvas-v1-0/",
+    "to": "/models/amazon-bedrock/ca.amazon.nova-canvas-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.amazon.nova-reel-v1-0/",
+    "to": "/models/amazon-bedrock/ca.amazon.nova-reel-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.amazon.nova-reel-v1-1/",
+    "to": "/models/amazon-bedrock/ca.amazon.nova-reel-v1-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.amazon.nova-sonic-v1-0/",
+    "to": "/models/amazon-bedrock/ca.amazon.nova-sonic-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.anthropic.claude-3-5-sonnet-20240620-v1-0/",
+    "to": "/models/amazon-bedrock/ca.anthropic.claude-3-5-sonnet-20240620-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.anthropic.claude-3-5-sonnet-20241022-v2-0/",
+    "to": "/models/amazon-bedrock/ca.anthropic.claude-3-5-sonnet-20241022-v2-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.anthropic.claude-3-7-sonnet-20250219-v1-0/",
+    "to": "/models/amazon-bedrock/ca.anthropic.claude-3-7-sonnet-20250219-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.anthropic.claude-3-haiku-20240307-v1-0/",
+    "to": "/models/amazon-bedrock/ca.anthropic.claude-3-haiku-20240307-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.anthropic.claude-3-sonnet-20240229-v1-0/",
+    "to": "/models/amazon-bedrock/ca.anthropic.claude-3-sonnet-20240229-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.anthropic.claude-opus-4-1-20250805-v1-0/",
+    "to": "/models/amazon-bedrock/ca.anthropic.claude-opus-4-1-20250805-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.anthropic.claude-opus-4-5-20251101-v1-0/",
+    "to": "/models/amazon-bedrock/ca.anthropic.claude-opus-4-5-20251101-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.anthropic.claude-sonnet-4-20250514-v1-0/",
+    "to": "/models/amazon-bedrock/ca.anthropic.claude-sonnet-4-20250514-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.anthropic.claude-sonnet-4-5-20250929-v1-0/",
+    "to": "/models/amazon-bedrock/ca.anthropic.claude-sonnet-4-5-20250929-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.cohere.command-r-plus-v1-0/",
+    "to": "/models/amazon-bedrock/ca.cohere.command-r-plus-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.cohere.command-r-v1-0/",
+    "to": "/models/amazon-bedrock/ca.cohere.command-r-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.deepseek.r1-v1-0/",
+    "to": "/models/amazon-bedrock/ca.deepseek.r1-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.deepseek.v3-v1-0/",
+    "to": "/models/amazon-bedrock/ca.deepseek.v3-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.deepseek.v3.1/",
+    "to": "/models/amazon-bedrock/ca.deepseek.v3.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.google.gemma-3-12b-it/",
+    "to": "/models/amazon-bedrock/ca.google.gemma-3-12b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.google.gemma-3-27b-it/",
+    "to": "/models/amazon-bedrock/ca.google.gemma-3-27b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.google.gemma-3-4b-it/",
+    "to": "/models/amazon-bedrock/ca.google.gemma-3-4b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama3-1-405b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama3-1-405b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama3-1-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama3-1-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama3-1-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama3-1-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama3-2-11b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama3-2-11b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama3-2-1b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama3-2-1b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama3-2-3b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama3-2-3b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama3-2-90b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama3-2-90b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama3-3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama3-3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama3-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama3-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama4-maverick-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama4-maverick-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.meta.llama4-scout-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/ca.meta.llama4-scout-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.minimax.minimax-m2.1/",
+    "to": "/models/amazon-bedrock/ca.minimax.minimax-m2.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.minimax.minimax-m2/",
+    "to": "/models/amazon-bedrock/ca.minimax.minimax-m2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.mistral.devstral-2-123b/",
+    "to": "/models/amazon-bedrock/ca.mistral.devstral-2-123b/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.mistral.mistral-7b-instruct-v0-2/",
+    "to": "/models/amazon-bedrock/ca.mistral.mistral-7b-instruct-v0-2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.mistral.mixtral-8x7b-instruct-v0-1/",
+    "to": "/models/amazon-bedrock/ca.mistral.mixtral-8x7b-instruct-v0-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.mistral.voxtral-mini-3b-2507/",
+    "to": "/models/amazon-bedrock/ca.mistral.voxtral-mini-3b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.mistral.voxtral-small-24b-2507/",
+    "to": "/models/amazon-bedrock/ca.mistral.voxtral-small-24b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.moonshot.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/ca.moonshot.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.moonshotai.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/ca.moonshotai.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.nvidia.nemotron-nano-12b-v2/",
+    "to": "/models/amazon-bedrock/ca.nvidia.nemotron-nano-12b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.nvidia.nemotron-nano-9b-v2/",
+    "to": "/models/amazon-bedrock/ca.nvidia.nemotron-nano-9b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.qwen.qwen3-coder-30b-a3b-instruct/",
+    "to": "/models/amazon-bedrock/ca.qwen.qwen3-coder-30b-a3b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.qwen.qwen3-coder-30b-a3b-v1-0/",
+    "to": "/models/amazon-bedrock/ca.qwen.qwen3-coder-30b-a3b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.qwen.qwen3-coder-480b-a35b-instruct/",
+    "to": "/models/amazon-bedrock/ca.qwen.qwen3-coder-480b-a35b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.qwen.qwen3-coder-480b-a35b-v1-0/",
+    "to": "/models/amazon-bedrock/ca.qwen.qwen3-coder-480b-a35b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.twelvelabs.marengo-embed-2-7-v1-0/",
+    "to": "/models/amazon-bedrock/ca.twelvelabs.marengo-embed-2-7-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.twelvelabs.marengo-embed-3-0-v1-0/",
+    "to": "/models/amazon-bedrock/ca.twelvelabs.marengo-embed-3-0-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.twelvelabs.pegasus-1-2-v1-0/",
+    "to": "/models/amazon-bedrock/ca.twelvelabs.pegasus-1-2-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.writer.palmyra-x4-v1-0/",
+    "to": "/models/amazon-bedrock/ca.writer.palmyra-x4-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.writer.palmyra-x5-v1-0/",
+    "to": "/models/amazon-bedrock/ca.writer.palmyra-x5-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.zai.glm-4.7-flash/",
+    "to": "/models/amazon-bedrock/ca.zai.glm-4.7-flash/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/ca.zai.glm-4.7/",
+    "to": "/models/amazon-bedrock/ca.zai.glm-4.7/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/cohere.command-r-plus-v1-0/",
+    "to": "/models/amazon-bedrock/cohere.command-r-plus-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/cohere.command-r-v1-0/",
+    "to": "/models/amazon-bedrock/cohere.command-r-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/deepseek.r1-v1-0/",
+    "to": "/models/amazon-bedrock/deepseek.r1-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/deepseek.v3-v1-0/",
+    "to": "/models/amazon-bedrock/deepseek.v3-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/deepseek.v3.1/",
+    "to": "/models/amazon-bedrock/deepseek.v3.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.ai21.jamba-1-5-large-v1-0/",
+    "to": "/models/amazon-bedrock/eu.ai21.jamba-1-5-large-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.ai21.jamba-1-5-mini-v1-0/",
+    "to": "/models/amazon-bedrock/eu.ai21.jamba-1-5-mini-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.amazon.nova-canvas-v1-0/",
+    "to": "/models/amazon-bedrock/eu.amazon.nova-canvas-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.amazon.nova-reel-v1-0/",
+    "to": "/models/amazon-bedrock/eu.amazon.nova-reel-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.amazon.nova-reel-v1-1/",
+    "to": "/models/amazon-bedrock/eu.amazon.nova-reel-v1-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.amazon.nova-sonic-v1-0/",
+    "to": "/models/amazon-bedrock/eu.amazon.nova-sonic-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.anthropic.claude-3-5-sonnet-20240620-v1-0/",
+    "to": "/models/amazon-bedrock/eu.anthropic.claude-3-5-sonnet-20240620-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.anthropic.claude-3-5-sonnet-20241022-v2-0/",
+    "to": "/models/amazon-bedrock/eu.anthropic.claude-3-5-sonnet-20241022-v2-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.anthropic.claude-3-7-sonnet-20250219-v1-0/",
+    "to": "/models/amazon-bedrock/eu.anthropic.claude-3-7-sonnet-20250219-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.anthropic.claude-3-haiku-20240307-v1-0/",
+    "to": "/models/amazon-bedrock/eu.anthropic.claude-3-haiku-20240307-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.anthropic.claude-3-sonnet-20240229-v1-0/",
+    "to": "/models/amazon-bedrock/eu.anthropic.claude-3-sonnet-20240229-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.anthropic.claude-opus-4-1-20250805-v1-0/",
+    "to": "/models/amazon-bedrock/eu.anthropic.claude-opus-4-1-20250805-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.anthropic.claude-opus-4-5-20251101-v1-0/",
+    "to": "/models/amazon-bedrock/eu.anthropic.claude-opus-4-5-20251101-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.anthropic.claude-sonnet-4-20250514-v1-0/",
+    "to": "/models/amazon-bedrock/eu.anthropic.claude-sonnet-4-20250514-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.anthropic.claude-sonnet-4-5-20250929-v1-0/",
+    "to": "/models/amazon-bedrock/eu.anthropic.claude-sonnet-4-5-20250929-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.cohere.command-r-plus-v1-0/",
+    "to": "/models/amazon-bedrock/eu.cohere.command-r-plus-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.cohere.command-r-v1-0/",
+    "to": "/models/amazon-bedrock/eu.cohere.command-r-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.deepseek.r1-v1-0/",
+    "to": "/models/amazon-bedrock/eu.deepseek.r1-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.deepseek.v3-v1-0/",
+    "to": "/models/amazon-bedrock/eu.deepseek.v3-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.deepseek.v3.1/",
+    "to": "/models/amazon-bedrock/eu.deepseek.v3.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.google.gemma-3-12b-it/",
+    "to": "/models/amazon-bedrock/eu.google.gemma-3-12b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.google.gemma-3-27b-it/",
+    "to": "/models/amazon-bedrock/eu.google.gemma-3-27b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.google.gemma-3-4b-it/",
+    "to": "/models/amazon-bedrock/eu.google.gemma-3-4b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama3-1-405b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama3-1-405b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama3-1-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama3-1-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama3-1-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama3-1-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama3-2-11b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama3-2-11b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama3-2-1b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama3-2-1b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama3-2-3b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama3-2-3b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama3-2-90b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama3-2-90b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama3-3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama3-3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama3-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama3-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama4-maverick-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama4-maverick-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.meta.llama4-scout-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/eu.meta.llama4-scout-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.minimax.minimax-m2.1/",
+    "to": "/models/amazon-bedrock/eu.minimax.minimax-m2.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.minimax.minimax-m2/",
+    "to": "/models/amazon-bedrock/eu.minimax.minimax-m2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.mistral.devstral-2-123b/",
+    "to": "/models/amazon-bedrock/eu.mistral.devstral-2-123b/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.mistral.mistral-7b-instruct-v0-2/",
+    "to": "/models/amazon-bedrock/eu.mistral.mistral-7b-instruct-v0-2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.mistral.mixtral-8x7b-instruct-v0-1/",
+    "to": "/models/amazon-bedrock/eu.mistral.mixtral-8x7b-instruct-v0-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.mistral.voxtral-mini-3b-2507/",
+    "to": "/models/amazon-bedrock/eu.mistral.voxtral-mini-3b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.mistral.voxtral-small-24b-2507/",
+    "to": "/models/amazon-bedrock/eu.mistral.voxtral-small-24b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.moonshot.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/eu.moonshot.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.moonshotai.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/eu.moonshotai.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.nvidia.nemotron-nano-12b-v2/",
+    "to": "/models/amazon-bedrock/eu.nvidia.nemotron-nano-12b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.nvidia.nemotron-nano-9b-v2/",
+    "to": "/models/amazon-bedrock/eu.nvidia.nemotron-nano-9b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.qwen.qwen3-coder-30b-a3b-instruct/",
+    "to": "/models/amazon-bedrock/eu.qwen.qwen3-coder-30b-a3b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.qwen.qwen3-coder-30b-a3b-v1-0/",
+    "to": "/models/amazon-bedrock/eu.qwen.qwen3-coder-30b-a3b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.qwen.qwen3-coder-480b-a35b-instruct/",
+    "to": "/models/amazon-bedrock/eu.qwen.qwen3-coder-480b-a35b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.qwen.qwen3-coder-480b-a35b-v1-0/",
+    "to": "/models/amazon-bedrock/eu.qwen.qwen3-coder-480b-a35b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.twelvelabs.marengo-embed-2-7-v1-0/",
+    "to": "/models/amazon-bedrock/eu.twelvelabs.marengo-embed-2-7-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.twelvelabs.marengo-embed-3-0-v1-0/",
+    "to": "/models/amazon-bedrock/eu.twelvelabs.marengo-embed-3-0-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.twelvelabs.pegasus-1-2-v1-0/",
+    "to": "/models/amazon-bedrock/eu.twelvelabs.pegasus-1-2-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.writer.palmyra-x4-v1-0/",
+    "to": "/models/amazon-bedrock/eu.writer.palmyra-x4-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.writer.palmyra-x5-v1-0/",
+    "to": "/models/amazon-bedrock/eu.writer.palmyra-x5-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.zai.glm-4.7-flash/",
+    "to": "/models/amazon-bedrock/eu.zai.glm-4.7-flash/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/eu.zai.glm-4.7/",
+    "to": "/models/amazon-bedrock/eu.zai.glm-4.7/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.ai21.jamba-1-5-large-v1-0/",
+    "to": "/models/amazon-bedrock/global.ai21.jamba-1-5-large-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.ai21.jamba-1-5-mini-v1-0/",
+    "to": "/models/amazon-bedrock/global.ai21.jamba-1-5-mini-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.amazon.nova-canvas-v1-0/",
+    "to": "/models/amazon-bedrock/global.amazon.nova-canvas-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.amazon.nova-reel-v1-0/",
+    "to": "/models/amazon-bedrock/global.amazon.nova-reel-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.amazon.nova-reel-v1-1/",
+    "to": "/models/amazon-bedrock/global.amazon.nova-reel-v1-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.amazon.nova-sonic-v1-0/",
+    "to": "/models/amazon-bedrock/global.amazon.nova-sonic-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.anthropic.claude-3-5-sonnet-20240620-v1-0/",
+    "to": "/models/amazon-bedrock/global.anthropic.claude-3-5-sonnet-20240620-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.anthropic.claude-3-5-sonnet-20241022-v2-0/",
+    "to": "/models/amazon-bedrock/global.anthropic.claude-3-5-sonnet-20241022-v2-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.anthropic.claude-3-7-sonnet-20250219-v1-0/",
+    "to": "/models/amazon-bedrock/global.anthropic.claude-3-7-sonnet-20250219-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.anthropic.claude-3-haiku-20240307-v1-0/",
+    "to": "/models/amazon-bedrock/global.anthropic.claude-3-haiku-20240307-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.anthropic.claude-3-sonnet-20240229-v1-0/",
+    "to": "/models/amazon-bedrock/global.anthropic.claude-3-sonnet-20240229-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.anthropic.claude-opus-4-1-20250805-v1-0/",
+    "to": "/models/amazon-bedrock/global.anthropic.claude-opus-4-1-20250805-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.anthropic.claude-opus-4-5-20251101-v1-0/",
+    "to": "/models/amazon-bedrock/global.anthropic.claude-opus-4-5-20251101-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.anthropic.claude-sonnet-4-20250514-v1-0/",
+    "to": "/models/amazon-bedrock/global.anthropic.claude-sonnet-4-20250514-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.anthropic.claude-sonnet-4-5-20250929-v1-0/",
+    "to": "/models/amazon-bedrock/global.anthropic.claude-sonnet-4-5-20250929-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.cohere.command-r-plus-v1-0/",
+    "to": "/models/amazon-bedrock/global.cohere.command-r-plus-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.cohere.command-r-v1-0/",
+    "to": "/models/amazon-bedrock/global.cohere.command-r-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.deepseek.r1-v1-0/",
+    "to": "/models/amazon-bedrock/global.deepseek.r1-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.deepseek.v3-v1-0/",
+    "to": "/models/amazon-bedrock/global.deepseek.v3-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.deepseek.v3.1/",
+    "to": "/models/amazon-bedrock/global.deepseek.v3.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.google.gemma-3-12b-it/",
+    "to": "/models/amazon-bedrock/global.google.gemma-3-12b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.google.gemma-3-27b-it/",
+    "to": "/models/amazon-bedrock/global.google.gemma-3-27b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.google.gemma-3-4b-it/",
+    "to": "/models/amazon-bedrock/global.google.gemma-3-4b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama3-1-405b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama3-1-405b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama3-1-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama3-1-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama3-1-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama3-1-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama3-2-11b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama3-2-11b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama3-2-1b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama3-2-1b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama3-2-3b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama3-2-3b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama3-2-90b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama3-2-90b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama3-3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama3-3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama3-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama3-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama4-maverick-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama4-maverick-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.meta.llama4-scout-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/global.meta.llama4-scout-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.minimax.minimax-m2.1/",
+    "to": "/models/amazon-bedrock/global.minimax.minimax-m2.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.minimax.minimax-m2/",
+    "to": "/models/amazon-bedrock/global.minimax.minimax-m2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.mistral.devstral-2-123b/",
+    "to": "/models/amazon-bedrock/global.mistral.devstral-2-123b/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.mistral.mistral-7b-instruct-v0-2/",
+    "to": "/models/amazon-bedrock/global.mistral.mistral-7b-instruct-v0-2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.mistral.mixtral-8x7b-instruct-v0-1/",
+    "to": "/models/amazon-bedrock/global.mistral.mixtral-8x7b-instruct-v0-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.mistral.voxtral-mini-3b-2507/",
+    "to": "/models/amazon-bedrock/global.mistral.voxtral-mini-3b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.mistral.voxtral-small-24b-2507/",
+    "to": "/models/amazon-bedrock/global.mistral.voxtral-small-24b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.moonshot.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/global.moonshot.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.moonshotai.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/global.moonshotai.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.nvidia.nemotron-nano-12b-v2/",
+    "to": "/models/amazon-bedrock/global.nvidia.nemotron-nano-12b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.nvidia.nemotron-nano-9b-v2/",
+    "to": "/models/amazon-bedrock/global.nvidia.nemotron-nano-9b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.qwen.qwen3-coder-30b-a3b-instruct/",
+    "to": "/models/amazon-bedrock/global.qwen.qwen3-coder-30b-a3b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.qwen.qwen3-coder-30b-a3b-v1-0/",
+    "to": "/models/amazon-bedrock/global.qwen.qwen3-coder-30b-a3b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.qwen.qwen3-coder-480b-a35b-instruct/",
+    "to": "/models/amazon-bedrock/global.qwen.qwen3-coder-480b-a35b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.qwen.qwen3-coder-480b-a35b-v1-0/",
+    "to": "/models/amazon-bedrock/global.qwen.qwen3-coder-480b-a35b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.twelvelabs.marengo-embed-2-7-v1-0/",
+    "to": "/models/amazon-bedrock/global.twelvelabs.marengo-embed-2-7-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.twelvelabs.marengo-embed-3-0-v1-0/",
+    "to": "/models/amazon-bedrock/global.twelvelabs.marengo-embed-3-0-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.twelvelabs.pegasus-1-2-v1-0/",
+    "to": "/models/amazon-bedrock/global.twelvelabs.pegasus-1-2-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.writer.palmyra-x4-v1-0/",
+    "to": "/models/amazon-bedrock/global.writer.palmyra-x4-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.writer.palmyra-x5-v1-0/",
+    "to": "/models/amazon-bedrock/global.writer.palmyra-x5-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.zai.glm-4.7-flash/",
+    "to": "/models/amazon-bedrock/global.zai.glm-4.7-flash/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/global.zai.glm-4.7/",
+    "to": "/models/amazon-bedrock/global.zai.glm-4.7/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/google.gemma-3-12b-it/",
+    "to": "/models/amazon-bedrock/google.gemma-3-12b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/google.gemma-3-27b-it/",
+    "to": "/models/amazon-bedrock/google.gemma-3-27b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/google.gemma-3-4b-it/",
+    "to": "/models/amazon-bedrock/google.gemma-3-4b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.ai21.jamba-1-5-large-v1-0/",
+    "to": "/models/amazon-bedrock/jp.ai21.jamba-1-5-large-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.ai21.jamba-1-5-mini-v1-0/",
+    "to": "/models/amazon-bedrock/jp.ai21.jamba-1-5-mini-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.amazon.nova-canvas-v1-0/",
+    "to": "/models/amazon-bedrock/jp.amazon.nova-canvas-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.amazon.nova-reel-v1-0/",
+    "to": "/models/amazon-bedrock/jp.amazon.nova-reel-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.amazon.nova-reel-v1-1/",
+    "to": "/models/amazon-bedrock/jp.amazon.nova-reel-v1-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.amazon.nova-sonic-v1-0/",
+    "to": "/models/amazon-bedrock/jp.amazon.nova-sonic-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.anthropic.claude-3-5-sonnet-20240620-v1-0/",
+    "to": "/models/amazon-bedrock/jp.anthropic.claude-3-5-sonnet-20240620-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.anthropic.claude-3-5-sonnet-20241022-v2-0/",
+    "to": "/models/amazon-bedrock/jp.anthropic.claude-3-5-sonnet-20241022-v2-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.anthropic.claude-3-7-sonnet-20250219-v1-0/",
+    "to": "/models/amazon-bedrock/jp.anthropic.claude-3-7-sonnet-20250219-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.anthropic.claude-3-haiku-20240307-v1-0/",
+    "to": "/models/amazon-bedrock/jp.anthropic.claude-3-haiku-20240307-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.anthropic.claude-3-sonnet-20240229-v1-0/",
+    "to": "/models/amazon-bedrock/jp.anthropic.claude-3-sonnet-20240229-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.anthropic.claude-opus-4-1-20250805-v1-0/",
+    "to": "/models/amazon-bedrock/jp.anthropic.claude-opus-4-1-20250805-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.anthropic.claude-opus-4-5-20251101-v1-0/",
+    "to": "/models/amazon-bedrock/jp.anthropic.claude-opus-4-5-20251101-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.anthropic.claude-sonnet-4-20250514-v1-0/",
+    "to": "/models/amazon-bedrock/jp.anthropic.claude-sonnet-4-20250514-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.anthropic.claude-sonnet-4-5-20250929-v1-0/",
+    "to": "/models/amazon-bedrock/jp.anthropic.claude-sonnet-4-5-20250929-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.cohere.command-r-plus-v1-0/",
+    "to": "/models/amazon-bedrock/jp.cohere.command-r-plus-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.cohere.command-r-v1-0/",
+    "to": "/models/amazon-bedrock/jp.cohere.command-r-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.deepseek.r1-v1-0/",
+    "to": "/models/amazon-bedrock/jp.deepseek.r1-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.deepseek.v3-v1-0/",
+    "to": "/models/amazon-bedrock/jp.deepseek.v3-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.deepseek.v3.1/",
+    "to": "/models/amazon-bedrock/jp.deepseek.v3.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.google.gemma-3-12b-it/",
+    "to": "/models/amazon-bedrock/jp.google.gemma-3-12b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.google.gemma-3-27b-it/",
+    "to": "/models/amazon-bedrock/jp.google.gemma-3-27b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.google.gemma-3-4b-it/",
+    "to": "/models/amazon-bedrock/jp.google.gemma-3-4b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama3-1-405b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama3-1-405b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama3-1-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama3-1-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama3-1-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama3-1-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama3-2-11b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama3-2-11b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama3-2-1b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama3-2-1b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama3-2-3b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama3-2-3b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama3-2-90b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama3-2-90b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama3-3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama3-3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama3-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama3-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama4-maverick-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama4-maverick-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.meta.llama4-scout-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/jp.meta.llama4-scout-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.minimax.minimax-m2.1/",
+    "to": "/models/amazon-bedrock/jp.minimax.minimax-m2.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.minimax.minimax-m2/",
+    "to": "/models/amazon-bedrock/jp.minimax.minimax-m2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.mistral.devstral-2-123b/",
+    "to": "/models/amazon-bedrock/jp.mistral.devstral-2-123b/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.mistral.mistral-7b-instruct-v0-2/",
+    "to": "/models/amazon-bedrock/jp.mistral.mistral-7b-instruct-v0-2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.mistral.mixtral-8x7b-instruct-v0-1/",
+    "to": "/models/amazon-bedrock/jp.mistral.mixtral-8x7b-instruct-v0-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.mistral.voxtral-mini-3b-2507/",
+    "to": "/models/amazon-bedrock/jp.mistral.voxtral-mini-3b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.mistral.voxtral-small-24b-2507/",
+    "to": "/models/amazon-bedrock/jp.mistral.voxtral-small-24b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.moonshot.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/jp.moonshot.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.moonshotai.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/jp.moonshotai.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.nvidia.nemotron-nano-12b-v2/",
+    "to": "/models/amazon-bedrock/jp.nvidia.nemotron-nano-12b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.nvidia.nemotron-nano-9b-v2/",
+    "to": "/models/amazon-bedrock/jp.nvidia.nemotron-nano-9b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.qwen.qwen3-coder-30b-a3b-instruct/",
+    "to": "/models/amazon-bedrock/jp.qwen.qwen3-coder-30b-a3b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.qwen.qwen3-coder-30b-a3b-v1-0/",
+    "to": "/models/amazon-bedrock/jp.qwen.qwen3-coder-30b-a3b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.qwen.qwen3-coder-480b-a35b-instruct/",
+    "to": "/models/amazon-bedrock/jp.qwen.qwen3-coder-480b-a35b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.qwen.qwen3-coder-480b-a35b-v1-0/",
+    "to": "/models/amazon-bedrock/jp.qwen.qwen3-coder-480b-a35b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.twelvelabs.marengo-embed-2-7-v1-0/",
+    "to": "/models/amazon-bedrock/jp.twelvelabs.marengo-embed-2-7-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.twelvelabs.marengo-embed-3-0-v1-0/",
+    "to": "/models/amazon-bedrock/jp.twelvelabs.marengo-embed-3-0-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.twelvelabs.pegasus-1-2-v1-0/",
+    "to": "/models/amazon-bedrock/jp.twelvelabs.pegasus-1-2-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.writer.palmyra-x4-v1-0/",
+    "to": "/models/amazon-bedrock/jp.writer.palmyra-x4-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.writer.palmyra-x5-v1-0/",
+    "to": "/models/amazon-bedrock/jp.writer.palmyra-x5-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.zai.glm-4.7-flash/",
+    "to": "/models/amazon-bedrock/jp.zai.glm-4.7-flash/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/jp.zai.glm-4.7/",
+    "to": "/models/amazon-bedrock/jp.zai.glm-4.7/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama3-1-405b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama3-1-405b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama3-1-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama3-1-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama3-1-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama3-1-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama3-2-11b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama3-2-11b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama3-2-1b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama3-2-1b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama3-2-3b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama3-2-3b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama3-2-90b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama3-2-90b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama3-3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama3-3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama3-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama3-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama4-maverick-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama4-maverick-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/meta.llama4-scout-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/meta.llama4-scout-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/minimax.minimax-m2.1/",
+    "to": "/models/amazon-bedrock/minimax.minimax-m2.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/minimax.minimax-m2/",
+    "to": "/models/amazon-bedrock/minimax.minimax-m2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/mistral.devstral-2-123b/",
+    "to": "/models/amazon-bedrock/mistral.devstral-2-123b/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/mistral.mistral-7b-instruct-v0-2/",
+    "to": "/models/amazon-bedrock/mistral.mistral-7b-instruct-v0-2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/mistral.mixtral-8x7b-instruct-v0-1/",
+    "to": "/models/amazon-bedrock/mistral.mixtral-8x7b-instruct-v0-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/mistral.voxtral-mini-3b-2507/",
+    "to": "/models/amazon-bedrock/mistral.voxtral-mini-3b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/mistral.voxtral-small-24b-2507/",
+    "to": "/models/amazon-bedrock/mistral.voxtral-small-24b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/moonshot.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/moonshot.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/moonshotai.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/moonshotai.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/nvidia.nemotron-nano-12b-v2/",
+    "to": "/models/amazon-bedrock/nvidia.nemotron-nano-12b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/nvidia.nemotron-nano-9b-v2/",
+    "to": "/models/amazon-bedrock/nvidia.nemotron-nano-9b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/qwen.qwen3-coder-30b-a3b-instruct/",
+    "to": "/models/amazon-bedrock/qwen.qwen3-coder-30b-a3b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/qwen.qwen3-coder-30b-a3b-v1-0/",
+    "to": "/models/amazon-bedrock/qwen.qwen3-coder-30b-a3b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/qwen.qwen3-coder-480b-a35b-instruct/",
+    "to": "/models/amazon-bedrock/qwen.qwen3-coder-480b-a35b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/qwen.qwen3-coder-480b-a35b-v1-0/",
+    "to": "/models/amazon-bedrock/qwen.qwen3-coder-480b-a35b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/twelvelabs.marengo-embed-2-7-v1-0/",
+    "to": "/models/amazon-bedrock/twelvelabs.marengo-embed-2-7-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/twelvelabs.marengo-embed-3-0-v1-0/",
+    "to": "/models/amazon-bedrock/twelvelabs.marengo-embed-3-0-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/twelvelabs.pegasus-1-2-v1-0/",
+    "to": "/models/amazon-bedrock/twelvelabs.pegasus-1-2-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.ai21.jamba-1-5-large-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.ai21.jamba-1-5-large-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.ai21.jamba-1-5-mini-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.ai21.jamba-1-5-mini-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.amazon.nova-canvas-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.amazon.nova-canvas-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.amazon.nova-reel-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.amazon.nova-reel-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.amazon.nova-reel-v1-1/",
+    "to": "/models/amazon-bedrock/us-gov.amazon.nova-reel-v1-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.amazon.nova-sonic-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.amazon.nova-sonic-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-3-5-sonnet-20240620-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.anthropic.claude-3-5-sonnet-20240620-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-3-5-sonnet-20241022-v2-0/",
+    "to": "/models/amazon-bedrock/us-gov.anthropic.claude-3-5-sonnet-20241022-v2-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-3-7-sonnet-20250219-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.anthropic.claude-3-7-sonnet-20250219-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-3-haiku-20240307-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.anthropic.claude-3-haiku-20240307-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-3-sonnet-20240229-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.anthropic.claude-3-sonnet-20240229-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-opus-4-1-20250805-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.anthropic.claude-opus-4-1-20250805-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-opus-4-5-20251101-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.anthropic.claude-opus-4-5-20251101-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-sonnet-4-20250514-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.anthropic.claude-sonnet-4-20250514-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-sonnet-4-5-20250929-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.anthropic.claude-sonnet-4-5-20250929-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.cohere.command-r-plus-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.cohere.command-r-plus-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.cohere.command-r-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.cohere.command-r-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.deepseek.r1-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.deepseek.r1-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.deepseek.v3-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.deepseek.v3-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.deepseek.v3.1/",
+    "to": "/models/amazon-bedrock/us-gov.deepseek.v3.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.google.gemma-3-12b-it/",
+    "to": "/models/amazon-bedrock/us-gov.google.gemma-3-12b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.google.gemma-3-27b-it/",
+    "to": "/models/amazon-bedrock/us-gov.google.gemma-3-27b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.google.gemma-3-4b-it/",
+    "to": "/models/amazon-bedrock/us-gov.google.gemma-3-4b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-1-405b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama3-1-405b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-1-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama3-1-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-1-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama3-1-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-2-11b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama3-2-11b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-2-1b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama3-2-1b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-2-3b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama3-2-3b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-2-90b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama3-2-90b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama3-3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama3-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama4-maverick-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama4-maverick-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.meta.llama4-scout-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.meta.llama4-scout-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.minimax.minimax-m2.1/",
+    "to": "/models/amazon-bedrock/us-gov.minimax.minimax-m2.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.minimax.minimax-m2/",
+    "to": "/models/amazon-bedrock/us-gov.minimax.minimax-m2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.mistral.devstral-2-123b/",
+    "to": "/models/amazon-bedrock/us-gov.mistral.devstral-2-123b/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.mistral.mistral-7b-instruct-v0-2/",
+    "to": "/models/amazon-bedrock/us-gov.mistral.mistral-7b-instruct-v0-2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.mistral.mixtral-8x7b-instruct-v0-1/",
+    "to": "/models/amazon-bedrock/us-gov.mistral.mixtral-8x7b-instruct-v0-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.mistral.voxtral-mini-3b-2507/",
+    "to": "/models/amazon-bedrock/us-gov.mistral.voxtral-mini-3b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.mistral.voxtral-small-24b-2507/",
+    "to": "/models/amazon-bedrock/us-gov.mistral.voxtral-small-24b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.moonshot.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/us-gov.moonshot.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.moonshotai.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/us-gov.moonshotai.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.nvidia.nemotron-nano-12b-v2/",
+    "to": "/models/amazon-bedrock/us-gov.nvidia.nemotron-nano-12b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.nvidia.nemotron-nano-9b-v2/",
+    "to": "/models/amazon-bedrock/us-gov.nvidia.nemotron-nano-9b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.qwen.qwen3-coder-30b-a3b-instruct/",
+    "to": "/models/amazon-bedrock/us-gov.qwen.qwen3-coder-30b-a3b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.qwen.qwen3-coder-30b-a3b-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.qwen.qwen3-coder-30b-a3b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.qwen.qwen3-coder-480b-a35b-instruct/",
+    "to": "/models/amazon-bedrock/us-gov.qwen.qwen3-coder-480b-a35b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.qwen.qwen3-coder-480b-a35b-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.qwen.qwen3-coder-480b-a35b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.twelvelabs.marengo-embed-2-7-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.twelvelabs.marengo-embed-2-7-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.twelvelabs.marengo-embed-3-0-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.twelvelabs.marengo-embed-3-0-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.twelvelabs.pegasus-1-2-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.twelvelabs.pegasus-1-2-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.writer.palmyra-x4-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.writer.palmyra-x4-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.writer.palmyra-x5-v1-0/",
+    "to": "/models/amazon-bedrock/us-gov.writer.palmyra-x5-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.zai.glm-4.7-flash/",
+    "to": "/models/amazon-bedrock/us-gov.zai.glm-4.7-flash/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us-gov.zai.glm-4.7/",
+    "to": "/models/amazon-bedrock/us-gov.zai.glm-4.7/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.ai21.jamba-1-5-large-v1-0/",
+    "to": "/models/amazon-bedrock/us.ai21.jamba-1-5-large-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.ai21.jamba-1-5-mini-v1-0/",
+    "to": "/models/amazon-bedrock/us.ai21.jamba-1-5-mini-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.amazon.nova-canvas-v1-0/",
+    "to": "/models/amazon-bedrock/us.amazon.nova-canvas-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.amazon.nova-reel-v1-0/",
+    "to": "/models/amazon-bedrock/us.amazon.nova-reel-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.amazon.nova-reel-v1-1/",
+    "to": "/models/amazon-bedrock/us.amazon.nova-reel-v1-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.amazon.nova-sonic-v1-0/",
+    "to": "/models/amazon-bedrock/us.amazon.nova-sonic-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.anthropic.claude-3-5-sonnet-20240620-v1-0/",
+    "to": "/models/amazon-bedrock/us.anthropic.claude-3-5-sonnet-20240620-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.anthropic.claude-3-5-sonnet-20241022-v2-0/",
+    "to": "/models/amazon-bedrock/us.anthropic.claude-3-5-sonnet-20241022-v2-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.anthropic.claude-3-7-sonnet-20250219-v1-0/",
+    "to": "/models/amazon-bedrock/us.anthropic.claude-3-7-sonnet-20250219-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.anthropic.claude-3-haiku-20240307-v1-0/",
+    "to": "/models/amazon-bedrock/us.anthropic.claude-3-haiku-20240307-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.anthropic.claude-3-sonnet-20240229-v1-0/",
+    "to": "/models/amazon-bedrock/us.anthropic.claude-3-sonnet-20240229-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.anthropic.claude-opus-4-1-20250805-v1-0/",
+    "to": "/models/amazon-bedrock/us.anthropic.claude-opus-4-1-20250805-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.anthropic.claude-opus-4-5-20251101-v1-0/",
+    "to": "/models/amazon-bedrock/us.anthropic.claude-opus-4-5-20251101-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.anthropic.claude-sonnet-4-20250514-v1-0/",
+    "to": "/models/amazon-bedrock/us.anthropic.claude-sonnet-4-20250514-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.anthropic.claude-sonnet-4-5-20250929-v1-0/",
+    "to": "/models/amazon-bedrock/us.anthropic.claude-sonnet-4-5-20250929-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.cohere.command-r-plus-v1-0/",
+    "to": "/models/amazon-bedrock/us.cohere.command-r-plus-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.cohere.command-r-v1-0/",
+    "to": "/models/amazon-bedrock/us.cohere.command-r-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.deepseek.r1-v1-0/",
+    "to": "/models/amazon-bedrock/us.deepseek.r1-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.deepseek.v3-v1-0/",
+    "to": "/models/amazon-bedrock/us.deepseek.v3-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.deepseek.v3.1/",
+    "to": "/models/amazon-bedrock/us.deepseek.v3.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.google.gemma-3-12b-it/",
+    "to": "/models/amazon-bedrock/us.google.gemma-3-12b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.google.gemma-3-27b-it/",
+    "to": "/models/amazon-bedrock/us.google.gemma-3-27b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.google.gemma-3-4b-it/",
+    "to": "/models/amazon-bedrock/us.google.gemma-3-4b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama3-1-405b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama3-1-405b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama3-1-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama3-1-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama3-1-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama3-1-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama3-2-11b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama3-2-11b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama3-2-1b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama3-2-1b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama3-2-3b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama3-2-3b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama3-2-90b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama3-2-90b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama3-3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama3-3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama3-70b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama3-70b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama3-8b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama3-8b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama4-maverick-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama4-maverick-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.meta.llama4-scout-17b-instruct-v1-0/",
+    "to": "/models/amazon-bedrock/us.meta.llama4-scout-17b-instruct-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.minimax.minimax-m2.1/",
+    "to": "/models/amazon-bedrock/us.minimax.minimax-m2.1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.minimax.minimax-m2/",
+    "to": "/models/amazon-bedrock/us.minimax.minimax-m2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.mistral.devstral-2-123b/",
+    "to": "/models/amazon-bedrock/us.mistral.devstral-2-123b/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.mistral.mistral-7b-instruct-v0-2/",
+    "to": "/models/amazon-bedrock/us.mistral.mistral-7b-instruct-v0-2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.mistral.mixtral-8x7b-instruct-v0-1/",
+    "to": "/models/amazon-bedrock/us.mistral.mixtral-8x7b-instruct-v0-1/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.mistral.voxtral-mini-3b-2507/",
+    "to": "/models/amazon-bedrock/us.mistral.voxtral-mini-3b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.mistral.voxtral-small-24b-2507/",
+    "to": "/models/amazon-bedrock/us.mistral.voxtral-small-24b-2507/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.moonshot.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/us.moonshot.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.moonshotai.kimi-k2-thinking/",
+    "to": "/models/amazon-bedrock/us.moonshotai.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.nvidia.nemotron-nano-12b-v2/",
+    "to": "/models/amazon-bedrock/us.nvidia.nemotron-nano-12b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.nvidia.nemotron-nano-9b-v2/",
+    "to": "/models/amazon-bedrock/us.nvidia.nemotron-nano-9b-v2/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.qwen.qwen3-coder-30b-a3b-instruct/",
+    "to": "/models/amazon-bedrock/us.qwen.qwen3-coder-30b-a3b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.qwen.qwen3-coder-30b-a3b-v1-0/",
+    "to": "/models/amazon-bedrock/us.qwen.qwen3-coder-30b-a3b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.qwen.qwen3-coder-480b-a35b-instruct/",
+    "to": "/models/amazon-bedrock/us.qwen.qwen3-coder-480b-a35b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.qwen.qwen3-coder-480b-a35b-v1-0/",
+    "to": "/models/amazon-bedrock/us.qwen.qwen3-coder-480b-a35b-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.twelvelabs.marengo-embed-2-7-v1-0/",
+    "to": "/models/amazon-bedrock/us.twelvelabs.marengo-embed-2-7-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.twelvelabs.marengo-embed-3-0-v1-0/",
+    "to": "/models/amazon-bedrock/us.twelvelabs.marengo-embed-3-0-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.twelvelabs.pegasus-1-2-v1-0/",
+    "to": "/models/amazon-bedrock/us.twelvelabs.pegasus-1-2-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.writer.palmyra-x4-v1-0/",
+    "to": "/models/amazon-bedrock/us.writer.palmyra-x4-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.writer.palmyra-x5-v1-0/",
+    "to": "/models/amazon-bedrock/us.writer.palmyra-x5-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.zai.glm-4.7-flash/",
+    "to": "/models/amazon-bedrock/us.zai.glm-4.7-flash/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.zai.glm-4.7/",
+    "to": "/models/amazon-bedrock/us.zai.glm-4.7/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/writer.palmyra-x4-v1-0/",
+    "to": "/models/amazon-bedrock/writer.palmyra-x4-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/writer.palmyra-x5-v1-0/",
+    "to": "/models/amazon-bedrock/writer.palmyra-x5-v1-0/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/zai.glm-4.7-flash/",
+    "to": "/models/amazon-bedrock/zai.glm-4.7-flash/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/zai.glm-4.7/",
+    "to": "/models/amazon-bedrock/zai.glm-4.7/"
+  },
+  {
+    "from": "/models/cohere-2/c4ai-aya-expanse-8b/",
+    "to": "/models/cohere/c4ai-aya-expanse-8b/"
+  },
+  {
+    "from": "/models/cohere-2/c4ai-aya-vision-8b/",
+    "to": "/models/cohere/c4ai-aya-vision-8b/"
+  },
+  {
+    "from": "/models/cohere-2/command-light/",
+    "to": "/models/cohere/command-light/"
+  },
+  {
+    "from": "/models/cohere-2/command-r-03-2024/",
+    "to": "/models/cohere/command-r-03-2024/"
+  },
+  {
+    "from": "/models/cohere-2/command-r-plus-04-2024/",
+    "to": "/models/cohere/command-r-plus-04-2024/"
+  },
+  {
+    "from": "/models/cohere-2/command-r-plus/",
+    "to": "/models/cohere/command-r-plus/"
+  },
+  {
+    "from": "/models/cohere-2/command-r/",
+    "to": "/models/cohere/command-r/"
+  },
+  {
+    "from": "/models/cohere-2/embed-english-light-v2.0/",
+    "to": "/models/cohere/embed-english-light-v2.0/"
+  },
+  {
+    "from": "/models/cohere-2/embed-english-v2.0/",
+    "to": "/models/cohere/embed-english-v2.0/"
+  },
+  {
+    "from": "/models/cohere-2/embed-multilingual-v2.0/",
+    "to": "/models/cohere/embed-multilingual-v2.0/"
+  },
+  {
+    "from": "/models/cohere-2/rerank-english-v2.0/",
+    "to": "/models/cohere/rerank-english-v2.0/"
+  },
+  {
+    "from": "/models/cohere-2/rerank-multilingual-v2.0/",
+    "to": "/models/cohere/rerank-multilingual-v2.0/"
+  },
+  {
+    "from": "/models/cohere-2/summarize/",
+    "to": "/models/cohere/summarize/"
+  },
+  {
+    "from": "/models/minimax-2/minimax-m2.1/",
+    "to": "/models/minimax/minimax-m2.1/"
+  },
+  {
+    "from": "/models/minimax-2/minimax-m2.5-highspeed/",
+    "to": "/models/minimax/minimax-m2.5-highspeed/"
+  },
+  {
+    "from": "/models/minimax-2/minimax-m2.5/",
+    "to": "/models/minimax/minimax-m2.5/"
+  },
+  {
+    "from": "/models/minimax-2/minimax-m2.7-highspeed/",
+    "to": "/models/minimax/minimax-m2.7-highspeed/"
+  },
+  {
+    "from": "/models/minimax-2/minimax-m2.7/",
+    "to": "/models/minimax/minimax-m2.7/"
+  },
+  {
+    "from": "/models/minimax-2/minimax-m2/",
+    "to": "/models/minimax/minimax-m2/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-k2-0711-preview/",
+    "to": "/models/moonshot-ai/kimi-k2-0711-preview/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-k2-0905-preview/",
+    "to": "/models/moonshot-ai/kimi-k2-0905-preview/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-k2-thinking-turbo/",
+    "to": "/models/moonshot-ai/kimi-k2-thinking-turbo/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-k2-thinking/",
+    "to": "/models/moonshot-ai/kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-k2-turbo-preview/",
+    "to": "/models/moonshot-ai/kimi-k2-turbo-preview/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-k2.5/",
+    "to": "/models/moonshot-ai/kimi-k2.5/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-k2.6/",
+    "to": "/models/moonshot-ai/kimi-k2.6/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-k2.7-code-highspeed/",
+    "to": "/models/moonshot-ai/kimi-k2.7-code-highspeed/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-k2.7-code/",
+    "to": "/models/moonshot-ai/kimi-k2.7-code/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-k2/",
+    "to": "/models/moonshot-ai/kimi-k2/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-latest/",
+    "to": "/models/moonshot-ai/kimi-latest/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/kimi-thinking-preview/",
+    "to": "/models/moonshot-ai/kimi-thinking-preview/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/moonshot-v1-128k-vision-preview/",
+    "to": "/models/moonshot-ai/moonshot-v1-128k-vision-preview/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/moonshot-v1-128k/",
+    "to": "/models/moonshot-ai/moonshot-v1-128k/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/moonshot-v1-32k-vision-preview/",
+    "to": "/models/moonshot-ai/moonshot-v1-32k-vision-preview/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/moonshot-v1-32k/",
+    "to": "/models/moonshot-ai/moonshot-v1-32k/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/moonshot-v1-8k-vision-preview/",
+    "to": "/models/moonshot-ai/moonshot-v1-8k-vision-preview/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/moonshot-v1-8k/",
+    "to": "/models/moonshot-ai/moonshot-v1-8k/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/moonshot-v1-auto/",
+    "to": "/models/moonshot-ai/moonshot-v1-auto/"
+  },
+  {
+    "from": "/models/moonshot-ai-2/moonshot-v1/",
+    "to": "/models/moonshot-ai/moonshot-v1/"
+  },
+  {
+    "from": "/models/nebius-2/deepseek-ai/deepseek-v3.2-fast/",
+    "to": "/models/nebius/deepseek-ai/deepseek-v3.2-fast/"
+  },
+  {
+    "from": "/models/nebius-2/deepseek-ai/deepseek-v3.2/",
+    "to": "/models/nebius/deepseek-ai/deepseek-v3.2/"
+  },
+  {
+    "from": "/models/nebius-2/deepseek-ai/deepseek-v4-flash-0731/",
+    "to": "/models/nebius/deepseek-ai/deepseek-v4-flash-0731/"
+  },
+  {
+    "from": "/models/nebius-2/deepseek-ai/deepseek-v4-flash/",
+    "to": "/models/nebius/deepseek-ai/deepseek-v4-flash/"
+  },
+  {
+    "from": "/models/nebius-2/deepseek-ai/deepseek-v4-pro/",
+    "to": "/models/nebius/deepseek-ai/deepseek-v4-pro/"
+  },
+  {
+    "from": "/models/nebius-2/deepseek-ai/deepseek-v4.1-flash/",
+    "to": "/models/nebius/deepseek-ai/deepseek-v4.1-flash/"
+  },
+  {
+    "from": "/models/nebius-2/meta-llama/llama-3.3-70b-instruct/",
+    "to": "/models/nebius/meta-llama/llama-3.3-70b-instruct/"
+  },
+  {
+    "from": "/models/nebius-2/minimaxai/minimax-m2.5-fast/",
+    "to": "/models/nebius/minimaxai/minimax-m2.5-fast/"
+  },
+  {
+    "from": "/models/nebius-2/minimaxai/minimax-m2.5/",
+    "to": "/models/nebius/minimaxai/minimax-m2.5/"
+  },
+  {
+    "from": "/models/nebius-2/moonshotai/kimi-k2.5-fast/",
+    "to": "/models/nebius/moonshotai/kimi-k2.5-fast/"
+  },
+  {
+    "from": "/models/nebius-2/moonshotai/kimi-k2.5/",
+    "to": "/models/nebius/moonshotai/kimi-k2.5/"
+  },
+  {
+    "from": "/models/nebius-2/moonshotai/kimi-k2.6/",
+    "to": "/models/nebius/moonshotai/kimi-k2.6/"
+  },
+  {
+    "from": "/models/nebius-2/moonshotai/kimi-k2.7-code/",
+    "to": "/models/nebius/moonshotai/kimi-k2.7-code/"
+  },
+  {
+    "from": "/models/nebius-2/nousresearch/hermes-4-70b/",
+    "to": "/models/nebius/nousresearch/hermes-4-70b/"
+  },
+  {
+    "from": "/models/nebius-2/nvidia/cosmos3-super-reasoner/",
+    "to": "/models/nebius/nvidia/cosmos3-super-reasoner/"
+  },
+  {
+    "from": "/models/nebius-2/nvidia/llama-3_1-nemotron-ultra-253b-v1/",
+    "to": "/models/nebius/nvidia/llama-3_1-nemotron-ultra-253b-v1/"
+  },
+  {
+    "from": "/models/nebius-2/nvidia/nemotron-3-nano-omni/",
+    "to": "/models/nebius/nvidia/nemotron-3-nano-omni/"
+  },
+  {
+    "from": "/models/nebius-2/nvidia/nemotron-3-super-120b-a12b/",
+    "to": "/models/nebius/nvidia/nemotron-3-super-120b-a12b/"
+  },
+  {
+    "from": "/models/nebius-2/nvidia/nvidia-nemotron-3-nano-30b-a3b/",
+    "to": "/models/nebius/nvidia/nvidia-nemotron-3-nano-30b-a3b/"
+  },
+  {
+    "from": "/models/nebius-2/openai/gpt-oss-120b-fast/",
+    "to": "/models/nebius/openai/gpt-oss-120b-fast/"
+  },
+  {
+    "from": "/models/nebius-2/openbmb/minicpm-v-4_5/",
+    "to": "/models/nebius/openbmb/minicpm-v-4_5/"
+  },
+  {
+    "from": "/models/nebius-2/primeintellect/intellect-3/",
+    "to": "/models/nebius/primeintellect/intellect-3/"
+  },
+  {
+    "from": "/models/nebius-2/qwen/qwen2.5-vl-72b-instruct/",
+    "to": "/models/nebius/qwen/qwen2.5-vl-72b-instruct/"
+  },
+  {
+    "from": "/models/nebius-2/qwen/qwen3-235b-a22b-instruct-2507/",
+    "to": "/models/nebius/qwen/qwen3-235b-a22b-instruct-2507/"
+  },
+  {
+    "from": "/models/nebius-2/qwen/qwen3-235b-a22b-thinking-2507-fast/",
+    "to": "/models/nebius/qwen/qwen3-235b-a22b-thinking-2507-fast/"
+  },
+  {
+    "from": "/models/nebius-2/qwen/qwen3-32b/",
+    "to": "/models/nebius/qwen/qwen3-32b/"
+  },
+  {
+    "from": "/models/nebius-2/qwen/qwen3-next-80b-a3b-thinking-fast/",
+    "to": "/models/nebius/qwen/qwen3-next-80b-a3b-thinking-fast/"
+  },
+  {
+    "from": "/models/nebius-2/qwen/qwen3-next-80b-a3b-thinking/",
+    "to": "/models/nebius/qwen/qwen3-next-80b-a3b-thinking/"
+  },
+  {
+    "from": "/models/nebius-2/qwen/qwen3.5-397b-a17b-fast/",
+    "to": "/models/nebius/qwen/qwen3.5-397b-a17b-fast/"
+  },
+  {
+    "from": "/models/nebius-2/qwen/qwen3.5-397b-a17b/",
+    "to": "/models/nebius/qwen/qwen3.5-397b-a17b/"
+  },
+  {
+    "from": "/models/nebius-2/zai-org/glm-5.1/",
+    "to": "/models/nebius/zai-org/glm-5.1/"
+  },
+  {
+    "from": "/models/nebius-2/zai-org/glm-5/",
+    "to": "/models/nebius/zai-org/glm-5/"
+  },
+  {
+    "from": "/models/together-ai-2/alibaba-nlp/gte-modernbert-base/",
+    "to": "/models/together-ai/alibaba-nlp/gte-modernbert-base/"
+  },
+  {
+    "from": "/models/together-ai-2/allenai-olmo-7b-twin-2t/",
+    "to": "/models/together-ai/allenai-olmo-7b-twin-2t/"
+  },
+  {
+    "from": "/models/together-ai-2/allenai/olmo-7b-instruct/",
+    "to": "/models/together-ai/allenai/olmo-7b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/allenai/olmo-7b/",
+    "to": "/models/together-ai/allenai/olmo-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/arcee-ai/arcee-blitz/",
+    "to": "/models/together-ai/arcee-ai/arcee-blitz/"
+  },
+  {
+    "from": "/models/together-ai-2/arcee-ai/caller/",
+    "to": "/models/together-ai/arcee-ai/caller/"
+  },
+  {
+    "from": "/models/together-ai-2/arcee-ai/coder-large/",
+    "to": "/models/together-ai/arcee-ai/coder-large/"
+  },
+  {
+    "from": "/models/together-ai-2/arcee-ai/maestro-reasoning/",
+    "to": "/models/together-ai/arcee-ai/maestro-reasoning/"
+  },
+  {
+    "from": "/models/together-ai-2/arcee-ai/virtuoso-large/",
+    "to": "/models/together-ai/arcee-ai/virtuoso-large/"
+  },
+  {
+    "from": "/models/together-ai-2/arcee-ai/virtuoso-medium-v2/",
+    "to": "/models/together-ai/arcee-ai/virtuoso-medium-v2/"
+  },
+  {
+    "from": "/models/together-ai-2/arcee_ai/arcee-spotlight/",
+    "to": "/models/together-ai/arcee_ai/arcee-spotlight/"
+  },
+  {
+    "from": "/models/together-ai-2/austism/chronos-hermes-13b/",
+    "to": "/models/together-ai/austism/chronos-hermes-13b/"
+  },
+  {
+    "from": "/models/together-ai-2/baai/bge-base-en-v1.5-vllm/",
+    "to": "/models/together-ai/baai/bge-base-en-v1.5-vllm/"
+  },
+  {
+    "from": "/models/together-ai-2/baai/bge-large-en-v1.5/",
+    "to": "/models/together-ai/baai/bge-large-en-v1.5/"
+  },
+  {
+    "from": "/models/together-ai-2/bert-base-uncased/",
+    "to": "/models/together-ai/bert-base-uncased/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1-canny/",
+    "to": "/models/together-ai/black-forest-labs/flux.1-canny/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1-depth/",
+    "to": "/models/together-ai/black-forest-labs/flux.1-depth/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1-dev-lora/",
+    "to": "/models/together-ai/black-forest-labs/flux.1-dev-lora/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1-dev/",
+    "to": "/models/together-ai/black-forest-labs/flux.1-dev/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1-kontext-dev/",
+    "to": "/models/together-ai/black-forest-labs/flux.1-kontext-dev/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1-krea-dev/",
+    "to": "/models/together-ai/black-forest-labs/flux.1-krea-dev/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1-redux/",
+    "to": "/models/together-ai/black-forest-labs/flux.1-redux/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1-schnell-free/",
+    "to": "/models/together-ai/black-forest-labs/flux.1-schnell-free/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1-schnell/",
+    "to": "/models/together-ai/black-forest-labs/flux.1-schnell/"
+  },
+  {
+    "from": "/models/together-ai-2/codellama/codellama-13b-instruct-hf/",
+    "to": "/models/together-ai/codellama/codellama-13b-instruct-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/codellama/codellama-13b-python-hf/",
+    "to": "/models/together-ai/codellama/codellama-13b-python-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/codellama/codellama-34b-instruct-hf/",
+    "to": "/models/together-ai/codellama/codellama-34b-instruct-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/codellama/codellama-34b-python-hf/",
+    "to": "/models/together-ai/codellama/codellama-34b-python-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/codellama/codellama-70b-hf/",
+    "to": "/models/together-ai/codellama/codellama-70b-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/codellama/codellama-70b-instruct-hf/",
+    "to": "/models/together-ai/codellama/codellama-70b-instruct-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/codellama/codellama-70b-python-hf/",
+    "to": "/models/together-ai/codellama/codellama-70b-python-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/codellama/codellama-7b-instruct-hf/",
+    "to": "/models/together-ai/codellama/codellama-7b-instruct-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/codellama/codellama-7b-python-hf/",
+    "to": "/models/together-ai/codellama/codellama-7b-python-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/cognitivecomputations/dolphin-2.5-mixtral-8x7b/",
+    "to": "/models/together-ai/cognitivecomputations/dolphin-2.5-mixtral-8x7b/"
+  },
+  {
+    "from": "/models/together-ai-2/databricks-dbrx-instruct/",
+    "to": "/models/together-ai/databricks-dbrx-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/deepcogito/cogito-v2-1-671b/",
+    "to": "/models/together-ai/deepcogito/cogito-v2-1-671b/"
+  },
+  {
+    "from": "/models/together-ai-2/deepcogito/cogito-v2-preview-deepseek-671b/",
+    "to": "/models/together-ai/deepcogito/cogito-v2-preview-deepseek-671b/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-coder-33b-instruct/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-coder-33b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-r1-0528-tput/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-r1-0528-tput/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-r1-0528/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-r1-0528/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-r1-distill-llama-70b-131k/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-r1-distill-llama-70b-131k/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-r1-distill-llama-70b-32k/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-r1-distill-llama-70b-32k/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-r1-distill-llama-70b-free/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-r1-distill-llama-70b-free/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-r1-distill-llama-70b/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-r1-distill-llama-70b/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-r1-distill-qwen-1.5b/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-r1-distill-qwen-1.5b/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-r1-distill-qwen-14b/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-r1-distill-qwen-14b/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-r1/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-r1/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-v3-0324/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-v3-0324/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-v3-base/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-v3-base/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-v3.1-base/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-v3.1-base/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-v3.1/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-v3.1/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-v3/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-v3/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-v4-flash-0731/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-v4-flash-0731/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-v4-pro-0813/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-v4-pro-0813/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-ai/deepseek-v4-pro/",
+    "to": "/models/together-ai/deepseek-ai/deepseek-v4-pro/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-r1/",
+    "to": "/models/together-ai/deepseek-r1/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-v3-0324/",
+    "to": "/models/together-ai/deepseek-v3-0324/"
+  },
+  {
+    "from": "/models/together-ai-2/deepseek-v3/",
+    "to": "/models/together-ai/deepseek-v3/"
+  },
+  {
+    "from": "/models/together-ai-2/garage-baind/platypus2-70b-instruct/",
+    "to": "/models/together-ai/garage-baind/platypus2-70b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/google-gemma-2-9b-it/",
+    "to": "/models/together-ai/google-gemma-2-9b-it/"
+  },
+  {
+    "from": "/models/together-ai-2/google-gemma-2b-it/",
+    "to": "/models/together-ai/google-gemma-2b-it/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-2-27b-it/",
+    "to": "/models/together-ai/google/gemma-2-27b-it/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-2b/",
+    "to": "/models/together-ai/google/gemma-2b/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-12b-it-vlm/",
+    "to": "/models/together-ai/google/gemma-3-12b-it-vlm/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-12b-it/",
+    "to": "/models/together-ai/google/gemma-3-12b-it/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-12b-pt/",
+    "to": "/models/together-ai/google/gemma-3-12b-pt/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-1b-it/",
+    "to": "/models/together-ai/google/gemma-3-1b-it/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-1b-pt/",
+    "to": "/models/together-ai/google/gemma-3-1b-pt/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-270m-it/",
+    "to": "/models/together-ai/google/gemma-3-270m-it/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-270m/",
+    "to": "/models/together-ai/google/gemma-3-270m/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-27b-it-vlm/",
+    "to": "/models/together-ai/google/gemma-3-27b-it-vlm/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-27b-it/",
+    "to": "/models/together-ai/google/gemma-3-27b-it/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-27b-pt/",
+    "to": "/models/together-ai/google/gemma-3-27b-pt/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-4b-it-vlm/",
+    "to": "/models/together-ai/google/gemma-3-4b-it-vlm/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-4b-it/",
+    "to": "/models/together-ai/google/gemma-3-4b-it/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3-4b-pt/",
+    "to": "/models/together-ai/google/gemma-3-4b-pt/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-3n-e4b-it/",
+    "to": "/models/together-ai/google/gemma-3n-e4b-it/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-4-31b-it/",
+    "to": "/models/together-ai/google/gemma-4-31b-it/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-7b-it/",
+    "to": "/models/together-ai/google/gemma-7b-it/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemma-7b/",
+    "to": "/models/together-ai/google/gemma-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/gryphe-mythomax-l2-13b-lite/",
+    "to": "/models/together-ai/gryphe-mythomax-l2-13b-lite/"
+  },
+  {
+    "from": "/models/together-ai-2/gryphe-mythomax-l2-13b/",
+    "to": "/models/together-ai/gryphe-mythomax-l2-13b/"
+  },
+  {
+    "from": "/models/together-ai-2/hazyresearch/m2-bert-2k-retrieval-encoder-v1/",
+    "to": "/models/together-ai/hazyresearch/m2-bert-2k-retrieval-encoder-v1/"
+  },
+  {
+    "from": "/models/together-ai-2/intfloat/multilingual-e5-large-instruct/",
+    "to": "/models/together-ai/intfloat/multilingual-e5-large-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/kimi-k2/",
+    "to": "/models/together-ai/kimi-k2/"
+  },
+  {
+    "from": "/models/together-ai-2/lmsys/vicuna-13b-v1.5/",
+    "to": "/models/together-ai/lmsys/vicuna-13b-v1.5/"
+  },
+  {
+    "from": "/models/together-ai-2/lmsys/vicuna-7b-v1.5/",
+    "to": "/models/together-ai/lmsys/vicuna-7b-v1.5/"
+  },
+  {
+    "from": "/models/together-ai-2/marin-community/marin-8b-instruct/",
+    "to": "/models/together-ai/marin-community/marin-8b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama-llama-3-2-1b-instruct-lora/",
+    "to": "/models/together-ai/meta-llama-llama-3-2-1b-instruct-lora/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama-llama-3-2-3b-instruct-turbo-lora/",
+    "to": "/models/together-ai/meta-llama-llama-3-2-3b-instruct-turbo-lora/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama-llama-3-3-70b-instruct-lora/",
+    "to": "/models/together-ai/meta-llama-llama-3-3-70b-instruct-lora/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama-meta-llama-3-1-70b-instruct-turbo-lora/",
+    "to": "/models/together-ai/meta-llama-meta-llama-3-1-70b-instruct-turbo-lora/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama-meta-llama-3-1-8b-instruct-turbo-lora/",
+    "to": "/models/together-ai/meta-llama-meta-llama-3-1-8b-instruct-turbo-lora/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama-meta-llama-3-70b-instruct-turbo/",
+    "to": "/models/together-ai/meta-llama-meta-llama-3-70b-instruct-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama-meta-llama-3-8b-instruct-turbo/",
+    "to": "/models/together-ai/meta-llama-meta-llama-3-8b-instruct-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-2-13b-chat-hf/",
+    "to": "/models/together-ai/meta-llama/llama-2-13b-chat-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-2-13b-hf/",
+    "to": "/models/together-ai/meta-llama/llama-2-13b-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-2-70b-chat-hf/",
+    "to": "/models/together-ai/meta-llama/llama-2-70b-chat-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-2-7b-chat-hf/",
+    "to": "/models/together-ai/meta-llama/llama-2-7b-chat-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-2-7b-hf/",
+    "to": "/models/together-ai/meta-llama/llama-2-7b-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3-8b-chat-hf/",
+    "to": "/models/together-ai/meta-llama/llama-3-8b-chat-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3-8b-hf/",
+    "to": "/models/together-ai/meta-llama/llama-3-8b-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.2-11b-vision-instruct-turbo/",
+    "to": "/models/together-ai/meta-llama/llama-3.2-11b-vision-instruct-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.2-1b-instruct/",
+    "to": "/models/together-ai/meta-llama/llama-3.2-1b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.2-1b/",
+    "to": "/models/together-ai/meta-llama/llama-3.2-1b/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.2-3b-instruct-turbo-classifier/",
+    "to": "/models/together-ai/meta-llama/llama-3.2-3b-instruct-turbo-classifier/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.2-3b-instruct-turbo/",
+    "to": "/models/together-ai/meta-llama/llama-3.2-3b-instruct-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.2-3b-instruct/",
+    "to": "/models/together-ai/meta-llama/llama-3.2-3b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.2-3b/",
+    "to": "/models/together-ai/meta-llama/llama-3.2-3b/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.2-90b-vision-instruct-turbo/",
+    "to": "/models/together-ai/meta-llama/llama-3.2-90b-vision-instruct-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.3-70b-131k-instruct-reference/",
+    "to": "/models/together-ai/meta-llama/llama-3.3-70b-131k-instruct-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.3-70b-32k-instruct-reference/",
+    "to": "/models/together-ai/meta-llama/llama-3.3-70b-32k-instruct-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.3-70b-instruct-turbo-free/",
+    "to": "/models/together-ai/meta-llama/llama-3.3-70b-instruct-turbo-free/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-3.3-70b-instruct-turbo/",
+    "to": "/models/together-ai/meta-llama/llama-3.3-70b-instruct-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-4-maverick-17b-128e-instruct-fp8/",
+    "to": "/models/together-ai/meta-llama/llama-4-maverick-17b-128e-instruct-fp8/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-4-maverick-17b-128e/",
+    "to": "/models/together-ai/meta-llama/llama-4-maverick-17b-128e/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-4-scout-17b-16e-instruct/",
+    "to": "/models/together-ai/meta-llama/llama-4-scout-17b-16e-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-4-scout-17b-16e/",
+    "to": "/models/together-ai/meta-llama/llama-4-scout-17b-16e/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-guard-3-11b-vision-turbo/",
+    "to": "/models/together-ai/meta-llama/llama-guard-3-11b-vision-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-guard-4-12b/",
+    "to": "/models/together-ai/meta-llama/llama-guard-4-12b/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-guard-7b/",
+    "to": "/models/together-ai/meta-llama/llama-guard-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llama-vision-free/",
+    "to": "/models/together-ai/meta-llama/llama-vision-free/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/llamaguard-2-8b/",
+    "to": "/models/together-ai/meta-llama/llamaguard-2-8b/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3-70b-instruct-lite/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3-70b-instruct-lite/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3-70b-instruct-turbo/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3-70b-instruct-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3-70b-instruct/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3-70b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3-70b/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3-70b/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3-8b-instruct-lite/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3-8b-instruct-lite/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3-8b-instruct/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3-8b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3-8b/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3-8b/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-405b-10k-instruct-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-405b-10k-instruct-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-405b-10k-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-405b-10k-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-405b-8k-instruct-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-405b-8k-instruct-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-405b-8k-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-405b-8k-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-405b-instruct-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-405b-instruct-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-405b-instruct-turbo/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-405b-instruct-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-405b-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-405b-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-70b-131k-instruct-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-70b-131k-instruct-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-70b-131k-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-70b-131k-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-70b-32k-instruct-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-70b-32k-instruct-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-70b-32k-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-70b-32k-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-70b-instruct-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-70b-instruct-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-70b-instruct-turbo/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-70b-instruct-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-70b-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-70b-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-8b-131k-instruct-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-8b-131k-instruct-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-8b-131k-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-8b-131k-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-8b-instruct-turbo-lora/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-8b-instruct-turbo-lora/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-8b-instruct-turbo/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-8b-instruct-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-3.1-8b-reference/",
+    "to": "/models/together-ai/meta-llama/meta-llama-3.1-8b-reference/"
+  },
+  {
+    "from": "/models/together-ai-2/meta-llama/meta-llama-guard-3-8b/",
+    "to": "/models/together-ai/meta-llama/meta-llama-guard-3-8b/"
+  },
+  {
+    "from": "/models/together-ai-2/microsoft-wizardlm-2-8x22b/",
+    "to": "/models/together-ai/microsoft-wizardlm-2-8x22b/"
+  },
+  {
+    "from": "/models/together-ai-2/microsoft/phi-2/",
+    "to": "/models/together-ai/microsoft/phi-2/"
+  },
+  {
+    "from": "/models/together-ai-2/minimaxai/minimax-m3/",
+    "to": "/models/together-ai/minimaxai/minimax-m3/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai-mixtral-8x22b-instruct-v0-1/",
+    "to": "/models/together-ai/mistralai-mixtral-8x22b-instruct-v0-1/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai-mixtral-8x7b-v0-1/",
+    "to": "/models/together-ai/mistralai-mixtral-8x7b-v0-1/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/ministral-3-14b-instruct/",
+    "to": "/models/together-ai/mistralai/ministral-3-14b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/mistral-7b-instruct-v0.1-json/",
+    "to": "/models/together-ai/mistralai/mistral-7b-instruct-v0.1-json/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/mistral-7b-instruct-v0.1-tools/",
+    "to": "/models/together-ai/mistralai/mistral-7b-instruct-v0.1-tools/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/mistral-7b-instruct-v0.1/",
+    "to": "/models/together-ai/mistralai/mistral-7b-instruct-v0.1/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/mistral-7b-instruct-v0.2/",
+    "to": "/models/together-ai/mistralai/mistral-7b-instruct-v0.2/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/mistral-7b-instruct-v0.3/",
+    "to": "/models/together-ai/mistralai/mistral-7b-instruct-v0.3/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/mistral-7b-v0.1/",
+    "to": "/models/together-ai/mistralai/mistral-7b-v0.1/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/mistral-small-24b-instruct-2501/",
+    "to": "/models/together-ai/mistralai/mistral-small-24b-instruct-2501/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/mixtral-8x22b/",
+    "to": "/models/together-ai/mistralai/mixtral-8x22b/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/mixtral-8x7b-instruct-v0.1/",
+    "to": "/models/together-ai/mistralai/mixtral-8x7b-instruct-v0.1/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/mixtral-8x7b-v0.1/",
+    "to": "/models/together-ai/mistralai/mixtral-8x7b-v0.1/"
+  },
+  {
+    "from": "/models/together-ai-2/mistralai/voxtral-mini-3b-2507/",
+    "to": "/models/together-ai/mistralai/voxtral-mini-3b-2507/"
+  },
+  {
+    "from": "/models/together-ai-2/mixedbread-ai/mxbai-rerank-large-v2/",
+    "to": "/models/together-ai/mixedbread-ai/mxbai-rerank-large-v2/"
+  },
+  {
+    "from": "/models/together-ai-2/moonshotai/kimi-k2-base/",
+    "to": "/models/together-ai/moonshotai/kimi-k2-base/"
+  },
+  {
+    "from": "/models/together-ai-2/moonshotai/kimi-k2-instruct-0905/",
+    "to": "/models/together-ai/moonshotai/kimi-k2-instruct-0905/"
+  },
+  {
+    "from": "/models/together-ai-2/moonshotai/kimi-k2-instruct/",
+    "to": "/models/together-ai/moonshotai/kimi-k2-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/moonshotai/kimi-k2-thinking/",
+    "to": "/models/together-ai/moonshotai/kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/together-ai-2/moonshotai/kimi-k2.5/",
+    "to": "/models/together-ai/moonshotai/kimi-k2.5/"
+  },
+  {
+    "from": "/models/together-ai-2/moonshotai/kimi-k2.6/",
+    "to": "/models/together-ai/moonshotai/kimi-k2.6/"
+  },
+  {
+    "from": "/models/together-ai-2/moonshotai/kimi-k2.7-code/",
+    "to": "/models/together-ai/moonshotai/kimi-k2.7-code/"
+  },
+  {
+    "from": "/models/together-ai-2/nexusflow/nexusraven-v2-13b/",
+    "to": "/models/together-ai/nexusflow/nexusraven-v2-13b/"
+  },
+  {
+    "from": "/models/together-ai-2/nousresearch/hermes-3-llama-3.1-405b-turbo/",
+    "to": "/models/together-ai/nousresearch/hermes-3-llama-3.1-405b-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/nousresearch/nous-capybara-7b-v1p9/",
+    "to": "/models/together-ai/nousresearch/nous-capybara-7b-v1p9/"
+  },
+  {
+    "from": "/models/together-ai-2/nousresearch/nous-hermes-2-mistral-7b-dpo/",
+    "to": "/models/together-ai/nousresearch/nous-hermes-2-mistral-7b-dpo/"
+  },
+  {
+    "from": "/models/together-ai-2/nousresearch/nous-hermes-2-mixtral-8x7b-dpo/",
+    "to": "/models/together-ai/nousresearch/nous-hermes-2-mixtral-8x7b-dpo/"
+  },
+  {
+    "from": "/models/together-ai-2/nousresearch/nous-hermes-2-mixtral-8x7b-sft/",
+    "to": "/models/together-ai/nousresearch/nous-hermes-2-mixtral-8x7b-sft/"
+  },
+  {
+    "from": "/models/together-ai-2/nousresearch/nous-hermes-2-yi-34b/",
+    "to": "/models/together-ai/nousresearch/nous-hermes-2-yi-34b/"
+  },
+  {
+    "from": "/models/together-ai-2/nousresearch/nous-hermes-llama-2-7b/",
+    "to": "/models/together-ai/nousresearch/nous-hermes-llama-2-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/nousresearch/nous-hermes-llama2-13b/",
+    "to": "/models/together-ai/nousresearch/nous-hermes-llama2-13b/"
+  },
+  {
+    "from": "/models/together-ai-2/nvidia/llama-3.1-nemotron-70b-instruct-hf/",
+    "to": "/models/together-ai/nvidia/llama-3.1-nemotron-70b-instruct-hf/"
+  },
+  {
+    "from": "/models/together-ai-2/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-bf16/",
+    "to": "/models/together-ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-bf16/"
+  },
+  {
+    "from": "/models/together-ai-2/nvidia/nemotron-3-ultra-550b-a55b/",
+    "to": "/models/together-ai/nvidia/nemotron-3-ultra-550b-a55b/"
+  },
+  {
+    "from": "/models/together-ai-2/nvidia/nvidia-nemotron-3-super-120b-a12b-bf16/",
+    "to": "/models/together-ai/nvidia/nvidia-nemotron-3-super-120b-a12b-bf16/"
+  },
+  {
+    "from": "/models/together-ai-2/nvidia/nvidia-nemotron-nano-9b-v2/",
+    "to": "/models/together-ai/nvidia/nvidia-nemotron-nano-9b-v2/"
+  },
+  {
+    "from": "/models/together-ai-2/open-orca/mistral-7b-openorca/",
+    "to": "/models/together-ai/open-orca/mistral-7b-openorca/"
+  },
+  {
+    "from": "/models/together-ai-2/openai/gpt-oss-120b/",
+    "to": "/models/together-ai/openai/gpt-oss-120b/"
+  },
+  {
+    "from": "/models/together-ai-2/openai/gpt-oss-20b/",
+    "to": "/models/together-ai/openai/gpt-oss-20b/"
+  },
+  {
+    "from": "/models/together-ai-2/openchat/openchat-3.5-1210/",
+    "to": "/models/together-ai/openchat/openchat-3.5-1210/"
+  },
+  {
+    "from": "/models/together-ai-2/pearl-ai/gemma-4-31b-it/",
+    "to": "/models/together-ai/pearl-ai/gemma-4-31b-it/"
+  },
+  {
+    "from": "/models/together-ai-2/perplexity-ai/r1-1776/",
+    "to": "/models/together-ai/perplexity-ai/r1-1776/"
+  },
+  {
+    "from": "/models/together-ai-2/phind/phind-codellama-34b-v2/",
+    "to": "/models/together-ai/phind/phind-codellama-34b-v2/"
+  },
+  {
+    "from": "/models/together-ai-2/prompthero/openjourney/",
+    "to": "/models/together-ai/prompthero/openjourney/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen-qwen2-5-14b-instruct-lora/",
+    "to": "/models/together-ai/qwen-qwen2-5-14b-instruct-lora/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-0.5b-chat/",
+    "to": "/models/together-ai/qwen/qwen1.5-0.5b-chat/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-0.5b/",
+    "to": "/models/together-ai/qwen/qwen1.5-0.5b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-1.8b-chat/",
+    "to": "/models/together-ai/qwen/qwen1.5-1.8b-chat/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-1.8b/",
+    "to": "/models/together-ai/qwen/qwen1.5-1.8b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-110b-chat/",
+    "to": "/models/together-ai/qwen/qwen1.5-110b-chat/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-14b-chat/",
+    "to": "/models/together-ai/qwen/qwen1.5-14b-chat/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-14b/",
+    "to": "/models/together-ai/qwen/qwen1.5-14b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-32b-chat/",
+    "to": "/models/together-ai/qwen/qwen1.5-32b-chat/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-32b/",
+    "to": "/models/together-ai/qwen/qwen1.5-32b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-4b-chat/",
+    "to": "/models/together-ai/qwen/qwen1.5-4b-chat/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-4b/",
+    "to": "/models/together-ai/qwen/qwen1.5-4b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-72b-chat/",
+    "to": "/models/together-ai/qwen/qwen1.5-72b-chat/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-72b/",
+    "to": "/models/together-ai/qwen/qwen1.5-72b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-7b-chat/",
+    "to": "/models/together-ai/qwen/qwen1.5-7b-chat/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen1.5-7b/",
+    "to": "/models/together-ai/qwen/qwen1.5-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2-1.5b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2-1.5b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2-1.5b/",
+    "to": "/models/together-ai/qwen/qwen2-1.5b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2-72b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2-72b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2-72b/",
+    "to": "/models/together-ai/qwen/qwen2-72b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2-7b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2-7b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2-7b/",
+    "to": "/models/together-ai/qwen/qwen2-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2-vl-72b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2-vl-72b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-1.5b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2.5-1.5b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-1.5b/",
+    "to": "/models/together-ai/qwen/qwen2.5-1.5b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-14b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2.5-14b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-14b/",
+    "to": "/models/together-ai/qwen/qwen2.5-14b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-32b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2.5-32b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-32b/",
+    "to": "/models/together-ai/qwen/qwen2.5-32b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-3b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2.5-3b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-3b/",
+    "to": "/models/together-ai/qwen/qwen2.5-3b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-72b-instruct-turbo/",
+    "to": "/models/together-ai/qwen/qwen2.5-72b-instruct-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-72b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2.5-72b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-72b/",
+    "to": "/models/together-ai/qwen/qwen2.5-72b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-7b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2.5-7b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-7b/",
+    "to": "/models/together-ai/qwen/qwen2.5-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-coder-32b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2.5-coder-32b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen2.5-vl-72b-instruct/",
+    "to": "/models/together-ai/qwen/qwen2.5-vl-72b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-0.6b-base/",
+    "to": "/models/together-ai/qwen/qwen3-0.6b-base/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-0.6b/",
+    "to": "/models/together-ai/qwen/qwen3-0.6b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-1.7b-base/",
+    "to": "/models/together-ai/qwen/qwen3-1.7b-base/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-1.7b/",
+    "to": "/models/together-ai/qwen/qwen3-1.7b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-14b-base/",
+    "to": "/models/together-ai/qwen/qwen3-14b-base/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-14b/",
+    "to": "/models/together-ai/qwen/qwen3-14b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-235b-a22b-fp8-tput/",
+    "to": "/models/together-ai/qwen/qwen3-235b-a22b-fp8-tput/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-235b-a22b-instruct-2507-tput/",
+    "to": "/models/together-ai/qwen/qwen3-235b-a22b-instruct-2507-tput/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-235b-a22b-instruct-2507/",
+    "to": "/models/together-ai/qwen/qwen3-235b-a22b-instruct-2507/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-235b-a22b-thinking-2507/",
+    "to": "/models/together-ai/qwen/qwen3-235b-a22b-thinking-2507/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-235b-a22b/",
+    "to": "/models/together-ai/qwen/qwen3-235b-a22b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-30b-a3b-base/",
+    "to": "/models/together-ai/qwen/qwen3-30b-a3b-base/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-30b-a3b-instruct-2507/",
+    "to": "/models/together-ai/qwen/qwen3-30b-a3b-instruct-2507/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-30b-a3b/",
+    "to": "/models/together-ai/qwen/qwen3-30b-a3b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-32b/",
+    "to": "/models/together-ai/qwen/qwen3-32b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-4b-base/",
+    "to": "/models/together-ai/qwen/qwen3-4b-base/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-4b/",
+    "to": "/models/together-ai/qwen/qwen3-4b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-8b-base/",
+    "to": "/models/together-ai/qwen/qwen3-8b-base/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-8b/",
+    "to": "/models/together-ai/qwen/qwen3-8b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-coder-30b-a3b-instruct/",
+    "to": "/models/together-ai/qwen/qwen3-coder-30b-a3b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-coder-480b-a35b-instruct-fp8/",
+    "to": "/models/together-ai/qwen/qwen3-coder-480b-a35b-instruct-fp8/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-coder-480b-a35b-instruct/",
+    "to": "/models/together-ai/qwen/qwen3-coder-480b-a35b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-coder-next-fp8/",
+    "to": "/models/together-ai/qwen/qwen3-coder-next-fp8/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-next-80b-a3b-instruct/",
+    "to": "/models/together-ai/qwen/qwen3-next-80b-a3b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-next-80b-a3b-thinking/",
+    "to": "/models/together-ai/qwen/qwen3-next-80b-a3b-thinking/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-vl-235b-a22b-instruct/",
+    "to": "/models/together-ai/qwen/qwen3-vl-235b-a22b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-vl-30b-a3b-instruct/",
+    "to": "/models/together-ai/qwen/qwen3-vl-30b-a3b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-vl-32b-instruct/",
+    "to": "/models/together-ai/qwen/qwen3-vl-32b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3-vl-8b-instruct/",
+    "to": "/models/together-ai/qwen/qwen3-vl-8b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3.5-35b-a3b-base/",
+    "to": "/models/together-ai/qwen/qwen3.5-35b-a3b-base/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3.5-397b-a17b/",
+    "to": "/models/together-ai/qwen/qwen3.5-397b-a17b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3.8-2.4t-a95b/",
+    "to": "/models/together-ai/qwen/qwen3.8-2.4t-a95b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwq-32b-preview/",
+    "to": "/models/together-ai/qwen/qwq-32b-preview/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwq-32b/",
+    "to": "/models/together-ai/qwen/qwq-32b/"
+  },
+  {
+    "from": "/models/together-ai-2/runwayml/stable-diffusion-v1-5/",
+    "to": "/models/together-ai/runwayml/stable-diffusion-v1-5/"
+  },
+  {
+    "from": "/models/together-ai-2/salesforce/llama-rank-v1/",
+    "to": "/models/together-ai/salesforce/llama-rank-v1/"
+  },
+  {
+    "from": "/models/together-ai-2/sentence-transformers/msmarco-bert-base-dot-v5/",
+    "to": "/models/together-ai/sentence-transformers/msmarco-bert-base-dot-v5/"
+  },
+  {
+    "from": "/models/together-ai-2/servicenow-ai/apriel-1.5-15b-thinker/",
+    "to": "/models/together-ai/servicenow-ai/apriel-1.5-15b-thinker/"
+  },
+  {
+    "from": "/models/together-ai-2/servicenow-ai/apriel-1.6-15b-thinker/",
+    "to": "/models/together-ai/servicenow-ai/apriel-1.6-15b-thinker/"
+  },
+  {
+    "from": "/models/together-ai-2/sg161222/realistic_vision_v3.0_vae/",
+    "to": "/models/together-ai/sg161222/realistic_vision_v3.0_vae/"
+  },
+  {
+    "from": "/models/together-ai-2/snorkelai/snorkel-mistral-pairrm-dpo/",
+    "to": "/models/together-ai/snorkelai/snorkel-mistral-pairrm-dpo/"
+  },
+  {
+    "from": "/models/together-ai-2/snowflake/snowflake-arctic-instruct/",
+    "to": "/models/together-ai/snowflake/snowflake-arctic-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/stabilityai/stable-diffusion-2-1/",
+    "to": "/models/together-ai/stabilityai/stable-diffusion-2-1/"
+  },
+  {
+    "from": "/models/together-ai-2/stabilityai/stable-diffusion-xl-base-1.0/",
+    "to": "/models/together-ai/stabilityai/stable-diffusion-xl-base-1.0/"
+  },
+  {
+    "from": "/models/together-ai-2/teknium/openhermes-2-mistral-7b/",
+    "to": "/models/together-ai/teknium/openhermes-2-mistral-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/teknium/openhermes-2p5-mistral-7b/",
+    "to": "/models/together-ai/teknium/openhermes-2p5-mistral-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/thinkingmachines/inkling-small/",
+    "to": "/models/together-ai/thinkingmachines/inkling-small/"
+  },
+  {
+    "from": "/models/together-ai-2/thinkingmachines/inkling/",
+    "to": "/models/together-ai/thinkingmachines/inkling/"
+  },
+  {
+    "from": "/models/together-ai-2/together/tev1-4b-experimental/",
+    "to": "/models/together-ai/together/tev1-4b-experimental/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer-codellama-34b-instruct-json/",
+    "to": "/models/together-ai/togethercomputer-codellama-34b-instruct-json/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer-codellama-34b-instruct-tools/",
+    "to": "/models/together-ai/togethercomputer-codellama-34b-instruct-tools/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer-m2-bert-80m-2k-retrieval/",
+    "to": "/models/together-ai/togethercomputer-m2-bert-80m-2k-retrieval/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer-m2-bert-80m-8k-retrieval/",
+    "to": "/models/together-ai/togethercomputer-m2-bert-80m-8k-retrieval/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/alpaca-7b/",
+    "to": "/models/together-ai/togethercomputer/alpaca-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/evo-1-131k-base/",
+    "to": "/models/together-ai/togethercomputer/evo-1-131k-base/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/evo-1-8k-base/",
+    "to": "/models/together-ai/togethercomputer/evo-1-8k-base/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/gpt-jt-moderation-6b/",
+    "to": "/models/together-ai/togethercomputer/gpt-jt-moderation-6b/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/llama-2-7b-32k-instruct/",
+    "to": "/models/together-ai/togethercomputer/llama-2-7b-32k-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/llama-2-7b-32k/",
+    "to": "/models/together-ai/togethercomputer/llama-2-7b-32k/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/llama-2-7b-chat/",
+    "to": "/models/together-ai/togethercomputer/llama-2-7b-chat/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/m2-bert-80m-32k-retrieval/",
+    "to": "/models/together-ai/togethercomputer/m2-bert-80m-32k-retrieval/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/redpajama-incite-7b-base/",
+    "to": "/models/together-ai/togethercomputer/redpajama-incite-7b-base/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/redpajama-incite-7b-chat/",
+    "to": "/models/together-ai/togethercomputer/redpajama-incite-7b-chat/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/redpajama-incite-7b-instruct/",
+    "to": "/models/together-ai/togethercomputer/redpajama-incite-7b-instruct/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/redpajama-incite-base-3b-v1/",
+    "to": "/models/together-ai/togethercomputer/redpajama-incite-base-3b-v1/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/redpajama-incite-chat-3b-v1/",
+    "to": "/models/together-ai/togethercomputer/redpajama-incite-chat-3b-v1/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/redpajama-incite-instruct-3b-v1/",
+    "to": "/models/together-ai/togethercomputer/redpajama-incite-instruct-3b-v1/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/refuel-llm-v2-small/",
+    "to": "/models/together-ai/togethercomputer/refuel-llm-v2-small/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/refuel-llm-v2/",
+    "to": "/models/together-ai/togethercomputer/refuel-llm-v2/"
+  },
+  {
+    "from": "/models/together-ai-2/togethercomputer/stripedhyena-hessian-7b/",
+    "to": "/models/together-ai/togethercomputer/stripedhyena-hessian-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/undi95/remm-slerp-l2-13b/",
+    "to": "/models/together-ai/undi95/remm-slerp-l2-13b/"
+  },
+  {
+    "from": "/models/together-ai-2/undi95/toppy-m-7b/",
+    "to": "/models/together-ai/undi95/toppy-m-7b/"
+  },
+  {
+    "from": "/models/together-ai-2/upstage-solar-10-7b-instruct-v1/",
+    "to": "/models/together-ai/upstage-solar-10-7b-instruct-v1/"
+  },
+  {
+    "from": "/models/together-ai-2/wavymulder/analog-diffusion/",
+    "to": "/models/together-ai/wavymulder/analog-diffusion/"
+  },
+  {
+    "from": "/models/together-ai-2/whereisai-uae-large-v1/",
+    "to": "/models/together-ai/whereisai-uae-large-v1/"
+  },
+  {
+    "from": "/models/together-ai-2/whereisai/uae-large-v1/",
+    "to": "/models/together-ai/whereisai/uae-large-v1/"
+  },
+  {
+    "from": "/models/together-ai-2/wizardlm/wizardcoder-15b-v1.0/",
+    "to": "/models/together-ai/wizardlm/wizardcoder-15b-v1.0/"
+  },
+  {
+    "from": "/models/together-ai-2/wizardlm/wizardcoder-python-34b-v1.0/",
+    "to": "/models/together-ai/wizardlm/wizardcoder-python-34b-v1.0/"
+  },
+  {
+    "from": "/models/together-ai-2/wizardlm/wizardlm-13b-v1.2/",
+    "to": "/models/together-ai/wizardlm/wizardlm-13b-v1.2/"
+  },
+  {
+    "from": "/models/together-ai-2/zai-org/glm-4.5-air-fp8/",
+    "to": "/models/together-ai/zai-org/glm-4.5-air-fp8/"
+  },
+  {
+    "from": "/models/together-ai-2/zai-org/glm-4.6/",
+    "to": "/models/together-ai/zai-org/glm-4.6/"
+  },
+  {
+    "from": "/models/together-ai-2/zai-org/glm-4.7/",
+    "to": "/models/together-ai/zai-org/glm-4.7/"
+  },
+  {
+    "from": "/models/together-ai-2/zai-org/glm-5.1/",
+    "to": "/models/together-ai/zai-org/glm-5.1/"
+  },
+  {
+    "from": "/models/together-ai-2/zai-org/glm-5/",
+    "to": "/models/together-ai/zai-org/glm-5/"
+  },
+  {
+    "from": "/models/together-ai-2/zero-one-ai/yi-34b-chat/",
+    "to": "/models/together-ai/zero-one-ai/yi-34b-chat/"
+  },
+  {
+    "from": "/models/together-ai-2/zero-one-ai/yi-34b/",
+    "to": "/models/together-ai/zero-one-ai/yi-34b/"
+  },
+  {
+    "from": "/models/together-ai-2/zero-one-ai/yi-6b/",
+    "to": "/models/together-ai/zero-one-ai/yi-6b/"
+  },
+  {
+    "from": "/models/vertex-ai-2/anthropic-s-claude-3-haiku/",
+    "to": "/models/vertex-ai/anthropic-s-claude-3-haiku/"
+  },
+  {
+    "from": "/models/vertex-ai-2/anthropic-s-claude-3-opus/",
+    "to": "/models/vertex-ai/anthropic-s-claude-3-opus/"
+  },
+  {
+    "from": "/models/vertex-ai-2/anthropic-s-claude-3-sonnet/",
+    "to": "/models/vertex-ai/anthropic-s-claude-3-sonnet/"
+  },
+  {
+    "from": "/models/vertex-ai-2/anthropic-s-claude-3.5-haiku/",
+    "to": "/models/vertex-ai/anthropic-s-claude-3.5-haiku/"
+  },
+  {
+    "from": "/models/vertex-ai-2/anthropic-s-claude-3.7-sonnet/",
+    "to": "/models/vertex-ai/anthropic-s-claude-3.7-sonnet/"
+  },
+  {
+    "from": "/models/vertex-ai-2/chat-bison/",
+    "to": "/models/vertex-ai/chat-bison/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-3-5-haiku/",
+    "to": "/models/vertex-ai/claude-3-5-haiku/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-3-5-sonnet-v2/",
+    "to": "/models/vertex-ai/claude-3-5-sonnet-v2/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-3-5-sonnet/",
+    "to": "/models/vertex-ai/claude-3-5-sonnet/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-3-7-sonnet/",
+    "to": "/models/vertex-ai/claude-3-7-sonnet/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-3-haiku/",
+    "to": "/models/vertex-ai/claude-3-haiku/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-3-opus/",
+    "to": "/models/vertex-ai/claude-3-opus/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-opus-4-1-20250805/",
+    "to": "/models/vertex-ai/claude-opus-4-1-20250805/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-opus-4-20250514/",
+    "to": "/models/vertex-ai/claude-opus-4-20250514/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-opus-4-5-20251101/",
+    "to": "/models/vertex-ai/claude-opus-4-5-20251101/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-opus-4-5/",
+    "to": "/models/vertex-ai/claude-opus-4-5/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-sonnet-4-20250514/",
+    "to": "/models/vertex-ai/claude-sonnet-4-20250514/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-sonnet-4-5-20250929/",
+    "to": "/models/vertex-ai/claude-sonnet-4-5-20250929/"
+  },
+  {
+    "from": "/models/vertex-ai-2/claude-sonnet-4-5/",
+    "to": "/models/vertex-ai/claude-sonnet-4-5/"
+  },
+  {
+    "from": "/models/vertex-ai-2/code-gecko/",
+    "to": "/models/vertex-ai/code-gecko/"
+  },
+  {
+    "from": "/models/vertex-ai-2/codestral-24.05/",
+    "to": "/models/vertex-ai/codestral-24.05/"
+  },
+  {
+    "from": "/models/vertex-ai-2/deepseek-ai/deepseek-v3.1-maas/",
+    "to": "/models/vertex-ai/deepseek-ai/deepseek-v3.1-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/deepseek-ai/deepseek-v3.2-maas/",
+    "to": "/models/vertex-ai/deepseek-ai/deepseek-v3.2-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/deepseek-ocr-maas/",
+    "to": "/models/vertex-ai/deepseek-ocr-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/deepseek-r1-0528-maas/",
+    "to": "/models/vertex-ai/deepseek-r1-0528-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/deepseek-v3.1-maas/",
+    "to": "/models/vertex-ai/deepseek-v3.1-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/deepseek-v3.2-maas/",
+    "to": "/models/vertex-ai/deepseek-v3.2-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-1.0-pro-001/",
+    "to": "/models/vertex-ai/gemini-1.0-pro-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-1.0-pro-002/",
+    "to": "/models/vertex-ai/gemini-1.0-pro-002/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-1.0-pro-vision-001/",
+    "to": "/models/vertex-ai/gemini-1.0-pro-vision-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-1.5-flash-001/",
+    "to": "/models/vertex-ai/gemini-1.5-flash-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-1.5-flash-002/",
+    "to": "/models/vertex-ai/gemini-1.5-flash-002/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-1.5-pro-001/",
+    "to": "/models/vertex-ai/gemini-1.5-pro-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-1.5-pro-002/",
+    "to": "/models/vertex-ai/gemini-1.5-pro-002/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.0-flash-2/",
+    "to": "/models/vertex-ai/gemini-2.0-flash-2/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.0-flash-image-generation-preview/",
+    "to": "/models/vertex-ai/gemini-2.0-flash-image-generation-preview/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.0-flash-lite-2/",
+    "to": "/models/vertex-ai/gemini-2.0-flash-lite-2/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.0-flash-lite/",
+    "to": "/models/vertex-ai/gemini-2.0-flash-lite/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.0-flash/",
+    "to": "/models/vertex-ai/gemini-2.0-flash/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.5-flash-image/",
+    "to": "/models/vertex-ai/gemini-2.5-flash-image/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.5-flash-lite-preview-09-2025/",
+    "to": "/models/vertex-ai/gemini-2.5-flash-lite-preview-09-2025/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.5-flash-lite/",
+    "to": "/models/vertex-ai/gemini-2.5-flash-lite/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.5-flash-preview-04-17/",
+    "to": "/models/vertex-ai/gemini-2.5-flash-preview-04-17/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.5-flash-preview-05-20/",
+    "to": "/models/vertex-ai/gemini-2.5-flash-preview-05-20/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.5-flash-preview-05-2025/",
+    "to": "/models/vertex-ai/gemini-2.5-flash-preview-05-2025/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.5-flash/",
+    "to": "/models/vertex-ai/gemini-2.5-flash/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.5-pro-preview-05-06/",
+    "to": "/models/vertex-ai/gemini-2.5-pro-preview-05-06/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.5-pro-preview-06-05/",
+    "to": "/models/vertex-ai/gemini-2.5-pro-preview-06-05/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.5-pro/",
+    "to": "/models/vertex-ai/gemini-2.5-pro/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-3-pro-image-preview/",
+    "to": "/models/vertex-ai/gemini-3-pro-image-preview/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-3.1-flash-image-preview/",
+    "to": "/models/vertex-ai/gemini-3.1-flash-image-preview/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-3.1-flash-lite-preview/",
+    "to": "/models/vertex-ai/gemini-3.1-flash-lite-preview/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-3.6-flash/",
+    "to": "/models/vertex-ai/gemini-3.6-flash/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-3.7-flash/",
+    "to": "/models/vertex-ai/gemini-3.7-flash/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-live-2.5-flash-native-audio/",
+    "to": "/models/vertex-ai/gemini-live-2.5-flash-native-audio/"
+  },
+  {
+    "from": "/models/vertex-ai-2/glm-4.7-maas/",
+    "to": "/models/vertex-ai/glm-4.7-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/glm-5-maas/",
+    "to": "/models/vertex-ai/glm-5-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gpt-oss-20b-maas/",
+    "to": "/models/vertex-ai/gpt-oss-20b-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagegeneration-002/",
+    "to": "/models/vertex-ai/imagegeneration-002/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagegeneration-005/",
+    "to": "/models/vertex-ai/imagegeneration-005/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagegeneration-006/",
+    "to": "/models/vertex-ai/imagegeneration-006/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-3.0-capability-002/",
+    "to": "/models/vertex-ai/imagen-3.0-capability-002/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-3.0-fast-generate-001/",
+    "to": "/models/vertex-ai/imagen-3.0-fast-generate-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-3.0-generate-001/",
+    "to": "/models/vertex-ai/imagen-3.0-generate-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-3.0-generate-002/",
+    "to": "/models/vertex-ai/imagen-3.0-generate-002/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-4.0-fast-generate-001/",
+    "to": "/models/vertex-ai/imagen-4.0-fast-generate-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-4.0-fast-generate-preview-05-20/",
+    "to": "/models/vertex-ai/imagen-4.0-fast-generate-preview-05-20/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-4.0-fast-generate-preview-06-06/",
+    "to": "/models/vertex-ai/imagen-4.0-fast-generate-preview-06-06/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-4.0-generate-001-2/",
+    "to": "/models/vertex-ai/imagen-4.0-generate-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-4.0-generate-001/",
+    "to": "/models/vertex-ai/imagen-4.0-generate-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-4.0-generate-preview-05-20/",
+    "to": "/models/vertex-ai/imagen-4.0-generate-preview-05-20/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-4.0-generate-preview-06-06/",
+    "to": "/models/vertex-ai/imagen-4.0-generate-preview-06-06/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-4.0-ingredients-preview/",
+    "to": "/models/vertex-ai/imagen-4.0-ingredients-preview/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-4.0-ultra-generate-001/",
+    "to": "/models/vertex-ai/imagen-4.0-ultra-generate-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-4.0-ultra-generate-exp-05-20/",
+    "to": "/models/vertex-ai/imagen-4.0-ultra-generate-exp-05-20/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-4.0-ultra-generate-preview-06-06/",
+    "to": "/models/vertex-ai/imagen-4.0-ultra-generate-preview-06-06/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagetext-001/",
+    "to": "/models/vertex-ai/imagetext-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/jamba-1.5-large/",
+    "to": "/models/vertex-ai/jamba-1.5-large/"
+  },
+  {
+    "from": "/models/vertex-ai-2/jamba-1.5-mini/",
+    "to": "/models/vertex-ai/jamba-1.5-mini/"
+  },
+  {
+    "from": "/models/vertex-ai-2/kimi-k2-thinking-maas/",
+    "to": "/models/vertex-ai/kimi-k2-thinking-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/llama-3.3-70b-instruct-maas/",
+    "to": "/models/vertex-ai/llama-3.3-70b-instruct-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/medlm/",
+    "to": "/models/vertex-ai/medlm/"
+  },
+  {
+    "from": "/models/vertex-ai-2/meta/llama-3.3-70b-instruct-maas/",
+    "to": "/models/vertex-ai/meta/llama-3.3-70b-instruct-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/minimax-m2-maas/",
+    "to": "/models/vertex-ai/minimax-m2-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/mistral-large-24.07/",
+    "to": "/models/vertex-ai/mistral-large-24.07/"
+  },
+  {
+    "from": "/models/vertex-ai-2/mistral-nemo/",
+    "to": "/models/vertex-ai/mistral-nemo/"
+  },
+  {
+    "from": "/models/vertex-ai-2/moonshotai/kimi-k2-thinking-maas/",
+    "to": "/models/vertex-ai/moonshotai/kimi-k2-thinking-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/multilingual-e5-large-instruct-maas/",
+    "to": "/models/vertex-ai/multilingual-e5-large-instruct-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/multilingual-e5-small-maas/",
+    "to": "/models/vertex-ai/multilingual-e5-small-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/openai/gpt-oss-20b-maas/",
+    "to": "/models/vertex-ai/openai/gpt-oss-20b-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/qwen/qwen3-235b-a22b-instruct-2507-maas/",
+    "to": "/models/vertex-ai/qwen/qwen3-235b-a22b-instruct-2507-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/qwen3-235b-a22b-instruct-2507-maas/",
+    "to": "/models/vertex-ai/qwen3-235b-a22b-instruct-2507-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/qwen3-coder-480b-a35b-instruct-maas/",
+    "to": "/models/vertex-ai/qwen3-coder-480b-a35b-instruct-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/qwen3-next-80b-a3b-instruct-maas/",
+    "to": "/models/vertex-ai/qwen3-next-80b-a3b-instruct-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/qwen3-next-80b-a3b-thinking-maas/",
+    "to": "/models/vertex-ai/qwen3-next-80b-a3b-thinking-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/text-bison/",
+    "to": "/models/vertex-ai/text-bison/"
+  },
+  {
+    "from": "/models/vertex-ai-2/text-embedding-004/",
+    "to": "/models/vertex-ai/text-embedding-004/"
+  },
+  {
+    "from": "/models/vertex-ai-2/text-embedding-005/",
+    "to": "/models/vertex-ai/text-embedding-005/"
+  },
+  {
+    "from": "/models/vertex-ai-2/text-multilingual-embedding-002/",
+    "to": "/models/vertex-ai/text-multilingual-embedding-002/"
+  },
+  {
+    "from": "/models/vertex-ai-2/veo-001-preview-0815/",
+    "to": "/models/vertex-ai/veo-001-preview-0815/"
+  },
+  {
+    "from": "/models/vertex-ai-2/veo-2.0-generate-001/",
+    "to": "/models/vertex-ai/veo-2.0-generate-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/veo-2.0-generate-exp/",
+    "to": "/models/vertex-ai/veo-2.0-generate-exp/"
+  },
+  {
+    "from": "/models/vertex-ai-2/veo-3.0-fast-generate-001/",
+    "to": "/models/vertex-ai/veo-3.0-fast-generate-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/veo-3.0-generate-001/",
+    "to": "/models/vertex-ai/veo-3.0-generate-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/veo-3.1-fast-generate-preview/",
+    "to": "/models/vertex-ai/veo-3.1-fast-generate-preview/"
+  },
+  {
+    "from": "/models/vertex-ai-2/veo-3.1-generate-preview/",
+    "to": "/models/vertex-ai/veo-3.1-generate-preview/"
+  },
+  {
+    "from": "/models/vertex-ai-2/xai/grok-4.1-fast-non-reasoning/",
+    "to": "/models/vertex-ai/xai/grok-4.1-fast-non-reasoning/"
+  },
+  {
+    "from": "/models/vertex-ai-2/xai/grok-4.1-fast-reasoning/",
+    "to": "/models/vertex-ai/xai/grok-4.1-fast-reasoning/"
+  },
+  {
+    "from": "/models/vertex-ai-2/zai-org/glm-4.7-maas/",
+    "to": "/models/vertex-ai/zai-org/glm-4.7-maas/"
+  },
+  {
+    "from": "/models/vertex-ai-2/zai-org/glm-5-maas/",
+    "to": "/models/vertex-ai/zai-org/glm-5-maas/"
+  }
+]

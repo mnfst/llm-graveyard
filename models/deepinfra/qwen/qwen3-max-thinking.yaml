@@ -1,0 +1,16 @@
+model: qwen/qwen3-max-thinking
+title: qwen/qwen3-max-thinking stops working
+outcome: fails
+shutdown_on: 2026-10-10
+replacement: Move to Qwen/Qwen3.8-Max, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model qwen/qwen3-max-thinking on October 10, 2026. Calls targeting this model
+  fail since that date. The change affects any integrations configured to use this specific model
+  identifier on api.deepinfra.com.
+migration_guide: Move to Qwen/Qwen3.8-Max, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T04:07:30.752Z

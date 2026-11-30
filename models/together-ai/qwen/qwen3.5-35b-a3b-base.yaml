@@ -1,0 +1,18 @@
+model: qwen/qwen3.5-35b-a3b-base
+title: qwen/qwen3.5-35b-a3b-base stops working
+outcome: fails
+shutdown_on: 2026-09-11
+replacement: Move to Qwen/Qwen3.5-35B-A3B, recommended by Together AI.
+summary: >-
+  On September 11, 2026, Together AI retired model qwen/qwen3.5-35b-a3b-base. Calls targeting this
+  model fail since that day. Requests are no longer served under the retired base identifier.
+migration_guide: Update requests to use Qwen/Qwen3.5-35B-A3B, which is the replacement recommended by Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-09-11; Model: Qwen/Qwen3.5-35B-A3B-Base; Suggested replacement:
+  Qwen/Qwen3.5-35B-A3B
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-11-05T04:08:11.728Z
+updated_at: 2026-11-05T09:59:17.142Z

@@ -1,0 +1,15 @@
+model: zai-org/glm-4.6v
+title: zai-org/glm-4.6v stops working
+outcome: fails
+shutdown_on: 2026-04-30
+replacement: Move to google/gemma-4-26B-A4B-it, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model zai-org/glm-4.6v on April 30, 2026. Calls requesting model
+  zai-org/glm-4.6v fail since that date.
+migration_guide: Move to google/gemma-4-26B-A4B-it, recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T08:57:03.397Z

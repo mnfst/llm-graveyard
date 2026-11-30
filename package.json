@@ -1,72 +1,52 @@
 {
-  "name": "modeldeprecations.dev",
+  "name": "model-deprecations",
   "version": "0.1.0",
-  "description": "An open catalog of AI model deprecations. Is this model deprecated, when does it shut down, and what replaces it?",
+  "description": "An open catalogue of AI model deprecations: which models are going away, when, and what replaces them. By Manifest.",
   "type": "module",
   "private": true,
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mnfst/modeldeprecations.dev.git"
+    "url": "git+https://github.com/mnfst/model-deprecations.git"
   },
-  "homepage": "https://modeldeprecations.dev",
+  "homepage": "https://manifest.build/models/",
   "bugs": {
-    "url": "https://github.com/mnfst/modeldeprecations.dev/issues"
+    "url": "https://github.com/mnfst/model-deprecations/issues"
   },
   "engines": {
     "node": ">=20.0.0"
   },
   "scripts": {
     "build": "tsx src/build/build.ts",
-    "redirects:generate": "tsx src/redirects/generate.ts",
-    "redirects:check": "tsx src/redirects/generate.ts --check",
-    "dev": "tsx watch src/server/dev.ts",
     "validate": "tsx src/data/validate.ts",
-    "guard:data": "tsx src/data/check-regressions.ts",
-    "sources:fetch": "tsx src/sources/fetch.ts",
-    "sources:publish-issues": "tsx src/sources/publish-issues.ts",
-    "sources:seed": "tsx src/sources/seed.ts",
-    "sources:validate-artifact": "tsx src/sources/validate-artifact.ts",
+    "scout:import": "tsx src/scout/import.ts",
+    "guard:data": "tsx src/data/guard.ts",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint . --ext .ts,.tsx",
+    "lint": "eslint . --ext .ts --max-warnings=0",
     "format": "prettier --write .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "check:deploy": "node scripts/check-deployment.mjs",
+    "worker:dev": "wrangler dev",
     "prepare": "husky || true"
   },
   "dependencies": {
-    "@lobehub/icons-static-svg": "^1.91.0",
-    "@resvg/resvg-js": "^2.6.2",
-    "ejs": "^3.1.10",
-    "express": "^4.19.2",
     "js-yaml": "^4.1.0",
-    "node-html-markdown": "^2.0.0",
-    "node-html-parser": "^6.1.13",
     "zod": "^3.23.8",
     "zod-to-json-schema": "^3.23.0"
   },
   "devDependencies": {
-    "@types/ejs": "^3.1.5",
-    "@types/express": "^4.17.21",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^20.14.0",
     "@typescript-eslint/eslint-plugin": "^7.13.0",
     "@typescript-eslint/parser": "^7.13.0",
-    "autoprefixer": "^10.4.19",
-    "chokidar": "^3.6.0",
-    "esbuild": "^0.21.5",
     "eslint": "^8.57.0",
     "husky": "^9.0.11",
     "lint-staged": "^15.2.7",
-    "postcss": "^8.4.38",
     "prettier": "^3.3.2",
-    "supertest": "^7.0.0",
-    "@types/supertest": "^6.0.2",
-    "tailwindcss": "^3.4.4",
     "tsx": "^4.15.6",
     "typescript": "^5.4.5",
-    "vitest": "^1.6.0"
+    "vitest": "^1.6.0",
+    "wrangler": "^4.169.0"
   },
   "lint-staged": {
     "*.{ts,js}": [

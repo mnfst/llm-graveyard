@@ -1,0 +1,8 @@
+model: mimo/mimo-v2.5
+title: mimo/mimo-v2.5 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#llmtr
+published_at: 2026-10-21T20:24:55.826Z
+updated_at: 2026-10-21T20:24:55.826Z

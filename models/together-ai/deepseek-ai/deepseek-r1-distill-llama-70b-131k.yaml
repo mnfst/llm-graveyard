@@ -1,0 +1,18 @@
+model: deepseek-ai/deepseek-r1-distill-llama-70b-131k
+title: deepseek-ai/deepseek-r1-distill-llama-70b-131k stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.
+summary: >-
+  On July 29, 2026, Together AI retired the model deepseek-ai/deepseek-r1-distill-llama-70b-131k.
+  Calls targeting this model fail since that date.
+migration_guide: Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: deepseek-ai/DeepSeek-R1-Distill-Llama-70B-131k; Suggested
+  replacement: meta-llama/Llama-3.3-70B-Instruct-Reference
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T17:51:43.942Z

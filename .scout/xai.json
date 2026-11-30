@@ -1,0 +1,292 @@
+{
+  "logo": "1828c6052fef4186671b99100501cd9601073c444901741d6b2e52531f7c11e4",
+  "models": {
+    "grok-2": {
+      "model": "grok-2",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "replacement": "Move to grok-4.3. Our suggestion, not xAI's - xAI removed the model's page rather than publishing a migration target for it.",
+      "shutdown_on": "2026-10-14",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
+      },
+      "title": "grok-2 stops working",
+      "updated_at": "2026-10-14T20:16:06.372Z"
+    },
+    "grok-2-1212": {
+      "model": "grok-2-1212",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "replacement": "Move to grok-4.3. Our suggestion, not xAI's - xAI removed the model's page rather than publishing a migration target for it.",
+      "shutdown_on": "2026-10-14",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
+      },
+      "title": "grok-2-1212 stops working",
+      "updated_at": "2026-10-14T20:16:06.372Z"
+    },
+    "grok-2-image-1212": {
+      "model": "grok-2-image-1212",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "replacement": "Move to grok-imagine-image. The Imagine line is the direct successor, but xAI's public docs no longer carry the notice that said so.",
+      "shutdown_on": "2026-10-14",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
+      },
+      "title": "grok-2-image-1212 stops working",
+      "updated_at": "2026-10-14T20:16:06.372Z"
+    },
+    "grok-2-latest": {
+      "model": "grok-2-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "replacement": "Move to grok-4.3. Our suggestion, not xAI's - xAI removed the model's page rather than publishing a migration target for it.",
+      "shutdown_on": "2026-10-14",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
+      },
+      "title": "grok-2-latest stops working",
+      "updated_at": "2026-10-14T20:16:06.372Z"
+    },
+    "grok-2-vision-1212": {
+      "model": "grok-2-vision-1212",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "replacement": "Move to grok-4.3. grok-4.3 accepts images natively with a 1M window. This is our reading of the path, not a migration xAI documented.",
+      "shutdown_on": "2026-10-14",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
+      },
+      "title": "grok-2-vision-1212 stops working",
+      "updated_at": "2026-10-14T20:16:06.372Z"
+    },
+    "grok-3": {
+      "migration_guide": "Update requests to use grok-4.3 with none reasoning effort as recommended by xAI.",
+      "model": "grok-3",
+      "outcome": "redirected",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "quote": "Model being retired: grok-3; Redirect target after May 15: grok-4.3 with none reasoning effort",
+      "replacement": "Move to grok-4.3 with none reasoning effort, recommended by xAI.",
+      "shutdown_on": "2026-05-15",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.x.ai/llms.txt#model-retirement"
+      },
+      "summary": "On May 15, 2026, the model grok-3 was retired. Calls specifying model grok-3 are now redirected to grok-4.3 with none reasoning effort rather than failing. The provider serves responses using this newer target model.",
+      "text_by": "writer",
+      "title": "grok-3 is redirected to a newer model",
+      "updated_at": "2026-11-06T07:50:08.178Z"
+    },
+    "grok-3-mini": {
+      "model": "grok-3-mini",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "replacement": "Move to grok-4.3. grok-4.3 with a low reasoning effort is the closest equivalent, though the price floor is considerably higher than Grok 3 Mini's was.",
+      "shutdown_on": "2026-10-14",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
+      },
+      "title": "grok-3-mini stops working",
+      "updated_at": "2026-10-14T20:16:06.372Z"
+    },
+    "grok-4": {
+      "model": "grok-4",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "replacement": "Move to grok-4.3. Maps to grok-4.3 with reasoning effort \"low\". Grok 4 had no non-reasoning mode at all, so this is the first time the workload can be run without thinking tokens if you want that.",
+      "shutdown_on": "2026-05-15",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
+      },
+      "title": "grok-4 stops working",
+      "updated_at": "2026-10-14T20:16:06.372Z"
+    },
+    "grok-4-0709": {
+      "migration_guide": "Move to grok-4.3 with low reasoning effort, as recommended by xAI.",
+      "model": "grok-4-0709",
+      "outcome": "redirected",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "quote": "Model being retired: grok-4-0709; Redirect target after May 15: grok-4.3 with low reasoning effort",
+      "replacement": "Move to grok-4.3 with low reasoning effort, recommended by xAI.",
+      "shutdown_on": "2026-05-15",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.x.ai/llms.txt#model-retirement"
+      },
+      "summary": "On May 15, 2026, model grok-4-0709 was retired. Calls targeting this model are now redirected to grok-4.3 with low reasoning effort instead of being served by the original model.",
+      "text_by": "writer",
+      "title": "grok-4-0709 is redirected to a newer model",
+      "updated_at": "2026-11-06T07:50:05.572Z"
+    },
+    "grok-4-1-fast-non-reasoning": {
+      "migration_guide": "Update your requests to use grok-4.3 with none reasoning effort, as recommended by xAI.",
+      "model": "grok-4-1-fast-non-reasoning",
+      "outcome": "redirected",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "quote": "Model being retired: grok-4-1-fast-non-reasoning; Redirect target after May 15: grok-4.3 with none reasoning effort",
+      "replacement": "Move to grok-4.3 with none reasoning effort, recommended by xAI.",
+      "shutdown_on": "2026-05-15",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.x.ai/llms.txt#model-retirement"
+      },
+      "summary": "On May 15, 2026, the grok-4-1-fast-non-reasoning model was retired. Calls specifying model grok-4-1-fast-non-reasoning are redirected by the provider to grok-4.3 with none reasoning effort instead of failing.",
+      "text_by": "writer",
+      "title": "grok-4-1-fast-non-reasoning is redirected to a newer model",
+      "updated_at": "2026-11-06T07:50:07.673Z"
+    },
+    "grok-4-1-fast-reasoning": {
+      "migration_guide": "Update your requests to target grok-4.3 with low reasoning effort, which is recommended by xAI.",
+      "model": "grok-4-1-fast-reasoning",
+      "outcome": "redirected",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "quote": "Model being retired: grok-4-1-fast-reasoning; Redirect target after May 15: grok-4.3 with low reasoning effort",
+      "replacement": "Move to grok-4.3 with low reasoning effort, recommended by xAI.",
+      "shutdown_on": "2026-05-15",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.x.ai/llms.txt#model-retirement"
+      },
+      "summary": "On May 15, 2026, xAI retired the model grok-4-1-fast-reasoning. Calls specifying this model are no longer processed by the original version and are redirected to grok-4.3 with low reasoning effort instead.",
+      "text_by": "writer",
+      "title": "grok-4-1-fast-reasoning is redirected to a newer model",
+      "updated_at": "2026-11-06T07:50:11.315Z"
+    },
+    "grok-4-fast-non-reasoning": {
+      "migration_guide": "Update your requests to use grok-4.3 with none reasoning effort, as recommended by xAI.",
+      "model": "grok-4-fast-non-reasoning",
+      "outcome": "redirected",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "quote": "Model being retired: grok-4-fast-non-reasoning; Redirect target after May 15: grok-4.3 with none reasoning effort",
+      "replacement": "Move to grok-4.3 with none reasoning effort, recommended by xAI.",
+      "shutdown_on": "2026-05-15",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.x.ai/llms.txt#model-retirement"
+      },
+      "summary": "On May 15, 2026, the model grok-4-fast-non-reasoning was retired. Calls using model grok-4-fast-non-reasoning are redirected to grok-4.3 with none reasoning effort rather than failing.",
+      "text_by": "writer",
+      "title": "grok-4-fast-non-reasoning is redirected to a newer model",
+      "updated_at": "2026-11-06T07:50:10.883Z"
+    },
+    "grok-4-fast-reasoning": {
+      "migration_guide": "Move to grok-4.3 with low reasoning effort as recommended by xAI.",
+      "model": "grok-4-fast-reasoning",
+      "outcome": "redirected",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "quote": "Model being retired: grok-4-fast-reasoning; Redirect target after May 15: grok-4.3 with low reasoning effort",
+      "replacement": "Move to grok-4.3 with low reasoning effort, recommended by xAI.",
+      "shutdown_on": "2026-05-15",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.x.ai/llms.txt#model-retirement"
+      },
+      "summary": "Calls to model grok-4-fast-reasoning are redirected starting May 15, 2026. After that date, the provider answers these requests using grok-4.3 with low reasoning effort instead of the original model.",
+      "text_by": "writer",
+      "title": "grok-4-fast-reasoning is redirected to a newer model",
+      "updated_at": "2026-11-06T07:50:08.519Z"
+    },
+    "grok-4-latest": {
+      "model": "grok-4-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "replacement": "Move to grok-4.3. Maps to grok-4.3 with reasoning effort \"low\". Grok 4 had no non-reasoning mode at all, so this is the first time the workload can be run without thinking tokens if you want that.",
+      "shutdown_on": "2026-05-15",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
+      },
+      "title": "grok-4-latest stops working",
+      "updated_at": "2026-10-14T20:16:06.372Z"
+    },
+    "grok-beta": {
+      "model": "grok-beta",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "replacement": "Move to grok-4.3. Two full generations later. Treat this as a rewrite rather than a model swap.",
+      "shutdown_on": "2026-10-14",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
+      },
+      "title": "grok-beta stops working",
+      "updated_at": "2026-10-14T20:16:06.372Z"
+    },
+    "grok-code-fast-1": {
+      "migration_guide": "The original target grok-build-0.1 stopped working on November 19, 2026. No replacement that holds is named yet.",
+      "model": "grok-code-fast-1",
+      "outcome": "redirected",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "quote": "Model being retired: grok-code-fast-1; Redirect target after May 15: grok-build-0.1",
+      "replacement": "grok-build-0.1, named first, stopped working on 2026-11-19. No replacement that holds is named yet.",
+      "shutdown_on": "2026-05-15",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.x.ai/llms.txt#model-retirement"
+      },
+      "summary": "On May 15, 2026, the model grok-code-fast-1 was retired. Requests targeting model grok-code-fast-1 are no longer served by the original model and are redirected to grok-build-0.1 instead.",
+      "text_by": "writer",
+      "title": "grok-code-fast-1 is redirected to a newer model",
+      "updated_at": "2026-11-21T19:48:37.845Z"
+    },
+    "grok-imagine-image-pro": {
+      "migration_guide": "The initial replacement grok-imagine-image-quality stopped working on November 2, 2026. No replacement that holds is named yet.",
+      "model": "grok-imagine-image-pro",
+      "outcome": "redirected",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "quote": "Model being retired: grok-imagine-image-pro; Redirect target after May 15: grok-imagine-image-quality",
+      "replacement": "grok-imagine-image-quality, named first, stopped working on 2026-11-02. No replacement that holds is named yet.",
+      "shutdown_on": "2026-05-15",
+      "source": {
+        "kind": "model_index",
+        "url": "https://docs.x.ai/llms.txt#model-retirement"
+      },
+      "summary": "On May 15, 2026, the grok-imagine-image-pro model was retired. Since that date, calls to model grok-imagine-image-pro are redirected to grok-imagine-image-quality. Requests targeting the retired model are now served by this newer model instead of being rejected.",
+      "text_by": "writer",
+      "title": "grok-imagine-image-pro is redirected to a newer model",
+      "updated_at": "2026-11-06T07:50:05.556Z"
+    },
+    "grok-vision-beta": {
+      "model": "grok-vision-beta",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:06.372Z",
+      "replacement": "Move to grok-4.3. Our suggestion. xAI published no migration path for the beta ids.",
+      "shutdown_on": "2026-10-14",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
+      },
+      "title": "grok-vision-beta stops working",
+      "updated_at": "2026-10-14T20:16:06.372Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://docs.x.ai/developers/release-notes",
+    "host": "api.x.ai",
+    "name": "xAI",
+    "site": "https://x.ai",
+    "sources": [
+      {
+        "kind": "archive",
+        "url": "https://docs.x.ai/developers/rest-api-reference/inference/legacy"
+      },
+      {
+        "kind": "model_index",
+        "url": "https://docs.x.ai/llms.txt#model-retirement"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#xai"
+      }
+    ]
+  }
+}

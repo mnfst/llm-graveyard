@@ -1,0 +1,16 @@
+model: Veo 3 Fast
+title: Veo 3 Fast is deprecated
+outcome: fails
+replacement: Use Veo 3.1 Fast instead.
+summary: >-
+  The provider has deprecated model Veo 3 Fast without a shutdown date. Calls specifying this model
+  will eventually fail once it is fully retired.
+migration_guide: Use Veo 3.1 Fast instead.
+text_by: writer
+quote: Veo 3 Fast→replaced by [Veo 3.1 Fast](https://basehub.venice.ai/models/veo3-1-fast)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:12.735Z

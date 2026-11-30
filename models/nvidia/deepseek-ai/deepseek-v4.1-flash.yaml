@@ -1,0 +1,8 @@
+model: deepseek-ai/deepseek-v4.1-flash
+title: deepseek-ai/deepseek-v4.1-flash is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#nvidia
+published_at: 2026-11-25T20:49:29.243Z
+updated_at: 2026-11-25T20:49:29.243Z

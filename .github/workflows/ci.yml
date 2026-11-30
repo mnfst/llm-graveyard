@@ -8,38 +8,26 @@ on:
 
 jobs:
   build:
-    name: Lint + typecheck + validate + test + build
+    name: Lint, typecheck, validate, test, build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Set up Node
-        uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
           cache: "npm"
 
-      - name: Install dependencies
-        run: npm ci
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run validate
+      - run: npm test
+      - run: npm run build
 
-      - name: Lint
-        run: npm run lint
-
-      - name: Typecheck
-        run: npm run typecheck
-
-      - name: Validate model YAML
-        run: npm run validate
-
-      - name: Test
-        run: npm test
-
-      - name: Build
-        run: npm run build
-
-      - name: Upload build output
-        uses: actions/upload-artifact@v4
-        with:
-          name: dist
-          path: dist/
-          retention-days: 7
+      # A person's pull request: facts that change move updated_at, and .scout/ stays the scout's.
+      - name: Guard the data
+        if: github.event_name == 'pull_request' && github.head_ref != 'automation/scout-import'
+        run: npm run guard:data -- "origin/${{ github.base_ref }}"

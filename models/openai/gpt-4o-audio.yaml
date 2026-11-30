@@ -1,0 +1,18 @@
+model: gpt-4o-audio
+title: gpt-4o-audio stops working
+outcome: fails
+shutdown_on: 2027-01-20
+replacement: Move to gpt-audio-1.5, recommended by OpenAI.
+summary: >-
+  On January 20, 2027, the gpt-4o-audio model will be retired. Calls using model gpt-4o-audio will
+  fail after that date. The model has been marked as deprecated ahead of the shutdown.
+migration_guide: Move to gpt-audio-1.5, which is recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 20, 2027; Affected model: gpt-4o-audio; Status: Deprecated; Recommended
+  replacement: gpt-audio-1.5; Notice date: Jul 20, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T18:11:58.620Z

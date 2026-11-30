@@ -1,0 +1,19 @@
+model: qwen3-next-80b-a3b-thinking-maas
+title: qwen3-next-80b-a3b-thinking-maas stops working
+outcome: fails
+announced_on: 2026-07-21
+shutdown_on: 2026-10-21
+replacement: "Recommended by Google: Self-deploy Qwen3 Next on Model Garden."
+summary: >-
+  Model qwen3-next-80b-a3b-thinking-maas was retired on October 21, 2026, following its deprecation
+  on July 21, 2026. Calls targeting model qwen3-next-80b-a3b-thinking-maas fail since that day.
+migration_guide: Self-deploy Qwen3 Next on Model Garden as the recommended alternative.
+text_by: writer
+quote: >-
+  Model ID: qwen3-next-80b-a3b-thinking-maas; Deprecation date: July 21, 2026; Retirement date:
+  October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 Next on Model Garden
+source:
+  kind: model_deprecations
+  url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
+published_at: 2026-10-19T18:50:19.169Z
+updated_at: 2026-11-05T02:07:41.257Z

@@ -1,0 +1,12 @@
+model: gpt-5-codex
+title: gpt-5-codex stops working
+outcome: fails
+shutdown_on: 2027-03-17
+quote: >-
+  Model: gpt-5-codex; Version: 2025-09-15; Lifecycle: GA; Retirement date: 2027-03-17; Replacement:
+  —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-04T01:19:54.141Z

@@ -1,0 +1,16 @@
+model: qwen/qwen2-72b-instruct
+title: qwen/qwen2-72b-instruct stops working
+outcome: fails
+shutdown_on: 2024-10-10
+replacement: Move to Qwen/Qwen2.5-72B-Instruct, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model qwen/qwen2-72b-instruct on October 10, 2024. Requests targeting this
+  model fail after this date. Any integrations still relying on model qwen/qwen2-72b-instruct are
+  affected.
+migration_guide: Move to Qwen/Qwen2.5-72B-Instruct, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-10-25T04:32:50.366Z

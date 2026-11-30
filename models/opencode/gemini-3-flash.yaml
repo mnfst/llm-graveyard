@@ -1,0 +1,8 @@
+model: gemini-3-flash
+title: gemini-3-flash is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-11-20T17:49:23.908Z
+updated_at: 2026-11-20T17:49:23.908Z

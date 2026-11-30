@@ -1,0 +1,20 @@
+model: llama-3.1-70b-versatile
+title: llama-3.1-70b-versatile stops working
+outcome: fails
+shutdown_on: 2025-01-24
+replacement: Move to openai/gpt-oss-120b. llama-3.3-70b-versatile, named first, stopped working on 2026-08-16.
+summary: >-
+  On January 24, 2025, Groq retired the llama-3.1-70b-versatile model. API requests specifying model
+  llama-3.1-70b-versatile fail since that day.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. The originally recommended replacement, llama-3.3-70b-versatile,
+  stopped working on August 16, 2026.
+text_by: writer
+quote: >-
+  Model ID: llama-3.1-70b-versatile; Shutdown Date: 01/24/25; Recommended Replacement Model ID:
+  llama-3.3-70b-versatile
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T04:34:08.219Z

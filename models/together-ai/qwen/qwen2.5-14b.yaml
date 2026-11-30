@@ -1,0 +1,17 @@
+model: qwen/qwen2.5-14b
+title: qwen/qwen2.5-14b stops working
+outcome: fails
+shutdown_on: 2025-08-28
+replacement: Move to Qwen/Qwen3.5-27B, recommended by Together AI.
+summary: >-
+  Together AI retired model qwen/qwen2.5-14b on August 28, 2025. Calls using this model fail since
+  that date. The change took effect after the provider removed support, including for on-demand
+  dedicated endpoints.
+migration_guide: Move to Qwen/Qwen3.5-27B, which is recommended by Together AI.
+text_by: writer
+quote: "Removal date: 2025-08-28; Model: Qwen/Qwen2.5-14B; Supported by on-demand dedicated endpoints: No"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-07T00:33:45.596Z

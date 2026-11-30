@@ -1,0 +1,11 @@
+model: deepseek-v31-terminus
+title: deepseek-v31-terminus model stops working
+outcome: fails
+quote: DeepSeek V3.1 Terminus (`deepseek-v31-terminus`) has been removed from the catalog.
+source:
+  kind: changelog
+  url: https://docs.tinfoil.sh/resources/changelog
+shortfall:
+  - no_migration
+published_at: 2026-10-23T08:55:12.768Z
+updated_at: 2026-10-23T08:55:12.768Z

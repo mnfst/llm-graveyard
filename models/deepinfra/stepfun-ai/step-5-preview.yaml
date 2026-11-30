@@ -1,0 +1,15 @@
+model: stepfun-ai/step-5-preview
+title: stepfun-ai/step-5-preview stops working
+outcome: fails
+shutdown_on: 2026-10-29
+replacement: Move to zai-org/GLM-5.3-Flash, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model stepfun-ai/step-5-preview on October 29, 2026. Calls specifying model
+  stepfun-ai/step-5-preview fail since that date.
+migration_guide: Move to zai-org/GLM-5.3-Flash, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-28T23:17:39.036Z
+updated_at: 2026-11-04T23:07:34.366Z

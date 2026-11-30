@@ -1,0 +1,20 @@
+model: gemini-3.1-flash-image
+title: gemini-3.1-flash-image is deprecated
+outcome: fails
+announced_on: 2026-10-06
+replacement: Migrate to gemini-nano-banana-2.1.
+summary: >-
+  Google deprecated model gemini-3.1-flash-image on October 6, 2026, without announcing a shutdown
+  date. Calls targeting this model will eventually fail once the shutdown takes effect. Check
+  existing applications to determine whether they rely on this model.
+migration_guide: Migrate your calls to gemini-nano-banana-2.1.
+text_by: writer
+quote: >-
+  The gemini-3.1-flash-image model is deprecated (no shutdown date announced). Migrate to
+  gemini-nano-banana-2.1.
+source:
+  kind: changelog
+  url: https://ai.google.dev/gemini-api/docs/changelog
+shortfall: []
+published_at: 2026-10-26T17:39:40.152Z
+updated_at: 2026-11-11T06:11:51.035Z

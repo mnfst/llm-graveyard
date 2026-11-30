@@ -1,0 +1,19 @@
+model: kimi-k2-thinking-maas
+title: kimi-k2-thinking-maas stops working
+outcome: fails
+announced_on: 2026-07-21
+shutdown_on: 2026-10-21
+replacement: "Recommended by Google: Self-deploy Kimi K2 on Model Garden."
+summary: >-
+  On October 21, 2026, model kimi-k2-thinking-maas was retired. Calls using this model fail since
+  that date. The deprecation was previously announced on July 21, 2026.
+migration_guide: Google recommends to Self-deploy Kimi K2 on Model Garden.
+text_by: writer
+quote: >-
+  Model ID: kimi-k2-thinking-maas; Deprecation date: July 21, 2026; Retirement date: October 21,
+  2026; Self-deploy alternative: Self-deploy Kimi K2 on Model Garden
+source:
+  kind: model_deprecations
+  url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
+published_at: 2026-10-19T18:50:19.169Z
+updated_at: 2026-11-05T02:07:39.114Z

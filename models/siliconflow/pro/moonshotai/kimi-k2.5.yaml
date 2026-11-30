@@ -1,0 +1,8 @@
+model: pro/moonshotai/kimi-k2.5
+title: pro/moonshotai/kimi-k2.5 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#siliconflow-cn
+published_at: 2026-10-21T20:25:04.689Z
+updated_at: 2026-10-21T20:25:04.689Z

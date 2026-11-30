@@ -1,0 +1,12 @@
+model: flux-pro-1.0-depth-finetuned
+title: flux-pro-1.0-depth-finetuned is deprecated
+outcome: fails
+announced_on: 2025-10-31
+quote: flux-pro-1.0-depth-finetuned
+source:
+  kind: changelog
+  url: https://docs.bfl.ml/release-notes.md
+shortfall:
+  - no_migration
+published_at: 2026-10-29T10:24:33.070Z
+updated_at: 2026-10-29T10:24:33.070Z

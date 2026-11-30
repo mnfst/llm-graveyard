@@ -1,0 +1,18 @@
+model: meta-llama/llama-guard-4-12b
+title: meta-llama/llama-guard-4-12b stops working
+outcome: fails
+shutdown_on: 2026-03-05
+replacement: Move to openai/gpt-oss-safeguard-20b, recommended by Groq.
+summary: >-
+  On March 5, 2026, Groq retired meta-llama/llama-guard-4-12b. Calls specifying model
+  meta-llama/llama-guard-4-12b fail since that date.
+migration_guide: Move to openai/gpt-oss-safeguard-20b, which is recommended by Groq.
+text_by: writer
+quote: >-
+  Deprecated Model: meta-llama/llama-guard-4-12b; Shutdown Date: 03/05/26; Recommended Replacement
+  Model ID: openai/gpt-oss-safeguard-20b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-06T15:02:17.114Z

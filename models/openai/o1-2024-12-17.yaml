@@ -1,0 +1,18 @@
+model: o1-2024-12-17
+title: o1-2024-12-17 stops working
+outcome: fails
+shutdown_on: 2026-10-23
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  On October 23, 2026, OpenAI retired model o1-2024-12-17. Requests made to this model fail since
+  that date. The change affects any API calls specifically targeting model o1-2024-12-17.
+migration_guide: Move to gpt-5.6-sol, which is the replacement recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Oct 23, 2026; Affected model or feature: o1-2024-12-17 , o1; Listed replacement:
+  gpt-5.6-sol; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T19:12:20.342Z

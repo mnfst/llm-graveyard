@@ -1,0 +1,17 @@
+name: Alibaba Model Studio
+host: dashscope.aliyuncs.com
+site: https://aliyuncs.com
+category: inference
+aliases:
+  - qwen
+  - alibaba
+sources:
+  - kind: changelog
+    url: https://help.aliyun.com/zh/model-studio/model-release-notes
+  - kind: models_dev
+    url: https://models.dev/api.json#alibaba-cn
+errors:
+  - body: >-
+      {"error":{"message":"Model not
+      exist.","type":"invalid_request_error","param":null,"code":"model_not_found"}}
+    status: 404

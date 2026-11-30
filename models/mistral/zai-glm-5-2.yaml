@@ -1,0 +1,16 @@
+model: zai-glm-5-2
+title: zai-glm-5-2 stops working
+outcome: fails
+announced_on: 2026-09-29
+shutdown_on: 2026-10-31
+replacement: "Recommended by Mistral: Z.ai GLM 5.3."
+summary: >-
+  Mistral retired the zai-glm-5-2 model on October 31, 2026. Requests specifying model zai-glm-5-2
+  fail since that date. The change took effect following an announcement on September 29, 2026.
+migration_guide: Mistral recommends migrating to Z.ai GLM 5.3.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-10-19T18:50:11.175Z
+updated_at: 2026-11-04T23:07:28.282Z

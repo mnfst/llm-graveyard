@@ -1,0 +1,24 @@
+model: Meta Llama 3.1 8B-Instruct
+title: Meta Llama 3.1 8B-Instruct is deprecated
+outcome: fails
+replacement: >-
+  Migrate to Llama 3.3 70B-Instruct ( llama3.3-70b-instruct ) and gpt-oss-20b ( openai-gpt-oss-20b )
+  models respectively, to avoid service disruption.
+summary: >-
+  DigitalOcean deprecated the model Meta Llama 3.1 8B-Instruct on the Gradient AI Platform without
+  announcing a shutdown date. Calls targeting this model will eventually fail. The change applies to
+  all requests utilizing model Meta Llama 3.1 8B-Instruct.
+migration_guide: >-
+  Migrate to Llama 3.3 70B-Instruct (llama3.3-70b-instruct) or gpt-oss-20b (openai-gpt-oss-20b) to
+  avoid service disruption.
+text_by: writer
+quote: |-
+  The following models are deprecated from DigitalOcean Gradient™ AI Platform:
+
+  - Meta Llama 3.1 8B-Instruct
+source:
+  kind: changelog
+  url: https://docs.digitalocean.com/release-notes/ai-platform/
+shortfall: []
+published_at: 2026-10-23T08:54:10.585Z
+updated_at: 2026-10-25T13:33:14.379Z

@@ -1,0 +1,10 @@
+model: nvidia/nvidia-nemotron-3-super-120b-a12b-bf16
+title: nvidia/nvidia-nemotron-3-super-120b-a12b-bf16 stops working
+outcome: fails
+shutdown_on: 2026-09-11
+quote: "Removal date: 2026-09-11; Model: nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-11-05T04:08:11.728Z
+updated_at: 2026-11-05T04:08:11.728Z

@@ -1,0 +1,15 @@
+model: jp.moonshot.kimi-k2-thinking
+title: jp.moonshot.kimi-k2-thinking stops working
+outcome: fails
+announced_on: 2026-09-30
+shutdown_on: 2027-03-30
+quote: >-
+  Model provider: Moonshot AI; Model name: Kimi K2 Thinking; Model ID: moonshot.kimi-k2-thinking
+  (bedrock-runtime), moonshotai.kimi-k2-thinking (bedrock-mantle); Regions: ap-northeast-1,
+  ap-south-1, ap-southeast-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30,
+  2026; EOL date: March 30, 2027; Public extended access start date: To be announced
+source:
+  kind: model_deprecations
+  url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
+published_at: 2026-10-19T18:50:00.843Z
+updated_at: 2026-11-04T04:15:31.652Z

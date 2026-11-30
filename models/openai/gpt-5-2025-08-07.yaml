@@ -1,0 +1,18 @@
+model: gpt-5-2025-08-07
+title: gpt-5-2025-08-07 stops working
+outcome: fails
+shutdown_on: 2026-12-11
+replacement: Move to gpt-6.1-sol, recommended by OpenAI.
+summary: >-
+  On December 11, 2026, the model gpt-5-2025-08-07 will be shut down. Calls targeting this model
+  will fail after that day.
+migration_guide: Move to gpt-6.1-sol, which is the replacement recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Dec 11, 2026; Affected model: gpt-5 , gpt-5-2025-08-07; Status: Deprecated;
+  Recommended replacement: gpt-6.1-sol; Notice date: Jun 11, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T17:12:00.298Z

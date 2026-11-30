@@ -1,0 +1,66 @@
+{
+  "logo": "542e2d229286484ff219d7878333869e1e0ee615371de0c2e0369bf2d08b9803",
+  "models": {
+    "sonar": {
+      "model": "sonar",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:26:37.723Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#perplexity"
+      },
+      "title": "sonar is deprecated",
+      "updated_at": "2026-10-21T20:26:37.723Z"
+    },
+    "sonar-deep-research": {
+      "model": "sonar-deep-research",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:26:37.723Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#perplexity"
+      },
+      "title": "sonar-deep-research is deprecated",
+      "updated_at": "2026-10-21T20:26:37.723Z"
+    },
+    "sonar-pro": {
+      "model": "sonar-pro",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:26:37.723Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#perplexity"
+      },
+      "title": "sonar-pro is deprecated",
+      "updated_at": "2026-10-21T20:26:37.723Z"
+    },
+    "sonar-reasoning-pro": {
+      "model": "sonar-reasoning-pro",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:26:37.723Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#perplexity"
+      },
+      "title": "sonar-reasoning-pro is deprecated",
+      "updated_at": "2026-10-21T20:26:37.723Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://docs.perplexity.ai/docs/resources/changelog.md",
+    "host": "api.perplexity.ai",
+    "name": "Perplexity",
+    "site": "https://perplexity.ai",
+    "sources": [
+      {
+        "kind": "archive",
+        "url": "https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#perplexity"
+      }
+    ]
+  }
+}

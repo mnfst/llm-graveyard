@@ -1,0 +1,16 @@
+model: GPT-5.2 Codex
+title: GPT-5.2 Codex is deprecated
+outcome: fails
+replacement: Use GPT-5.3 Codex instead.
+summary: >-
+  The provider has deprecated the model GPT-5.2 Codex without a shutdown date. This deprecation
+  affects all requests calling model GPT-5.2 Codex. Once retirement takes effect, these calls fail.
+migration_guide: Use GPT-5.3 Codex instead.
+text_by: writer
+quote: GPT-5.2 Codex→replaced by GPT-5.3 Codex
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-10-23T15:36:13.936Z
+updated_at: 2026-10-26T23:37:25.619Z

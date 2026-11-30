@@ -1,0 +1,15 @@
+model: deepseek-ai/deepseek-prover-v2-671b
+title: deepseek-ai/deepseek-prover-v2-671b stops working
+outcome: fails
+shutdown_on: 2026-09-29
+replacement: Move to deepseek-ai/DeepSeek-V4.1-Flash, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model deepseek-ai/deepseek-prover-v2-671b on September 29, 2026. Calls to
+  this model fail since that day.
+migration_guide: Move to deepseek-ai/DeepSeek-V4.1-Flash, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T06:07:40.772Z

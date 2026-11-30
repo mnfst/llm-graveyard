@@ -1,0 +1,16 @@
+model: openai/gpt-5-image-mini
+title: openai/gpt-5-image-mini stops working
+outcome: fails
+shutdown_on: 2026-12-01
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On December 1, 2026, OpenRouter will retire model openai/gpt-5-image-mini. Requests sent to this
+  model after that day will fail. This change impacts all integrations currently routing traffic to
+  openai/gpt-5-image-mini.
+migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-11-05T08:08:33.682Z
+updated_at: 2026-11-05T09:59:17.418Z

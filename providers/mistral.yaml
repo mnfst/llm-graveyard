@@ -1,0 +1,21 @@
+name: Mistral
+host: api.mistral.ai
+site: https://mistral.ai
+category: inference
+changelog_url: https://docs.mistral.ai/resources/deprecated/customization.md
+aliases:
+  - mistral
+sources:
+  - kind: changelog
+    url: https://docs.mistral.ai/resources/changelogs
+  - kind: mistral
+    url: https://docs.mistral.ai/getting-started/models/models_overview/
+  - kind: archive
+    url: https://docs.mistral.ai/resources/deprecated/guardrailing/safe_prompt
+  - kind: models_dev
+    url: https://models.dev/api.json#mistral
+errors:
+  - body: >-
+      {"object":"error","message":"Invalid model:
+      {model}","type":"invalid_model","param":null,"code":"1500"}
+    status: 400

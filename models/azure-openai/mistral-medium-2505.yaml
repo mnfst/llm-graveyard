@@ -1,0 +1,8 @@
+model: mistral-medium-2505
+title: mistral-medium-2505 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#azure
+published_at: 2026-11-25T22:49:13.730Z
+updated_at: 2026-11-25T22:49:13.730Z

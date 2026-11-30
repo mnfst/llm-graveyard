@@ -1,0 +1,20 @@
+model: xiaomimimo/mimo-v2-flash
+title: xiaomimimo/mimo-v2-flash stops working
+outcome: fails
+shutdown_on: 2026-06-05
+replacement: >-
+  Move to xiaomimimo/mimo-v2.6-flash. xiaomimimo/mimo-v2.5, named first, stopped working on
+  2026-10-23.
+summary: >-
+  Calls to model xiaomimimo/mimo-v2-flash fail since June 5, 2026. Novita AI retired the model on
+  that day, and subsequent requests to it are no longer served.
+migration_guide: >-
+  Move to xiaomimimo/mimo-v2.6-flash. The initially suggested alternative, xiaomimimo/mimo-v2.5,
+  stopped working on October 23, 2026.
+text_by: writer
+quote: "Deprecated model: xiaomimimo/mimo-v2-flash; Recommended alternatives: xiaomimimo/mimo-v2.5"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T05:50:11.656Z

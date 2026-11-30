@@ -1,22 +1,23 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: xai
 model: grok-imagine-image-pro
-name: Grok Imagine Image Pro
-description: >-
-  The premium tier of xAI's image generator, retired in the same wave as seven
-  text models and renamed rather than replaced. Nothing about the model changed
-  on 15 May 2026; the word "pro" was simply swapped for "quality" in the id.
+title: grok-imagine-image-pro is redirected to a newer model
+outcome: redirected
 shutdown_on: 2026-05-15
-status: retired
-replacements:
-  - provider: xai
-    model: grok-imagine-image-quality
-    recommended: true
-    note: >-
-      A rename. Unlike the text models in this wave there is no price or context
-      change to plan around - just the new string.
-sources:
-  - url: https://docs.x.ai/developers/migration/may-15-retirement
-    title: Grok Model Retirement on May 15, 2026
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+replacement: >-
+  grok-imagine-image-quality, named first, stopped working on 2026-11-02. No replacement that holds
+  is named yet.
+summary: >-
+  On May 15, 2026, the grok-imagine-image-pro model was retired. Since that date, calls to model
+  grok-imagine-image-pro are redirected to grok-imagine-image-quality. Requests targeting the
+  retired model are now served by this newer model instead of being rejected.
+migration_guide: >-
+  The initial replacement grok-imagine-image-quality stopped working on November 2, 2026. No
+  replacement that holds is named yet.
+text_by: writer
+quote: >-
+  Model being retired: grok-imagine-image-pro; Redirect target after May 15:
+  grok-imagine-image-quality
+source:
+  kind: model_index
+  url: https://docs.x.ai/llms.txt#model-retirement
+published_at: 2026-10-14T20:16:06.372Z
+updated_at: 2026-11-06T07:50:05.556Z

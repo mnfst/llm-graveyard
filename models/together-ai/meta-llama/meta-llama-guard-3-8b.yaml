@@ -1,0 +1,12 @@
+model: meta-llama/meta-llama-guard-3-8b
+title: meta-llama/meta-llama-guard-3-8b stops working
+outcome: fails
+shutdown_on: 2025-12-23
+quote: >-
+  Removal date: 2025-12-23; Model: meta-llama/Meta-Llama-Guard-3-8B; Supported by on-demand
+  dedicated endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

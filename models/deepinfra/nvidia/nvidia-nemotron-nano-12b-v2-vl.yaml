@@ -1,0 +1,15 @@
+model: nvidia/nvidia-nemotron-nano-12b-v2-vl
+title: nvidia/nvidia-nemotron-nano-12b-v2-vl stops working
+outcome: fails
+shutdown_on: 2026-07-16
+replacement: Move to nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model nvidia/nvidia-nemotron-nano-12b-v2-vl on July 16, 2026. Calls
+  targeting this model fail since that date.
+migration_guide: DeepInfra recommends moving to nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T23:50:17.767Z

@@ -1,0 +1,18 @@
+model: meta-llama/llama-3.3-70b-instruct
+title: meta-llama/llama-3.3-70b-instruct stops working
+outcome: fails
+shutdown_on: 2026-08-31
+replacement: Move to nvidia/Nemotron-3_5-Lightning, recommended by Nebius.
+summary: >-
+  On August 31, 2026, Nebius retired model meta-llama/llama-3.3-70b-instruct. Requests using this
+  model identifier fail since that date.
+migration_guide: Move to nvidia/Nemotron-3_5-Lightning, which is recommended by Nebius.
+text_by: writer
+quote: >-
+  Deprecating Model: meta-llama/Llama-3.3-70B-Instruct; Recommended Replacement:
+  nvidia/Nemotron-3_5-Lightning
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-26T09:36:56.483Z
+updated_at: 2026-11-05T11:45:42.014Z

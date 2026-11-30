@@ -1,0 +1,20 @@
+model: nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16
+title: nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16 model stops working
+outcome: fails
+announced_on: 2026-11-19
+shutdown_on: 2026-11-19
+replacement: Update the base_model to nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B.
+summary: >-
+  On November 19, 2026, Together AI retired the model
+  nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16. Calls specifying this model fail since that
+  date, as the API no longer accepts it.
+migration_guide: Update the base_model parameter to nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B.
+text_by: writer
+quote: >-
+  The API no longer accepts nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16, so update the
+  base_model you pass when you create a resource.
+source:
+  kind: changelog
+  url: https://docs.together.ai/docs/changelog
+published_at: 2026-11-24T15:52:32.191Z
+updated_at: 2026-11-24T16:48:41.481Z

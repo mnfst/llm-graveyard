@@ -1,0 +1,13 @@
+model: qwen3-coder-30b-a3b-instruct
+title: qwen3-coder-30b-a3b-instruct stops working
+outcome: fails
+announced_on: 2026-07-01
+shutdown_on: 2026-10-01
+quote: >-
+  Provider: Qwen; Model string: qwen3-coder-30b-a3b-instruct; Deprecation date: July 1, 2026; EOL
+  date: October 1, 2026; Requests routed to model: qwen3.6-35b-a3b
+source:
+  kind: model_deprecations
+  url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
+published_at: 2026-10-27T09:37:44.150Z
+updated_at: 2026-11-04T14:03:40.220Z

@@ -1,0 +1,12 @@
+model: mai-image-2.6-flash
+title: mai-image-2.6-flash stops working
+outcome: fails
+shutdown_on: 2027-05-01
+quote: >-
+  Model: MAI-Image-2.6-Flash; Version: 2026-07-31; Lifecycle: GA; Retirement date: 2027-05-01;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-11-19T12:53:03.610Z

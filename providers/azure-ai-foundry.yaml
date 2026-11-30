@@ -1,0 +1,9 @@
+name: Azure AI Foundry
+host: "*.services.ai.azure.com"
+site: https://azure.com
+category: cloud
+sources:
+  - kind: model_deprecations
+    url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+  - kind: models_dev
+    url: https://models.dev/api.json#azure-cognitive-services

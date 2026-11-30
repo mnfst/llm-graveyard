@@ -1,0 +1,17 @@
+model: Qwen 3.5 9B
+title: Qwen 3.5 9B is deprecated
+outcome: fails
+replacement: Use Qwen 3.6 35B A3B instead.
+summary: >-
+  The provider has deprecated the Qwen 3.5 9B model without a shutdown date. Calls referencing model
+  Qwen 3.5 9B will fail once it is retired. Check your implementation to confirm whether your
+  requests currently target this identifier.
+migration_guide: Use Qwen 3.6 35B A3B instead.
+text_by: writer
+quote: Qwen 3.5 9B→replaced by [Qwen 3.6 35B A3B](https://basehub.venice.ai/models/qwen3-6-35b-a3b)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:12.556Z

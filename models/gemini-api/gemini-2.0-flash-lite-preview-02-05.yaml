@@ -1,0 +1,20 @@
+model: gemini-2.0-flash-lite-preview-02-05
+title: gemini-2.0-flash-lite-preview-02-05 stops working
+outcome: fails
+shutdown_on: 2025-12-09
+replacement: Move to gemini-3.5-flash-lite. gemini-3.1-flash-lite, named first, stops working on 2027-05-07.
+summary: >-
+  On December 9, 2025, the model gemini-2.0-flash-lite-preview-02-05 reached its shutdown date.
+  Requests to this model fail since that day.
+migration_guide: >-
+  Move to gemini-3.5-flash-lite instead. The originally recommended replacement,
+  gemini-3.1-flash-lite, stops working on May 7, 2027.
+text_by: writer
+quote: >-
+  Model: gemini-2.0-flash-lite-preview-02-05; Release date: February 5, 2025; Shutdown date:
+  December 9, 2025; Recommended replacement: gemini-3.1-flash-lite
+source:
+  kind: model_deprecations
+  url: https://ai.google.dev/gemini-api/docs/deprecations
+published_at: 2026-10-14T20:15:59.464Z
+updated_at: 2026-11-06T18:02:20.572Z

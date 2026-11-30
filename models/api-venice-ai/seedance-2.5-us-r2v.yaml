@@ -1,0 +1,19 @@
+model: Seedance 2.5 US R2V
+title: Seedance 2.5 US R2V is deprecated
+outcome: fails
+replacement: Use MiniMax H3 Max R2V instead.
+summary: >-
+  The model Seedance 2.5 US R2V has been deprecated without an announced shutdown date. Requests
+  targeting model Seedance 2.5 US R2V will fail once retirement takes effect. Check your
+  implementations to confirm whether this retirement impacts your workload.
+migration_guide: Use MiniMax H3 Max R2V instead.
+text_by: writer
+quote: >-
+  Seedance 2.5 US R2V→replaced by [MiniMax H3 Max
+  R2V](https://basehub.venice.ai/models/minimax-h3-max)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:14.759Z

@@ -1,0 +1,11 @@
+name: Stability AI
+host: api.stability.ai
+site: https://stability.ai
+category: inference
+sources:
+  - kind: changelog
+    url: https://docs.stability.ai/release-notes.md
+  - kind: changelog
+    url: https://platform.stability.ai/docs/release-notes
+  - kind: openapi
+    url: https://api.stability.ai/v2alpha/openapi

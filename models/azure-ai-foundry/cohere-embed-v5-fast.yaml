@@ -1,0 +1,12 @@
+model: cohere-embed-v5-fast
+title: cohere-embed-v5-fast stops working
+outcome: fails
+shutdown_on: 2027-01-23
+quote: >-
+  Model: Cohere-Embed-V5-Fast; Version: 1; Lifecycle: Preview; Retirement date: 2027-01-23;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-11-19T12:53:03.610Z

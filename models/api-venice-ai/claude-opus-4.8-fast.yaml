@@ -1,0 +1,19 @@
+model: Claude Opus 4.8 Fast
+title: Claude Opus 4.8 Fast is deprecated
+outcome: fails
+replacement: Use Claude Opus 5.5 Fast instead.
+summary: >-
+  The provider has deprecated the Claude Opus 4.8 Fast model without announcing a shutdown date.
+  Calls specifying model Claude Opus 4.8 Fast will fail. Check existing implementations to identify
+  where this identifier is in use.
+migration_guide: Use Claude Opus 5.5 Fast instead.
+text_by: writer
+quote: >-
+  Claude Opus 4.8 Fast→replaced by [Claude Opus 5.5
+  Fast](https://basehub.venice.ai/models/claude-opus-5-5)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:15.167Z

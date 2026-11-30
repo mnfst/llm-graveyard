@@ -1,0 +1,15 @@
+model: thinkingmachines/inkling-2-small:free
+title: thinkingmachines/inkling-2-small:free stops working
+outcome: fails
+shutdown_on: 2026-11-19
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On November 19, 2026, the model thinkingmachines/inkling-2-small:free was retired on OpenRouter.
+  Requests targeting this model fail since that day.
+migration_guide: Because OpenRouter stopped serving it, update your calls to another model listed by the provider.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-11-18T17:49:39.980Z
+updated_at: 2026-11-19T00:54:11.675Z

@@ -1,25 +1,17 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: mistral
 model: mistral-small-2506
-name: Mistral Small 3.2
-description: >-
-  The last of the Mistral Small 3 line, a June 2025 point release that mostly
-  fixed instruction-following and repetition problems in 3.1 rather than adding
-  anything. It outlived its three predecessors by eight months and stopped
-  answering on 31 July 2026, which closed out the 3.x Small series entirely.
-deprecated_on: 2026-04-30
+title: mistral-small-2506 stops working
+outcome: fails
+announced_on: 2026-04-30
 shutdown_on: 2026-07-31
-status: retired
-replacements:
-  - provider: mistral
-    model: mistral-small-4-0-26-03
-    recommended: true
-    note: >-
-      Small 4 is a hybrid reasoning model. It can emit thinking content that
-      Small 3.2 never produced, so parsers that assumed the whole response body
-      was the answer need checking.
-sources:
-  - url: https://docs.mistral.ai/getting-started/models/models_overview/
-    title: Mistral models overview
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+replacement: "Recommended by Mistral: Mistral Small 4."
+summary: >-
+  Requests specifying model mistral-small-2506 fail since July 31, 2026. Mistral announced the
+  retirement on April 30, 2026, and permanently shut down the model on the effective date. Any API
+  requests targeting mistral-small-2506 now return errors.
+migration_guide: Mistral recommends migrating to Mistral Small 4.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-10-14T20:16:06.656Z
+updated_at: 2026-11-05T12:46:02.876Z

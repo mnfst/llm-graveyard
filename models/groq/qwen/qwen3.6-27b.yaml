@@ -1,0 +1,19 @@
+model: qwen/qwen3.6-27b
+title: qwen/qwen3.6-27b stops working on free and developer tiers
+outcome: fails
+shutdown_on: 2026-09-14
+scope: free and developer tiers
+replacement: Move to qwen/qwen3.8-27b, recommended by Groq.
+summary: >-
+  On September 14, 2026, Groq retired the model qwen/qwen3.6-27b for free and developer tiers.
+  Requests to model qwen/qwen3.6-27b on these tiers fail since that date.
+migration_guide: Move to the recommended replacement model qwen/qwen3.8-27b.
+text_by: writer
+quote: >-
+  Deprecated Model: qwen/qwen3.6-27b; Shutdown Date: 09/14/26; Recommended Replacement Model ID:
+  qwen/qwen3.8-27b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-05T08:07:42.960Z

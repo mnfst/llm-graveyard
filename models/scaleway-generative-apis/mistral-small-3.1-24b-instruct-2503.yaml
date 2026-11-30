@@ -1,0 +1,13 @@
+model: mistral-small-3.1-24b-instruct-2503
+title: mistral-small-3.1-24b-instruct-2503 stops working
+outcome: fails
+announced_on: 2025-08-14
+shutdown_on: 2025-11-14
+quote: >-
+  Provider: Mistral; Model string: mistral-small-3.1-24b-instruct-2503; Deprecation date: August 14,
+  2025; EOL date: November 14, 2025; Requests routed to model: mistral-small-3.2-24b-instruct-2506
+source:
+  kind: model_deprecations
+  url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
+published_at: 2026-10-27T09:37:44.150Z
+updated_at: 2026-11-04T14:03:40.220Z

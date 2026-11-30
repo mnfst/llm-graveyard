@@ -1,25 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-5.2-codex
-name: GPT-5.2 Codex
-description: >-
-  The third-generation Codex model, and the shortest-lived of the family: it was
-  deprecated within months of release and retired on the same day as its three
-  predecessors.
-deprecated_on: 2026-04-22
+title: gpt-5.2-codex stops working
+outcome: fails
 shutdown_on: 2026-07-23
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-5.3-codex,
-      recommended: true,
-      note: "The direct successor. The Codex line has averaged well under a year per id — treat any Codex model as a moving target.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  On July 23, 2026, OpenAI retired model gpt-5.2-codex. Any API requests sent to model gpt-5.2-codex
+  fail since that date. Developers using this model must update their integrations to avoid request
+  failures.
+migration_guide: Move to gpt-5.6-sol, which is the replacement recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jul 23, 2026; Affected model or feature: gpt-5.2-codex; Listed replacement:
+  gpt-5.6-sol; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-20T20:48:39.577Z

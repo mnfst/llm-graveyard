@@ -1,0 +1,8 @@
+model: sonar-reasoning-pro
+title: sonar-reasoning-pro is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#perplexity
+published_at: 2026-10-21T20:26:37.723Z
+updated_at: 2026-10-21T20:26:37.723Z

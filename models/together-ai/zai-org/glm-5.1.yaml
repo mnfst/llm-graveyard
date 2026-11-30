@@ -1,0 +1,10 @@
+model: zai-org/glm-5.1
+title: zai-org/glm-5.1 stops working
+outcome: fails
+shutdown_on: 2026-07-10
+quote: "Removal date: 2026-07-10; Model: zai-org/GLM-5.1; Supported by on-demand dedicated endpoints: Yes"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

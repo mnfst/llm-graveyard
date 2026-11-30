@@ -1,0 +1,22 @@
+model: deepseek-ai/deepseek-v3.1-base
+title: deepseek-ai/deepseek-v3.1-base stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: >-
+  deepseek-ai/deepseek-v3.1, named first, stopped working on 2026-05-14. No replacement that holds
+  is named yet.
+summary: >-
+  On July 29, 2026, Together AI retired model deepseek-ai/deepseek-v3.1-base. Calls targeting this
+  model fail since that date.
+migration_guide: >-
+  The documentation initially suggested deepseek-ai/deepseek-v3.1, but that model stopped working on
+  May 14, 2026. No replacement that holds is named yet.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: deepseek-ai/DeepSeek-V3.1-Base; Suggested replacement:
+  deepseek-ai/DeepSeek-V3.1
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T14:00:13.934Z

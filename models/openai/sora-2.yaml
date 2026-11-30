@@ -1,0 +1,18 @@
+model: sora-2
+title: sora-2 stops working
+outcome: fails
+shutdown_on: 2026-09-24
+replacement: "Recommended by OpenAI: No one-to-one replacement."
+summary: >-
+  The model sora-2 was retired on September 24, 2026. Any API requests targeting model sora-2 fail
+  since that date. Calls to this model are no longer supported.
+migration_guide: OpenAI recommends no one-to-one replacement for sora-2.
+text_by: writer
+quote: >-
+  Shutdown date: Sep 24, 2026; Affected model or feature: sora-2; Listed replacement: No one-to-one
+  replacement; Notice date: Mar 24, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-20T19:48:43.293Z

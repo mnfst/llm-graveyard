@@ -1,0 +1,17 @@
+model: qwen/qwen3-vl-30b-a3b-thinking
+title: qwen/qwen3-vl-30b-a3b-thinking stops working
+outcome: fails
+shutdown_on: 2026-11-15
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On November 15, 2026, OpenRouter retired the model qwen/qwen3-vl-30b-a3b-thinking. Requests sent
+  to this model fail since that date.
+migration_guide: >-
+  OpenRouter stopped serving this model, so update your configuration to use another model listed by
+  the provider.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-11-13T15:13:11.480Z
+updated_at: 2026-11-15T00:28:23.141Z

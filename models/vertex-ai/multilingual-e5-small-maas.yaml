@@ -1,0 +1,19 @@
+model: multilingual-e5-small-maas
+title: multilingual-e5-small-maas stops working
+outcome: fails
+announced_on: 2026-07-21
+shutdown_on: 2026-10-21
+replacement: "Recommended by Google: Self-deploy E5 Text Embedding on Model Garden."
+summary: >-
+  Vertex AI retired model multilingual-e5-small-maas on October 21, 2026. Calls to this model fail
+  since that date. The deprecation was previously announced on July 21, 2026.
+migration_guide: Google recommends using Self-deploy E5 Text Embedding on Model Garden as the replacement.
+text_by: writer
+quote: >-
+  Model ID: multilingual-e5-small-maas; Deprecation date: July 21, 2026; Retirement date: October
+  21, 2026; Self-deploy alternative: Self-deploy E5 Text Embedding on Model Garden
+source:
+  kind: model_deprecations
+  url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
+published_at: 2026-10-19T18:50:19.169Z
+updated_at: 2026-11-05T02:07:28.400Z

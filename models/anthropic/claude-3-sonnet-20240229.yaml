@@ -1,24 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: anthropic
 model: claude-3-sonnet-20240229
-name: Claude Sonnet 3
-description: >-
-  The middle model of the original Claude 3 family, positioned between Haiku and
-  Opus on the price ladder that every provider has copied since. Retired July
-  2025.
-released_on: 2024-02-29
-deprecated_on: 2025-01-21
+title: claude-3-sonnet-20240229 stops working
+outcome: fails
 shutdown_on: 2025-07-21
-status: retired
-replacements:
-  - provider: anthropic
-    model: claude-sonnet-5-5
-    recommended: true
-    note: >-
-      Several generations separate these models. Prompts written to compensate
-      for Sonnet 3's weaknesses usually hurt rather than help on 5.5.
-sources:
-  - url: https://platform.claude.com/docs/en/about-claude/model-deprecations
-    title: Anthropic model deprecations
-    accessed: 2026-10-16
-last_verified: 2026-10-16
+replacement: Move to claude-sonnet-5-5, recommended by Anthropic.
+summary: >-
+  Calls to model claude-3-sonnet-20240229 fail since July 21, 2025. Anthropic retired this model on
+  that date, and requests using it are no longer served.
+migration_guide: Move to claude-sonnet-5-5, which is recommended by Anthropic.
+text_by: writer
+quote: >-
+  Retirement date: July 21, 2025; Deprecated model: claude-3-sonnet-20240229; Recommended
+  replacement: claude-sonnet-5-5
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-10-14T20:16:04.245Z
+updated_at: 2026-11-07T01:33:46.720Z

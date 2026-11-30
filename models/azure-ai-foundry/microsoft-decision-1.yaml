@@ -1,0 +1,12 @@
+model: microsoft-decision-1
+title: microsoft-decision-1 stops working
+outcome: fails
+shutdown_on: 2027-02-04
+quote: >-
+  Model: Microsoft-Decision-1; Version: 1; Lifecycle: Preview; Retirement date: 2027-02-04;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-11-19T12:53:03.610Z

@@ -1,0 +1,12 @@
+model: gemini-1.5-flash-8b-001
+title: gemini-1.5-flash-8b-001 stops working
+outcome: fails
+shutdown_on: 2025-09-29
+replacement: >-
+  Move to gemini-3.5-flash-lite. Our suggestion, not Google's: the release notes that record the
+  shutdown name no successor. Flash-Lite is the tier that took over the small, cheap slot after 1.5.
+source:
+  kind: models_dev
+  url: https://modeldeprecations.dev/api/v1/models.json?provider=google
+published_at: 2026-10-16T12:15:01.113Z
+updated_at: 2026-10-16T12:15:01.113Z

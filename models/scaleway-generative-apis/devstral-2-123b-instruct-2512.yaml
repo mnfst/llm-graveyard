@@ -1,0 +1,13 @@
+model: devstral-2-123b-instruct-2512
+title: devstral-2-123b-instruct-2512 stops working
+outcome: fails
+announced_on: 2026-07-01
+shutdown_on: 2026-08-01
+quote: >-
+  Provider: Mistral; Model string: devstral-2-123b-instruct-2512; Deprecation date: July 1, 2026;
+  EOL date: August 1, 2026; Requests routed to model: qwen3.5-397b-a17b
+source:
+  kind: model_deprecations
+  url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
+published_at: 2026-10-27T09:37:44.150Z
+updated_at: 2026-11-04T14:03:40.220Z

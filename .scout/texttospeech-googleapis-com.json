@@ -1,0 +1,39 @@
+{
+  "logo": null,
+  "models": {
+    "en-us-studio-m": {
+      "announced_on": "2023-11-06",
+      "migration_guide": "Use speaker en-US-Studio-Q instead.",
+      "model": "en-US-Studio-M",
+      "outcome": "redirected",
+      "published_at": "2026-10-23T15:39:57.849Z",
+      "quote": "As of November 13 2023, speaker en-US-Studio-M will no longer be available. All requests sent to en-US-Studio-M will be routed to speaker en-US-Studio-Q . There is no action needed.",
+      "replacement": "Use speaker en-US-Studio-Q.",
+      "shutdown_on": "2023-11-13",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/text-to-speech/docs/release-notes"
+      },
+      "summary": "On November 13, 2023, the model en-US-Studio-M was retired. Calls targeting this model are now redirected to a newer model instead of failing. The provider routes all incoming requests for en-US-Studio-M to speaker en-US-Studio-Q.",
+      "text_by": "writer",
+      "title": "en-US-Studio-M is redirected to a newer model",
+      "updated_at": "2026-10-25T09:32:58.172Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "texttospeech.googleapis.com",
+    "name": "texttospeech.googleapis.com",
+    "site": "https://googleapis.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/text-to-speech/docs/release-notes"
+      },
+      {
+        "kind": "discovery",
+        "url": "https://texttospeech.googleapis.com/$discovery/rest?version=v1"
+      }
+    ]
+  }
+}

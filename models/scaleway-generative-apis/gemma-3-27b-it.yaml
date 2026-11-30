@@ -1,0 +1,13 @@
+model: gemma-3-27b-it
+title: gemma-3-27b-it stops working
+outcome: fails
+announced_on: 2026-07-01
+shutdown_on: 2026-08-01
+quote: >-
+  Provider: Google; Model string: gemma-3-27b-it; Deprecation date: July 1, 2026; EOL date: August
+  1, 2026; Requests routed to model: gemma-4-26b-a4b-it
+source:
+  kind: model_deprecations
+  url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
+published_at: 2026-10-27T09:37:44.150Z
+updated_at: 2026-11-04T14:03:40.220Z

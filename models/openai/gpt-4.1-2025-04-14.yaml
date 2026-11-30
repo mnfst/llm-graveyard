@@ -1,26 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-4.1-2025-04-14
-name: GPT-4.1 (2025-04-14)
-description: >-
-  The single dated snapshot behind GPT-4.1, the April 2025 model built to fix
-  GPT-4o's instruction following and long-context recall. OpenAI deprecated it
-  on October 14, 2026, six months after its nano sibling. As the only GPT-4.1
-  snapshot, it takes the bare gpt-4.1 id down with it.
-deprecated_on: 2026-10-14
+title: gpt-4.1-2025-04-14 stops working
+outcome: fails
 shutdown_on: 2027-01-14
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-6-luna
-    recommended: true
-    note: >-
-      OpenAI names GPT-6 Luna for every snapshot in this wave. It is a
-      reasoning model: on Chat Completions, function calling works only with
-      reasoning_effort set to none. Luna cannot be fine-tuned, and a fine-tune
-      of this snapshot shuts down on the same day as its base.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-10-19
-last_verified: 2026-10-19
+replacement: Move to gpt-6-luna, recommended by OpenAI.
+summary: >-
+  On January 14, 2027, model gpt-4.1-2025-04-14 will be retired. Calls targeting this model will
+  fail after that day. OpenAI has marked the model as deprecated ahead of this shutdown date.
+migration_guide: Move to gpt-6-luna, which is recommended by OpenAI as the replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 14, 2027; Affected model: GPT-4.1 ( gpt-4.1-2025-04-14 ); Status: Deprecated;
+  Recommended replacement: gpt-6-luna; Notice date: Oct 14, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-19T22:50:15.565Z
+updated_at: 2026-11-13T17:12:49.890Z

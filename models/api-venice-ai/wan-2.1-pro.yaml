@@ -1,0 +1,16 @@
+model: Wan 2.1 Pro
+title: Wan 2.1 Pro is deprecated
+outcome: fails
+replacement: Use Wan 3.0 Pro instead.
+summary: >-
+  The provider has deprecated model Wan 2.1 Pro without a shutdown date. Requests that target this
+  model will fail. The change affects calls using model Wan 2.1 Pro as the provider phases it out.
+migration_guide: Use Wan 3.0 Pro instead.
+text_by: writer
+quote: Wan 2.1 Pro→replaced byWan 3.0 Pro
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-10-23T15:36:13.936Z
+updated_at: 2026-10-26T23:37:24.928Z

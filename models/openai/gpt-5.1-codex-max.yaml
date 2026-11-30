@@ -1,25 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-5.1-codex-max
-name: GPT-5.1 Codex Max
-description: >-
-  The largest Codex variant, built for repository-scale work where the model
-  needed to hold an entire codebase in context. It lasted about eight months
-  before being retired with the rest of the Codex line.
-deprecated_on: 2026-04-22
+title: gpt-5.1-codex-max stops working
+outcome: fails
 shutdown_on: 2026-07-23
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-5.3-codex,
-      recommended: true,
-      note: "There is no separate -max id in the 5.3 Codex generation; the capability moved into the base model.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  Requests specifying model gpt-5.1-codex-max fail since July 23, 2026. OpenAI shut down the model
+  on that date, causing all subsequent calls targeting it to stop working.
+migration_guide: Move to gpt-5.6-sol, which is the replacement recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jul 23, 2026; Affected model or feature: gpt-5.1-codex-max; Listed replacement:
+  gpt-5.6-sol; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:12:03.974Z

@@ -1,0 +1,20 @@
+name: Moonshot AI
+host: api.moonshot.ai
+site: https://moonshot.ai
+category: inference
+aliases:
+  - moonshot
+sources:
+  - kind: changelog
+    url: https://platform.kimi.ai/docs/platform-changelog
+  - kind: openapi
+    url: https://platform.kimi.ai/docs/openapi.json
+  - kind: models_dev
+    url: https://models.dev/api.json#moonshotai
+  - kind: model_deprecations
+    url: https://platform.kimi.ai/docs/models.md
+errors:
+  - body: >-
+      {"error":{"message":"Not found the model {model} or Permission
+      denied","type":"resource_not_found_error"}}
+    status: 404

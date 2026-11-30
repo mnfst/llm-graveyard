@@ -1,0 +1,9 @@
+name: Tinfoil
+host: inference.tinfoil.sh
+site: https://tinfoil.sh
+category: inference
+sources:
+  - kind: changelog
+    url: https://docs.tinfoil.sh/resources/changelog
+  - kind: models_dev
+    url: https://models.dev/api.json#tinfoil

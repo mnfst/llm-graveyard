@@ -1,0 +1,11 @@
+model: kimi-k2-6
+title: kimi-k2-6 model stops working
+outcome: fails
+quote: Kimi K2.6 (`kimi-k2-6`) has been removed from the catalog.
+source:
+  kind: changelog
+  url: https://docs.tinfoil.sh/resources/changelog
+shortfall:
+  - no_migration
+published_at: 2026-10-23T08:55:12.768Z
+updated_at: 2026-10-23T08:55:12.768Z

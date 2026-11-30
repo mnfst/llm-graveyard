@@ -1,28 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-image-1.5
-name: GPT Image 1.5
-description: >-
-  A late refresh of the first GPT image generation, deprecated barely after it
-  landed — it and gpt-image-2 were announced close enough together that many
-  teams never migrated onto it at all.
-deprecated_on: 2026-06-02
+title: gpt-image-1.5 stops working
+outcome: fails
 shutdown_on: 2026-12-01
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-image-2.5-sunburst
-    recommended: true
-    note: >-
-      OpenAI names Sunburst or Flare. Sunburst is the one for editing
-      precision; Flare is the faster everyday model.
-  - provider: openai
-    model: gpt-image-2.5-flare
-    note: >-
-      The other replacement OpenAI names: its fastest model for everyday image
-      generation, at the same token rates as Sunburst.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-10-16
-last_verified: 2026-10-16
+replacement: Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.
+summary: >-
+  On December 1, 2026, OpenAI will shut down the model gpt-image-1.5. Any API calls requesting model
+  gpt-image-1.5 will fail after that day. The shutdown also impacts model gpt-image-1.5-2025-12-16.
+migration_guide: Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, which OpenAI recommends as replacements.
+text_by: writer
+quote: >-
+  Shutdown date: Dec 1, 2026; Affected model: gpt-image-1.5 , gpt-image-1.5-2025-12-16; Status:
+  Deprecated; Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date:
+  Jun 2, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T17:11:50.464Z

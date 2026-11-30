@@ -1,0 +1,11 @@
+model: gemini-1.5-flash-001
+title: Gemini 1.5 Flash 001 tuning model stops working
+outcome: fails
+announced_on: 2025-05-27
+shutdown_on: 2025-05-27
+quote: The last available tuning model, Gemini 1.5 Flash 001, has been shut down.
+source:
+  kind: changelog
+  url: https://ai.google.dev/gemini-api/docs/changelog
+published_at: 2026-11-11T05:18:02.734Z
+updated_at: 2026-11-11T05:18:02.734Z

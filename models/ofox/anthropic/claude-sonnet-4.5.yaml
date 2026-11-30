@@ -1,0 +1,8 @@
+model: anthropic/claude-sonnet-4.5
+title: anthropic/claude-sonnet-4.5 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#ofox
+published_at: 2026-10-21T20:26:49.427Z
+updated_at: 2026-10-21T20:26:49.427Z

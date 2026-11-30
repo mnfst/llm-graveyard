@@ -1,0 +1,19 @@
+model: claude-3-5-haiku
+title: claude-3-5-haiku stops working
+outcome: fails
+announced_on: 2025-12-19
+shutdown_on: 2026-02-19
+replacement: Move to claude-haiku-4-5-20251001, recommended by Anthropic.
+summary: >-
+  Requests using model claude-3-5-haiku fail since February 19, 2026. The model was deprecated on
+  December 19, 2025, and reached its retirement date. Any calls targeting this model now fail.
+migration_guide: Move to claude-haiku-4-5-20251001, which is recommended by Anthropic.
+text_by: writer
+quote: >-
+  API model name: claude-3-5-haiku-20241022; Current state: Retired; Deprecated: December 19, 2025;
+  Tentative retirement date: February 19, 2026
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-10-19T22:50:11.676Z
+updated_at: 2026-11-06T16:02:14.054Z

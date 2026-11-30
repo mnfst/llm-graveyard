@@ -1,0 +1,10 @@
+model: text-embedding-005
+title: text-embedding-005 stops working
+outcome: fails
+shutdown_on: 2027-04-01
+quote: "Model ID: text-embedding-005; Release date: November 18, 2024; Retirement date: April 1, 2027"
+source:
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-10-19T18:50:17.968Z
+updated_at: 2026-11-04T05:15:33.844Z

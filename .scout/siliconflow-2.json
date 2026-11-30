@@ -1,0 +1,51 @@
+{
+  "logo": "4533e7623dfdec6233089c457e7b67ee18bf57bb1cf774309e1760a97918a5ab",
+  "models": {
+    "minimaxai/minimax-m2.5": {
+      "model": "minimaxai/minimax-m2.5",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:26:44.448Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#siliconflow"
+      },
+      "title": "minimaxai/minimax-m2.5 is deprecated",
+      "updated_at": "2026-10-21T20:26:44.448Z"
+    },
+    "nex-agi/nex-n2-pro": {
+      "model": "nex-agi/nex-n2-pro",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:26:44.448Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#siliconflow"
+      },
+      "title": "nex-agi/nex-n2-pro is deprecated",
+      "updated_at": "2026-10-21T20:26:44.448Z"
+    },
+    "qwen/qwen3.5-397b-a17b": {
+      "model": "qwen/qwen3.5-397b-a17b",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:26:44.448Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#siliconflow"
+      },
+      "title": "qwen/qwen3.5-397b-a17b is deprecated",
+      "updated_at": "2026-10-21T20:26:44.448Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://docs.siliconflow.com/en/release-notes/overview.md",
+    "host": "api.siliconflow.com",
+    "name": "SiliconFlow (api.siliconflow.com)",
+    "site": "https://siliconflow.com",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#siliconflow"
+      }
+    ]
+  }
+}

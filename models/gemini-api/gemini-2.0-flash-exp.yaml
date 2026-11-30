@@ -1,0 +1,17 @@
+model: gemini-2.0-flash-exp
+title: gemini-2.0-flash-exp stops working
+outcome: fails
+announced_on: 2025-11-04
+shutdown_on: 2025-12-09
+replacement: >-
+  Move to gemini-3.6-flash or gemini-nano-banana-2.1. Our suggestion, not Google's: the shutdown
+  notice names no successor. gemini-3.6-flash is what Google names for the stable gemini-2.0-flash.
+replacement_change: >-
+  gemini-3.6-flash outputs text only: image generation and audio output are not supported, so code
+  that asked this model for images (response modalities including IMAGE) has to call an image model
+  instead.
+source:
+  kind: models_dev
+  url: https://modeldeprecations.dev/api/v1/models.json?provider=google
+published_at: 2026-10-16T12:15:01.113Z
+updated_at: 2026-10-19T13:25:36.409Z

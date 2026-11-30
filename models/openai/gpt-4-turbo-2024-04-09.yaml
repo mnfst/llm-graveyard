@@ -1,0 +1,19 @@
+model: gpt-4-turbo-2024-04-09
+title: gpt-4-turbo-2024-04-09 stops working
+outcome: fails
+shutdown_on: 2026-10-23
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  On October 23, 2026, the model gpt-4-turbo-2024-04-09 was shut down. Requests sent to model
+  gpt-4-turbo-2024-04-09 fail since that day. This retirement affects all workloads targeting this
+  specific snapshot.
+migration_guide: Move to gpt-5.6-sol, which is the recommended replacement from OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Oct 23, 2026; Affected model or feature: gpt-4-turbo , gpt-4-turbo-2024-04-09 ,
+  gpt-4-turbo-completions; Listed replacement: gpt-5.6-sol; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T19:12:00.417Z

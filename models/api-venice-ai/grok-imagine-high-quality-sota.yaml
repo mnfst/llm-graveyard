@@ -1,0 +1,19 @@
+model: Grok Imagine High Quality (SOTA)
+title: Grok Imagine High Quality (SOTA) is deprecated
+outcome: fails
+replacement: Use Grok Imagine 2.0 instead.
+summary: >-
+  The provider has deprecated the model Grok Imagine High Quality (SOTA) without a shutdown date.
+  Calls targeting this model fail. Check your requests to see if your integration relies on this
+  identifier.
+migration_guide: Use Grok Imagine 2.0 instead.
+text_by: writer
+quote: >-
+  Grok Imagine High Quality (SOTA)→replaced by [Grok Imagine
+  2.0](https://basehub.venice.ai/models/grok-imagine-image-2-0)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:08.335Z

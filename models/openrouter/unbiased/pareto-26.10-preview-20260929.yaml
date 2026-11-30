@@ -1,0 +1,17 @@
+model: unbiased/pareto-26.10-preview-20260929
+title: unbiased/pareto-26.10-preview-20260929 stops working
+outcome: fails
+shutdown_on: 2026-11-25
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On November 25, 2026, OpenRouter retired the model unbiased/pareto-26.10-preview-20260929.
+  Requests sent to model unbiased/pareto-26.10-preview-20260929 now fail.
+migration_guide: >-
+  OpenRouter stopped serving this model. Update your requests to use another model listed by
+  OpenRouter.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-10-14T20:15:45.292Z
+updated_at: 2026-11-25T00:48:38.990Z

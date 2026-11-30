@@ -1,0 +1,20 @@
+model: Pro/01-ai/Yi-1.5-9B-Chat-16K
+title: Pro/01-ai/Yi-1.5-9B-Chat-16K stops working
+outcome: fails
+announced_on: 2024-10-09
+shutdown_on: 2024-11-22
+replacement: Please migrate to other models available on the platform as soon as possible.
+summary: >-
+  On November 22, 2024, model Pro/01-ai/Yi-1.5-9B-Chat-16K was taken offline. Requests specifying
+  model Pro/01-ai/Yi-1.5-9B-Chat-16K fail since that date. The change was announced on October 9,
+  2024.
+migration_guide: Migrate your calls to other models available on the platform.
+text_by: writer
+quote: >-
+  To provide more stable, high-quality, and sustainable services, the following models will be
+  offline on November 22, 2024: - Pro/01-ai/Yi-1.5-9B-Chat-16K
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-11-24T07:56:45.566Z
+updated_at: 2026-11-24T08:48:52.258Z

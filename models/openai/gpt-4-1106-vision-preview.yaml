@@ -1,0 +1,19 @@
+model: gpt-4-1106-vision-preview
+title: gpt-4-1106-vision-preview stops working
+outcome: fails
+shutdown_on: 2024-12-06
+replacement: Move to gpt-6-luna. gpt-4o, named first, stops working on 2027-01-14.
+summary: >-
+  On December 6, 2024, OpenAI retired model gpt-4-1106-vision-preview. Requests sent to model
+  gpt-4-1106-vision-preview fail since that day.
+migration_guide: Move to gpt-6-luna. Note that gpt-4o, named first, stops working on January 14, 2027.
+text_by: writer
+quote: >-
+  Shutdown date: Dec 6, 2024; Affected model or feature: gpt-4-1106-vision-preview Historical price
+  $10.00 / 1M input tokens + $30 / 1M output tokens; Listed replacement: gpt-4o; Notice date: Jun 6,
+  2024
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T21:12:08.482Z

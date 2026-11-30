@@ -1,0 +1,16 @@
+model: deepseek-ai/deepseek-r1
+title: deepseek-ai/deepseek-r1 stops working
+outcome: fails
+shutdown_on: 2025-12-11
+replacement: Move to deepseek-ai/DeepSeek-R1-0528, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the deepseek-ai/deepseek-r1 model on December 11, 2025. Calls using model
+  deepseek-ai/deepseek-r1 fail since that date. Any requests sent to this model no longer return
+  responses.
+migration_guide: Move to deepseek-ai/DeepSeek-R1-0528, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T18:02:16.796Z

@@ -1,0 +1,21 @@
+model: mai-image-2
+title: mai-image-2 stops working
+outcome: fails
+shutdown_on: 2026-08-15
+replacement: mai-image-2.5, named first, stopped working on 2026-10-01. No replacement that holds is named yet.
+summary: >-
+  Calls to model mai-image-2 fail since August 15, 2026. The provider retired the model on that
+  date, causing subsequent requests to fail rather than being redirected to a newer version. Anyone
+  targeting this model id on Azure AI Foundry is affected.
+migration_guide: >-
+  The original replacement was mai-image-2.5, but that model also stopped working on October 1,
+  2026. No replacement that holds is named yet.
+text_by: writer
+quote: >-
+  Model: MAI-Image-2; Version: 2026-02-20; Lifecycle: Retired; Retirement date: 2026-08-15;
+  Replacement: MAI-Image-2.5
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-05T12:45:48.551Z

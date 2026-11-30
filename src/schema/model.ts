@@ -1,226 +1,159 @@
+// The shape of the catalogue's files: one model's retirement
+// (models/<provider>/<slug>.yaml), one provider (providers/<slug>.yaml) and
+// the repo's settings (catalog.config.yaml). The provider and the slug of a
+// model are its file's path, never fields.
 import { z } from "zod";
 
+export const PROVIDER_SLUG = /^[a-z0-9][a-z0-9-]*$/;
+/** A model's slug: lower case, `/` for a maker's prefix (`qwen/qwen3-4b`). */
+export const MODEL_SLUG = /^[a-z0-9][a-z0-9._:@+~-]*(\/[a-z0-9][a-z0-9._:@+~-]*)*$/;
+
 /**
- * Lifecycle states, using the vocabulary the providers themselves publish.
- *
- * - `active`    — the model still serves requests and has not been deprecated.
- * - `deprecated`— the provider has announced it is going away. It still answers.
- * - `retired`   — API access is gone. Requests fail.
- *
- * The value stored in YAML is validated against the dates as of `last_verified`;
- * the value a page *renders* is recomputed against the build date, so a page
- * flips to "retired" on the day the shutdown lands without anyone editing YAML.
+ * Endings a slug may not have: a page's address ends with its slug, and a site
+ * must tell `/models/openai/gpt-4.1/` (a page) from `/models/catalog.json` (a file).
  */
-export const Status = z.enum(["active", "deprecated", "retired"]);
-export type Status = z.infer<typeof Status>;
+const FILE_ENDING = /\.(?:md|json|png|jpe?g|svg|webp|xml|txt|html)$/;
 
-const PROVIDER_SLUG = /^[a-z0-9][a-z0-9-]*$/;
-const MODEL_ID = /^[A-Za-z0-9][A-Za-z0-9._:-]*$/;
-const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+/** Whether `slug` can be a model's address. */
+export const isModelSlug = (slug: string): boolean =>
+  MODEL_SLUG.test(slug) && !FILE_ENDING.test(slug);
 
-const IsoDate = z
+function realDay(value: string): boolean {
+  const d = new Date(`${value}T00:00:00Z`);
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === value;
+}
+
+const Day = z
   .string()
-  .regex(ISO_DATE, "dates must be ISO YYYY-MM-DD")
-  .refine((value) => !Number.isNaN(Date.parse(`${value}T00:00:00Z`)), {
-    message: "date must be a real calendar date",
-  });
+  .regex(/^\d{4}-\d{2}-\d{2}$/, "a day is written YYYY-MM-DD")
+  .refine(realDay, "not a day of the calendar");
 
-export const Replacement = z
-  .object({
-    provider: z.string().regex(PROVIDER_SLUG),
-    model: z.string().regex(MODEL_ID),
-    /** The successor the provider itself names. At most one per model. */
-    recommended: z.boolean().default(false),
-    /** Migration hint. Call out behavioural or parameter differences here. */
-    note: z.string().min(1).max(600).optional(),
-    /**
-     * Set when moving to this replacement takes more than a new model id in the
-     * same request: another endpoint or API, another output shape, or stored
-     * data (embeddings) to redo. Plain words, what changes. Parameter renames
-     * stay in `note`.
-     */
-    api_change: z.string().min(1).max(300).optional(),
-    /**
-     * Set when the successor has no page on this site (a model outside the
-     * tracked providers, or one we have not catalogued yet). The data guard
-     * requires every non-external replacement to resolve to a real page.
-     */
-    external: z.boolean().default(false),
-  })
-  .strict();
-export type Replacement = z.infer<typeof Replacement>;
+const Instant = z.string().refine((v) => !Number.isNaN(Date.parse(v)), "not a date and time");
 
-export const Source = z
-  .object({
-    url: z.string().url(),
-    /** Short human label, e.g. "OpenAI deprecations". Falls back to the host. */
-    title: z.string().min(1).max(120).optional(),
-    accessed: IsoDate,
-  })
-  .strict();
+const Text = (max: number) => z.string().trim().min(1).max(max);
+
+/** What happens to a call once the day has come. */
+export const Outcome = z.enum(["fails", "redirected"]);
+export type Outcome = z.infer<typeof Outcome>;
+
+/** Why a page stays out of search engines: the facts it lacks. */
+export const Shortfall = z.enum(["aggregator_source", "no_date", "no_migration"]);
+export type Shortfall = z.infer<typeof Shortfall>;
+
+export const Source = z.object({ url: z.string().url(), kind: Text(60) }).strict();
 export type Source = z.infer<typeof Source>;
 
-type Issue = (message: string, path: string) => void;
-
-interface ModelFields {
-  model: string;
-  provider: string;
-  aliases: string[];
-  released_on?: string;
-  deprecated_on?: string;
-  shutdown_on?: string;
-  earliest_shutdown_on?: string;
-  restricted?: string;
-  replacements: { provider: string; model: string; recommended: boolean }[];
-  sources: unknown[];
-}
-
-/** Every date cited, and in an order that can happen. */
-function checkDates(model: ModelFields, issue: Issue): void {
-  if (model.shutdown_on && model.earliest_shutdown_on) {
-    issue(
-      "set shutdown_on for a committed date or earliest_shutdown_on for a soft one, not both",
-      "earliest_shutdown_on",
-    );
-  }
-
-  const anyDate = model.deprecated_on ?? model.shutdown_on ?? model.earliest_shutdown_on;
-  if (anyDate && model.sources.length === 0) {
-    issue("a lifecycle date needs at least one source", "sources");
-  }
-
-  if (model.released_on) {
-    for (const field of ["deprecated_on", "shutdown_on", "earliest_shutdown_on"] as const) {
-      const value = model[field];
-      if (value && value < model.released_on) {
-        issue(`${field} (${value}) precedes released_on (${model.released_on})`, field);
-      }
-    }
-  }
-  if (model.deprecated_on && model.shutdown_on && model.shutdown_on < model.deprecated_on) {
-    issue(
-      `shutdown_on (${model.shutdown_on}) precedes deprecated_on (${model.deprecated_on})`,
-      "shutdown_on",
-    );
-  }
-}
-
-/** Aliases, replacements and restrictions that point somewhere sensible. */
-function checkReferences(model: ModelFields, issue: Issue): void {
-  if (model.restricted && model.sources.length === 0) {
-    issue("a restriction needs at least one source", "sources");
-  }
-  if (model.aliases.includes(model.model)) {
-    issue("the canonical id must not repeat in aliases", "aliases");
-  }
-  if (new Set(model.aliases).size !== model.aliases.length) {
-    issue("aliases must be unique", "aliases");
-  }
-  if (model.replacements.filter((r) => r.recommended).length > 1) {
-    issue("at most one replacement can be the recommended successor", "replacements");
-  }
-  if (model.replacements.some((r) => r.provider === model.provider && r.model === model.model)) {
-    issue("a model cannot replace itself", "replacements");
-  }
-}
-
-export const Model = z
+export const ModelEntry = z
   .object({
-    provider: z.string().min(1).regex(PROVIDER_SLUG, "provider must be a kebab-case slug"),
-    model: z
-      .string()
-      .min(1)
-      .regex(MODEL_ID, "model must be the provider-native id, without path separators"),
-    name: z.string().min(1).max(80),
-    /** Dated snapshots and pointers that resolve to this page. */
-    aliases: z.array(z.string().regex(MODEL_ID)).default([]),
-    description: z.string().min(40).max(900),
-    released_on: IsoDate.optional(),
-    /** The day the provider announced the deprecation. */
-    deprecated_on: IsoDate.optional(),
-    /** A committed shutdown date. Use `earliest_shutdown_on` for soft dates. */
-    shutdown_on: IsoDate.optional(),
-    /**
-     * A published *earliest possible* retirement date that is not a commitment —
-     * Anthropic's "not sooner than", Google's shutdown column. Rendering these as
-     * `shutdown_on` would overstate what the provider actually promised.
-     */
-    earliest_shutdown_on: IsoDate.optional(),
-    status: Status,
-    /**
-     * Set when a live model is closed to some callers, saying who can still
-     * call it (Google limiting the Gemini 2.5 models to projects that already
-     * used them). Needs a source like any other claim.
-     */
-    restricted: z.string().min(1).max(300).optional(),
-    replacements: z.array(Replacement).default([]),
-    sources: z.array(Source).default([]),
-    last_verified: IsoDate,
+    /** The id a caller sends to the provider. */
+    model: Text(120),
+    /** The page's headline, in the present tense: "gpt-4 stops working". */
+    title: Text(160),
+    outcome: Outcome,
+    /** The day the provider announced it. */
+    announced_on: Day.optional(),
+    /** The day calls stop working (or start being redirected). */
+    shutdown_on: Day.optional(),
+    /** Who it hits, when not everyone: "free and developer tiers". */
+    scope: Text(300).optional(),
+    /** What to use instead, in one sentence. */
+    replacement: Text(800).optional(),
+    /** What changes besides the model id when moving to the replacement. */
+    replacement_change: Text(600).optional(),
+    /** A choice the reader must make before migrating. */
+    needs_decision: Text(600).optional(),
+    /** The page's opening paragraph. */
+    summary: Text(900).optional(),
+    /** The page's "what to use instead" paragraph. */
+    migration_guide: Text(1200).optional(),
+    /** Who wrote `summary` and `migration_guide`. */
+    text_by: z.enum(["writer", "team", "community"]).optional(),
+    /** The provider's own words, verbatim. */
+    quote: Text(1000).optional(),
+    /** The provider's page that says it. */
+    source: Source,
+    /** The calls it hits, when more than `model <model>`. */
+    calls: z.array(Text(200)).min(1).optional(),
+    shortfall: z.array(Shortfall).optional(),
+    published_at: Instant,
+    updated_at: Instant,
   })
   .strict()
-  .superRefine((model, ctx) => {
-    const issue: Issue = (message, path) => {
-      ctx.addIssue({ code: z.ZodIssueCode.custom, message, path: [path] });
-    };
-    checkDates(model, issue);
-    checkReferences(model, issue);
-
-    const derived = statusOn(model, model.last_verified);
-    if (derived !== model.status) {
-      issue(
-        `status "${model.status}" contradicts the dates: as of last_verified (${model.last_verified}) this model is "${derived}"`,
-        "status",
-      );
+  .superRefine((m, ctx) => {
+    if (m.announced_on && m.shutdown_on && m.announced_on > m.shutdown_on) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["shutdown_on"],
+        message: "the shutdown is before its announcement",
+      });
     }
-    if (model.restricted && derived === "retired") {
-      issue("a retired model serves no one, so it cannot be restricted", "restricted");
+    if (m.migration_guide && !m.summary) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["summary"],
+        message: "a migration guide needs a summary",
+      });
     }
   });
-export type Model = z.infer<typeof Model>;
+export type ModelEntry = z.infer<typeof ModelEntry>;
 
-export const Catalog = z
+/** The body a provider answers a call to a model it no longer serves. */
+export const RecordedError = z
   .object({
-    $schema: z.string().url().optional(),
-    generatedAt: z.string(),
-    count: z.number().int().nonnegative(),
-    models: z.array(z.unknown()),
+    status: z.number().int().min(400).max(599),
+    /** When this body is the one a caller gets, if there are several. */
+    note: Text(120).optional(),
+    /** The body, `{model}` for the model's id and `{date}` for its shutdown day. */
+    body: Text(2000),
   })
   .strict();
+export type RecordedError = z.infer<typeof RecordedError>;
 
-/** Canonical id: `provider/model`, the same shape the URL and JSON API use. */
-export function modelId(model: Pick<Model, "provider" | "model">): string {
-  return `${model.provider}/${model.model}`;
+export const ProviderEntry = z
+  .object({
+    name: Text(80),
+    host: Text(200),
+    site: z.string().url(),
+    category: Text(40).optional(),
+    docs_url: z.string().url().optional(),
+    changelog_url: z.string().url().optional(),
+    sources: z.array(Source).default([]),
+    /** The ids other catalogues give this provider (Manifest's gateway, modelparams.dev). */
+    aliases: z.array(z.string().regex(PROVIDER_SLUG)).default([]),
+    /** What its API answers once a model is gone, recorded from real responses. */
+    errors: z.array(RecordedError).default([]),
+  })
+  .strict();
+export type ProviderEntry = z.infer<typeof ProviderEntry>;
+
+export const CatalogConfig = z
+  .object({
+    /** Where the pages live: the catalogue's URLs are built on it. */
+    site_url: z.string().url(),
+    /**
+     * Where the old domain's redirects point, when not yet at `site_url`: the
+     * address that has the pages until the site above does.
+     */
+    redirect_site_url: z.string().url().optional(),
+    /** A shutdown this many days away, or fewer, is imminent. */
+    imminent_days: z.number().int().min(1).max(365),
+    /** Providers of the scout that are not AI model providers: never imported. */
+    exclude_providers: z.array(z.string().regex(PROVIDER_SLUG)).default([]),
+  })
+  .strict();
+export type CatalogConfig = z.infer<typeof CatalogConfig>;
+
+/** The facts a model's page lacks, when its file does not say. */
+export function shortfallOf(m: ModelEntry): Shortfall[] {
+  if (m.shortfall) return m.shortfall;
+  const missing: Shortfall[] = [];
+  if (m.source.kind === "models_dev") missing.push("aggregator_source");
+  if (!m.shutdown_on) missing.push("no_date");
+  if (!m.replacement) missing.push("no_migration");
+  return missing;
 }
 
-/**
- * The model's lifecycle state on a given day.
- *
- * A committed shutdown that has passed means retired, full stop. Otherwise an
- * announced deprecation means deprecated. A soft `earliest_shutdown_on` in the
- * future does *not* make a model deprecated — providers publish those for
- * healthy current models as a routine lifecycle guarantee, and calling those
- * models deprecated would be wrong. Nor does such a date passing retire a
- * model: it is a floor, not a deadline, and providers routinely keep serving a
- * model long after it. Only a committed `shutdown_on`, or an authored status,
- * says a model is gone.
- */
-export function statusOn(
-  model: Pick<Model, "deprecated_on" | "shutdown_on" | "earliest_shutdown_on" | "status">,
-  on: string,
-): Status {
-  if (model.shutdown_on && model.shutdown_on <= on) return "retired";
-  if (model.deprecated_on && model.deprecated_on <= on) return "deprecated";
-  if (model.shutdown_on) return "deprecated";
-  if (model.deprecated_on) return "deprecated";
-  return model.status === "retired" ? "retired" : model.status;
-}
-
-/** The date a page counts down to, whichever kind of shutdown date exists. */
-export function shutdownDate(model: Model): string | undefined {
-  return model.shutdown_on ?? model.earliest_shutdown_on;
-}
-
-/** True when the shutdown date is a provider estimate rather than a commitment. */
-export function isSoftShutdown(model: Model): boolean {
-  return !model.shutdown_on && Boolean(model.earliest_shutdown_on);
+/** Whether a search engine may index the model's page: every fact and its text. */
+export function indexable(m: ModelEntry): boolean {
+  return shortfallOf(m).length === 0 && Boolean(m.summary);
 }

@@ -1,0 +1,23 @@
+model: moonshotai/kimi-k2-thinking
+title: moonshotai/kimi-k2-thinking stops working
+outcome: fails
+shutdown_on: 2026-03-06
+replacement: >-
+  moonshotai/kimi-k2.6, named first, stopped working on 2026-08-19. No replacement that holds is
+  named yet.
+summary: >-
+  Requests to model moonshotai/kimi-k2-thinking fail since March 6, 2026. Together AI retired the
+  model on that day and no longer supports it on dedicated endpoints. Any API calls targeting this
+  identifier are rejected.
+migration_guide: >-
+  The initial alternative moonshotai/kimi-k2.6 stopped working on August 19, 2026. No permanent
+  replacement model has been named.
+text_by: writer
+quote: >-
+  Removal date: 2026-03-06; Model: moonshotai/Kimi-K2-Thinking; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-06T15:02:13.394Z

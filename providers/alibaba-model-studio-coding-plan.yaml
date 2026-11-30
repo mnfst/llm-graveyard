@@ -1,0 +1,9 @@
+name: Alibaba Model Studio Coding Plan
+host: coding.dashscope.aliyuncs.com
+site: https://aliyuncs.com
+category: inference
+sources:
+  - kind: changelog
+    url: https://help.aliyun.com/zh/model-studio/coding-plan
+  - kind: models_dev
+    url: https://models.dev/api.json#alibaba-coding-plan-cn

@@ -1,0 +1,9 @@
+name: Azure OpenAI
+host: "*.openai.azure.com"
+site: https://azure.com
+category: cloud
+sources:
+  - kind: model_deprecations
+    url: https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements
+  - kind: models_dev
+    url: https://models.dev/api.json#azure

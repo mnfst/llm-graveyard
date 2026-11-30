@@ -1,0 +1,21 @@
+model: qwen2.5-coder-32b-instruct
+title: qwen2.5-coder-32b-instruct stops working
+outcome: fails
+shutdown_on: 2025-04-14
+replacement: "Recommended by SambaNova: DeepSeek-V3-0324, Llama-4-Maverick-17B-128E-Instruct."
+summary: >-
+  On April 14, 2025, model qwen2.5-coder-32b-instruct was removed from SambaNova Cloud. Calls
+  targeting this model fail since that date. The change affects all requests specifying this
+  identifier on api.sambanova.ai.
+migration_guide: >-
+  Update requests to use DeepSeek-V3-0324 or Llama-4-Maverick-17B-128E-Instruct, which SambaNova
+  recommends as replacements.
+text_by: writer
+quote: >-
+  Model ID: Qwen2.5-Coder-32B-Instruct; Removal date: 4/14/2025; Recommended replacement:
+  DeepSeek-V3-0324 , Llama-4-Maverick-17B-128E-Instruct
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-07T03:33:57.976Z

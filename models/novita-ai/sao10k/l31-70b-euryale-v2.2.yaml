@@ -1,0 +1,10 @@
+model: sao10k/l31-70b-euryale-v2.2
+title: sao10k/l31-70b-euryale-v2.2 stops working
+outcome: fails
+shutdown_on: 2026-10-09
+quote: "Model ID: sao10k/l31-70b-euryale-v2.2; Retirement date: Oct 9, 2026; Replacement model: —"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-04T05:15:39.960Z

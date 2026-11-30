@@ -1,0 +1,9 @@
+name: Runwayml
+host: api.dev.runwayml.com
+site: https://runwayml.com
+category: inference
+sources:
+  - kind: changelog
+    url: https://docs.dev.runwayml.com/api-details/api_changelog/
+  - kind: openapi
+    url: https://docs.dev.runwayml.com/openapi.json

@@ -1,0 +1,16 @@
+model: qwen/qwen3.5-397b-a17b
+title: qwen/qwen3.5-397b-a17b stops working
+outcome: fails
+shutdown_on: 2026-11-09
+replacement: Move to Qwen/Qwen3.8-27B, recommended by Nebius.
+summary: >-
+  On November 9, 2026, the model qwen/qwen3.5-397b-a17b was retired on api.studio.nebius.ai. Calls
+  targeting this model fail since that day.
+migration_guide: Move to Qwen/Qwen3.8-27B, which Nebius recommends as the replacement.
+text_by: writer
+quote: "Deprecating Model: Qwen/Qwen3.5-397B-A17B; Recommended Replacement: Qwen/Qwen3.8-27B"
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-27T09:37:45.875Z
+updated_at: 2026-11-10T15:13:04.077Z

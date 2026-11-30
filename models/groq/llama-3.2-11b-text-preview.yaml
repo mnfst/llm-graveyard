@@ -1,0 +1,22 @@
+model: llama-3.2-11b-text-preview
+title: llama-3.2-11b-text-preview stops working
+outcome: fails
+shutdown_on: 2024-10-28
+replacement: >-
+  Move to text-only. llama-3.2-11b-vision-preview, also named, stopped working on 2025-04-14.
+  llama-3.1-8b-instant, also named, stopped working on 2026-08-16.
+summary: >-
+  On October 28, 2024, Groq retired the model llama-3.2-11b-text-preview. Calls specifying model
+  llama-3.2-11b-text-preview fail since that date.
+migration_guide: >-
+  Move to text-only workloads. Note that the recommended replacement llama-3.2-11b-vision-preview
+  stopped working on April 14, 2025, and llama-3.1-8b-instant stopped working on August 16, 2026.
+text_by: writer
+quote: >-
+  Model ID: llama-3.2-11b-text-preview; Shutdown Date: 10/28/24; Recommended Replacement Model ID:
+  llama-3.2-11b-vision-preview llama-3.1-8b-instant (text-only workloads)
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T05:34:10.660Z

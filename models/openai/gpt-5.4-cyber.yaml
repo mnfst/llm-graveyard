@@ -1,0 +1,18 @@
+model: gpt-5.4-cyber
+title: gpt-5.4-cyber stops working
+outcome: fails
+shutdown_on: 2026-10-01
+replacement: "Recommended by OpenAI: The most capable cyber model available to you."
+summary: >-
+  On October 1, 2026, OpenAI retired model gpt-5.4-cyber. Calls targeting this model fail since that
+  date. Any application still sending requests to model gpt-5.4-cyber now receives an error.
+migration_guide: Switch requests to the most capable cyber model available to you.
+text_by: writer
+quote: >-
+  Shutdown date: Oct 1, 2026; Affected model or feature: gpt-5.4-cyber; Listed replacement: The most
+  capable cyber model available to you.; Notice date: Sep 11, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T19:13:00.888Z

@@ -1,0 +1,8 @@
+model: gpt-4-turbo-vision
+title: gpt-4-turbo-vision is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#azure
+published_at: 2026-10-19T18:50:24.349Z
+updated_at: 2026-10-19T18:50:24.349Z

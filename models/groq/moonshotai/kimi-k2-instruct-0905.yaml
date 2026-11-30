@@ -1,0 +1,18 @@
+model: moonshotai/kimi-k2-instruct-0905
+title: moonshotai/kimi-k2-instruct-0905 stops working
+outcome: fails
+shutdown_on: 2026-04-15
+replacement: Move to openai/gpt-oss-120b, recommended by Groq.
+summary: >-
+  On April 15, 2026, the model moonshotai/kimi-k2-instruct-0905 was shut down. Requests sent to
+  model moonshotai/kimi-k2-instruct-0905 fail since that date.
+migration_guide: Move to openai/gpt-oss-120b, which is recommended by Groq.
+text_by: writer
+quote: >-
+  Deprecated Model: moonshotai/kimi-k2-instruct-0905; Shutdown Date: 04/15/26; Recommended
+  Replacement Model ID: openai/gpt-oss-120b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-06T11:02:09.718Z

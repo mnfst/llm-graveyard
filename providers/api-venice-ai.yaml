@@ -1,0 +1,9 @@
+name: api.venice.ai
+host: api.venice.ai
+site: https://venice.ai
+category: inference
+sources:
+  - kind: changelog
+    url: https://venice.ai/changelog
+  - kind: openapi
+    url: https://api.venice.ai/doc/api/swagger.yaml

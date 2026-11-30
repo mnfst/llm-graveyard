@@ -1,0 +1,16 @@
+model: qwen/qwen-image-edit
+title: qwen/qwen-image-edit stops working
+outcome: fails
+shutdown_on: 2026-10-08
+replacement: Move to Qwen/Qwen-Image-Edit-Max, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model qwen/qwen-image-edit on October 8, 2026. Calls specifying this model
+  fail since that date. The change affects all requests directed to model qwen/qwen-image-edit
+  across the platform.
+migration_guide: Move to Qwen/Qwen-Image-Edit-Max, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T04:07:54.465Z

@@ -1,0 +1,16 @@
+model: qwen/qwen3-32b
+title: qwen/qwen3-32b stops working
+outcome: fails
+shutdown_on: 2026-08-31
+replacement: Move to nvidia/Nemotron-3_5-Lightning, recommended by Nebius.
+summary: >-
+  Nebius retired model qwen/qwen3-32b on August 31, 2026. Calls to this model fail since that date.
+  The deprecation affects requests made to api.studio.nebius.ai targeting this specific identifier.
+migration_guide: Move to nvidia/Nemotron-3_5-Lightning, which is the recommended replacement from Nebius.
+text_by: writer
+quote: "Deprecating Model: Qwen/Qwen3-32B; Recommended Replacement: nvidia/Nemotron-3_5-Lightning"
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-26T09:36:56.483Z
+updated_at: 2026-11-05T11:45:37.054Z

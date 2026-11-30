@@ -1,23 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-audio-mini
-name: GPT Audio mini
-description: >-
-  The cheap audio model, and the named replacement for gpt-4o-mini-audio-preview
-  before being deprecated itself nine months later. Anyone following OpenAIs
-  own migration advice through 2026 has now been moved twice.
-deprecated_on: 2026-07-20
+title: gpt-audio-mini stops working
+outcome: fails
 shutdown_on: 2027-01-20
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-audio-1.5
-    recommended: true
-    note: >-
-      There is no mini id in the 1.5 audio generation; the cheaper tier folded
-      back into the base model.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-audio-1.5, recommended by OpenAI.
+summary: >-
+  On January 20, 2027, the model gpt-audio-mini will be retired and requests using it will fail. The
+  change hits API calls specifying model gpt-audio-mini. After this shutdown date, these calls will
+  no longer be served.
+migration_guide: Update your calls to use gpt-audio-1.5, which is the replacement recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 20, 2027; Affected model: gpt-audio-mini , gpt-audio-mini-2025-12-15; Status:
+  Deprecated; Recommended replacement: gpt-audio-1.5; Notice date: Jul 20, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T18:11:50.550Z

@@ -1,0 +1,16 @@
+model: deepseek-ai/janus-pro-1b
+title: deepseek-ai/janus-pro-1b stops working
+outcome: fails
+shutdown_on: 2026-10-08
+replacement: "DeepInfra stops serving it: move to another model it lists."
+summary: >-
+  DeepInfra retired model deepseek-ai/janus-pro-1b on October 8, 2026. Calls specifying this model
+  fail since that date. The change directly affects any integration requesting
+  deepseek-ai/janus-pro-1b from api.deepinfra.com.
+migration_guide: DeepInfra stopped serving this model, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T04:07:56.138Z

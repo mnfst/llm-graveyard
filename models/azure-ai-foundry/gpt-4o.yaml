@@ -1,0 +1,18 @@
+model: gpt-4o
+title: gpt-4o stops working
+outcome: fails
+shutdown_on: 2027-01-14
+replacement: Move to 2025-11-13. gpt-5.1, also named, stops working on 2027-07-13.
+summary: >-
+  On January 14, 2027, the gpt-4o model will be retired. Calls using model gpt-4o will fail after
+  that day. The deprecation applies to version 2024-05-13.
+migration_guide: Move to gpt-5.1 version 2025-11-13. Note that gpt-5.1 stops working on July 13, 2027.
+text_by: writer
+quote: >-
+  Model: gpt-4o; Version: 2024-05-13; Lifecycle: Deprecated; Retirement date: 2027-01-14 2;
+  Replacement: gpt-5.1 (2025-11-13)
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:28.244Z
+updated_at: 2026-11-04T02:15:26.879Z

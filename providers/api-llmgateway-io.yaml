@@ -1,0 +1,8 @@
+name: api.llmgateway.io
+host: api.llmgateway.io
+site: https://llmgateway.io
+category: inference
+changelog_url: https://docs.llmgateway.io/resources/api-versioning
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#llmgateway

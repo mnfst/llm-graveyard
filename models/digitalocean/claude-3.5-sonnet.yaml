@@ -1,0 +1,19 @@
+model: Claude 3.5 Sonnet
+title: Claude 3.5 Sonnet is deprecated
+outcome: fails
+replacement: Migrate to a supported active model to avoid service disruption.
+summary: >-
+  DigitalOcean has deprecated model Claude 3.5 Sonnet on the Gradient AI Platform without a shutdown
+  date. Calls specifying this model will fail once retirement takes effect.
+migration_guide: Migrate to a supported active model to avoid service disruption.
+text_by: writer
+quote: |-
+  The following Anthropic models are deprecated from DigitalOcean Gradient™ AI Platform:
+
+  - Claude 3.5 Sonnet
+source:
+  kind: changelog
+  url: https://docs.digitalocean.com/release-notes/ai-platform/
+shortfall: []
+published_at: 2026-10-23T08:54:10.585Z
+updated_at: 2026-10-25T13:33:13.193Z

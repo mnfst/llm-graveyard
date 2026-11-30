@@ -1,0 +1,16 @@
+model: gryphe/mythomax-l2-13b
+title: gryphe/mythomax-l2-13b stops working
+outcome: fails
+shutdown_on: 2026-01-08
+replacement: Move to deepseek/deepseek-v3-0324, recommended by Novita.
+summary: >-
+  On January 8, 2026, Novita AI retired the model gryphe/mythomax-l2-13b. Any API requests targeting
+  model gryphe/mythomax-l2-13b fail since that date.
+migration_guide: Update your requests to use deepseek/deepseek-v3-0324 as recommended by Novita.
+text_by: writer
+quote: "Deprecated model: gryphe/mythomax-l2-13b; Recommended alternatives: deepseek/deepseek-v3-0324"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T17:02:22.573Z

@@ -1,27 +1,21 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-5-pro
-name: GPT-5 Pro
-aliases: [gpt-5-pro-2025-10-06]
-description: >-
-  The extended-compute tier of GPT-5, which spent far longer per request to buy
-  accuracy on hard problems. It shipped two months after the base model and was
-  deprecated on the same date, which is the useful lesson: a Pro tier does not
-  get a longer life than the generation it belongs to.
-released_on: 2025-10-06
-deprecated_on: 2026-06-11
+title: gpt-5-pro stops working
+outcome: fails
 shutdown_on: 2026-12-11
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-5.6-sol
-    recommended: true
-    note: >-
-      Sol at a high reasoning_effort is the closest equivalent. There is no
-      separate "-pro" id in the 5.6 generation — the compute dial moved into the
-      request instead of the model name.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: "Move to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI."
+summary: >-
+  On December 11, 2026, model gpt-5-pro will shut down. Requests targeting this model will fail
+  after that date. The deprecation also covers gpt-5-pro-2025-10-06.
+migration_guide: >-
+  Move to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, which OpenAI lists as the
+  recommended replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Dec 11, 2026; Affected model: gpt-5-pro , gpt-5-pro-2025-10-06; Status: Deprecated;
+  Recommended replacement: gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API; Notice date:
+  Jun 11, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-19T22:50:15.565Z
+updated_at: 2026-11-13T17:12:37.298Z

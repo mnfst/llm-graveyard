@@ -1,0 +1,23 @@
+model: imagen-4.0-generate-preview-06-06
+title: imagen-4.0-generate-preview-06-06 stops working
+outcome: fails
+announced_on: 2025-10-14
+shutdown_on: 2025-11-30
+replacement: |-
+  To avoid service disruption, migrate all workflows that use Imagen 4 preview models before
+  November 30, 2025, 2025, to the following Imagen 4 Generally
+  Available models: imagen-4.0-generate-001 ,
+summary: >-
+  Calls to model imagen-4.0-generate-preview-06-06 fail since November 30, 2025. On that date,
+  Vertex AI removed the preview model entirely. Requests targeting this model now fail.
+migration_guide: Migrate all workflows to the Generally Available model imagen-4.0-generate-001.
+text_by: writer
+quote: |-
+  The following Imagen 4 preview models will be removed on
+  November 30, 2025:
+  imagen-4.0-generate-preview-06-06
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes
+published_at: 2026-10-29T19:29:55.482Z
+updated_at: 2026-11-06T19:02:16.884Z

@@ -1,0 +1,16 @@
+model: whisper-large-v3
+title: whisper-large-v3 stops working
+outcome: fails
+shutdown_on: 2026-03-09
+replacement: "Recommended by SambaNova: SambaStack."
+summary: >-
+  On March 9, 2026, SambaNova Cloud retired model whisper-large-v3. Calls specifying this model fail
+  since that date and are no longer processed.
+migration_guide: SambaNova recommends migrating to SambaStack as the replacement.
+text_by: writer
+quote: "Model ID: Whisper-Large-v3; Removal date: 3/9/2026; Recommended replacement: SambaStack"
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-06T15:02:10.781Z

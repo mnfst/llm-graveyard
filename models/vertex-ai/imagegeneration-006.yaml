@@ -1,0 +1,17 @@
+model: imagegeneration@006
+title: imagegeneration@006 stops working
+outcome: fails
+announced_on: 2025-06-24
+shutdown_on: 2025-09-24
+replacement: For more information, see Migrate to Imagen 3.
+summary: >-
+  On September 24, 2025, model imagegeneration@006 was retired. API calls targeting this model fail
+  since that date. The retirement follows an announcement made on June 24, 2025.
+migration_guide: Migrate your workloads to Imagen 3 instead.
+text_by: writer
+quote: "- Imagen 2 models imagegeneration@005 and imagegeneration@006"
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes
+published_at: 2026-10-29T19:29:55.482Z
+updated_at: 2026-11-06T22:33:59.118Z

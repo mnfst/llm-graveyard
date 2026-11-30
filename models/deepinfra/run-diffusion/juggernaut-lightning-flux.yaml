@@ -1,0 +1,16 @@
+model: run-diffusion/juggernaut-lightning-flux
+title: run-diffusion/juggernaut-lightning-flux stops working
+outcome: fails
+shutdown_on: 2025-06-30
+replacement: Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model run-diffusion/juggernaut-lightning-flux on June 30, 2025. Any calls
+  requesting model run-diffusion/juggernaut-lightning-flux fail since that date. The endpoint no
+  longer serves requests made to this model.
+migration_guide: Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-07T01:33:56.367Z

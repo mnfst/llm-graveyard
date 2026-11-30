@@ -1,0 +1,7 @@
+name: Inference.net
+host: api.inference.net
+site: https://inference.net
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#inference

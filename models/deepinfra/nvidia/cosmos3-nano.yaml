@@ -1,0 +1,15 @@
+model: nvidia/cosmos3-nano
+title: nvidia/cosmos3-nano stops working
+outcome: fails
+shutdown_on: 2026-10-02
+replacement: Move to Wan-AI/Wan3.0-Video, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model nvidia/cosmos3-nano on October 2, 2026. Requests calling
+  nvidia/cosmos3-nano fail since that date. The provider has fully shut down access to this model.
+migration_guide: DeepInfra recommends moving to Wan-AI/Wan3.0-Video as a replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T05:07:34.666Z

@@ -1,0 +1,19 @@
+model: text-moderation-stable
+title: text-moderation-stable stops working
+outcome: fails
+shutdown_on: 2025-10-27
+replacement: Move to omni-moderation, recommended by OpenAI.
+summary: >-
+  On October 27, 2025, OpenAI shut down the text-moderation-stable model. Requests sent to model
+  text-moderation-stable fail since that date. The model was permanently retired and is no longer
+  available to serve moderation requests.
+migration_guide: Update your requests to use omni-moderation, which OpenAI recommends as the replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Oct 27, 2025; Affected model or feature: text-moderation-stable; Listed
+  replacement: omni-moderation; Notice date: Apr 28, 2025
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T21:11:53.390Z

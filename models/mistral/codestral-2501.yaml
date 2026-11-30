@@ -1,21 +1,17 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: mistral
 model: codestral-2501
-name: Codestral 25.01
-description: >-
-  The January 2025 Codestral, twice as fast as the 24.05 original and the version
-  that got Codestral into Continue and Tabnine defaults. Note that Mistral's own
-  table lists its replacement as "Codestral" without a version - the live id is
-  codestral-25-08, and the undated codestral alias now points there.
-deprecated_on: 2025-11-06
+title: codestral-2501 stops working
+outcome: fails
+announced_on: 2025-11-06
 shutdown_on: 2025-11-30
-status: retired
-replacements:
-  - provider: mistral
-    model: codestral-25-08
-    recommended: true
-sources:
-  - url: https://docs.mistral.ai/getting-started/models/models_overview/
-    title: Mistral models overview
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+replacement: "Recommended by Mistral: Codestral."
+summary: >-
+  Mistral retired the codestral-2501 model on November 30, 2025. Any requests specifying model
+  codestral-2501 fail since that date. The change affects all callers sending traffic to this model
+  identifier.
+migration_guide: Update your requests to use Codestral, which is recommended by Mistral as the replacement.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-10-14T20:16:06.656Z
+updated_at: 2026-11-06T19:02:11.431Z

@@ -1,0 +1,19 @@
+model: gemini-2.5-flash-preview-native-audio-dialog
+title: Gemini Live API preview models stop working
+outcome: fails
+announced_on: 2025-10-20
+shutdown_on: 2025-10-20
+replacement: You can use gemini-2.5-flash-native-audio-preview-09-2025 instead.
+summary: >-
+  On October 20, 2025, model gemini-2.5-flash-preview-native-audio-dialog was shut down. Requests
+  sent to this model fail since that day.
+migration_guide: You can use gemini-2.5-flash-native-audio-preview-09-2025 instead.
+text_by: writer
+quote: >-
+  The following Gemini Live API models are now shut down: -
+  gemini-2.5-flash-preview-native-audio-dialog - gemini-2.5-flash-exp-native-audio-thinking-dialog
+source:
+  kind: changelog
+  url: https://ai.google.dev/gemini-api/docs/changelog
+published_at: 2026-11-11T05:18:02.734Z
+updated_at: 2026-11-11T06:11:49.019Z

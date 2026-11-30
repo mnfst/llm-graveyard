@@ -1,0 +1,12 @@
+model: meta-llama/llama-4-maverick-17b-128e-instruct-fp8
+title: meta-llama/llama-4-maverick-17b-128e-instruct-fp8 stops working
+outcome: fails
+shutdown_on: 2026-03-31
+quote: >-
+  Removal date: 2026-03-31; Model: meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8; Supported by
+  on-demand dedicated endpoints: Yes
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

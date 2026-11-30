@@ -1,0 +1,8 @@
+model: voxtral-mini-latest
+title: voxtral-mini-latest is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#mistral
+published_at: 2026-11-23T19:49:14.224Z
+updated_at: 2026-11-23T19:49:14.224Z

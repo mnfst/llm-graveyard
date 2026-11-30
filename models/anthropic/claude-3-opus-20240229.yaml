@@ -1,25 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: anthropic
 model: claude-3-opus-20240229
-name: Claude Opus 3
-description: >-
-  The first Claude to beat GPT-4 on published benchmarks, and the model that put
-  Anthropic in serious contention. It had an unusually long deprecation window —
-  six months — and its retirement prompted Anthropic's public commitments on
-  preserving model weights after shutdown.
-released_on: 2024-02-29
-deprecated_on: 2025-06-30
+title: claude-3-opus-20240229 stops working
+outcome: fails
 shutdown_on: 2026-01-05
-status: retired
-replacements:
-  - provider: anthropic
-    model: claude-opus-4-8
-    recommended: true
-    note: >-
-      Opus 4.8 is cheaper per token than Opus 3 was, has a 1M-token context
-      window against 200k, and rejects temperature, top_p and top_k.
-sources:
-  - url: https://platform.claude.com/docs/en/about-claude/model-deprecations
-    title: Anthropic model deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to claude-opus-4-8, recommended by Anthropic.
+summary: >-
+  On January 5, 2026, the model claude-3-opus-20240229 reached its retirement date and stopped
+  working. API requests specifying model claude-3-opus-20240229 fail since that day. Anthropic
+  permanently shut down access without redirecting traffic to newer versions.
+migration_guide: Move to claude-opus-4-8, which is the replacement recommended by Anthropic.
+text_by: writer
+quote: >-
+  Retirement date: January 5, 2026; Deprecated model: claude-3-opus-20240229; Recommended
+  replacement: claude-opus-4-8
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-10-14T20:16:04.245Z
+updated_at: 2026-11-06T17:02:26.332Z

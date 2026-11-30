@@ -1,0 +1,22 @@
+model: deepseek/deepseek-ocr
+title: deepseek/deepseek-ocr stops working
+outcome: fails
+shutdown_on: 2026-01-08
+replacement: >-
+  Move to qwen/qwen3.8-max. qwen/qwen3-vl-235b-a22b-instruct, named first, stopped working on
+  2026-10-09.
+summary: >-
+  On January 8, 2026, Novita AI retired model deepseek/deepseek-ocr. Requests specifying this model
+  have failed since that date.
+migration_guide: >-
+  Move to qwen/qwen3.8-max. The previously recommended alternative,
+  qwen/qwen3-vl-235b-a22b-instruct, stopped working on October 9, 2026.
+text_by: writer
+quote: >-
+  Deprecated model: deepseek/deepseek-ocr; Recommended alternatives:
+  qwen/qwen3-vl-235b-a22b-instruct
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T17:02:20.475Z

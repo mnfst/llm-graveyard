@@ -1,23 +1,17 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: xai
 model: grok-3
-name: Grok 3
-description: >-
-  The model xAI trained on the Colossus cluster and launched in February 2025
-  with a Super Bowl-scale marketing push, reaching the API that April. It is the
-  oldest id in the May 2026 retirement wave and the only one whose replacement
-  route runs through a non-reasoning setting, since Grok 3 never thought by
-  default.
+title: grok-3 is redirected to a newer model
+outcome: redirected
 shutdown_on: 2026-05-15
-status: retired
-replacements:
-  - provider: xai
-    model: grok-4.3
-    recommended: true
-    note: >-
-      Maps to grok-4.3 with reasoning effort "none".
-sources:
-  - url: https://docs.x.ai/developers/migration/may-15-retirement
-    title: Grok Model Retirement on May 15, 2026
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+replacement: Move to grok-4.3 with none reasoning effort, recommended by xAI.
+summary: >-
+  On May 15, 2026, the model grok-3 was retired. Calls specifying model grok-3 are now redirected to
+  grok-4.3 with none reasoning effort rather than failing. The provider serves responses using this
+  newer target model.
+migration_guide: Update requests to use grok-4.3 with none reasoning effort as recommended by xAI.
+text_by: writer
+quote: "Model being retired: grok-3; Redirect target after May 15: grok-4.3 with none reasoning effort"
+source:
+  kind: model_index
+  url: https://docs.x.ai/llms.txt#model-retirement
+published_at: 2026-10-14T20:16:06.372Z
+updated_at: 2026-11-06T07:50:08.178Z

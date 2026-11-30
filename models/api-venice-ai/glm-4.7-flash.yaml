@@ -1,0 +1,17 @@
+model: GLM 4.7 Flash
+title: GLM 4.7 Flash is deprecated
+outcome: fails
+replacement: Use GLM 5.3 Flash instead.
+summary: >-
+  The provider has deprecated the model GLM 4.7 Flash without a shutdown date. Calls using this
+  model will fail once retirement takes effect. This change applies to all requests specifying model
+  GLM 4.7 Flash on api.venice.ai.
+migration_guide: Use GLM 5.3 Flash instead.
+text_by: writer
+quote: GLM 4.7 Flash→replaced by [GLM 5.3 Flash](https://basehub.venice.ai/models/z-ai-glm-5-3-flash)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:10.337Z

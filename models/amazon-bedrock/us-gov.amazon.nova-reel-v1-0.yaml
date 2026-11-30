@@ -1,0 +1,14 @@
+model: us-gov.amazon.nova-reel-v1:0
+title: us-gov.amazon.nova-reel-v1:0 stops working
+outcome: fails
+announced_on: 2026-03-30
+shutdown_on: 2026-09-30
+quote: >-
+  Model provider: Amazon; Model name: Nova Reel; Model ID: amazon.nova-reel-v1:0; Regions:
+  ap-northeast-1, eu-west-1, us-east-1; Legacy date: March 30, 2026; EOL date: September 30, 2026;
+  Public extended access start date: —
+source:
+  kind: model_deprecations
+  url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
+published_at: 2026-10-19T18:50:00.843Z
+updated_at: 2026-11-04T04:15:31.652Z

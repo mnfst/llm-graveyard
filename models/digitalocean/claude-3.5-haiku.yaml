@@ -1,0 +1,20 @@
+model: Claude 3.5 Haiku
+title: Claude 3.5 Haiku is deprecated
+outcome: fails
+replacement: Migrate to a supported active model to avoid service disruption.
+summary: >-
+  DigitalOcean has deprecated model Claude 3.5 Haiku from the platform without specifying a shutdown
+  date. Calls relying on this model are affected and will eventually fail once it is fully retired.
+  Check your implementation to confirm whether your requests currently invoke this identifier.
+migration_guide: Migrate to a supported active model to avoid service disruption.
+text_by: writer
+quote: |-
+  The following Anthropic models are deprecated from DigitalOcean Gradient™ AI Platform:
+
+  - Claude 3.5 Haiku
+source:
+  kind: changelog
+  url: https://docs.digitalocean.com/release-notes/ai-platform/
+shortfall: []
+published_at: 2026-10-23T08:54:10.585Z
+updated_at: 2026-10-25T13:33:09.997Z

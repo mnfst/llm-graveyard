@@ -1,0 +1,15 @@
+model: sao10k/l3-8b-lunaris-v1
+title: sao10k/l3-8b-lunaris-v1 stops working
+outcome: fails
+shutdown_on: 2025-04-01
+replacement: Move to Sao10K/L3.1-70B-Euryale-v2.2, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model sao10k/l3-8b-lunaris-v1 on April 1, 2025. Any requests sent to model
+  sao10k/l3-8b-lunaris-v1 fail since that date.
+migration_guide: Move to Sao10K/L3.1-70B-Euryale-v2.2, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-07T03:34:03.776Z

@@ -1,0 +1,20 @@
+model: deepseek-r1-distill-llama-70b
+title: deepseek-r1-distill-llama-70b stops working
+outcome: fails
+shutdown_on: 2025-10-02
+replacement: Move to openai/gpt-oss-120b. llama-3.3-70b-versatile, also named, stopped working on 2026-08-16.
+summary: >-
+  Groq shut down model deepseek-r1-distill-llama-70b on October 2, 2025. Requests specifying this
+  model fail since that date.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. Note that llama-3.3-70b-versatile, which was also named as a
+  replacement, stopped working on August 16, 2026.
+text_by: writer
+quote: >-
+  Deprecated Model: deepseek-r1-distill-llama-70b; Shutdown Date: 10/02/25; Recommended Replacement
+  Model ID: llama-3.3-70b-versatile or openai/gpt-oss-120b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-06T21:34:07.591Z

@@ -1,24 +1,20 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: text-babbage-001
-name: text-babbage-001
-description: >-
-  The second rung of the InstructGPT ladder, a step up from ada for
-  classification work that needed slightly more nuance. Retired in January 2024
-  when OpenAI collapsed four base sizes into two.
-deprecated_on: 2023-07-06
+title: text-babbage-001 stops working
+outcome: fails
 shutdown_on: 2024-01-04
-status: retired
-replacements:
-  - provider: openai
-    model: gpt-3.5-turbo-instruct
-    recommended: true
-    note: >-
-      The named successor kept the completions endpoint alive, but it is
-      deprecated too, shutting down September 28, 2026. After that no
-      completions-style model remains on the platform.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-terra. gpt-3.5-turbo-instruct, named first, stopped working on 2026-09-28.
+summary: >-
+  On January 4, 2024, OpenAI shut down the text-babbage-001 model. Requests sent to model
+  text-babbage-001 fail since that date.
+migration_guide: >-
+  Move to gpt-5.6-terra. The initially listed replacement, gpt-3.5-turbo-instruct, stopped working
+  on September 28, 2026.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 4, 2024; Affected model or feature: text-babbage-001 Historical price $0.50 /
+  1M tokens; Listed replacement: gpt-3.5-turbo-instruct; Notice date: Jul 6, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T22:12:06.407Z

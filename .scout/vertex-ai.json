@@ -1,0 +1,1757 @@
+{
+  "logo": null,
+  "models": {
+    "anthropic-s-claude-3-haiku": {
+      "announced_on": "2026-02-23",
+      "model": "Anthropic's Claude 3 Haiku",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Anthropic's Claude 3 Haiku is deprecated as of February 23, 2026 and will be shut down on August 23, 2026.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "Anthropic's Claude 3 Haiku is deprecated",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "anthropic-s-claude-3-opus": {
+      "announced_on": "2025-06-30",
+      "model": "Anthropic's Claude 3 Opus",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Anthropic's Claude 3 Opus, which is offered as a Model as a Service (MaaS) model in Model Garden, is deprecated.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "Anthropic's Claude 3 Opus is deprecated",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "anthropic-s-claude-3-sonnet": {
+      "announced_on": "2025-01-21",
+      "model": "Anthropic's Claude 3 Sonnet",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Anthropic's Claude 3 Sonnet that is offered as a Model as a Service (MaaS) model in Model Garden is deprecated.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "Anthropic's Claude 3 Sonnet is deprecated",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "anthropic-s-claude-3.5-haiku": {
+      "announced_on": "2026-01-05",
+      "model": "Anthropic's Claude 3.5 Haiku",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Anthropic's Claude 3.5 Haiku is deprecated as of January 5, 2026 and will be shut down on July 5, 2026.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "Anthropic's Claude 3.5 Haiku is deprecated",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "anthropic-s-claude-3.7-sonnet": {
+      "announced_on": "2025-11-11",
+      "model": "Anthropic's Claude 3.7 Sonnet",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Anthropic's Claude 3.7 Sonnet is deprecated as of November 11, 2025 and will be shut down on May 11, 2026.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "Anthropic's Claude 3.7 Sonnet is deprecated",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "chat-bison": {
+      "migration_guide": "Move to gemini-3.8-flash. The originally recommended upgrade, gemini-2.5-flash-lite, stopped working on October 20, 2026.",
+      "model": "chat-bison",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: chat-bison; Release date: May 2023; Retirement date: April 21, 2025; Recommended upgrade: gemini-2.5-flash-lite",
+      "replacement": "Move to gemini-3.8-flash. gemini-2.5-flash-lite, named first, stopped working on 2026-10-20.",
+      "shutdown_on": "2025-04-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Vertex AI retired the chat-bison model on April 21, 2025. Calls using model chat-bison fail since that day. Applications still pointing to this model receive errors instead of responses.",
+      "text_by": "writer",
+      "title": "chat-bison stops working",
+      "updated_at": "2026-11-14T04:28:21.295Z"
+    },
+    "claude-3-5-haiku": {
+      "model": "claude-3-5-haiku",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.259Z",
+      "shutdown_on": "2026-07-05",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models"
+      },
+      "title": "claude-3-5-haiku stops working",
+      "updated_at": "2026-10-19T18:50:20.259Z"
+    },
+    "claude-3-5-sonnet": {
+      "model": "claude-3-5-sonnet",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.259Z",
+      "shutdown_on": "2026-02-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models"
+      },
+      "title": "claude-3-5-sonnet stops working",
+      "updated_at": "2026-10-19T18:50:20.259Z"
+    },
+    "claude-3-5-sonnet-v2": {
+      "model": "claude-3-5-sonnet-v2",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.259Z",
+      "shutdown_on": "2026-02-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models"
+      },
+      "title": "claude-3-5-sonnet-v2 stops working",
+      "updated_at": "2026-10-19T18:50:20.259Z"
+    },
+    "claude-3-7-sonnet": {
+      "model": "claude-3-7-sonnet",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.259Z",
+      "shutdown_on": "2026-05-11",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models"
+      },
+      "title": "claude-3-7-sonnet stops working",
+      "updated_at": "2026-10-19T18:50:20.259Z"
+    },
+    "claude-3-haiku": {
+      "model": "claude-3-haiku",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.259Z",
+      "shutdown_on": "2026-08-23",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models"
+      },
+      "title": "claude-3-haiku stops working",
+      "updated_at": "2026-10-19T18:50:20.259Z"
+    },
+    "claude-3-opus": {
+      "model": "claude-3-opus",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.259Z",
+      "shutdown_on": "2025-08-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models"
+      },
+      "title": "claude-3-opus stops working",
+      "updated_at": "2026-10-19T18:50:20.259Z"
+    },
+    "claude-opus-4-1-20250805": {
+      "model": "claude-opus-4-1@20250805",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "claude-opus-4-1@20250805 is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "claude-opus-4-20250514": {
+      "model": "claude-opus-4@20250514",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "claude-opus-4@20250514 is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "claude-opus-4-5": {
+      "model": "claude-opus-4-5",
+      "outcome": "fails",
+      "published_at": "2026-11-25T22:49:10.536Z",
+      "shutdown_on": "2027-01-22",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models"
+      },
+      "title": "claude-opus-4-5 stops working",
+      "updated_at": "2026-11-25T22:49:10.536Z"
+    },
+    "claude-opus-4-5-20251101": {
+      "model": "claude-opus-4-5@20251101",
+      "outcome": "fails",
+      "published_at": "2026-11-25T22:49:11.360Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "claude-opus-4-5@20251101 is deprecated",
+      "updated_at": "2026-11-25T22:49:11.360Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "model": "claude-sonnet-4@20250514",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "claude-sonnet-4@20250514 is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "claude-sonnet-4-5": {
+      "model": "claude-sonnet-4-5",
+      "outcome": "fails",
+      "published_at": "2026-11-05T06:08:00.532Z",
+      "shutdown_on": "2026-11-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models"
+      },
+      "title": "claude-sonnet-4-5 stops working",
+      "updated_at": "2026-11-05T06:08:00.532Z"
+    },
+    "claude-sonnet-4-5-20250929": {
+      "model": "claude-sonnet-4-5@20250929",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "claude-sonnet-4-5@20250929 is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "code-gecko": {
+      "migration_guide": "Move to gemini-3.8-flash instead. The earlier recommended upgrade, gemini-2.5-flash-lite, stopped working on October 20, 2026.",
+      "model": "code-gecko",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: code-gecko; Release date: May 2023; Retirement date: April 21, 2025; Recommended upgrade: gemini-2.5-flash-lite",
+      "replacement": "Move to gemini-3.8-flash. gemini-2.5-flash-lite, named first, stopped working on 2026-10-20.",
+      "shutdown_on": "2025-04-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Vertex AI retired model code-gecko on April 21, 2025. Calls using model code-gecko fail since that date. The change took effect globally for all requests directed to this model.",
+      "text_by": "writer",
+      "title": "code-gecko stops working",
+      "updated_at": "2026-11-07T03:33:49.782Z"
+    },
+    "codestral-24.05": {
+      "announced_on": "2025-01-30",
+      "model": "Codestral (24.05)",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Mistral Large (24.07) and Codestral (24.05) that are offered as a Model as a Service (MaaS) models in Model Garden are deprecated.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "Codestral (24.05) is deprecated",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "deepseek-ai/deepseek-v3.1-maas": {
+      "model": "deepseek-ai/deepseek-v3.1-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "deepseek-ai/deepseek-v3.1-maas is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "deepseek-ai/deepseek-v3.2-maas": {
+      "model": "deepseek-ai/deepseek-v3.2-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "deepseek-ai/deepseek-v3.2-maas is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "deepseek-ocr-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Google recommends to Self-deploy DeepSeek-OCR on Model Garden.",
+      "model": "deepseek-ocr-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: deepseek-ocr-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-OCR on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy DeepSeek-OCR on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "On October 21, 2026, the model deepseek-ocr-maas was retired. It was deprecated on July 21, 2026, and all calls to this model fail since the retirement date.",
+      "text_by": "writer",
+      "title": "deepseek-ocr-maas stops working",
+      "updated_at": "2026-11-05T02:07:34.962Z"
+    },
+    "deepseek-r1-0528-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Self-deploy DeepSeek-R1 on Model Garden as the replacement.",
+      "model": "deepseek-r1-0528-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: deepseek-r1-0528-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-R1 on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy DeepSeek-R1 on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "Google retired model deepseek-r1-0528-maas on October 21, 2026, following its deprecation on July 21, 2026. Calls specifying model deepseek-r1-0528-maas fail since that day. This retirement affects all workloads using this model identifier on the platform.",
+      "text_by": "writer",
+      "title": "deepseek-r1-0528-maas stops working",
+      "updated_at": "2026-11-05T02:07:35.838Z"
+    },
+    "deepseek-v3.1-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Self-deploy DeepSeek-V3.1 on Model Garden.",
+      "model": "deepseek-v3.1-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: deepseek-v3.1-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-V3.1 on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy DeepSeek-V3.1 on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "On October 21, 2026, the model deepseek-v3.1-maas reached retirement on Vertex AI. Requests targeting this model fail since that date. The deprecation was initially announced on July 21, 2026.",
+      "text_by": "writer",
+      "title": "deepseek-v3.1-maas stops working",
+      "updated_at": "2026-11-05T02:07:42.754Z"
+    },
+    "deepseek-v3.2-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Google recommends to self-deploy DeepSeek-V3.2 on Model Garden as an alternative.",
+      "model": "deepseek-v3.2-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: deepseek-v3.2-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-V3.2 on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy DeepSeek-V3.2 on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "Calls to model deepseek-v3.2-maas on aiplatform.googleapis.com fail since October 21, 2026. Vertex AI deprecated this model on July 21, 2026, and permanently retired it on the October date. Any subsequent requests targeting this model id now fail.",
+      "text_by": "writer",
+      "title": "deepseek-v3.2-maas stops working",
+      "updated_at": "2026-11-05T02:07:30.386Z"
+    },
+    "gemini-1.0-pro-001": {
+      "migration_guide": "Move to gemini-3.8-flash. The originally recommended upgrade gemini-2.5-flash stopped working on October 20, 2026.",
+      "model": "gemini-1.0-pro-001",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-1.0-pro-001; Release date: February 15, 2024; Retirement date: April 21, 2025; Recommended upgrade: gemini-2.5-flash",
+      "replacement": "Move to gemini-3.8-flash. gemini-2.5-flash, named first, stopped working on 2026-10-20.",
+      "shutdown_on": "2025-04-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Calls to model gemini-1.0-pro-001 fail since April 21, 2025. The model reached its retirement date on that day and is no longer available on aiplatform.googleapis.com.",
+      "text_by": "writer",
+      "title": "gemini-1.0-pro-001 stops working",
+      "updated_at": "2026-11-07T02:34:10.883Z"
+    },
+    "gemini-1.0-pro-002": {
+      "migration_guide": "Move to gemini-3.8-flash. The originally recommended upgrade, gemini-2.5-flash, stopped working on October 20, 2026.",
+      "model": "gemini-1.0-pro-002",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-1.0-pro-002; Release date: April 9, 2024; Retirement date: April 21, 2025; Recommended upgrade: gemini-2.5-flash",
+      "replacement": "Move to gemini-3.8-flash. gemini-2.5-flash, named first, stopped working on 2026-10-20.",
+      "shutdown_on": "2025-04-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "On April 21, 2025, model gemini-1.0-pro-002 was retired on Vertex AI. Calls specifying this model ID have failed since that date. The retirement affects all requests targeting model gemini-1.0-pro-002 at aiplatform.googleapis.com.",
+      "text_by": "writer",
+      "title": "gemini-1.0-pro-002 stops working",
+      "updated_at": "2026-11-07T02:34:11.826Z"
+    },
+    "gemini-1.0-pro-vision-001": {
+      "migration_guide": "Move to gemini-3.8-flash instead. While gemini-2.5-flash was initially recommended, it stopped working on October 20, 2026.",
+      "model": "gemini-1.0-pro-vision-001",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-1.0-pro-vision-001; Release date: February 15, 2024; Retirement date: April 21, 2025; Recommended upgrade: gemini-2.5-flash",
+      "replacement": "Move to gemini-3.8-flash. gemini-2.5-flash, named first, stopped working on 2026-10-20.",
+      "shutdown_on": "2025-04-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Model gemini-1.0-pro-vision-001 was retired on April 21, 2025. Calls using model gemini-1.0-pro-vision-001 fail since that date. The retirement affects all requests targeting this specific model identifier on Vertex AI.",
+      "text_by": "writer",
+      "title": "gemini-1.0-pro-vision-001 stops working",
+      "updated_at": "2026-11-07T02:34:14.742Z"
+    },
+    "gemini-1.5-flash-001": {
+      "migration_guide": "Move to gemini-3.8-flash. The initially recommended upgrade, gemini-2.5-flash-lite, stopped working on October 20, 2026.",
+      "model": "gemini-1.5-flash-001",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-1.5-flash-001; Release date: May 24, 2024; Retirement date: May 24, 2025; Recommended upgrade: gemini-2.5-flash-lite",
+      "replacement": "Move to gemini-3.8-flash. gemini-2.5-flash-lite, named first, stopped working on 2026-10-20.",
+      "shutdown_on": "2025-05-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "On May 24, 2025, model gemini-1.5-flash-001 was retired on aiplatform.googleapis.com. Requests sent to this model fail since that date. The retirement affects all callers using the gemini-1.5-flash-001 model ID.",
+      "text_by": "writer",
+      "title": "gemini-1.5-flash-001 stops working",
+      "updated_at": "2026-11-07T02:33:49.575Z"
+    },
+    "gemini-1.5-flash-002": {
+      "migration_guide": "Move to gemini-3.8-flash. The originally recommended replacement, gemini-2.5-flash-lite, stopped working on October 20, 2026.",
+      "model": "gemini-1.5-flash-002",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-1.5-flash-002; Release date: September 24, 2024; Retirement date: September 24, 2025; Recommended upgrade: gemini-2.5-flash-lite",
+      "replacement": "Move to gemini-3.8-flash. gemini-2.5-flash-lite, named first, stopped working on 2026-10-20.",
+      "shutdown_on": "2025-09-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "On September 24, 2025, model gemini-1.5-flash-002 was retired on Vertex AI. Calls to model gemini-1.5-flash-002 fail since that day.",
+      "text_by": "writer",
+      "title": "gemini-1.5-flash-002 stops working",
+      "updated_at": "2026-11-06T22:33:56.737Z"
+    },
+    "gemini-1.5-pro-001": {
+      "migration_guide": "Move to gemini-3.8-flash. The originally recommended upgrade, gemini-2.5-flash, stopped working on October 20, 2026.",
+      "model": "gemini-1.5-pro-001",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-1.5-pro-001; Release date: May 24, 2024; Retirement date: May 24, 2025; Recommended upgrade: gemini-2.5-flash",
+      "replacement": "Move to gemini-3.8-flash. gemini-2.5-flash, named first, stopped working on 2026-10-20.",
+      "shutdown_on": "2025-05-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Google retired model gemini-1.5-pro-001 on May 24, 2025. Calls using model gemini-1.5-pro-001 fail since that date. The retirement affects all requests specifying this model identifier.",
+      "text_by": "writer",
+      "title": "gemini-1.5-pro-001 stops working",
+      "updated_at": "2026-11-07T02:33:46.558Z"
+    },
+    "gemini-1.5-pro-002": {
+      "migration_guide": "Move to gemini-3.8-flash. The earlier recommendation gemini-2.5-flash stopped working on October 20, 2026.",
+      "model": "gemini-1.5-pro-002",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-1.5-pro-002; Release date: September 24, 2024; Retirement date: September 24, 2025; Recommended upgrade: gemini-2.5-flash",
+      "replacement": "Move to gemini-3.8-flash. gemini-2.5-flash, named first, stopped working on 2026-10-20.",
+      "shutdown_on": "2025-09-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "The gemini-1.5-pro-002 model was retired on September 24, 2025. Calls using model gemini-1.5-pro-002 fail since that date. The provider does not redirect these requests to a newer model.",
+      "text_by": "writer",
+      "title": "gemini-1.5-pro-002 stops working",
+      "updated_at": "2026-11-06T22:33:58.140Z"
+    },
+    "gemini-2.0-flash": {
+      "migration_guide": "Move to gemini-3.5-flash-lite, which is recommended by Google.",
+      "model": "gemini-2.0-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-2.0-flash; Release date: February 5, 2025; Retirement date: June 1, 2026; Recommended upgrade: gemini-3.5-flash-lite",
+      "replacement": "Move to gemini-3.5-flash-lite, recommended by Google.",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Calls to model gemini-2.0-flash fail since June 1, 2026. Vertex AI retired the model on that day, and subsequent requests directed to it return errors rather than responses.",
+      "text_by": "writer",
+      "title": "gemini-2.0-flash stops working",
+      "updated_at": "2026-11-06T05:50:17.893Z"
+    },
+    "gemini-2.0-flash-2": {
+      "announced_on": "2026-06-01",
+      "migration_guide": "Use Gemini 3.1 Flash-Lite, Gemma 4, or more recent Gemini releases instead.",
+      "model": "Gemini 2.0 Flash",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:31:57.148Z",
+      "quote": "Gemini 2.0 Flash and 2.0 Flash-Lite are discontinued and are no longer available. This includes both model serving and Provisioned Throughput. Use Gemini 3.1 Flash-Lite, Gemma 4, or more recent Gemini releases.",
+      "replacement": "Use Gemini 3.1 Flash-Lite, Gemma 4, or more recent Gemini releases.",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+      },
+      "summary": "On June 1, 2026, Gemini 2.0 Flash was discontinued and became unavailable. This change affects calls to model Gemini 2.0 Flash, covering both model serving and Provisioned Throughput. Calls to this model now fail.",
+      "text_by": "writer",
+      "title": "Gemini 2.0 Flash is discontinued",
+      "updated_at": "2026-11-02T23:27:25.062Z"
+    },
+    "gemini-2.0-flash-image-generation-preview": {
+      "announced_on": "2026-02-17",
+      "migration_guide": "Update your model endpoints to gemini-2.5-flash-image to avoid service disruption.",
+      "model": "gemini-2.0-flash-image-generation-preview",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:42:58.131Z",
+      "quote": "| `gemini-2.0-flash-image-generation-preview` | `gemini-2.5-flash-image` |",
+      "replacement": "We recommend updating your model endpoints before March 19, 2026, to avoid service disruption.",
+      "shutdown_on": "2026-03-19",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "On March 19, 2026, the model gemini-2.0-flash-image-generation-preview was retired. Calls targeting this model fail since that date. The deprecation was announced on February 17, 2026.",
+      "text_by": "writer",
+      "title": "gemini-2.0-flash-image-generation-preview is deprecated",
+      "updated_at": "2026-11-06T14:02:25.949Z"
+    },
+    "gemini-2.0-flash-lite": {
+      "migration_guide": "Move to gemini-3.5-flash-lite, which is recommended by Google.",
+      "model": "gemini-2.0-flash-lite",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-2.0-flash-lite; Release date: February 25, 2025; Retirement date: June 1, 2026; Recommended upgrade: gemini-3.5-flash-lite",
+      "replacement": "Move to gemini-3.5-flash-lite, recommended by Google.",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "On June 1, 2026, Vertex AI retired model gemini-2.0-flash-lite. Requests sent to this model fail since that date. The change affects all calls targeting the model gemini-2.0-flash-lite identifier.",
+      "text_by": "writer",
+      "title": "gemini-2.0-flash-lite stops working",
+      "updated_at": "2026-11-06T05:50:19.727Z"
+    },
+    "gemini-2.0-flash-lite-2": {
+      "announced_on": "2026-06-01",
+      "migration_guide": "Use Gemini 3.1 Flash-Lite, Gemma 4, or more recent Gemini releases.",
+      "model": "Gemini 2.0 Flash-Lite",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:31:57.148Z",
+      "quote": "Gemini 2.0 Flash and 2.0 Flash-Lite are discontinued and are no longer available. This includes both model serving and Provisioned Throughput. Use Gemini 3.1 Flash-Lite, Gemma 4, or more recent Gemini releases.",
+      "replacement": "Use Gemini 3.1 Flash-Lite, Gemma 4, or more recent Gemini releases.",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+      },
+      "summary": "On June 1, 2026, Vertex AI discontinued Gemini 2.0 Flash-Lite. This retirement affects calls to model Gemini 2.0 Flash-Lite across both model serving and Provisioned Throughput. Calls using this model fail because it is no longer available.",
+      "text_by": "writer",
+      "title": "Gemini 2.0 Flash-Lite is discontinued",
+      "updated_at": "2026-11-02T23:27:25.631Z"
+    },
+    "gemini-2.5-flash": {
+      "migration_guide": "Move to gemini-3.8-flash or gemini-3.5-flash-lite as recommended by Google.",
+      "model": "gemini-2.5-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-2.5-flash; Release date: June 17, 2025; Retirement date: October 20, 2026; Replacement model ID: gemini-3.8-flash or gemini-3.5-flash-lite",
+      "replacement": "Move to gemini-3.8-flash or gemini-3.5-flash-lite, recommended by Google.",
+      "shutdown_on": "2026-10-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "The gemini-2.5-flash model was retired on October 20, 2026. Calls targeting model gemini-2.5-flash fail since that day. Google reached the retirement date after releasing the model on June 17, 2025.",
+      "text_by": "writer",
+      "title": "gemini-2.5-flash stops working",
+      "updated_at": "2026-11-05T03:07:28.503Z"
+    },
+    "gemini-2.5-flash-image": {
+      "migration_guide": "Move to gemini-3.1-flash-lite-image, recommended by Google.",
+      "model": "gemini-2.5-flash-image",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-2.5-flash-image; Release date: October 2, 2025; Retirement date: March 15, 2027; Replacement model ID: gemini-3.1-flash-lite-image",
+      "replacement": "Move to gemini-3.1-flash-lite-image, recommended by Google.",
+      "shutdown_on": "2027-03-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "On March 15, 2027, the gemini-2.5-flash-image model will be retired. Calls using model gemini-2.5-flash-image will fail after this date.",
+      "text_by": "writer",
+      "title": "gemini-2.5-flash-image stops working",
+      "updated_at": "2026-11-04T06:15:20.680Z"
+    },
+    "gemini-2.5-flash-lite": {
+      "migration_guide": "Move to gemini-3.8-flash, gemini-3.5-flash-lite, or Gemma 4, as recommended by Google.",
+      "model": "gemini-2.5-flash-lite",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-2.5-flash-lite; Release date: July 22, 2025; Retirement date: October 20, 2026; Replacement model ID: gemini-3.8-flash or gemini-3.5-flash-lite or Gemma 4",
+      "replacement": "Move to gemini-3.8-flash or gemini-3.5-flash-lite or Gemma 4, recommended by Google.",
+      "shutdown_on": "2026-10-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Vertex AI retired model gemini-2.5-flash-lite on October 20, 2026. Calls to model gemini-2.5-flash-lite fail since that date.",
+      "text_by": "writer",
+      "title": "gemini-2.5-flash-lite stops working",
+      "updated_at": "2026-11-05T03:07:27.985Z"
+    },
+    "gemini-2.5-flash-lite-preview-09-2025": {
+      "announced_on": "2026-07-09",
+      "migration_guide": "See Migrate to the latest Google models for information on how to migrate your project.",
+      "model": "gemini-2.5-flash-lite-preview-09-2025",
+      "outcome": "fails",
+      "published_at": "2026-11-05T16:54:41.031Z",
+      "quote": "The following preview model endpoints have been retired and are no longer accessible:\n\n- gemini-2.5-flash-lite-preview-09-2025\n- gemini-2.5-flash-preview-05-2025\n- gemini-3.1-flash-lite-preview",
+      "replacement": "See Migrate to the latest Google models for information on how to migrate your project.",
+      "shutdown_on": "2026-07-09",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+      },
+      "summary": "On July 9, 2026, Vertex AI retired model gemini-2.5-flash-lite-preview-09-2025. The endpoint is no longer accessible, and requests sent to this model fail since that day. This change affects any calls targeting the preview model identifier.",
+      "text_by": "writer",
+      "title": "gemini-2.5-flash-lite-preview-09-2025 stops working",
+      "updated_at": "2026-11-06T00:50:11.865Z"
+    },
+    "gemini-2.5-flash-preview-04-17": {
+      "announced_on": "2025-06-17",
+      "model": "gemini-2.5-flash-preview-04-17",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Preview endpoint availability and removal: All existing Gemini 2.5 Flash and Pro preview endpoints (listed below) will continue to be available with their current preview pricing until July 15, 2025. After this date, these preview endpoints will be shut down.",
+      "shutdown_on": "2025-07-15",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "gemini-2.5-flash-preview-04-17 stops working",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "gemini-2.5-flash-preview-05-20": {
+      "announced_on": "2025-06-17",
+      "model": "gemini-2.5-flash-preview-05-20",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Preview endpoint availability and removal: All existing Gemini 2.5 Flash and Pro preview endpoints (listed below) will continue to be available with their current preview pricing until July 15, 2025. After this date, these preview endpoints will be shut down.",
+      "shutdown_on": "2025-07-15",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "gemini-2.5-flash-preview-05-20 stops working",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "gemini-2.5-flash-preview-05-2025": {
+      "announced_on": "2026-07-09",
+      "migration_guide": "See Migrate to the latest Google models for information on how to migrate your project.",
+      "model": "gemini-2.5-flash-preview-05-2025",
+      "outcome": "fails",
+      "published_at": "2026-11-05T16:54:41.031Z",
+      "quote": "The following preview model endpoints have been retired and are no longer accessible:\n\n- gemini-2.5-flash-lite-preview-09-2025\n- gemini-2.5-flash-preview-05-2025\n- gemini-3.1-flash-lite-preview",
+      "replacement": "See Migrate to the latest Google models for information on how to migrate your project.",
+      "shutdown_on": "2026-07-09",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+      },
+      "summary": "On July 9, 2026, Vertex AI retired model gemini-2.5-flash-preview-05-2025. Calls targeting this model are no longer accessible and fail since that day.",
+      "text_by": "writer",
+      "title": "gemini-2.5-flash-preview-05-2025 stops working",
+      "updated_at": "2026-11-06T00:50:09.609Z"
+    },
+    "gemini-2.5-pro": {
+      "migration_guide": "Move to gemini-3.8-flash or gemini-3.5-flash, as recommended by Google.",
+      "model": "gemini-2.5-pro",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-2.5-pro; Release date: June 17, 2025; Retirement date: October 20, 2026; Replacement model ID: gemini-3.8-flash or gemini-3.5-flash",
+      "replacement": "Move to gemini-3.8-flash or gemini-3.5-flash, recommended by Google.",
+      "shutdown_on": "2026-10-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Model gemini-2.5-pro reached its retirement date on October 20, 2026. Calls to model gemini-2.5-pro fail since that day.",
+      "text_by": "writer",
+      "title": "gemini-2.5-pro stops working",
+      "updated_at": "2026-11-05T03:07:28.079Z"
+    },
+    "gemini-2.5-pro-preview-05-06": {
+      "announced_on": "2025-06-17",
+      "model": "gemini-2.5-pro-preview-05-06",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Preview endpoint availability and removal: All existing Gemini 2.5 Flash and Pro preview endpoints (listed below) will continue to be available with their current preview pricing until July 15, 2025. After this date, these preview endpoints will be shut down.",
+      "shutdown_on": "2025-07-15",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "gemini-2.5-pro-preview-05-06 stops working",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "gemini-2.5-pro-preview-06-05": {
+      "announced_on": "2025-06-17",
+      "model": "gemini-2.5-pro-preview-06-05",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Preview endpoint availability and removal: All existing Gemini 2.5 Flash and Pro preview endpoints (listed below) will continue to be available with their current preview pricing until July 15, 2025. After this date, these preview endpoints will be shut down.",
+      "shutdown_on": "2025-07-15",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "gemini-2.5-pro-preview-06-05 stops working",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "gemini-3-pro-image-preview": {
+      "announced_on": "2026-07-17",
+      "migration_guide": "Update your code to use either gemini-3.1-flash-image or gemini-3-flash-image instead.",
+      "model": "gemini-3-pro-image-preview",
+      "outcome": "fails",
+      "published_at": "2026-11-05T16:54:41.031Z",
+      "quote": "The Nano Banana preview models gemini-3.1-flash-image-preview and gemini-3-pro-image-preview have been retired and are no longer accessible.",
+      "replacement": "Update your code to use either gemini-3.1-flash-image or gemini-3-flash-image instead.",
+      "shutdown_on": "2026-07-17",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+      },
+      "summary": "On July 17, 2026, the model gemini-3-pro-image-preview was retired. Calls targeting this model fail and are no longer accessible. The change took effect immediately upon announcement.",
+      "text_by": "writer",
+      "title": "gemini-3-pro-image-preview stops working",
+      "updated_at": "2026-11-05T23:50:09.915Z"
+    },
+    "gemini-3.1-flash-image-preview": {
+      "announced_on": "2026-07-17",
+      "migration_guide": "Update your code to use either gemini-3.1-flash-image or gemini-3-flash-image instead.",
+      "model": "gemini-3.1-flash-image-preview",
+      "outcome": "fails",
+      "published_at": "2026-11-05T16:54:41.031Z",
+      "quote": "The Nano Banana preview models gemini-3.1-flash-image-preview and gemini-3-pro-image-preview have been retired and are no longer accessible.",
+      "replacement": "Update your code to use either gemini-3.1-flash-image or gemini-3-flash-image instead.",
+      "shutdown_on": "2026-07-17",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+      },
+      "summary": "On July 17, 2026, the model gemini-3.1-flash-image-preview was retired and is no longer accessible. Requests sent to this model fail since that date.",
+      "text_by": "writer",
+      "title": "gemini-3.1-flash-image-preview stops working",
+      "updated_at": "2026-11-05T23:50:09.415Z"
+    },
+    "gemini-3.1-flash-lite-preview": {
+      "announced_on": "2026-07-09",
+      "migration_guide": "Consult the documentation to migrate your project to the latest Google models.",
+      "model": "gemini-3.1-flash-lite-preview",
+      "outcome": "fails",
+      "published_at": "2026-11-05T16:54:41.031Z",
+      "quote": "The following preview model endpoints have been retired and are no longer accessible:\n\n- gemini-2.5-flash-lite-preview-09-2025\n- gemini-2.5-flash-preview-05-2025\n- gemini-3.1-flash-lite-preview",
+      "replacement": "See Migrate to the latest Google models for information on how to migrate your project.",
+      "shutdown_on": "2026-07-09",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+      },
+      "summary": "Calls to model gemini-3.1-flash-lite-preview fail since July 9, 2026. On that date, Vertex AI retired the preview model endpoint, making it no longer accessible.",
+      "text_by": "writer",
+      "title": "gemini-3.1-flash-lite-preview stops working",
+      "updated_at": "2026-11-06T00:50:11.548Z"
+    },
+    "gemini-3.6-flash": {
+      "migration_guide": "Move to gemini-4-hydrogen, which is recommended by Google as the replacement model ID.",
+      "model": "gemini-3.6-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-3.6-flash; Release date: July 21, 2026; Retirement date: January 28, 2027; Replacement model ID: gemini-4-hydrogen",
+      "replacement": "Move to gemini-4-hydrogen, recommended by Google.",
+      "shutdown_on": "2027-01-28",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "On January 28, 2027, model gemini-3.6-flash reaches its retirement date and stops working. Calls targeting model gemini-3.6-flash will fail after this date. Requests will no longer be served once the model is retired.",
+      "text_by": "writer",
+      "title": "gemini-3.6-flash stops working",
+      "updated_at": "2026-11-21T19:48:38.506Z"
+    },
+    "gemini-3.7-flash": {
+      "migration_guide": "Move to the replacement model gemini-4-hydrogen, as recommended by Google.",
+      "model": "gemini-3.7-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-3.7-flash; Release date: August 13, 2026; Retirement date: January 28, 2027; Replacement model ID: gemini-4-hydrogen",
+      "replacement": "Move to gemini-4-hydrogen, recommended by Google.",
+      "shutdown_on": "2027-01-28",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "On January 28, 2027, model gemini-3.7-flash will be retired on Vertex AI. Calls using model gemini-3.7-flash will fail after that date.",
+      "text_by": "writer",
+      "title": "gemini-3.7-flash stops working",
+      "updated_at": "2026-11-21T19:48:44.704Z"
+    },
+    "gemini-live-2.5-flash-native-audio": {
+      "migration_guide": "Move to gemini-3.8-live, recommended by Google.",
+      "model": "gemini-live-2.5-flash-native-audio",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: gemini-live-2.5-flash-native-audio; Release date: December 12, 2025; Retirement date: December 13, 2026; Replacement model ID: gemini-3.8-live",
+      "replacement": "Move to gemini-3.8-live, recommended by Google.",
+      "shutdown_on": "2026-12-13",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "On December 13, 2026, the model gemini-live-2.5-flash-native-audio will be retired. Calls targeting this model after that day will fail. Vertex AI will no longer serve requests sent to this model identifier.",
+      "text_by": "writer",
+      "title": "gemini-live-2.5-flash-native-audio stops working",
+      "updated_at": "2026-11-04T06:15:13.522Z"
+    },
+    "glm-4.7-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Self-deploy GLM 4.7 on Model Garden as the replacement.",
+      "model": "glm-4.7-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: glm-4.7-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy GLM 4.7 on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy GLM 4.7 on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "Google retired model glm-4.7-maas on October 21, 2026, following its deprecation on July 21, 2026. Calls targeting this model fail since that date. The retirement affects requests made to aiplatform.googleapis.com using this specific model identifier.",
+      "text_by": "writer",
+      "title": "glm-4.7-maas stops working",
+      "updated_at": "2026-11-05T02:07:33.326Z"
+    },
+    "glm-5-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Google recommends to self-deploy GLM 5 on Model Garden as the replacement.",
+      "model": "glm-5-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: glm-5-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy GLM 5 on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy GLM 5 on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "Google retired model glm-5-maas on October 21, 2026, following its deprecation on July 21, 2026. Calls to model glm-5-maas fail since that day. This shutdown directly affects any requests sent to this specific model.",
+      "text_by": "writer",
+      "title": "glm-5-maas stops working",
+      "updated_at": "2026-11-05T02:07:36.640Z"
+    },
+    "gpt-oss-20b-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "To replace it, choose the option to Self-deploy GPT OSS on Model Garden.",
+      "model": "gpt-oss-20b-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: gpt-oss-20b-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy GPT OSS on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy GPT OSS on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "On October 21, 2026, model gpt-oss-20b-maas was retired on Vertex AI. Calls to this model fail since that date, following its deprecation on July 21, 2026.",
+      "text_by": "writer",
+      "title": "gpt-oss-20b-maas stops working",
+      "updated_at": "2026-11-05T02:07:37.192Z"
+    },
+    "imagegeneration-002": {
+      "announced_on": "2025-06-24",
+      "migration_guide": "Migrate to Imagen 3 instead.",
+      "model": "imagegeneration@002",
+      "outcome": "fails",
+      "published_at": "2026-10-29T19:29:55.482Z",
+      "quote": "- Imagen 1 model imagegeneration@002",
+      "replacement": "For more information, see Migrate to Imagen 3.",
+      "shutdown_on": "2025-09-24",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+      },
+      "summary": "On September 24, 2025, model imagegeneration@002 stopped working on Vertex AI. Calls targeting model imagegeneration@002 fail since that date. The retirement was announced on June 24, 2025.",
+      "text_by": "writer",
+      "title": "imagegeneration@002 stops working",
+      "updated_at": "2026-11-06T22:34:00.837Z"
+    },
+    "imagegeneration-005": {
+      "announced_on": "2025-06-24",
+      "migration_guide": "Migrate to Imagen 3 to replace the retired model.",
+      "model": "imagegeneration@005",
+      "outcome": "fails",
+      "published_at": "2026-10-29T19:29:55.482Z",
+      "quote": "- Imagen 2 models imagegeneration@005 and imagegeneration@006",
+      "replacement": "For more information, see Migrate to Imagen 3.",
+      "shutdown_on": "2025-09-24",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+      },
+      "summary": "On September 24, 2025, model imagegeneration@005 was retired on Vertex AI. Requests targeting this model fail since that date. The retirement affected the Imagen 2 model imagegeneration@005 hosted at us-central1-aiplatform.googleapis.com.",
+      "text_by": "writer",
+      "title": "imagegeneration@005 stops working",
+      "updated_at": "2026-11-06T22:33:58.860Z"
+    },
+    "imagegeneration-006": {
+      "announced_on": "2025-06-24",
+      "migration_guide": "Migrate your workloads to Imagen 3 instead.",
+      "model": "imagegeneration@006",
+      "outcome": "fails",
+      "published_at": "2026-10-29T19:29:55.482Z",
+      "quote": "- Imagen 2 models imagegeneration@005 and imagegeneration@006",
+      "replacement": "For more information, see Migrate to Imagen 3.",
+      "shutdown_on": "2025-09-24",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+      },
+      "summary": "On September 24, 2025, model imagegeneration@006 was retired. API calls targeting this model fail since that date. The retirement follows an announcement made on June 24, 2025.",
+      "text_by": "writer",
+      "title": "imagegeneration@006 stops working",
+      "updated_at": "2026-11-06T22:33:59.118Z"
+    },
+    "imagen-3.0-capability-002": {
+      "announced_on": "2026-03-24",
+      "migration_guide": "Update your model endpoints to use gemini-2.5-flash-image instead of imagen-3.0-capability-002 to avoid service disruption.",
+      "model": "imagen-3.0-capability-002",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:42:58.131Z",
+      "quote": "| `imagen-3.0-capability-002` | `gemini-2.5-flash-image` |",
+      "replacement": "We recommend updating your model endpoints before June 30, 2026, to avoid service disruption.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "Vertex AI retired the model imagen-3.0-capability-002 on June 30, 2026. Calls specifying model imagen-3.0-capability-002 fail since that day. The deprecation was originally announced on March 24, 2026.",
+      "text_by": "writer",
+      "title": "imagen-3.0-capability-002 is deprecated",
+      "updated_at": "2026-11-06T02:50:02.217Z"
+    },
+    "imagen-3.0-fast-generate-001": {
+      "announced_on": "2026-03-24",
+      "migration_guide": "Update your model endpoints before June 30, 2026, using gemini-2.5-flash-image instead to avoid service disruption.",
+      "model": "imagen-3.0-fast-generate-001",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "imagen-3.0-fast-generate-001 | gemini-2.5-flash-image |",
+      "replacement": "We recommend updating your model endpoints before June 30, 2026, to avoid service disruption.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "Google deprecated the model imagen-3.0-fast-generate-001 on March 24, 2026, without a shutdown date. Calls targeting this model are set to fail once the retirement takes effect. This change affects any request relying on model imagen-3.0-fast-generate-001.",
+      "text_by": "writer",
+      "title": "imagen-3.0-fast-generate-001 is deprecated",
+      "updated_at": "2026-10-26T23:37:31.867Z"
+    },
+    "imagen-3.0-generate-001": {
+      "migration_guide": "Move to gemini-3.1-flash-lite-image. The earlier recommended upgrade, gemini-2.5-flash-image, stops working on March 15, 2027.",
+      "model": "imagen-3.0-generate-001",
+      "outcome": "fails",
+      "published_at": "2026-10-23T21:51:08.034Z",
+      "quote": "Model ID: imagen-3.0-generate-001; Release date: December 10, 2024; Retirement date: June 30, 2026; Recommended upgrade: gemini-2.5-flash-image",
+      "replacement": "Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on 2027-03-15.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "The model imagen-3.0-generate-001 was retired on June 30, 2026. Any calls targeting model imagen-3.0-generate-001 fail after that date.",
+      "text_by": "writer",
+      "title": "imagen-3.0-generate-001 stops working",
+      "updated_at": "2026-11-06T02:49:58.281Z"
+    },
+    "imagen-3.0-generate-002": {
+      "migration_guide": "Move to gemini-3.1-flash-lite-image. The model gemini-2.5-flash-image was named first as an upgrade, but it stops working on March 15, 2027.",
+      "model": "imagen-3.0-generate-002",
+      "outcome": "fails",
+      "published_at": "2026-10-23T21:51:08.034Z",
+      "quote": "Model ID: imagen-3.0-generate-002; Release date: January 29, 2025; Retirement date: June 30, 2026; Recommended upgrade: gemini-2.5-flash-image",
+      "replacement": "Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on 2027-03-15.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Model imagen-3.0-generate-002 was retired on June 30, 2026. Requests to model imagen-3.0-generate-002 fail since that day.",
+      "text_by": "writer",
+      "title": "imagen-3.0-generate-002 stops working",
+      "updated_at": "2026-11-06T02:50:00.330Z"
+    },
+    "imagen-4.0-fast-generate-001": {
+      "announced_on": "2026-03-24",
+      "migration_guide": "Update your model endpoints to gemini-2.5-flash-image to avoid service disruption.",
+      "model": "imagen-4.0-fast-generate-001",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:42:58.131Z",
+      "quote": "| `imagen-4.0-fast-generate-001` | `gemini-2.5-flash-image` |",
+      "replacement": "We recommend updating your model endpoints before June 30, 2026, to avoid service disruption.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "On June 30, 2026, the model imagen-4.0-fast-generate-001 was retired on Vertex AI. Calls to model imagen-4.0-fast-generate-001 fail since that day. This retirement was announced on March 24, 2026.",
+      "text_by": "writer",
+      "title": "imagen-4.0-fast-generate-001 is deprecated",
+      "updated_at": "2026-11-06T02:50:02.849Z"
+    },
+    "imagen-4.0-fast-generate-preview-05-20": {
+      "announced_on": "2026-02-17",
+      "migration_guide": "Update your model endpoints to use imagen-4.0-generate-001 or gemini-2.5-flash-image.",
+      "model": "imagen-4.0-fast-generate-preview-05-20",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:42:58.131Z",
+      "quote": "| `imagen-4.0-fast-generate-preview-05-20` | `imagen-4.0-generate-001` or `gemini-2.5-flash-image` |",
+      "replacement": "We recommend updating your model endpoints before March 19, 2026, to avoid service disruption.",
+      "shutdown_on": "2026-03-19",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "On March 19, 2026, the model imagen-4.0-fast-generate-preview-05-20 was retired. Requests targeting this model fail since that day. The deprecation was initially announced on February 17, 2026.",
+      "text_by": "writer",
+      "title": "imagen-4.0-fast-generate-preview-05-20 is deprecated",
+      "updated_at": "2026-11-06T14:02:27.151Z"
+    },
+    "imagen-4.0-fast-generate-preview-06-06": {
+      "announced_on": "2025-10-14",
+      "migration_guide": "Migrate workflows that rely on the preview model to the generally available model imagen-4.0-fast-generate-001.",
+      "model": "imagen-4.0-fast-generate-preview-06-06",
+      "outcome": "fails",
+      "published_at": "2026-10-29T19:29:55.482Z",
+      "quote": "imagen-4.0-fast-generate-preview-06-06",
+      "replacement": "To avoid service disruption, migrate all workflows that use Imagen 4 preview models before\nNovember 30, 2025, 2025, to the following Imagen 4 Generally\nAvailable models: imagen-4.0-fast-generate-001",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+      },
+      "summary": "Calls to model imagen-4.0-fast-generate-preview-06-06 fail since November 30, 2025. The preview model was retired on that date and no longer processes requests.",
+      "text_by": "writer",
+      "title": "imagen-4.0-fast-generate-preview-06-06 stops working",
+      "updated_at": "2026-11-06T19:02:18.216Z"
+    },
+    "imagen-4.0-generate-001": {
+      "migration_guide": "Move to gemini-3.1-flash-lite-image. The earlier recommended upgrade, gemini-2.5-flash-image, stops working on March 15, 2027.",
+      "model": "imagen-4.0-generate-001",
+      "outcome": "fails",
+      "published_at": "2026-10-23T21:51:08.034Z",
+      "quote": "Model ID: imagen-4.0-generate-001; Release date: August 14, 2025; Retirement date: June 30, 2026; Recommended upgrade: gemini-2.5-flash-image",
+      "replacement": "Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on 2027-03-15.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Vertex AI retired model imagen-4.0-generate-001 on June 30, 2026. Calls specifying this model fail since that date. The change affects all requests targeting the retired model identifier.",
+      "text_by": "writer",
+      "title": "imagen-4.0-generate-001 stops working",
+      "updated_at": "2026-11-06T02:49:58.128Z"
+    },
+    "imagen-4.0-generate-preview-05-20": {
+      "announced_on": "2026-02-17",
+      "migration_guide": "Update your model endpoints to use imagen-4.0-generate-001 or gemini-2.5-flash-image instead.",
+      "model": "imagen-4.0-generate-preview-05-20",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:42:58.131Z",
+      "quote": "| `imagen-4.0-generate-preview-05-20` | `imagen-4.0-generate-001` or `gemini-2.5-flash-image` |",
+      "replacement": "We recommend updating your model endpoints before March 19, 2026, to avoid service disruption.",
+      "shutdown_on": "2026-03-19",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "Vertex AI retired the model imagen-4.0-generate-preview-05-20 on March 19, 2026. Calls to this model fail since that date. The deprecation was initially announced on February 17, 2026.",
+      "text_by": "writer",
+      "title": "imagen-4.0-generate-preview-05-20 is deprecated",
+      "updated_at": "2026-11-06T14:02:25.537Z"
+    },
+    "imagen-4.0-generate-preview-06-06": {
+      "announced_on": "2025-10-14",
+      "migration_guide": "Migrate all workflows to the Generally Available model imagen-4.0-generate-001.",
+      "model": "imagen-4.0-generate-preview-06-06",
+      "outcome": "fails",
+      "published_at": "2026-10-29T19:29:55.482Z",
+      "quote": "The following Imagen 4 preview models will be removed on\nNovember 30, 2025:\nimagen-4.0-generate-preview-06-06",
+      "replacement": "To avoid service disruption, migrate all workflows that use Imagen 4 preview models before\nNovember 30, 2025, 2025, to the following Imagen 4 Generally\nAvailable models: imagen-4.0-generate-001 ,",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+      },
+      "summary": "Calls to model imagen-4.0-generate-preview-06-06 fail since November 30, 2025. On that date, Vertex AI removed the preview model entirely. Requests targeting this model now fail.",
+      "text_by": "writer",
+      "title": "imagen-4.0-generate-preview-06-06 stops working",
+      "updated_at": "2026-11-06T19:02:16.884Z"
+    },
+    "imagen-4.0-ingredients-preview": {
+      "announced_on": "2026-02-17",
+      "migration_guide": "Update your model endpoints to use gemini-2.5-flash-image instead.",
+      "model": "imagen-4.0-ingredients-preview",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:42:58.131Z",
+      "quote": "| `imagen-4.0-ingredients-preview` | `gemini-2.5-flash-image` |",
+      "replacement": "We recommend updating your model endpoints before March 19, 2026, to avoid service disruption.",
+      "shutdown_on": "2026-03-19",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "On March 19, 2026, the model imagen-4.0-ingredients-preview was retired. Calls targeting model imagen-4.0-ingredients-preview fail since that date. The change took effect following an earlier deprecation announcement on February 17, 2026.",
+      "text_by": "writer",
+      "title": "imagen-4.0-ingredients-preview is deprecated",
+      "updated_at": "2026-11-06T14:02:30.342Z"
+    },
+    "imagen-4.0-ultra-generate-001": {
+      "migration_guide": "Move to gemini-3.1-flash-lite-image. The earlier recommended upgrade, gemini-2.5-flash-image, stops working on March 15, 2027.",
+      "model": "imagen-4.0-ultra-generate-001",
+      "outcome": "fails",
+      "published_at": "2026-10-23T21:51:08.034Z",
+      "quote": "Model ID: imagen-4.0-ultra-generate-001; Release date: August 14, 2025; Retirement date: June 30, 2026; Recommended upgrade: gemini-2.5-flash-image",
+      "replacement": "Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on 2027-03-15.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Vertex AI retired model imagen-4.0-ultra-generate-001 on June 30, 2026. Requests sent to this model fail since that date. The change affects all calls targeting the model imagen-4.0-ultra-generate-001 identifier.",
+      "text_by": "writer",
+      "title": "imagen-4.0-ultra-generate-001 stops working",
+      "updated_at": "2026-11-06T02:50:00.579Z"
+    },
+    "imagen-4.0-ultra-generate-exp-05-20": {
+      "announced_on": "2025-06-11",
+      "model": "imagen-4.0-ultra-generate-exp-05-20",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "To avoid service interruption, migrate from imagen-4.0-ultra-generate-exp-05-20 and imagen-4.0-generate-preview-05-20 before 2025-07-07.",
+      "shutdown_on": "2025-07-07",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "imagen-4.0-ultra-generate-exp-05-20 stops working",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "imagen-4.0-ultra-generate-preview-06-06": {
+      "announced_on": "2025-10-14",
+      "migration_guide": "Migrate workflows that use the preview model to the Generally Available model imagen-4.0-ultra-generate-001.",
+      "model": "imagen-4.0-ultra-generate-preview-06-06",
+      "outcome": "fails",
+      "published_at": "2026-10-29T19:29:55.482Z",
+      "quote": "imagen-4.0-ultra-generate-preview-06-06",
+      "replacement": "To avoid service disruption, migrate all workflows that use Imagen 4 preview models before\nNovember 30, 2025, 2025, to the following Imagen 4 Generally\nAvailable models: imagen-4.0-ultra-generate-001",
+      "shutdown_on": "2025-11-30",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+      },
+      "summary": "On November 30, 2025, model imagen-4.0-ultra-generate-preview-06-06 was retired on Vertex AI. Calls directed to this model fail since that date. The change affects all requests targeting the preview version.",
+      "text_by": "writer",
+      "title": "imagen-4.0-ultra-generate-preview-06-06 stops working",
+      "updated_at": "2026-11-06T19:02:16.772Z"
+    },
+    "imagetext-001": {
+      "announced_on": "2026-03-24",
+      "migration_guide": "Update your model endpoints to use gemini-2.5-flash-image instead.",
+      "model": "imagetext@001",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:42:58.131Z",
+      "quote": "| `imagetext@001` | `gemini-2.5-flash-image` |",
+      "replacement": "We recommend updating your model endpoints before June 30, 2026, to avoid service disruption.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "On June 30, 2026, the model imagetext@001 was retired. Any calls using model imagetext@001 fail since that date. The deprecation was announced on March 24, 2026.",
+      "text_by": "writer",
+      "title": "imagetext@001 is deprecated",
+      "updated_at": "2026-11-06T02:50:02.613Z"
+    },
+    "jamba-1.5-large": {
+      "model": "jamba-1.5-large",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.259Z",
+      "shutdown_on": "2026-02-27",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models"
+      },
+      "title": "jamba-1.5-large stops working",
+      "updated_at": "2026-10-19T18:50:20.259Z"
+    },
+    "jamba-1.5-mini": {
+      "model": "jamba-1.5-mini",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.259Z",
+      "shutdown_on": "2026-02-27",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models"
+      },
+      "title": "jamba-1.5-mini stops working",
+      "updated_at": "2026-10-19T18:50:20.259Z"
+    },
+    "kimi-k2-thinking-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Google recommends to Self-deploy Kimi K2 on Model Garden.",
+      "model": "kimi-k2-thinking-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: kimi-k2-thinking-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Kimi K2 on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy Kimi K2 on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "On October 21, 2026, model kimi-k2-thinking-maas was retired. Calls using this model fail since that date. The deprecation was previously announced on July 21, 2026.",
+      "text_by": "writer",
+      "title": "kimi-k2-thinking-maas stops working",
+      "updated_at": "2026-11-05T02:07:39.114Z"
+    },
+    "llama-3.3-70b-instruct-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Google recommends to self-deploy Llama 3.3 on Model Garden as the alternative.",
+      "model": "llama-3.3-70b-instruct-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: llama-3.3-70b-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Llama 3.3 on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy Llama 3.3 on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "On October 21, 2026, model llama-3.3-70b-instruct-maas was retired on Vertex AI. Calls targeting this model fail since that day. The deprecation was initially announced on July 21, 2026.",
+      "text_by": "writer",
+      "title": "llama-3.3-70b-instruct-maas stops working",
+      "updated_at": "2026-11-05T02:07:38.238Z"
+    },
+    "medlm": {
+      "announced_on": "2025-05-14",
+      "model": "MedLM",
+      "outcome": "fails",
+      "published_at": "2026-10-29T19:29:55.482Z",
+      "quote": "Access to MedLM will no longer be available on or after September 29, 2025.",
+      "shutdown_on": "2025-09-29",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+      },
+      "title": "MedLM stops working",
+      "updated_at": "2026-10-29T19:29:55.482Z"
+    },
+    "meta/llama-3.3-70b-instruct-maas": {
+      "model": "meta/llama-3.3-70b-instruct-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "meta/llama-3.3-70b-instruct-maas is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "minimax-m2-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Google recommends that you self-deploy MiniMax M2 on Model Garden.",
+      "model": "minimax-m2-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: minimax-m2-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy MiniMax M2 on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy MiniMax M2 on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "On October 21, 2026, the model minimax-m2-maas on Vertex AI was retired. Requests targeting model minimax-m2-maas fail since that day. The deprecation was originally announced on July 21, 2026.",
+      "text_by": "writer",
+      "title": "minimax-m2-maas stops working",
+      "updated_at": "2026-11-05T02:07:32.735Z"
+    },
+    "mistral-large-24.07": {
+      "announced_on": "2025-01-30",
+      "model": "Mistral Large (24.07)",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Mistral Large (24.07) and Codestral (24.05) that are offered as a Model as a Service (MaaS) models in Model Garden are deprecated.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "Mistral Large (24.07) is deprecated",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "mistral-nemo": {
+      "announced_on": "2025-06-30",
+      "model": "Mistral Nemo",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:40:48.165Z",
+      "quote": "Mistral Nemo, which is offered as a Model as a Service (MaaS) model in Model Garden, is deprecated.",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "title": "Mistral Nemo is deprecated",
+      "updated_at": "2026-10-23T15:40:48.165Z"
+    },
+    "moonshotai/kimi-k2-thinking-maas": {
+      "model": "moonshotai/kimi-k2-thinking-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "moonshotai/kimi-k2-thinking-maas is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "multilingual-e5-large-instruct-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Google recommends using Self-deploy E5 Text Embedding on Model Garden as the alternative.",
+      "model": "multilingual-e5-large-instruct-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: multilingual-e5-large-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy E5 Text Embedding on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy E5 Text Embedding on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "On October 21, 2026, model multilingual-e5-large-instruct-maas was retired on Vertex AI. Calls to this model fail since that date. The deprecation was previously announced on July 21, 2026.",
+      "text_by": "writer",
+      "title": "multilingual-e5-large-instruct-maas stops working",
+      "updated_at": "2026-11-05T02:07:28.217Z"
+    },
+    "multilingual-e5-small-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Google recommends using Self-deploy E5 Text Embedding on Model Garden as the replacement.",
+      "model": "multilingual-e5-small-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: multilingual-e5-small-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy E5 Text Embedding on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy E5 Text Embedding on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "Vertex AI retired model multilingual-e5-small-maas on October 21, 2026. Calls to this model fail since that date. The deprecation was previously announced on July 21, 2026.",
+      "text_by": "writer",
+      "title": "multilingual-e5-small-maas stops working",
+      "updated_at": "2026-11-05T02:07:28.400Z"
+    },
+    "openai/gpt-oss-20b-maas": {
+      "model": "openai/gpt-oss-20b-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "openai/gpt-oss-20b-maas is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "qwen/qwen3-235b-a22b-instruct-2507-maas": {
+      "model": "qwen/qwen3-235b-a22b-instruct-2507-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "qwen/qwen3-235b-a22b-instruct-2507-maas is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "qwen3-235b-a22b-instruct-2507-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "To replace it, follow the recommended alternative to Self-deploy Qwen3 on Model Garden.",
+      "model": "qwen3-235b-a22b-instruct-2507-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: qwen3-235b-a22b-instruct-2507-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy Qwen3 on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "On October 21, 2026, the model qwen3-235b-a22b-instruct-2507-maas was retired on Vertex AI following its deprecation on July 21, 2026. Requests targeting this model fail since that date. The change affects all calls referencing the qwen3-235b-a22b-instruct-2507-maas identifier on aiplatform.googleapis.com.",
+      "text_by": "writer",
+      "title": "qwen3-235b-a22b-instruct-2507-maas stops working",
+      "updated_at": "2026-11-05T02:07:31.153Z"
+    },
+    "qwen3-coder-480b-a35b-instruct-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Google recommends to Self-deploy Qwen3 Coder on Model Garden.",
+      "model": "qwen3-coder-480b-a35b-instruct-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: qwen3-coder-480b-a35b-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 Coder on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy Qwen3 Coder on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "On October 21, 2026, model qwen3-coder-480b-a35b-instruct-maas was retired. The model was previously deprecated on July 21, 2026. Any calls sent to this model fail since the retirement date.",
+      "text_by": "writer",
+      "title": "qwen3-coder-480b-a35b-instruct-maas stops working",
+      "updated_at": "2026-11-05T02:07:34.085Z"
+    },
+    "qwen3-next-80b-a3b-instruct-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Google recommends to Self-deploy Qwen3 Next on Model Garden.",
+      "model": "qwen3-next-80b-a3b-instruct-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: qwen3-next-80b-a3b-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 Next on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy Qwen3 Next on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "Vertex AI retired model qwen3-next-80b-a3b-instruct-maas on October 21, 2026, following its deprecation on July 21, 2026. Calls using this model now fail.",
+      "text_by": "writer",
+      "title": "qwen3-next-80b-a3b-instruct-maas stops working",
+      "updated_at": "2026-11-05T02:07:30.975Z"
+    },
+    "qwen3-next-80b-a3b-thinking-maas": {
+      "announced_on": "2026-07-21",
+      "migration_guide": "Self-deploy Qwen3 Next on Model Garden as the recommended alternative.",
+      "model": "qwen3-next-80b-a3b-thinking-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:19.169Z",
+      "quote": "Model ID: qwen3-next-80b-a3b-thinking-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 Next on Model Garden",
+      "replacement": "Recommended by Google: Self-deploy Qwen3 Next on Model Garden.",
+      "shutdown_on": "2026-10-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      "summary": "Model qwen3-next-80b-a3b-thinking-maas was retired on October 21, 2026, following its deprecation on July 21, 2026. Calls targeting model qwen3-next-80b-a3b-thinking-maas fail since that day.",
+      "text_by": "writer",
+      "title": "qwen3-next-80b-a3b-thinking-maas stops working",
+      "updated_at": "2026-11-05T02:07:41.257Z"
+    },
+    "text-bison": {
+      "migration_guide": "Move to gemini-3.8-flash instead. The previously recommended gemini-2.5-flash-lite stopped working on October 20, 2026.",
+      "model": "text-bison",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: text-bison; Release date: May 2023; Retirement date: April 21, 2025; Recommended upgrade: gemini-2.5-flash-lite",
+      "replacement": "Move to gemini-3.8-flash. gemini-2.5-flash-lite, named first, stopped working on 2026-10-20.",
+      "shutdown_on": "2025-04-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "The text-bison model was retired on April 21, 2025. Calls using model text-bison fail since that day. Requests sent to this model are no longer processed.",
+      "text_by": "writer",
+      "title": "text-bison stops working",
+      "updated_at": "2026-11-07T02:34:14.280Z"
+    },
+    "text-embedding-004": {
+      "model": "text-embedding-004",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: text-embedding-004; Release date: May 14, 2024; Retirement date: April 1, 2027",
+      "shutdown_on": "2027-04-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "title": "text-embedding-004 stops working",
+      "updated_at": "2026-11-04T05:15:33.844Z"
+    },
+    "text-embedding-005": {
+      "model": "text-embedding-005",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: text-embedding-005; Release date: November 18, 2024; Retirement date: April 1, 2027",
+      "shutdown_on": "2027-04-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "title": "text-embedding-005 stops working",
+      "updated_at": "2026-11-04T05:15:33.844Z"
+    },
+    "text-multilingual-embedding-002": {
+      "model": "text-multilingual-embedding-002",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: text-multilingual-embedding-002; Release date: May 14, 2024; Retirement date: April 1, 2027",
+      "shutdown_on": "2027-04-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "title": "text-multilingual-embedding-002 stops working",
+      "updated_at": "2026-11-04T05:15:33.844Z"
+    },
+    "veo-001-preview-0815": {
+      "announced_on": "2026-03-03",
+      "migration_guide": "Update your model endpoints to veo-2.0-generate-001 to avoid service disruption.",
+      "model": "veo-001-preview-0815",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:42:58.131Z",
+      "quote": "| `veo-001-preview-0815` | `veo-2.0-generate-001` |",
+      "replacement": "We recommend updating your model endpoints before April 2, 2026, to avoid service disruption.",
+      "shutdown_on": "2026-04-02",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "On April 2, 2026, the model veo-001-preview-0815 was retired. Calls targeting model veo-001-preview-0815 fail since that date.",
+      "text_by": "writer",
+      "title": "veo-001-preview-0815 is deprecated",
+      "updated_at": "2026-11-06T13:02:18.429Z"
+    },
+    "veo-2.0-generate-001": {
+      "migration_guide": "Move to veo-3.1-generate-001, which is recommended by Google.",
+      "model": "veo-2.0-generate-001",
+      "outcome": "fails",
+      "published_at": "2026-10-21T20:24:35.739Z",
+      "quote": "Model ID: veo-2.0-generate-001; Release date: May 27, 2025; Retirement date: June 30, 2026; Recommended upgrade: veo-3.1-generate-001",
+      "replacement": "Move to veo-3.1-generate-001, recommended by Google.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "On June 30, 2026, the model veo-2.0-generate-001 was retired on Vertex AI. Any calls targeting model veo-2.0-generate-001 fail since that date.",
+      "text_by": "writer",
+      "title": "veo-2.0-generate-001 stops working",
+      "updated_at": "2026-11-06T01:50:18.624Z"
+    },
+    "veo-2.0-generate-exp": {
+      "announced_on": "2026-03-03",
+      "migration_guide": "Update your model endpoints to use veo-2.0-generate-001 to avoid service disruption.",
+      "model": "veo-2.0-generate-exp",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:42:58.131Z",
+      "quote": "| `veo-2.0-generate-exp` | `veo-2.0-generate-001` |",
+      "replacement": "We recommend updating your model endpoints before April 2, 2026, to avoid service disruption.",
+      "shutdown_on": "2026-04-02",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "Model veo-2.0-generate-exp was retired on April 2, 2026. Calls to this model fail since that date. The change affects any requests directed to model veo-2.0-generate-exp on us-central1-aiplatform.googleapis.com.",
+      "text_by": "writer",
+      "title": "veo-2.0-generate-exp is deprecated",
+      "updated_at": "2026-11-06T13:02:17.815Z"
+    },
+    "veo-3.0-fast-generate-001": {
+      "migration_guide": "Move to veo-3.1-fast-generate-001, which is recommended by Google.",
+      "model": "veo-3.0-fast-generate-001",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: veo-3.0-fast-generate-001; Release date: July 29, 2025; Retirement date: June 30, 2026; Recommended upgrade: veo-3.1-fast-generate-001",
+      "replacement": "Move to veo-3.1-fast-generate-001, recommended by Google.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Model veo-3.0-fast-generate-001 was retired on June 30, 2026. Calls targeting this model fail since that date. The change affects all requests made to model veo-3.0-fast-generate-001 on aiplatform.googleapis.com.",
+      "text_by": "writer",
+      "title": "veo-3.0-fast-generate-001 stops working",
+      "updated_at": "2026-11-06T01:50:17.818Z"
+    },
+    "veo-3.0-generate-001": {
+      "migration_guide": "Move to veo-3.1-generate-001, which is recommended by Google.",
+      "model": "veo-3.0-generate-001",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:17.968Z",
+      "quote": "Model ID: veo-3.0-generate-001; Release date: July 29, 2025; Retirement date: June 30, 2026; Recommended upgrade: veo-3.1-generate-001",
+      "replacement": "Move to veo-3.1-generate-001, recommended by Google.",
+      "shutdown_on": "2026-06-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Model veo-3.0-generate-001 was retired on June 30, 2026. Calls to this model fail since that date. The retirement affects requests targeting aiplatform.googleapis.com that specify model veo-3.0-generate-001.",
+      "text_by": "writer",
+      "title": "veo-3.0-generate-001 stops working",
+      "updated_at": "2026-11-06T01:50:16.422Z"
+    },
+    "veo-3.1-fast-generate-preview": {
+      "announced_on": "2026-03-03",
+      "migration_guide": "Update your model endpoints to veo-3.1-fast-generate-001 to avoid service disruption.",
+      "model": "veo-3.1-fast-generate-preview",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:42:58.131Z",
+      "quote": "| `veo-3.1-fast-generate-preview` | `veo-3.1-fast-generate-001` |",
+      "replacement": "We recommend updating your model endpoints before April 2, 2026, to avoid service disruption.",
+      "shutdown_on": "2026-04-02",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "Model veo-3.1-fast-generate-preview was retired on April 2, 2026. Calls to model veo-3.1-fast-generate-preview fail since that date. The change was announced on March 3, 2026.",
+      "text_by": "writer",
+      "title": "veo-3.1-fast-generate-preview is deprecated",
+      "updated_at": "2026-11-06T13:02:15.166Z"
+    },
+    "veo-3.1-generate-preview": {
+      "announced_on": "2026-03-03",
+      "migration_guide": "Update your model endpoints to veo-3.1-generate-001 to avoid service disruption.",
+      "model": "veo-3.1-generate-preview",
+      "outcome": "fails",
+      "published_at": "2026-11-02T22:42:58.131Z",
+      "quote": "| `veo-3.1-generate-preview` | `veo-3.1-generate-001` |",
+      "replacement": "We recommend updating your model endpoints before April 2, 2026, to avoid service disruption.",
+      "shutdown_on": "2026-04-02",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+      },
+      "summary": "Vertex AI retired model veo-3.1-generate-preview on April 2, 2026. Calls targeting model veo-3.1-generate-preview fail since that date.",
+      "text_by": "writer",
+      "title": "veo-3.1-generate-preview is deprecated",
+      "updated_at": "2026-11-06T13:02:15.962Z"
+    },
+    "xai/grok-4.1-fast-non-reasoning": {
+      "model": "xai/grok-4.1-fast-non-reasoning",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "xai/grok-4.1-fast-non-reasoning is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "xai/grok-4.1-fast-reasoning": {
+      "model": "xai/grok-4.1-fast-reasoning",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "xai/grok-4.1-fast-reasoning is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "zai-org/glm-4.7-maas": {
+      "model": "zai-org/glm-4.7-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "zai-org/glm-4.7-maas is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    },
+    "zai-org/glm-5-maas": {
+      "model": "zai-org/glm-5-maas",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:50:20.608Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      },
+      "title": "zai-org/glm-5-maas is deprecated",
+      "updated_at": "2026-10-19T18:50:20.608Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "aiplatform.googleapis.com",
+    "name": "Vertex AI",
+    "site": "https://googleapis.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+      },
+      {
+        "kind": "discovery",
+        "url": "https://aiplatform.googleapis.com/$discovery/rest?version=v1"
+      },
+      {
+        "kind": "discovery",
+        "url": "https://aiplatform.googleapis.com/$discovery/rest?version=v1beta1"
+      },
+      {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
+      },
+      {
+        "kind": "model_deprecations",
+        "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/partner-models"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#google-vertex"
+      }
+    ]
+  }
+}

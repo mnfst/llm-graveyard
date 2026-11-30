@@ -1,0 +1,16 @@
+model: nvidia/nemotron-3-nano-30b-a3b
+title: nvidia/nemotron-3-nano-30b-a3b stops working
+outcome: fails
+shutdown_on: 2026-10-08
+replacement: Move to nvidia/NVIDIA-Nemotron-3.5-Lightning, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model nvidia/nemotron-3-nano-30b-a3b on October 8, 2026. Calls specifying
+  this model fail since that date. Requests sent to api.deepinfra.com referencing this identifier
+  are no longer served.
+migration_guide: Move to nvidia/NVIDIA-Nemotron-3.5-Lightning, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T05:07:29.497Z

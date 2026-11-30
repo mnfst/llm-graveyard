@@ -1,0 +1,15 @@
+model: bria/fibo-1.5
+title: bria/fibo-1.5 stops working
+outcome: fails
+shutdown_on: 2026-10-27
+replacement: Move to Bria/fibo-2.0, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model bria/fibo-1.5 on October 27, 2026. Calls to this model fail since that
+  date. Applications sending requests to model bria/fibo-1.5 must update their configuration.
+migration_guide: Move to Bria/fibo-2.0, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-20T19:47:45.736Z
+updated_at: 2026-11-04T23:07:42.698Z

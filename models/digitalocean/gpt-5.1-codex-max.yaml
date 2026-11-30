@@ -1,0 +1,21 @@
+model: GPT-5.1-Codex-Max
+title: GPT-5.1-Codex-Max is deprecated
+outcome: fails
+announced_on: 2026-07-23
+replacement: Migrate to GPT-5.3-Codex ( openai-gpt-5.3-codex ) to avoid service disruption.
+summary: >-
+  On July 23, 2026, model GPT-5.1-Codex-Max was deprecated without a shutdown date. Calls using this
+  model will eventually fail once the retirement is fully effective. This deprecation affects all
+  requests sent to model GPT-5.1-Codex-Max.
+migration_guide: Migrate to GPT-5.3-Codex (openai-gpt-5.3-codex) to avoid service disruption.
+text_by: writer
+quote: |-
+  The following OpenAI model is deprecated from DigitalOcean Inference as of 23 July 2026:
+
+  - GPT-5.1-Codex-Max
+source:
+  kind: changelog
+  url: https://docs.digitalocean.com/release-notes/ai-platform/
+shortfall: []
+published_at: 2026-10-23T08:54:10.585Z
+updated_at: 2026-10-25T13:33:15.602Z

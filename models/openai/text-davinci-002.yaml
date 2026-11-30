@@ -1,26 +1,20 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: text-davinci-002
-name: text-davinci-002
-description: >-
-  The first InstructGPT model trained with supervised fine-tuning on human
-  demonstrations, and the immediate predecessor to text-davinci-003. It is the
-  model most 2022-era research papers benchmarked against, which is why the id
-  still turns up in code long after its January 2024 retirement.
-deprecated_on: 2023-07-06
+title: text-davinci-002 stops working
+outcome: fails
 shutdown_on: 2024-01-04
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-3.5-turbo-instruct,
-      recommended: true,
-      note: "No current model reproduces this one's behaviour. If you are reproducing a paper rather than shipping a product, an open-weight base model is a closer comparison.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-terra. gpt-3.5-turbo-instruct, named first, stopped working on 2026-09-28.
+summary: >-
+  On January 4, 2024, OpenAI retired model text-davinci-002. Calls using model text-davinci-002 fail
+  since that day. The change completely shuts down the model rather than redirecting traffic.
+migration_guide: >-
+  Move to gpt-5.6-terra. The originally listed replacement, gpt-3.5-turbo-instruct, stopped working
+  on September 28, 2026.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 4, 2024; Affected model or feature: text-davinci-002 Historical price $20.00 /
+  1M tokens; Listed replacement: gpt-3.5-turbo-instruct; Notice date: Jul 6, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T21:12:15.653Z

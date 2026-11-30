@@ -1,0 +1,12 @@
+model: kimi-k3.1-pro
+title: kimi-k3.1-pro stops working
+outcome: fails
+shutdown_on: 2027-11-04
+quote: >-
+  Model: Kimi-K3.1-Pro; Version: 2026-11-04; Lifecycle: GA; Retirement date: 2027-11-04;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-11-24T17:54:36.058Z
+updated_at: 2026-11-24T17:54:36.058Z

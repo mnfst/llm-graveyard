@@ -1,0 +1,18 @@
+model: mistral-small-2503
+title: mistral-small-2503 stops working
+outcome: fails
+shutdown_on: 2027-02-15
+replacement: Move to mistralai-mistral-small-4-119b-2603, recommended by Microsoft.
+summary: >-
+  On February 15, 2027, model mistral-small-2503 will be retired. Calls targeting this model will
+  fail after that date. The model is currently marked as deprecated in Azure AI Foundry.
+migration_guide: Move to mistralai-mistral-small-4-119b-2603, which is recommended by Microsoft.
+text_by: writer
+quote: >-
+  Model: mistral-small-2503; Version: 1; Lifecycle: Deprecated; Retirement date: 2027-02-15;
+  Replacement: mistralai-mistral-small-4-119b-2603
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-04T02:15:46.034Z

@@ -1,0 +1,18 @@
+model: antigravity-preview-05-2026
+title: Antigravity Agent 05-2026 stops working
+outcome: fails
+announced_on: 2026-09-17
+shutdown_on: 2026-10-05
+replacement: Update the agent string to antigravity-preview-09-2026.
+summary: >-
+  On October 5, 2026, the model antigravity-preview-05-2026 shut down. Calls specifying model
+  antigravity-preview-05-2026 fail since that date. The retirement was announced on September 17,
+  2026.
+migration_guide: Update the agent string to antigravity-preview-09-2026.
+text_by: writer
+quote: antigravity-preview-05-2026 shuts down on October 5, 2026
+source:
+  kind: changelog
+  url: https://ai.google.dev/gemini-api/docs/changelog
+published_at: 2026-11-11T05:18:02.734Z
+updated_at: 2026-11-11T06:12:02.686Z

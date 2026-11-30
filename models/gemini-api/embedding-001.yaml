@@ -1,0 +1,24 @@
+model: embedding-001
+title: embedding-001 stops working
+outcome: fails
+shutdown_on: 2025-10-30
+replacement: Move to gemini-embedding-2, recommended by Google.
+replacement_change: >-
+  Embeddings from another model are not comparable with this one's: vectors the code stores must all
+  be computed again with the new model.
+summary: >-
+  On October 30, 2025, model embedding-001 reached its shutdown date and stopped working. Any
+  requests sent to model embedding-001 fail since that day.
+migration_guide: >-
+  Move to the recommended replacement gemini-embedding-2. Embeddings from another model are not
+  comparable with this one, so all vectors your code stores must be computed again with the new
+  model.
+text_by: writer
+quote: >-
+  Model: embedding-001; Release date: April 9, 2024; Shutdown date: October 30, 2025; Recommended
+  replacement: gemini-embedding-2
+source:
+  kind: model_deprecations
+  url: https://ai.google.dev/gemini-api/docs/deprecations
+published_at: 2026-10-14T20:15:59.464Z
+updated_at: 2026-11-06T20:02:24.918Z

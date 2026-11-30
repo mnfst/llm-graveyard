@@ -1,0 +1,16 @@
+model: baichuan/baichuan-m2-32b
+title: baichuan/baichuan-m2-32b stops working
+outcome: fails
+shutdown_on: 2026-01-08
+replacement: Move to qwen/qwen3-32b-fp8, recommended by Novita.
+summary: >-
+  Novita AI retired model baichuan/baichuan-m2-32b on January 8, 2026. Requests specifying model
+  baichuan/baichuan-m2-32b fail since that day.
+migration_guide: Move to qwen/qwen3-32b-fp8, which Novita recommends as the replacement.
+text_by: writer
+quote: "Deprecated model: baichuan/baichuan-m2-32b; Recommended alternatives: qwen/qwen3-32b-fp8"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T17:02:24.442Z

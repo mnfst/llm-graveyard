@@ -1,0 +1,18 @@
+model: o3-deep-research
+title: o3-deep-research stops working
+outcome: fails
+shutdown_on: 2026-11-19
+replacement: Move to gpt-5.6-sol 4, recommended by Microsoft.
+summary: >-
+  Model o3-deep-research was retired on November 19, 2026. Calls using this model fail starting on
+  that day. The change affects version 2025-06-26 of the model hosted on Azure AI Foundry.
+migration_guide: Move to gpt-5.6-sol 4, which is recommended by Microsoft as the replacement.
+text_by: writer
+quote: >-
+  Model: o3-deep-research; Version: 2025-06-26; Lifecycle: Deprecated; Retirement date: 2026-11-19;
+  Replacement: gpt-5.6-sol 4
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-19T13:48:39.742Z

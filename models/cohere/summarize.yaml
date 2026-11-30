@@ -1,0 +1,16 @@
+model: summarize
+title: summarize is deprecated
+outcome: fails
+replacement: Refer to the migration guide for alternatives.
+summary: >-
+  Cohere has deprecated the summarize model without a shutdown date. This deprecation affects all
+  requests calling model summarize. Once shut down, requests targeting this model will fail.
+migration_guide: Refer to the migration guide for alternatives.
+text_by: writer
+quote: "* summarize (Refer to the migration guide for alternatives)."
+source:
+  kind: changelog
+  url: https://docs.cohere.com/changelog
+shortfall: []
+published_at: 2026-10-23T15:40:37.945Z
+updated_at: 2026-10-26T23:37:29.640Z

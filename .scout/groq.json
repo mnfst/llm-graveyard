@@ -1,0 +1,690 @@
+{
+  "logo": "09add82fb58c241f9e3d4da0636c2af623fb27d73fb77b768a548b6268d5d5ce",
+  "models": {
+    "deepseek-r1-distill-llama-70b": {
+      "migration_guide": "Move to openai/gpt-oss-120b. Note that llama-3.3-70b-versatile, which was also named as a replacement, stopped working on August 16, 2026.",
+      "model": "deepseek-r1-distill-llama-70b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: deepseek-r1-distill-llama-70b; Shutdown Date: 10/02/25; Recommended Replacement Model ID: llama-3.3-70b-versatile or openai/gpt-oss-120b",
+      "replacement": "Move to openai/gpt-oss-120b. llama-3.3-70b-versatile, also named, stopped working on 2026-08-16.",
+      "shutdown_on": "2025-10-02",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Groq shut down model deepseek-r1-distill-llama-70b on October 2, 2025. Requests specifying this model fail since that date.",
+      "text_by": "writer",
+      "title": "deepseek-r1-distill-llama-70b stops working",
+      "updated_at": "2026-11-06T21:34:07.591Z"
+    },
+    "deepseek-r1-distill-llama-70b-specdec": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The originally suggested alternatives, deepseek-r1-distill-llama-70b and deepseek-r1-distill-qwen-32b, stopped working on October 2, 2025, and April 14, 2025, respectively.",
+      "model": "deepseek-r1-distill-llama-70b-specdec",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Model ID: deepseek-r1-distill-llama-70b-specdec; Shutdown Date: 03/24/25; Recommended Replacement Model ID: deepseek-r1-distill-llama-70b deepseek-r1-distill-qwen-32b",
+      "replacement": "Move to openai/gpt-oss-120b. deepseek-r1-distill-llama-70b, named first, stopped working on 2025-10-02. deepseek-r1-distill-qwen-32b, named first, stopped working on 2025-04-14.",
+      "shutdown_on": "2025-03-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Calls to model deepseek-r1-distill-llama-70b-specdec fail since March 24, 2025. Groq shut down this model on that date, and requests sent to it are no longer served.",
+      "text_by": "writer",
+      "title": "deepseek-r1-distill-llama-70b-specdec stops working",
+      "updated_at": "2026-11-07T04:33:58.653Z"
+    },
+    "deepseek-r1-distill-qwen-32b": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The initially recommended replacement qwen-qwq-32b stopped working on July 14, 2025.",
+      "model": "deepseek-r1-distill-qwen-32b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: deepseek-r1-distill-qwen-32b; Shutdown Date: 04/14/25; Recommended Replacement Model ID: qwen-qwq-32b",
+      "replacement": "Move to openai/gpt-oss-120b. qwen-qwq-32b, named first, stopped working on 2025-07-14.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Calls to model deepseek-r1-distill-qwen-32b fail since April 14, 2025. The model was shut down on that day, and any subsequent requests targeting it are rejected.",
+      "text_by": "writer",
+      "title": "deepseek-r1-distill-qwen-32b stops working",
+      "updated_at": "2026-11-07T03:33:52.717Z"
+    },
+    "distil-whisper-large-v3-en": {
+      "migration_guide": "Move to whisper-large-v3-turbo, recommended by Groq.",
+      "model": "distil-whisper-large-v3-en",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: distil-whisper-large-v3-en; Shutdown Date: 08/23/25; Recommended Replacement Model ID: whisper-large-v3-turbo",
+      "replacement": "Move to whisper-large-v3-turbo, recommended by Groq.",
+      "shutdown_on": "2025-08-23",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On August 23, 2025, Groq shut down model distil-whisper-large-v3-en. Requests specifying model distil-whisper-large-v3-en fail since that date.",
+      "text_by": "writer",
+      "title": "distil-whisper-large-v3-en stops working",
+      "updated_at": "2026-11-07T00:33:52.497Z"
+    },
+    "gemma-7b-it": {
+      "migration_guide": "Move to openai/gpt-oss-20b. Note that gemma2-9b-it, which was named first as the replacement, stopped working on October 8, 2025.",
+      "model": "gemma-7b-it",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Model ID: gemma-7b-it; Shutdown Date: 12/18/24; Recommended Replacement Model ID: gemma2-9b-it",
+      "replacement": "Move to openai/gpt-oss-20b. gemma2-9b-it, named first, stopped working on 2025-10-08.",
+      "shutdown_on": "2024-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Calls to model gemma-7b-it fail since December 18, 2024, when Groq shut down the model. Requests targeting this identifier are no longer served.",
+      "text_by": "writer",
+      "title": "gemma-7b-it stops working",
+      "updated_at": "2026-11-07T05:33:53.668Z"
+    },
+    "gemma2-9b-it": {
+      "migration_guide": "Move to openai/gpt-oss-20b. The originally recommended replacement, llama-3.1-8b-instant, stopped working on August 16, 2026.",
+      "model": "gemma2-9b-it",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: gemma2-9b-it; Shutdown Date: 10/08/25; Recommended Replacement Model ID: llama-3.1-8b-instant",
+      "replacement": "Move to openai/gpt-oss-20b. llama-3.1-8b-instant, named first, stopped working on 2026-08-16.",
+      "shutdown_on": "2025-10-08",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Groq shut down model gemma2-9b-it on October 8, 2025. Requests using this model fail since that day. This retirement directly impacts any workloads targeting the gemma2-9b-it identifier.",
+      "text_by": "writer",
+      "title": "gemma2-9b-it stops working",
+      "updated_at": "2026-11-06T21:34:04.272Z"
+    },
+    "groq/compound": {
+      "model": "groq/compound",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: groq/compound; Shutdown Date: 09/21/26; Recommended Replacement Model ID: —",
+      "shutdown_on": "2026-09-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "title": "groq/compound stops working",
+      "updated_at": "2026-11-04T01:19:57.049Z"
+    },
+    "groq/compound-mini": {
+      "model": "groq/compound-mini",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: groq/compound-mini; Shutdown Date: 09/21/26; Recommended Replacement Model ID: —",
+      "shutdown_on": "2026-09-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "title": "groq/compound-mini stops working",
+      "updated_at": "2026-11-04T01:19:57.049Z"
+    },
+    "llama-3.1-70b-specdec": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The originally recommended replacement llama-3.3-70b-specdec stopped working on 2025-04-14.",
+      "model": "llama-3.1-70b-specdec",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Model ID: llama-3.1-70b-specdec; Shutdown Date: 01/24/25; Recommended Replacement Model ID: llama-3.3-70b-specdec",
+      "replacement": "Move to openai/gpt-oss-120b. llama-3.3-70b-specdec, named first, stopped working on 2025-04-14.",
+      "shutdown_on": "2025-01-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Calls to model llama-3.1-70b-specdec fail since January 24, 2025. Groq shut down the model on that date, causing subsequent requests using this identifier to error rather than redirect to a newer alternative.",
+      "text_by": "writer",
+      "title": "llama-3.1-70b-specdec stops working",
+      "updated_at": "2026-11-07T05:33:49.736Z"
+    },
+    "llama-3.1-70b-versatile": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The originally recommended replacement, llama-3.3-70b-versatile, stopped working on August 16, 2026.",
+      "model": "llama-3.1-70b-versatile",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Model ID: llama-3.1-70b-versatile; Shutdown Date: 01/24/25; Recommended Replacement Model ID: llama-3.3-70b-versatile",
+      "replacement": "Move to openai/gpt-oss-120b. llama-3.3-70b-versatile, named first, stopped working on 2026-08-16.",
+      "shutdown_on": "2025-01-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On January 24, 2025, Groq retired the llama-3.1-70b-versatile model. API requests specifying model llama-3.1-70b-versatile fail since that day.",
+      "text_by": "writer",
+      "title": "llama-3.1-70b-versatile stops working",
+      "updated_at": "2026-11-07T04:34:08.219Z"
+    },
+    "llama-3.1-8b-instant": {
+      "migration_guide": "Move to openai/gpt-oss-20b, which is the replacement model recommended by Groq.",
+      "model": "llama-3.1-8b-instant",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: llama-3.1-8b-instant; Shutdown Date: 08/16/26; Recommended Replacement Model ID: openai/gpt-oss-20b",
+      "replacement": "Move to openai/gpt-oss-20b, recommended by Groq.",
+      "scope": "free and developer tiers",
+      "shutdown_on": "2026-08-16",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On August 16, 2026, the model llama-3.1-8b-instant was retired for free and developer tiers. Requests to this model fail since that date. The change affects all callers using this model identifier on those tiers.",
+      "text_by": "writer",
+      "title": "llama-3.1-8b-instant stops working on free and developer tiers",
+      "updated_at": "2026-11-05T12:45:44.516Z"
+    },
+    "llama-3.2-11b-text-preview": {
+      "migration_guide": "Move to text-only workloads. Note that the recommended replacement llama-3.2-11b-vision-preview stopped working on April 14, 2025, and llama-3.1-8b-instant stopped working on August 16, 2026.",
+      "model": "llama-3.2-11b-text-preview",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Model ID: llama-3.2-11b-text-preview; Shutdown Date: 10/28/24; Recommended Replacement Model ID: llama-3.2-11b-vision-preview llama-3.1-8b-instant (text-only workloads)",
+      "replacement": "Move to text-only. llama-3.2-11b-vision-preview, also named, stopped working on 2025-04-14. llama-3.1-8b-instant, also named, stopped working on 2026-08-16.",
+      "shutdown_on": "2024-10-28",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On October 28, 2024, Groq retired the model llama-3.2-11b-text-preview. Calls specifying model llama-3.2-11b-text-preview fail since that date.",
+      "text_by": "writer",
+      "title": "llama-3.2-11b-text-preview stops working",
+      "updated_at": "2026-11-07T05:34:10.660Z"
+    },
+    "llama-3.2-11b-vision-preview": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The replacement model meta-llama/llama-4-scout-17b-16e-instruct was recommended initially, but it stopped working on July 17, 2026.",
+      "model": "llama-3.2-11b-vision-preview",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: llama-3.2-11b-vision-preview; Shutdown Date: 04/14/25; Recommended Replacement Model ID: meta-llama/llama-4-scout-17b-16e-instruct",
+      "replacement": "Move to openai/gpt-oss-120b. meta-llama/llama-4-scout-17b-16e-instruct, named first, stopped working on 2026-07-17.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On April 14, 2025, Groq shut down the model llama-3.2-11b-vision-preview. Requests sent to model llama-3.2-11b-vision-preview fail since that date.",
+      "text_by": "writer",
+      "title": "llama-3.2-11b-vision-preview stops working",
+      "updated_at": "2026-11-07T03:33:54.795Z"
+    },
+    "llama-3.2-1b-preview": {
+      "migration_guide": "Move to openai/gpt-oss-20b. The originally recommended replacement, llama-3.1-8b-instant, stopped working on August 16, 2026.",
+      "model": "llama-3.2-1b-preview",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: llama-3.2-1b-preview; Shutdown Date: 04/14/25; Recommended Replacement Model ID: llama-3.1-8b-instant",
+      "replacement": "Move to openai/gpt-oss-20b. llama-3.1-8b-instant, named first, stopped working on 2026-08-16.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Calls to model llama-3.2-1b-preview fail since April 14, 2025. Groq retired the model on that date, permanently shutting it down. Any requests still specifying this model identifier are no longer served.",
+      "text_by": "writer",
+      "title": "llama-3.2-1b-preview stops working",
+      "updated_at": "2026-11-07T03:33:53.954Z"
+    },
+    "llama-3.2-3b-preview": {
+      "migration_guide": "Move to openai/gpt-oss-20b. Groq initially recommended llama-3.1-8b-instant, but that replacement also stopped working on August 16, 2026.",
+      "model": "llama-3.2-3b-preview",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: llama-3.2-3b-preview; Shutdown Date: 04/14/25; Recommended Replacement Model ID: llama-3.1-8b-instant",
+      "replacement": "Move to openai/gpt-oss-20b. llama-3.1-8b-instant, named first, stopped working on 2026-08-16.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On April 14, 2025, Groq shut down model llama-3.2-3b-preview. Requests targeting this model fail since that date. The deprecation affects all calls specifying model llama-3.2-3b-preview.",
+      "text_by": "writer",
+      "title": "llama-3.2-3b-preview stops working",
+      "updated_at": "2026-11-07T03:33:51.933Z"
+    },
+    "llama-3.2-90b-text-preview": {
+      "migration_guide": "Move to text-only workloads. The recommended replacements included llama-3.2-90b-vision-preview and llama-3.1-70b-versatile, which stopped working on April 14, 2025, and January 24, 2025, respectively.",
+      "model": "llama-3.2-90b-text-preview",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Model ID: llama-3.2-90b-text-preview; Shutdown Date: 11/25/24; Recommended Replacement Model ID: llama-3.2-90b-vision-preview llama-3.1-70b-versatile (text-only workloads)",
+      "replacement": "Move to text-only. llama-3.2-90b-vision-preview, also named, stopped working on 2025-04-14. llama-3.1-70b-versatile, also named, stopped working on 2025-01-24.",
+      "shutdown_on": "2024-11-25",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Calls to model llama-3.2-90b-text-preview fail since November 25, 2024. The model was shut down on that date and requests targeting it are no longer served.",
+      "text_by": "writer",
+      "title": "llama-3.2-90b-text-preview stops working",
+      "updated_at": "2026-11-07T05:34:00.962Z"
+    },
+    "llama-3.2-90b-vision-preview": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The originally recommended replacement, meta-llama/llama-4-scout-17b-16e-instruct, stopped working on July 17, 2026.",
+      "model": "llama-3.2-90b-vision-preview",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: llama-3.2-90b-vision-preview; Shutdown Date: 04/14/25; Recommended Replacement Model ID: meta-llama/llama-4-scout-17b-16e-instruct",
+      "replacement": "Move to openai/gpt-oss-120b. meta-llama/llama-4-scout-17b-16e-instruct, named first, stopped working on 2026-07-17.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Groq shut down model llama-3.2-90b-vision-preview on April 14, 2025. Requests directed to this model fail since that date. The deprecation affects all calls utilizing the llama-3.2-90b-vision-preview identifier.",
+      "text_by": "writer",
+      "title": "llama-3.2-90b-vision-preview stops working",
+      "updated_at": "2026-11-07T03:33:55.286Z"
+    },
+    "llama-3.3-70b-specdec": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The earlier alternatives meta-llama/llama-4-scout-17b-16e-instruct and llama-3.3-70b-versatile stopped working on July 17, 2026, and August 16, 2026, respectively.",
+      "model": "llama-3.3-70b-specdec",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: llama-3.3-70b-specdec; Shutdown Date: 04/14/25; Recommended Replacement Model ID: meta-llama/llama-4-scout-17b-16e-instruct llama-3.3-70b-versatile",
+      "replacement": "Move to openai/gpt-oss-120b. meta-llama/llama-4-scout-17b-16e-instruct, named first, stopped working on 2026-07-17. llama-3.3-70b-versatile, named first, stopped working on 2026-08-16.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Calls to model llama-3.3-70b-specdec fail since April 14, 2025, when Groq shut down the model. Requests targeting this identifier are no longer served.",
+      "text_by": "writer",
+      "title": "llama-3.3-70b-specdec stops working",
+      "updated_at": "2026-11-07T03:33:49.966Z"
+    },
+    "llama-3.3-70b-versatile": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The other recommended replacement, qwen/qwen3.6-27b, stopped working on September 14, 2026.",
+      "model": "llama-3.3-70b-versatile",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: llama-3.3-70b-versatile; Shutdown Date: 08/16/26; Recommended Replacement Model ID: openai/gpt-oss-120b or qwen/qwen3.6-27b",
+      "replacement": "Move to openai/gpt-oss-120b. qwen/qwen3.6-27b, also named, stopped working on 2026-09-14.",
+      "scope": "free and developer tiers",
+      "shutdown_on": "2026-08-16",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Calls to model llama-3.3-70b-versatile fail on free and developer tiers since August 16, 2026. Groq shut down access to the model on that day for these tiers, causing requests using it to fail rather than redirect to a newer model.",
+      "text_by": "writer",
+      "title": "llama-3.3-70b-versatile stops working on free and developer tiers",
+      "updated_at": "2026-11-05T12:45:42.088Z"
+    },
+    "llama-guard-3-8b": {
+      "migration_guide": "Move to openai/gpt-oss-safeguard-20b. The originally recommended replacement meta-llama/llama-guard-4-12b stopped working on March 5, 2026.",
+      "model": "llama-guard-3-8b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: llama-guard-3-8b; Shutdown Date: 06/06/25; Recommended Replacement Model ID: meta-llama/llama-guard-4-12b",
+      "replacement": "Move to openai/gpt-oss-safeguard-20b. meta-llama/llama-guard-4-12b, named first, stopped working on 2026-03-05.",
+      "shutdown_on": "2025-06-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Groq shut down model llama-guard-3-8b on June 6, 2025. Requests using this model ID fail since that date. The retirement affects all callers sending requests to model llama-guard-3-8b on api.groq.com.",
+      "text_by": "writer",
+      "title": "llama-guard-3-8b stops working",
+      "updated_at": "2026-11-07T01:34:14.215Z"
+    },
+    "llama3-70b-8192": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The originally recommended replacement, llama-3.3-70b-versatile, stopped working on August 16, 2026.",
+      "model": "llama3-70b-8192",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: llama3-70b-8192; Shutdown Date: 08/30/25; Recommended Replacement Model ID: llama-3.3-70b-versatile",
+      "replacement": "Move to openai/gpt-oss-120b. llama-3.3-70b-versatile, named first, stopped working on 2026-08-16.",
+      "shutdown_on": "2025-08-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On August 30, 2025, Groq retired the model llama3-70b-8192. Requests specifying model llama3-70b-8192 fail since that date.",
+      "text_by": "writer",
+      "title": "llama3-70b-8192 stops working",
+      "updated_at": "2026-11-06T23:34:10.842Z"
+    },
+    "llama3-8b-8192": {
+      "migration_guide": "Move to openai/gpt-oss-20b. The initially recommended replacement, llama-3.1-8b-instant, stopped working on August 16, 2026.",
+      "model": "llama3-8b-8192",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: llama3-8b-8192; Shutdown Date: 08/30/25; Recommended Replacement Model ID: llama-3.1-8b-instant",
+      "replacement": "Move to openai/gpt-oss-20b. llama-3.1-8b-instant, named first, stopped working on 2026-08-16.",
+      "shutdown_on": "2025-08-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On August 30, 2025, Groq retired the model llama3-8b-8192. Calls targeting this model stopped working and fail since that shutdown date.",
+      "text_by": "writer",
+      "title": "llama3-8b-8192 stops working",
+      "updated_at": "2026-11-06T23:34:10.469Z"
+    },
+    "llama3-groq-70b-8192-tool-use-preview": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The originally recommended replacement, llama-3.3-70b-versatile, stopped working on August 16, 2026.",
+      "model": "llama3-groq-70b-8192-tool-use-preview",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Model ID: llama3-groq-70b-8192-tool-use-preview; Shutdown Date: 1/6/25; Recommended Replacement Model ID: llama-3.3-70b-versatile",
+      "replacement": "Move to openai/gpt-oss-120b. llama-3.3-70b-versatile, named first, stopped working on 2026-08-16.",
+      "shutdown_on": "2025-01-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On January 6, 2025, Groq retired the model llama3-groq-70b-8192-tool-use-preview. Calls specifying model llama3-groq-70b-8192-tool-use-preview fail since that date.",
+      "text_by": "writer",
+      "title": "llama3-groq-70b-8192-tool-use-preview stops working",
+      "updated_at": "2026-11-07T05:33:48.916Z"
+    },
+    "llama3-groq-8b-8192-tool-use-preview": {
+      "migration_guide": "Migrate your calls to openai/gpt-oss-120b. The originally recommended replacement, llama-3.3-70b-versatile, stopped working on August 16, 2026.",
+      "model": "llama3-groq-8b-8192-tool-use-preview",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Model ID: llama3-groq-8b-8192-tool-use-preview; Shutdown Date: 1/6/25; Recommended Replacement Model ID: llama-3.3-70b-versatile",
+      "replacement": "Move to openai/gpt-oss-120b. llama-3.3-70b-versatile, named first, stopped working on 2026-08-16.",
+      "shutdown_on": "2025-01-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Calls to model llama3-groq-8b-8192-tool-use-preview fail since January 6, 2025, when the provider shut down the model. Requests using this identifier are no longer served and result in failures.",
+      "text_by": "writer",
+      "title": "llama3-groq-8b-8192-tool-use-preview stops working",
+      "updated_at": "2026-11-07T05:33:51.078Z"
+    },
+    "llava-v1.5-7b-4096-preview": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The originally recommended replacement, llama-3.2-11b-vision-preview, stopped working on April 14, 2025.",
+      "model": "llava-v1.5-7b-4096-preview",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Model ID: llava-v1.5-7b-4096-preview; Shutdown Date: 10/28/24; Recommended Replacement Model ID: llama-3.2-11b-vision-preview",
+      "replacement": "Move to openai/gpt-oss-120b. llama-3.2-11b-vision-preview, named first, stopped working on 2025-04-14.",
+      "shutdown_on": "2024-10-28",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On October 28, 2024, Groq retired the model llava-v1.5-7b-4096-preview. Calls targeting this model fail since that date.",
+      "text_by": "writer",
+      "title": "llava-v1.5-7b-4096-preview stops working",
+      "updated_at": "2026-11-07T05:34:10.185Z"
+    },
+    "meta-llama/llama-4-maverick-17b-128e-instruct": {
+      "migration_guide": "Update your requests to use the recommended replacement model openai/gpt-oss-120b.",
+      "model": "meta-llama/llama-4-maverick-17b-128e-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: meta-llama/llama-4-maverick-17b-128e-instruct; Shutdown Date: 03/09/26; Recommended Replacement Model ID: openai/gpt-oss-120b",
+      "replacement": "Move to openai/gpt-oss-120b, recommended by Groq.",
+      "shutdown_on": "2026-03-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On March 9, 2026, Groq retired the model meta-llama/llama-4-maverick-17b-128e-instruct. API requests sent to model meta-llama/llama-4-maverick-17b-128e-instruct fail since that date.",
+      "text_by": "writer",
+      "title": "meta-llama/llama-4-maverick-17b-128e-instruct stops working",
+      "updated_at": "2026-11-06T15:02:10.261Z"
+    },
+    "meta-llama/llama-4-scout-17b-16e-instruct": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The alternative replacement qwen/qwen3.6-27b also stopped working on September 14, 2026.",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: meta-llama/llama-4-scout-17b-16e-instruct; Shutdown Date: 07/17/26; Recommended Replacement Model ID: openai/gpt-oss-120b or qwen/qwen3.6-27b",
+      "replacement": "Move to openai/gpt-oss-120b. qwen/qwen3.6-27b, also named, stopped working on 2026-09-14.",
+      "scope": "free and developer tiers",
+      "shutdown_on": "2026-07-17",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On July 17, 2026, the model meta-llama/llama-4-scout-17b-16e-instruct was retired for users on free and developer tiers. Requests specifying this model fail since that date. The change affects calls targeting model meta-llama/llama-4-scout-17b-16e-instruct on these tiers.",
+      "text_by": "writer",
+      "title": "meta-llama/llama-4-scout-17b-16e-instruct stops working on free and developer tiers",
+      "updated_at": "2026-11-05T23:49:57.484Z"
+    },
+    "meta-llama/llama-guard-4-12b": {
+      "migration_guide": "Move to openai/gpt-oss-safeguard-20b, which is recommended by Groq.",
+      "model": "meta-llama/llama-guard-4-12b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: meta-llama/llama-guard-4-12b; Shutdown Date: 03/05/26; Recommended Replacement Model ID: openai/gpt-oss-safeguard-20b",
+      "replacement": "Move to openai/gpt-oss-safeguard-20b, recommended by Groq.",
+      "shutdown_on": "2026-03-05",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On March 5, 2026, Groq retired meta-llama/llama-guard-4-12b. Calls specifying model meta-llama/llama-guard-4-12b fail since that date.",
+      "text_by": "writer",
+      "title": "meta-llama/llama-guard-4-12b stops working",
+      "updated_at": "2026-11-06T15:02:17.114Z"
+    },
+    "mistral-saba-24b": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The originally recommended replacement, qwen/qwen3-32b, stopped working on July 17, 2026.",
+      "model": "mistral-saba-24b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: mistral-saba-24b; Shutdown Date: 07/30/25; Recommended Replacement Model ID: qwen/qwen3-32b",
+      "replacement": "Move to openai/gpt-oss-120b. qwen/qwen3-32b, named first, stopped working on 2026-07-17.",
+      "shutdown_on": "2025-07-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On July 30, 2025, Groq retired the model mistral-saba-24b. Calls specifying model mistral-saba-24b fail since that date. The provider shut down the model permanently on api.groq.com.",
+      "text_by": "writer",
+      "title": "mistral-saba-24b stops working",
+      "updated_at": "2026-11-07T00:34:06.444Z"
+    },
+    "mixtral-8x7b-32768": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The originally suggested replacements, mistral-saba-24b and llama-3.3-70b-versatile, stopped working on July 30, 2025, and August 16, 2026, respectively.",
+      "model": "mixtral-8x7b-32768",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Model ID: mixtral-8x7b-32768; Shutdown Date: 03/20/25; Recommended Replacement Model ID: mistral-saba-24b llama-3.3-70b-versatile",
+      "replacement": "Move to openai/gpt-oss-120b. mistral-saba-24b, named first, stopped working on 2025-07-30. llama-3.3-70b-versatile, named first, stopped working on 2026-08-16.",
+      "shutdown_on": "2025-03-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On March 20, 2025, Groq retired the model mixtral-8x7b-32768. Calls specifying model mixtral-8x7b-32768 fail since that day.",
+      "text_by": "writer",
+      "title": "mixtral-8x7b-32768 stops working",
+      "updated_at": "2026-11-07T04:33:59.500Z"
+    },
+    "moonshotai/kimi-k2-instruct": {
+      "migration_guide": "Move to openai/gpt-oss-120b, which is the recommended replacement model ID.",
+      "model": "moonshotai/kimi-k2-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: moonshotai/kimi-k2-instruct; Shutdown Date: 10/10/25; Recommended Replacement Model ID: openai/gpt-oss-120b",
+      "replacement": "Move to openai/gpt-oss-120b, recommended by Groq.",
+      "shutdown_on": "2025-10-10",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Groq retired model moonshotai/kimi-k2-instruct on October 10, 2025. Calls using this model fail since that date. The change affects any requests directed to the moonshotai/kimi-k2-instruct model ID on api.groq.com.",
+      "text_by": "writer",
+      "title": "moonshotai/kimi-k2-instruct stops working",
+      "updated_at": "2026-11-06T21:34:00.650Z"
+    },
+    "moonshotai/kimi-k2-instruct-0905": {
+      "migration_guide": "Move to openai/gpt-oss-120b, which is recommended by Groq.",
+      "model": "moonshotai/kimi-k2-instruct-0905",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: moonshotai/kimi-k2-instruct-0905; Shutdown Date: 04/15/26; Recommended Replacement Model ID: openai/gpt-oss-120b",
+      "replacement": "Move to openai/gpt-oss-120b, recommended by Groq.",
+      "shutdown_on": "2026-04-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On April 15, 2026, the model moonshotai/kimi-k2-instruct-0905 was shut down. Requests sent to model moonshotai/kimi-k2-instruct-0905 fail since that date.",
+      "text_by": "writer",
+      "title": "moonshotai/kimi-k2-instruct-0905 stops working",
+      "updated_at": "2026-11-06T11:02:09.718Z"
+    },
+    "playai-tts": {
+      "migration_guide": "Switch your requests to canopylabs/orpheus-v1-english, which is the replacement recommended by Groq.",
+      "model": "playai-tts",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: playai-tts; Shutdown Date: 12/31/25; Recommended Replacement Model ID: canopylabs/orpheus-v1-english",
+      "replacement": "Move to canopylabs/orpheus-v1-english, recommended by Groq.",
+      "shutdown_on": "2025-12-31",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Groq shut down model playai-tts on December 31, 2025. Calls using this model fail since that date. The deprecation applies across the API for any requests directed to the retired model identifier.",
+      "text_by": "writer",
+      "title": "playai-tts stops working",
+      "updated_at": "2026-11-06T18:02:07.094Z"
+    },
+    "playai-tts-arabic": {
+      "migration_guide": "Switch to canopylabs/orpheus-arabic-saudi, which is the recommended replacement model.",
+      "model": "playai-tts-arabic",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: playai-tts-arabic; Shutdown Date: 12/31/25; Recommended Replacement Model ID: canopylabs/orpheus-arabic-saudi",
+      "replacement": "Move to canopylabs/orpheus-arabic-saudi, recommended by Groq.",
+      "shutdown_on": "2025-12-31",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Groq shut down model playai-tts-arabic on December 31, 2025. Calls using this model fail since that date. The deprecation removes access to the Arabic text-to-speech model across the API.",
+      "text_by": "writer",
+      "title": "playai-tts-arabic stops working",
+      "updated_at": "2026-11-06T18:02:09.243Z"
+    },
+    "qwen-2.5-32b": {
+      "migration_guide": "Move to openai/gpt-oss-120b. Earlier recommendations qwen-qwq-32b and meta-llama/llama-4-scout-17b-16e-instruct stopped working on July 14, 2025, and July 17, 2026, respectively.",
+      "model": "qwen-2.5-32b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: qwen-2.5-32b; Shutdown Date: 04/14/25; Recommended Replacement Model ID: qwen-qwq-32b meta-llama/llama-4-scout-17b-16e-instruct",
+      "replacement": "Move to openai/gpt-oss-120b. qwen-qwq-32b, named first, stopped working on 2025-07-14. meta-llama/llama-4-scout-17b-16e-instruct, named first, stopped working on 2026-07-17.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On April 14, 2025, Groq shut down model qwen-2.5-32b. Calls specifying this model fail since that date. The deprecation notice designated it as a deprecated model with a shutdown date of April 14, 2025.",
+      "text_by": "writer",
+      "title": "qwen-2.5-32b stops working",
+      "updated_at": "2026-11-07T03:33:52.232Z"
+    },
+    "qwen-2.5-coder-32b": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The alternative replacement qwen-qwq-32b stopped working on July 14, 2025.",
+      "model": "qwen-2.5-coder-32b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: qwen-2.5-coder-32b; Shutdown Date: 04/14/25; Recommended Replacement Model ID: qwen-qwq-32b openai/gpt-oss-120b",
+      "replacement": "Move to openai/gpt-oss-120b. qwen-qwq-32b, also named, stopped working on 2025-07-14.",
+      "shutdown_on": "2025-04-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On April 14, 2025, Groq retired the model qwen-2.5-coder-32b. Calls specifying model qwen-2.5-coder-32b fail since that date.",
+      "text_by": "writer",
+      "title": "qwen-2.5-coder-32b stops working",
+      "updated_at": "2026-11-07T03:33:56.585Z"
+    },
+    "qwen-qwq-32b": {
+      "migration_guide": "Move to openai/gpt-oss-120b. The originally recommended replacement, qwen/qwen3-32b, stopped working on July 17, 2026.",
+      "model": "qwen-qwq-32b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: qwen-qwq-32b; Shutdown Date: 07/14/25; Recommended Replacement Model ID: qwen/qwen3-32b",
+      "replacement": "Move to openai/gpt-oss-120b. qwen/qwen3-32b, named first, stopped working on 2026-07-17.",
+      "shutdown_on": "2025-07-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "Calls to model qwen-qwq-32b fail since July 14, 2025. Groq retired the model on that date, so requests targeting it are no longer served.",
+      "text_by": "writer",
+      "title": "qwen-qwq-32b stops working",
+      "updated_at": "2026-11-07T01:33:52.080Z"
+    },
+    "qwen/qwen3-32b": {
+      "migration_guide": "Move to openai/gpt-oss-120b, which is recommended by Groq.",
+      "model": "qwen/qwen3-32b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: qwen/qwen3-32b; Shutdown Date: 07/17/26; Recommended Replacement Model ID: openai/gpt-oss-120b",
+      "replacement": "Move to openai/gpt-oss-120b, recommended by Groq.",
+      "scope": "free and developer tiers",
+      "shutdown_on": "2026-07-17",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On July 17, 2026, the model qwen/qwen3-32b was retired. This change affects calls using model qwen/qwen3-32b on free and developer tiers. Requests sent to this model fail since that date.",
+      "text_by": "writer",
+      "title": "qwen/qwen3-32b stops working on free and developer tiers",
+      "updated_at": "2026-11-05T23:49:55.532Z"
+    },
+    "qwen/qwen3.6-27b": {
+      "migration_guide": "Move to the recommended replacement model qwen/qwen3.8-27b.",
+      "model": "qwen/qwen3.6-27b",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:07.372Z",
+      "quote": "Deprecated Model: qwen/qwen3.6-27b; Shutdown Date: 09/14/26; Recommended Replacement Model ID: qwen/qwen3.8-27b",
+      "replacement": "Move to qwen/qwen3.8-27b, recommended by Groq.",
+      "scope": "free and developer tiers",
+      "shutdown_on": "2026-09-14",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      "summary": "On September 14, 2026, Groq retired the model qwen/qwen3.6-27b for free and developer tiers. Requests to model qwen/qwen3.6-27b on these tiers fail since that date.",
+      "text_by": "writer",
+      "title": "qwen/qwen3.6-27b stops working on free and developer tiers",
+      "updated_at": "2026-11-05T08:07:42.960Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://console.groq.com/docs/changelog",
+    "host": "api.groq.com",
+    "name": "Groq",
+    "site": "https://groq.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://github.com/groq/groq-changelog/commits/main.atom"
+      },
+      {
+        "kind": "archive",
+        "url": "https://console.groq.com/docs/api-reference"
+      },
+      {
+        "kind": "model_deprecations",
+        "url": "https://console.groq.com/docs/deprecations"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#groq"
+      }
+    ]
+  }
+}

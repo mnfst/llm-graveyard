@@ -1,0 +1,15 @@
+model: arcee-ai/trinity-large-thinking
+title: arcee-ai/trinity-large-thinking stops working
+outcome: fails
+shutdown_on: 2026-10-26
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  Requests to model arcee-ai/trinity-large-thinking fail since October 26, 2026. OpenRouter retired
+  this model on that date, and calls using it no longer succeed.
+migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-10-23T00:53:09.113Z
+updated_at: 2026-11-04T23:07:43.185Z

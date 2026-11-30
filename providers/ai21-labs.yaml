@@ -1,0 +1,9 @@
+name: AI21 Labs
+host: api.ai21.com
+site: https://ai21.com
+category: inference
+sources:
+  - kind: model_deprecations
+    url: https://docs.ai21.com/docs/jamba-foundation-models
+  - kind: models_dev
+    url: https://models.dev/api.json#ai21

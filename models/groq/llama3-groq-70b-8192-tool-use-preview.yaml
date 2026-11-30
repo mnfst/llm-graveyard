@@ -1,0 +1,20 @@
+model: llama3-groq-70b-8192-tool-use-preview
+title: llama3-groq-70b-8192-tool-use-preview stops working
+outcome: fails
+shutdown_on: 2025-01-06
+replacement: Move to openai/gpt-oss-120b. llama-3.3-70b-versatile, named first, stopped working on 2026-08-16.
+summary: >-
+  On January 6, 2025, Groq retired the model llama3-groq-70b-8192-tool-use-preview. Calls specifying
+  model llama3-groq-70b-8192-tool-use-preview fail since that date.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. The originally recommended replacement, llama-3.3-70b-versatile,
+  stopped working on August 16, 2026.
+text_by: writer
+quote: >-
+  Model ID: llama3-groq-70b-8192-tool-use-preview; Shutdown Date: 1/6/25; Recommended Replacement
+  Model ID: llama-3.3-70b-versatile
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T05:33:48.916Z

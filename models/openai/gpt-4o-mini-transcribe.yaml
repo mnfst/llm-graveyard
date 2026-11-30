@@ -1,0 +1,27 @@
+model: gpt-4o-mini-transcribe
+title: gpt-4o-mini-transcribe stops working
+outcome: fails
+shutdown_on: 2027-02-26
+replacement: Move to gpt-live-transcribe or gpt-transcribe, recommended by OpenAI.
+replacement_change: >-
+  gpt-live-transcribe only runs in Realtime transcription sessions
+  (/v1/realtime/transcription_sessions): audio is streamed in and transcript deltas come back, with
+  no file upload to /v1/audio/transcriptions.
+summary: >-
+  On February 26, 2027, calls to model gpt-4o-mini-transcribe will stop working and fail. OpenAI has
+  deprecated the model and set its shutdown date for that day.
+migration_guide: >-
+  Switch to gpt-live-transcribe or gpt-transcribe. Moving to gpt-live-transcribe requires more than
+  changing an identifier, as it only runs in Realtime transcription sessions
+  (/v1/realtime/transcription_sessions) where audio is streamed in and transcript deltas return,
+  rather than uploading files to /v1/audio/transcriptions.
+text_by: writer
+quote: >-
+  Shutdown date: Feb 26, 2027; Affected model: gpt-4o-mini-transcribe ,
+  gpt-4o-mini-transcribe-2025-12-15; Status: Deprecated; Recommended replacement:
+  gpt-live-transcribe or gpt-transcribe; Notice date: Aug 26, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T18:13:11.221Z

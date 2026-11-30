@@ -1,0 +1,18 @@
+model: gemini-2.5-flash-image
+title: gemini-2.5-flash-image stops working
+outcome: fails
+shutdown_on: 2027-03-15
+replacement: Move to gemini-3.1-flash-lite-image, recommended by Google.
+summary: >-
+  On March 15, 2027, the gemini-2.5-flash-image model will be retired. Calls using model
+  gemini-2.5-flash-image will fail after this date.
+migration_guide: Move to gemini-3.1-flash-lite-image, recommended by Google.
+text_by: writer
+quote: >-
+  Model ID: gemini-2.5-flash-image; Release date: October 2, 2025; Retirement date: March 15, 2027;
+  Replacement model ID: gemini-3.1-flash-lite-image
+source:
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-10-19T18:50:17.968Z
+updated_at: 2026-11-04T06:15:20.680Z

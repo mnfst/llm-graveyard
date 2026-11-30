@@ -1,0 +1,18 @@
+model: o3
+title: o3 stops working
+outcome: fails
+shutdown_on: 2026-11-19
+replacement: Move to gpt-5.6-sol 4, recommended by Microsoft.
+summary: >-
+  Model o3 was retired on November 19, 2026. Calls to this model fail since that date. The change
+  affects version 2025-04-16, which reached its retirement date.
+migration_guide: Move to gpt-5.6-sol 4, which is recommended by Microsoft as the replacement.
+text_by: writer
+quote: >-
+  Model: o3; Version: 2025-04-16; Lifecycle: Deprecated; Retirement date: 2026-11-19; Replacement:
+  gpt-5.6-sol 4
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-19T13:48:39.834Z

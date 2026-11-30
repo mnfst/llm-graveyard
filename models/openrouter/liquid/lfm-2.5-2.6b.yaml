@@ -1,0 +1,15 @@
+model: liquid/lfm-2.5-2.6b
+title: liquid/lfm-2.5-2.6b stops working
+outcome: fails
+shutdown_on: 2026-11-13
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On November 13, 2026, model liquid/lfm-2.5-2.6b was retired from OpenRouter. Calls requesting this
+  model fail since that date.
+migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-11-07T09:34:51.998Z
+updated_at: 2026-11-13T00:12:22.446Z

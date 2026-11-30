@@ -1,0 +1,18 @@
+model: meta-llama/llama-4-maverick-17b-128e
+title: meta-llama/llama-4-maverick-17b-128e stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to meta-llama/Llama-4-Maverick-17B-128E-Instruct, recommended by Together AI.
+summary: >-
+  On July 29, 2026, Together AI retired meta-llama/llama-4-maverick-17b-128e. Calls to model
+  meta-llama/llama-4-maverick-17b-128e fail since that date.
+migration_guide: Move to meta-llama/Llama-4-Maverick-17B-128E-Instruct, which is recommended by Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: meta-llama/Llama-4-Maverick-17B-128E; Suggested replacement:
+  meta-llama/Llama-4-Maverick-17B-128E-Instruct
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T15:14:58.650Z

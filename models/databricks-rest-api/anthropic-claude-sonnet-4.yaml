@@ -1,0 +1,11 @@
+model: Anthropic Claude Sonnet 4
+title: Anthropic Claude Sonnet 4 stops working
+outcome: fails
+quote: Anthropic Claude Sonnet 4 is retired
+source:
+  kind: changelog
+  url: https://docs.databricks.com/aws/en/release-notes/product/
+shortfall:
+  - no_migration
+published_at: 2026-10-27T12:39:40.643Z
+updated_at: 2026-10-27T12:39:40.643Z

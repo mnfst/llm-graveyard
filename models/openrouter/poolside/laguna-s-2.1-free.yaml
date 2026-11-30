@@ -1,0 +1,15 @@
+model: poolside/laguna-s-2.1:free
+title: poolside/laguna-s-2.1:free stops working
+outcome: fails
+shutdown_on: 2026-10-31
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  Requests to model poolside/laguna-s-2.1:free fail since October 31, 2026. OpenRouter retired the
+  model on that date, and calls targeting it no longer receive responses.
+migration_guide: OpenRouter stopped serving this model, so update your configuration to use another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-10-14T20:15:45.292Z
+updated_at: 2026-11-04T23:07:26.069Z

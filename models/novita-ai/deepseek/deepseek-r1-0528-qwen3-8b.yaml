@@ -1,0 +1,18 @@
+model: deepseek/deepseek-r1-0528-qwen3-8b
+title: deepseek/deepseek-r1-0528-qwen3-8b stops working
+outcome: fails
+shutdown_on: 2026-01-08
+replacement: Move to deepseek/deepseek-r1-0528, recommended by Novita.
+summary: >-
+  On January 8, 2026, Novita AI retired the model deepseek/deepseek-r1-0528-qwen3-8b. Requests
+  targeting this model fail since that day.
+migration_guide: Switch to deepseek/deepseek-r1-0528, which is the recommended alternative.
+text_by: writer
+quote: >-
+  Deprecated model: deepseek/deepseek-r1-0528-qwen3-8b; Recommended alternatives:
+  deepseek/deepseek-r1-0528
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T17:02:16.970Z

@@ -1,28 +1,21 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-4-vision-preview
-name: GPT-4 Vision preview
-aliases: [gpt-4-1106-vision-preview]
-description: >-
-  The first GPT-4 that could see, and for a few months the only way to get image
-  understanding from OpenAI. It was a separate id with its own rate limits and no
-  function calling — constraints that disappeared when GPT-4o folded vision into
-  the main model. Retired December 2024.
-released_on: 2023-11-06
-deprecated_on: 2024-06-06
+title: gpt-4-vision-preview stops working
+outcome: fails
 shutdown_on: 2024-12-06
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-4o,
-      recommended: true,
-      note: "Vision is no longer a separate id. gpt-4o was the named successor but shuts down on January 14, 2027 with gpt-6-luna as its named successor, so go straight to gpt-6-luna, which also takes image input.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-10-19
-last_verified: 2026-10-19
+replacement: Move to gpt-6-luna. gpt-4o, named first, stops working on 2027-01-14.
+summary: >-
+  On December 6, 2024, OpenAI shut down the gpt-4-vision-preview model. Calls specifying model
+  gpt-4-vision-preview fail since that date.
+migration_guide: >-
+  Move to gpt-6-luna. Note that gpt-4o, named first as a listed replacement, stops working on
+  January 14, 2027.
+text_by: writer
+quote: >-
+  Shutdown date: Dec 6, 2024; Affected model or feature: gpt-4-vision-preview Historical price
+  $10.00 / 1M input tokens + $30 / 1M output tokens; Listed replacement: gpt-4o; Notice date: Jun 6,
+  2024
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T21:12:03.258Z

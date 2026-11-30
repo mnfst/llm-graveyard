@@ -1,0 +1,9 @@
+name: OVHcloud AI Endpoints
+host: oai.endpoints.kepler.ai.cloud.ovh.net
+site: https://ovh.net
+category: inference
+sources:
+  - kind: gateway_models
+    url: https://catalog.endpoints.ai.ovh.net/rest/v1/models_v2
+  - kind: models_dev
+    url: https://models.dev/api.json#ovhcloud

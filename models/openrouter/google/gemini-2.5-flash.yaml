@@ -1,0 +1,15 @@
+model: google/gemini-2.5-flash
+title: google/gemini-2.5-flash stops working
+outcome: fails
+shutdown_on: 2026-12-01
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On December 1, 2026, the model google/gemini-2.5-flash will stop working on OpenRouter. Requests
+  specifying model google/gemini-2.5-flash will fail after this date.
+migration_guide: OpenRouter stops serving it, so you must move your calls to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-10-14T20:15:45.292Z
+updated_at: 2026-11-26T01:48:39.129Z

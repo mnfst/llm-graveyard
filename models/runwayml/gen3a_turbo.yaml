@@ -1,0 +1,23 @@
+model: gen3a_turbo
+title: gen3a_turbo stops working
+outcome: fails
+announced_on: 2026-07-30
+shutdown_on: 2026-07-30
+replacement: >-
+  Upgrade from Gen-3 Alpha Turbo to Gen-4.5 (best quality) or Gen-4 Turbo (fastest), and from Gen-4
+  Aleph to Aleph 2.0 ( aleph2 ).
+summary: >-
+  On July 30, 2026, the model gen3a_turbo was retired on Runway Dev. Requests using model
+  gen3a_turbo fail since that date. The provider also discontinued gen4_aleph at the same time.
+migration_guide: >-
+  Upgrade from Gen-3 Alpha Turbo to Gen-4.5 for best quality or Gen-4 Turbo for fastest processing.
+  For Gen-4 Aleph, migrate to Aleph 2.0 ( aleph2 ).
+text_by: writer
+quote: >-
+  Gen-3 Alpha Turbo ( gen3a_turbo ) and Gen-4 Aleph ( gen4_aleph ) are no longer available on Runway
+  Dev. Requests that use these model identifiers will fail.
+source:
+  kind: changelog
+  url: https://docs.dev.runwayml.com/api-details/api_changelog/
+published_at: 2026-10-23T08:52:15.610Z
+updated_at: 2026-11-05T13:59:57.885Z

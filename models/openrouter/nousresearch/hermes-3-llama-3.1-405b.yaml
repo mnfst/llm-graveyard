@@ -1,0 +1,16 @@
+model: nousresearch/hermes-3-llama-3.1-405b
+title: nousresearch/hermes-3-llama-3.1-405b stops working
+outcome: fails
+shutdown_on: 2026-11-02
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On November 2, 2026, the model nousresearch/hermes-3-llama-3.1-405b stopped working. Any requests
+  sent to model nousresearch/hermes-3-llama-3.1-405b fail since that date. OpenRouter no longer
+  serves this model.
+migration_guide: OpenRouter stops serving it, so move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-10-19T22:49:50.106Z
+updated_at: 2026-11-04T22:07:48.961Z

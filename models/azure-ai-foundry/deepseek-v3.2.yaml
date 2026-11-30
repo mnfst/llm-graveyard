@@ -1,0 +1,22 @@
+model: deepseek-v3.2
+title: deepseek-v3.2 stops working
+outcome: fails
+shutdown_on: 2027-11-02
+replacement: >-
+  deepseek-v4.1-flash, named first, stops working on 2026-12-15. No replacement that holds is named
+  yet.
+summary: >-
+  On November 2, 2027, model deepseek-v3.2 will be retired on Azure AI Foundry. Calls to model
+  deepseek-v3.2 will fail after that date.
+migration_guide: >-
+  The listed replacement deepseek-v4.1-flash stops working on December 15, 2026. No replacement that
+  holds is named yet.
+text_by: writer
+quote: >-
+  Model: DeepSeek-V3.2; Version: 1; Lifecycle: GA; Retirement date: 2027-11-02; Replacement:
+  DeepSeek-V4.1-Flash
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-19T13:48:44.951Z

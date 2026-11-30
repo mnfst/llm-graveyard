@@ -1,0 +1,7 @@
+name: Requesty
+host: router.requesty.ai
+site: https://requesty.ai
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#requesty

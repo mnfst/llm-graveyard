@@ -1,0 +1,16 @@
+model: zai-org/glm-5.1
+title: zai-org/glm-5.1 stops working
+outcome: fails
+shutdown_on: 2026-11-09
+replacement: Move to zai-org/GLM-5.3, recommended by Nebius.
+summary: >-
+  Requests using model zai-org/glm-5.1 fail since November 9, 2026. Nebius retired this model on
+  that date, and calls referencing it no longer succeed.
+migration_guide: Move to zai-org/GLM-5.3, which is the recommended replacement from Nebius.
+text_by: writer
+quote: "Deprecating Model: zai-org/GLM-5.1; Recommended Replacement: zai-org/GLM-5.3"
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-27T09:37:45.875Z
+updated_at: 2026-11-10T15:13:37.209Z

@@ -1,0 +1,8 @@
+model: kimi-k2.6
+title: kimi-k2.6 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-11-24T21:49:18.339Z
+updated_at: 2026-11-24T21:49:18.339Z

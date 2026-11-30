@@ -1,0 +1,12 @@
+model: wizardlm/wizardlm-13b-v1.2
+title: wizardlm/wizardlm-13b-v1.2 stops working
+outcome: fails
+shutdown_on: 2024-08-22
+quote: >-
+  Removal date: 2024-08-22; Model: WizardLM/WizardLM-13B-V1.2; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

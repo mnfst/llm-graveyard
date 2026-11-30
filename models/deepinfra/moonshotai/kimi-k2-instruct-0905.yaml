@@ -1,0 +1,15 @@
+model: moonshotai/kimi-k2-instruct-0905
+title: moonshotai/kimi-k2-instruct-0905 stops working
+outcome: fails
+shutdown_on: 2026-09-07
+replacement: Move to moonshotai/Kimi-K2.6, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model moonshotai/kimi-k2-instruct-0905 on September 7, 2026. Calls specifying
+  this model fail since that date.
+migration_guide: Move to moonshotai/Kimi-K2.6, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T09:59:26.299Z

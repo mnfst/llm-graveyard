@@ -1,0 +1,15 @@
+model: minimaxai/minimax-m2.7-turbo
+title: minimaxai/minimax-m2.7-turbo stops working
+outcome: fails
+shutdown_on: 2026-09-30
+replacement: Move to MiniMaxAI/MiniMax-M3, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model minimaxai/minimax-m2.7-turbo on September 30, 2026. Requests using
+  model minimaxai/minimax-m2.7-turbo fail since that date.
+migration_guide: DeepInfra recommends moving to MiniMaxAI/MiniMax-M3.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T05:07:51.623Z

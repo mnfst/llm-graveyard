@@ -1,0 +1,34 @@
+{
+  "logo": "fb6844392ee96ea73673bc80c9455e7286a2b18ff61dbeb94cb390425c32b3ea",
+  "models": {
+    "creative_upsampler_v1": {
+      "migration_guide": "Switch requests to use precise_upsampler_v1, which is the only supported value.",
+      "model": "creative_upsampler_v1",
+      "outcome": "fails",
+      "published_at": "2026-10-23T15:36:19.637Z",
+      "quote": "GA: creative_upsampler_v1 removed; precise_upsampler_v1 is the only supported value; all schema identifiers corrected",
+      "replacement": "precise_upsampler_v1 is the only supported value",
+      "shutdown_on": "2026-04-24",
+      "source": {
+        "kind": "changelog",
+        "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/getting-started/changelog/"
+      },
+      "summary": "The model creative_upsampler_v1 was retired on April 24, 2026. Calls specifying model creative_upsampler_v1 fail since that date. The option was removed with the GA release.",
+      "text_by": "writer",
+      "title": "creative_upsampler_v1 stops working",
+      "updated_at": "2026-11-06T10:02:23.978Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "firefly.adobe.io",
+    "name": "firefly.adobe.io",
+    "site": "https://adobe.io",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://developer.adobe.com/firefly-services/docs/firefly-api/getting-started/changelog/"
+      }
+    ]
+  }
+}

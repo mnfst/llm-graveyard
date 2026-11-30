@@ -1,0 +1,16 @@
+model: stepfun-ai/step-3.5-flash
+title: stepfun-ai/step-3.5-flash stops working
+outcome: fails
+shutdown_on: 2026-10-01
+replacement: Move to XiaomiMiMo/MiMo-V2.6-Flash, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model stepfun-ai/step-3.5-flash on October 1, 2026. Calls targeting this
+  model fail since that date. Any application still sending requests to stepfun-ai/step-3.5-flash
+  must be updated to avoid errors.
+migration_guide: Move to XiaomiMiMo/MiMo-V2.6-Flash, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T05:07:45.953Z

@@ -1,25 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: anthropic
 model: claude-2.0
-name: Claude 2
-description: >-
-  The first Claude available without a sales conversation, and the model that
-  introduced most developers to Anthropic. It used the Human/Assistant text
-  format rather than structured messages — a shape that has not existed in the
-  API since. Retired July 2025.
-released_on: 2023-07-11
-deprecated_on: 2025-01-21
+title: claude-2.0 stops working
+outcome: fails
 shutdown_on: 2025-07-21
-status: retired
-replacements:
-  - provider: anthropic
-    model: claude-opus-4-8
-    recommended: true
-    note: >-
-      This is an API migration, not a model swap: prompts move from a single
-      Human/Assistant string to a messages array with a separate system field.
-sources:
-  - url: https://platform.claude.com/docs/en/about-claude/model-deprecations
-    title: Anthropic model deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to claude-opus-4-8, recommended by Anthropic.
+summary: >-
+  Calls to model claude-2.0 fail since July 21, 2025. Anthropic retired the model on that date,
+  meaning requests specifying this identifier no longer succeed.
+migration_guide: Move to claude-opus-4-8, recommended by Anthropic.
+text_by: writer
+quote: >-
+  Retirement date: July 21, 2025; Deprecated model: claude-2.0; Recommended replacement:
+  claude-opus-4-8
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-10-14T20:16:04.245Z
+updated_at: 2026-11-07T01:33:47.807Z

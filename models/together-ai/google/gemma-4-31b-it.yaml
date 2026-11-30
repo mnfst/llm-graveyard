@@ -1,0 +1,19 @@
+model: google/gemma-4-31b-it
+title: google/gemma-4-31b-it stops working
+outcome: fails
+shutdown_on: 2026-09-14
+replacement: Move to zai-org/GLM-5.3-Flash, recommended by Together AI.
+summary: >-
+  Together AI retired model google/gemma-4-31b-it on September 14, 2026. Calls specifying this model
+  fail since that date. The change affects any requests sent to the Together AI API targeting this
+  identifier.
+migration_guide: Move to zai-org/GLM-5.3-Flash, which Together AI recommends as the replacement.
+text_by: writer
+quote: >-
+  Removal date: 2026-09-14; Model: google/gemma-4-31B-it; Recommended replacement:
+  zai-org/GLM-5.3-Flash; Supported by on-demand dedicated endpoints: Yes
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T08:07:45.457Z

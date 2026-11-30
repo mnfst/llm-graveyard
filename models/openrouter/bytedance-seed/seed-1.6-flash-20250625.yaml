@@ -1,0 +1,17 @@
+model: bytedance-seed/seed-1.6-flash-20250625
+title: bytedance-seed/seed-1.6-flash-20250625 stops working
+outcome: fails
+shutdown_on: 2026-11-11
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On November 11, 2026, OpenRouter retired model bytedance-seed/seed-1.6-flash-20250625. Requests
+  specifying this model fail starting on this date.
+migration_guide: >-
+  OpenRouter stopped serving this model, so update your configuration to move to another model it
+  lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-10-14T20:15:45.292Z
+updated_at: 2026-11-11T00:11:51.775Z

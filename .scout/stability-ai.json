@@ -1,0 +1,70 @@
+{
+  "logo": "c1b4b099ae60db722a156e937be218a6450e9950863b45891571f9634789ba08",
+  "models": {
+    "stable-diffusion-512-v2-1": {
+      "model": "stable-diffusion-512-v2-1",
+      "outcome": "fails",
+      "published_at": "2026-10-22T20:24:58.138Z",
+      "quote": "* stable-diffusion-512-v2-1",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.stability.ai/release-notes.md"
+      },
+      "title": "stable-diffusion-512-v2-1 is deprecated",
+      "updated_at": "2026-10-22T20:24:58.138Z"
+    },
+    "stable-diffusion-xl-1024-v0-9": {
+      "model": "stable-diffusion-xl-1024-v0-9",
+      "outcome": "fails",
+      "published_at": "2026-10-22T20:24:58.138Z",
+      "quote": "* stable-diffusion-xl-1024-v0-9",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.stability.ai/release-notes.md"
+      },
+      "title": "stable-diffusion-xl-1024-v0-9 is deprecated",
+      "updated_at": "2026-10-22T20:24:58.138Z"
+    },
+    "stable-diffusion-xl-beta-v2-2-2": {
+      "model": "stable-diffusion-xl-beta-v2-2-2",
+      "outcome": "fails",
+      "published_at": "2026-10-22T20:24:58.138Z",
+      "quote": "* stable-diffusion-xl-beta-v2-2-2",
+      "shortfall": [
+        "no_migration"
+      ],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.stability.ai/release-notes.md"
+      },
+      "title": "stable-diffusion-xl-beta-v2-2-2 is deprecated",
+      "updated_at": "2026-10-22T20:24:58.138Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.stability.ai",
+    "name": "Stability AI",
+    "site": "https://stability.ai",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.stability.ai/release-notes.md"
+      },
+      {
+        "kind": "changelog",
+        "url": "https://platform.stability.ai/docs/release-notes"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://api.stability.ai/v2alpha/openapi"
+      }
+    ]
+  }
+}

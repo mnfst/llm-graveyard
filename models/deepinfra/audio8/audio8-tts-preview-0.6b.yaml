@@ -1,0 +1,16 @@
+model: audio8/audio8-tts-preview-0.6b
+title: audio8/audio8-tts-preview-0.6b stops working
+outcome: fails
+shutdown_on: 2026-11-16
+replacement: Move to hexgrad/Kokoro-82M, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model audio8/audio8-tts-preview-0.6b on November 16, 2026. Calls to this model
+  fail since that date. Any application still requesting model audio8/audio8-tts-preview-0.6b must
+  be updated.
+migration_guide: Move to hexgrad/Kokoro-82M, which DeepInfra recommends as the replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-11-17T13:36:40.813Z
+updated_at: 2026-11-17T14:36:13.046Z

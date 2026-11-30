@@ -1,0 +1,15 @@
+model: zai-org/glm-4.5
+title: zai-org/glm-4.5 stops working
+outcome: fails
+shutdown_on: 2025-10-24
+replacement: Move to zai-org/GLM-4.6, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model zai-org/glm-4.5 on October 24, 2025. Calls targeting this model fail
+  since that day. Applications still sending requests to this identifier must be updated.
+migration_guide: Move to zai-org/GLM-4.6, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T21:33:47.728Z

@@ -1,0 +1,15 @@
+model: deepseek-ai/deepseek-r1-distill-qwen-32b
+title: deepseek-ai/deepseek-r1-distill-qwen-32b stops working
+outcome: fails
+shutdown_on: 2026-06-11
+replacement: Move to deepseek-ai/DeepSeek-R1-0528, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model deepseek-ai/deepseek-r1-distill-qwen-32b on June 11, 2026. Requests
+  specifying this model fail since that date.
+migration_guide: DeepInfra recommends moving to deepseek-ai/DeepSeek-R1-0528.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T05:50:05.744Z

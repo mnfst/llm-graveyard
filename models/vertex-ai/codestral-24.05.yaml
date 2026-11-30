@@ -1,0 +1,14 @@
+model: Codestral (24.05)
+title: Codestral (24.05) is deprecated
+outcome: fails
+announced_on: 2025-01-30
+quote: >-
+  Mistral Large (24.07) and Codestral (24.05) that are offered as a Model as a Service (MaaS) models
+  in Model Garden are deprecated.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/docs/release-notes
+shortfall:
+  - no_migration
+published_at: 2026-10-23T15:40:48.165Z
+updated_at: 2026-10-23T15:40:48.165Z

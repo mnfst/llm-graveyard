@@ -1,0 +1,12 @@
+model: together/tev1-4b-experimental
+title: together/tev1-4b-experimental stops working
+outcome: fails
+shutdown_on: 2026-12-09
+quote: >-
+  Removal date: 2026-12-09; Model: together/Tev1-4B-experimental; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-11-26T20:51:11.992Z
+updated_at: 2026-11-26T20:51:11.992Z

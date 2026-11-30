@@ -1,0 +1,12 @@
+name: ElevenLabs
+host: api.elevenlabs.io
+site: https://elevenlabs.io
+category: inference
+changelog_url: https://elevenlabs.io/docs/changelog.md
+sources:
+  - kind: openapi
+    url: https://api.elevenlabs.io/openapi.json
+  - kind: archive
+    url: https://elevenlabs.io/docs/changelog/2026/6/8
+  - kind: model_deprecations
+    url: https://elevenlabs.io/docs/models

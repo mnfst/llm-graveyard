@@ -1,0 +1,25 @@
+model: text-embedding-004
+title: text-embedding-004 stops working
+outcome: fails
+shutdown_on: 2026-01-14
+replacement: Move to gemini-embedding-2, recommended by Google.
+replacement_change: >-
+  Google: the embedding spaces of gemini-embedding-001 and gemini-embedding-2 are incompatible, so
+  you must re-embed all of your existing data. task_type is not supported; put the task in the
+  prompt.
+summary: >-
+  On January 14, 2026, the model text-embedding-004 was retired and stopped working. Any requests
+  sent to model text-embedding-004 fail since that date.
+migration_guide: >-
+  Switch to the recommended replacement gemini-embedding-2. Moving requires more than updating an
+  identifier: because the embedding spaces are incompatible, you must re-embed all existing data,
+  and because task_type is not supported, you must put the task in the prompt.
+text_by: writer
+quote: >-
+  Model: text-embedding-004; Release date: April 9, 2024; Shutdown date: January 14, 2026;
+  Recommended replacement: gemini-embedding-2
+source:
+  kind: model_deprecations
+  url: https://ai.google.dev/gemini-api/docs/deprecations
+published_at: 2026-10-14T20:15:59.464Z
+updated_at: 2026-11-06T17:02:09.960Z

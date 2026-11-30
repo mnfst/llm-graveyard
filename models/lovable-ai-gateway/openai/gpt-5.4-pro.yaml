@@ -1,0 +1,9 @@
+model: openai/gpt-5.4-pro
+title: openai/gpt-5.4-pro is deprecated
+outcome: redirected
+replacement: "Lovable AI Gateway sends its calls to a replacement model: move to another model it lists."
+source:
+  kind: gateway_models
+  url: https://ai.gateway.lovable.dev/v1/models
+published_at: 2026-10-14T20:15:40.770Z
+updated_at: 2026-10-16T12:10:36.421Z

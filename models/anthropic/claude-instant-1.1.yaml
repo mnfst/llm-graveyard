@@ -1,24 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: anthropic
 model: claude-instant-1.1
-name: Claude Instant 1.1
-description: >-
-  The middle Instant release, and the one that widened the context window enough
-  to make document summarisation practical at Instant pricing. Retired alongside
-  the whole Claude 1 generation in November 2024.
-deprecated_on: 2024-09-04
+title: claude-instant-1.1 stops working
+outcome: fails
 shutdown_on: 2024-11-06
-status: retired
-replacements:
-  - provider: anthropic
-    model: claude-haiku-4-5-20251001
-    recommended: true
-    note: >-
-      Two generations and a whole API separate these. Claude 1 predates the
-      Messages API, so a migration means moving off /v1/complete and its
-      "\n\nHuman:"/"\n\nAssistant:" prompt format entirely.
-sources:
-  - url: https://platform.claude.com/docs/en/about-claude/model-deprecations
-    title: Anthropic model deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to claude-haiku-4-5-20251001, recommended by Anthropic.
+summary: >-
+  On November 6, 2024, Anthropic retired model claude-instant-1.1. Calls specifying model
+  claude-instant-1.1 fail since that date.
+migration_guide: Move to claude-haiku-4-5-20251001, recommended by Anthropic.
+text_by: writer
+quote: >-
+  Retirement date: November 6, 2024; Deprecated model: claude-instant-1.1; Recommended replacement:
+  claude-haiku-4-5-20251001
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-10-14T20:16:04.245Z
+updated_at: 2026-11-07T05:34:07.280Z

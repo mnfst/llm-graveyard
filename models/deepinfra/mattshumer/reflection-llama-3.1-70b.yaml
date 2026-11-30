@@ -1,0 +1,15 @@
+model: mattshumer/reflection-llama-3.1-70b
+title: mattshumer/reflection-llama-3.1-70b stops working
+outcome: fails
+shutdown_on: 2026-11-03
+replacement: Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model mattshumer/reflection-llama-3.1-70b on November 3, 2026. Calls
+  specifying this model fail since that date.
+migration_guide: DeepInfra recommends moving to meta-llama/Llama-3.3-70B-Instruct-Turbo instead.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-04T22:07:34.626Z

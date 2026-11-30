@@ -1,25 +1,20 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: text-davinci-001
-name: text-davinci-001
-description: >-
-  The first instruction-tuned davinci, and the model that demonstrated that
-  following an instruction beat completing a pattern. It was quickly overtaken
-  by text-davinci-002 and -003, but the id survived in tutorials for years after
-  it stopped being the right choice.
-deprecated_on: 2023-07-06
+title: text-davinci-001 stops working
+outcome: fails
 shutdown_on: 2024-01-04
-status: retired
-replacements:
-  - provider: openai
-    model: gpt-3.5-turbo-instruct
-    recommended: true
-    note: >-
-      The named successor kept the completions endpoint alive, but it is
-      deprecated too, shutting down September 28, 2026. After that no
-      completions-style model remains on the platform.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-terra. gpt-3.5-turbo-instruct, named first, stopped working on 2026-09-28.
+summary: >-
+  On January 4, 2024, OpenAI shut down the text-davinci-001 model. Requests to model
+  text-davinci-001 fail since that date.
+migration_guide: >-
+  Move to gpt-5.6-terra. The initially listed replacement, gpt-3.5-turbo-instruct, stopped working
+  on September 28, 2026.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 4, 2024; Affected model or feature: text-davinci-001 Historical price $20.00 /
+  1M tokens; Listed replacement: gpt-3.5-turbo-instruct; Notice date: Jul 6, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T22:12:02.880Z

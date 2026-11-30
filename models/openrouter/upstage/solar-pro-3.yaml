@@ -1,0 +1,15 @@
+model: upstage/solar-pro-3
+title: upstage/solar-pro-3 stops working
+outcome: fails
+shutdown_on: 2026-10-30
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On October 30, 2026, OpenRouter retired the model upstage/solar-pro-3. Calls using model
+  upstage/solar-pro-3 fail since that date.
+migration_guide: OpenRouter stopped serving this model, so you need to move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-10-27T02:37:38.536Z
+updated_at: 2026-11-04T23:07:31.150Z

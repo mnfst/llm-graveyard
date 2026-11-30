@@ -1,0 +1,8 @@
+model: tencent/hy4-preview
+title: tencent/hy4-preview is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#deepinfra
+published_at: 2026-11-24T21:49:12.004Z
+updated_at: 2026-11-24T21:49:12.004Z

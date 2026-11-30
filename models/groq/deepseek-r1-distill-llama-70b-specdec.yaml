@@ -1,0 +1,23 @@
+model: deepseek-r1-distill-llama-70b-specdec
+title: deepseek-r1-distill-llama-70b-specdec stops working
+outcome: fails
+shutdown_on: 2025-03-24
+replacement: >-
+  Move to openai/gpt-oss-120b. deepseek-r1-distill-llama-70b, named first, stopped working on
+  2025-10-02. deepseek-r1-distill-qwen-32b, named first, stopped working on 2025-04-14.
+summary: >-
+  Calls to model deepseek-r1-distill-llama-70b-specdec fail since March 24, 2025. Groq shut down
+  this model on that date, and requests sent to it are no longer served.
+migration_guide: >-
+  Move to openai/gpt-oss-120b. The originally suggested alternatives, deepseek-r1-distill-llama-70b
+  and deepseek-r1-distill-qwen-32b, stopped working on October 2, 2025, and April 14, 2025,
+  respectively.
+text_by: writer
+quote: >-
+  Model ID: deepseek-r1-distill-llama-70b-specdec; Shutdown Date: 03/24/25; Recommended Replacement
+  Model ID: deepseek-r1-distill-llama-70b deepseek-r1-distill-qwen-32b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-07T04:33:58.653Z

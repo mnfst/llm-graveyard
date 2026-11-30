@@ -1,0 +1,21 @@
+model: qwen/qwen3-embedding-0.6b-batch
+title: qwen/qwen3-embedding-0.6b-batch stops working
+outcome: fails
+shutdown_on: 2026-07-06
+replacement: Move to Qwen/Qwen3-Embedding-0.6B, recommended by DeepInfra.
+replacement_change: >-
+  Embeddings from another model are not comparable with this one's: vectors the code stores must all
+  be computed again with the new model.
+summary: >-
+  DeepInfra retired model qwen/qwen3-embedding-0.6b-batch on July 6, 2026. Requests specifying this
+  model fail since that date.
+migration_guide: >-
+  DeepInfra recommends switching to Qwen/Qwen3-Embedding-0.6B. This transition requires more than
+  updating the model identifier, as embeddings from the new model are not comparable, meaning all
+  stored vectors must be recomputed.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T00:50:13.936Z

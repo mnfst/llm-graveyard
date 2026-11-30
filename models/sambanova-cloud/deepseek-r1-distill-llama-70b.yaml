@@ -1,0 +1,18 @@
+model: deepseek-r1-distill-llama-70b
+title: deepseek-r1-distill-llama-70b stops working
+outcome: fails
+shutdown_on: 2026-03-20
+replacement: Move to gpt-oss-120b, recommended by SambaNova.
+summary: >-
+  On March 20, 2026, SambaNova Cloud retired model deepseek-r1-distill-llama-70b. Calls specifying
+  this model fail since that date.
+migration_guide: Move to gpt-oss-120b, which is recommended by SambaNova.
+text_by: writer
+quote: >-
+  Model ID: DeepSeek-R1-Distill-Llama-70B; Removal date: 3/20/2026; Recommended replacement:
+  gpt-oss-120b
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-06T14:02:22.081Z

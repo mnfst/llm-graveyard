@@ -1,0 +1,38 @@
+{
+  "logo": null,
+  "models": {
+    "qwen-max-1201": {
+      "migration_guide": "Switch your requests to qwen-max instead.",
+      "model": "qwen-max-1201",
+      "outcome": "fails",
+      "published_at": "2026-11-19T10:50:41.321Z",
+      "quote": "qwen-max-1201 is scheduled to be deactivated and upgraded on April 22, 2024. If you continue to use it, we recommend switching to qwen-max in advance.",
+      "replacement": "If you continue to use it, we recommend switching to qwen-max in advance.",
+      "shutdown_on": "2024-04-22",
+      "source": {
+        "kind": "changelog",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/model-release-notes"
+      },
+      "summary": "Model qwen-max-1201 was deactivated on April 22, 2024. Requests specifying this model fail since that day. This change affects all calls targeting model qwen-max-1201 on dashscope-intl.aliyuncs.com.",
+      "text_by": "writer",
+      "title": "qwen-max-1201 stops working",
+      "updated_at": "2026-11-19T11:48:38.578Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "dashscope-intl.aliyuncs.com",
+    "name": "Alibaba Model Studio (dashscope-intl.aliyuncs.com)",
+    "site": "https://aliyuncs.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/model-release-notes"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba"
+      }
+    ]
+  }
+}

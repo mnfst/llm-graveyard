@@ -1,0 +1,20 @@
+model: claude-3-7-sonnet-latest
+title: claude-3-7-sonnet-latest stops working
+outcome: fails
+announced_on: 2025-10-28
+shutdown_on: 2026-02-19
+replacement: Move to claude-sonnet-5-5, recommended by Anthropic.
+summary: >-
+  Requests using model claude-3-7-sonnet-latest fail since February 19, 2026. Anthropic deprecated
+  the model on October 28, 2025, and reached its tentative retirement date in February. Any API
+  calls targeted at this identifier now fail rather than returning responses.
+migration_guide: Move to claude-sonnet-5-5, which is recommended by Anthropic.
+text_by: writer
+quote: >-
+  API model name: claude-3-7-sonnet-20250219; Current state: Retired; Deprecated: October 28, 2025;
+  Tentative retirement date: February 19, 2026
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-10-14T20:16:04.597Z
+updated_at: 2026-11-06T16:02:11.150Z

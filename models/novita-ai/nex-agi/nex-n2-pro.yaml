@@ -1,0 +1,12 @@
+model: nex-agi/nex-n2-pro
+title: nex-agi/nex-n2-pro stops working
+outcome: fails
+shutdown_on: 2026-06-21
+quote: >-
+  Model ID: nex-agi/nex-n2-pro; Retirement time: Jun 21, 2026, 17:00 Pacific Time (UTC-7);
+  Replacement model: None; Notes: Released on Jun 4, 2026
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-04T05:15:39.960Z

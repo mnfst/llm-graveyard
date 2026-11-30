@@ -1,0 +1,21 @@
+model: Gemini 2.0 Flash
+title: Gemini 2.0 Flash is discontinued
+outcome: fails
+announced_on: 2026-06-01
+shutdown_on: 2026-06-01
+replacement: Use Gemini 3.1 Flash-Lite, Gemma 4, or more recent Gemini releases.
+summary: >-
+  On June 1, 2026, Gemini 2.0 Flash was discontinued and became unavailable. This change affects
+  calls to model Gemini 2.0 Flash, covering both model serving and Provisioned Throughput. Calls to
+  this model now fail.
+migration_guide: Use Gemini 3.1 Flash-Lite, Gemma 4, or more recent Gemini releases instead.
+text_by: writer
+quote: >-
+  Gemini 2.0 Flash and 2.0 Flash-Lite are discontinued and are no longer available. This includes
+  both model serving and Provisioned Throughput. Use Gemini 3.1 Flash-Lite, Gemma 4, or more recent
+  Gemini releases.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes
+published_at: 2026-11-02T22:31:57.148Z
+updated_at: 2026-11-02T23:27:25.062Z

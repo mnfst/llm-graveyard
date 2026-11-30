@@ -1,0 +1,18 @@
+model: playai-tts-arabic
+title: playai-tts-arabic stops working
+outcome: fails
+shutdown_on: 2025-12-31
+replacement: Move to canopylabs/orpheus-arabic-saudi, recommended by Groq.
+summary: >-
+  Groq shut down model playai-tts-arabic on December 31, 2025. Calls using this model fail since
+  that date. The deprecation removes access to the Arabic text-to-speech model across the API.
+migration_guide: Switch to canopylabs/orpheus-arabic-saudi, which is the recommended replacement model.
+text_by: writer
+quote: >-
+  Deprecated Model: playai-tts-arabic; Shutdown Date: 12/31/25; Recommended Replacement Model ID:
+  canopylabs/orpheus-arabic-saudi
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-06T18:02:09.243Z

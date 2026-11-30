@@ -1,25 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: cohere
 model: c4ai-aya-expanse-8b
-name: Aya Expanse 8B
-description: >-
-  The small half of Cohere Labs' 23-language Aya Expanse release, and a model a
-  lot of people picked precisely because 8B was the size they could self-host. It
-  was retired on 4 April 2026, the same day it was announced. The 32B version
-  survives; this one does not.
-deprecated_on: 2026-04-04
+title: c4ai-aya-expanse-8b stops working
+outcome: fails
 shutdown_on: 2026-04-04
-status: retired
-replacements:
-  - provider: cohere
-    model: command-a-03-2025
-    recommended: true
-    note: >-
-      Cohere names command-a-03-2025 and command-a-reasoning-08-2025, both far
-      larger than 8B. If size was the point, command-r7b-12-2024 is the nearest
-      supported model.
-sources:
-  - url: https://docs.cohere.com/docs/deprecations
-    title: Cohere deprecations
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+replacement: >-
+  Move to command-r7b-12-2024 or command-a-03-2025 or command-a-reasoning-08-2025, recommended by
+  Cohere.
+summary: >-
+  Cohere retired model c4ai-aya-expanse-8b on April 4, 2026. Calls specifying this model fail since
+  that date. Requests made to api.cohere.ai targeting this identifier are no longer served.
+migration_guide: >-
+  Cohere recommends moving to command-r7b-12-2024, command-a-03-2025, or
+  command-a-reasoning-08-2025.
+text_by: writer
+source:
+  kind: model_deprecations
+  url: https://docs.cohere.com/docs/deprecations
+published_at: 2026-10-15T08:22:36.859Z
+updated_at: 2026-11-06T13:02:07.172Z

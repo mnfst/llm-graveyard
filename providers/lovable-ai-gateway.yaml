@@ -1,0 +1,8 @@
+name: Lovable AI Gateway
+host: ai.gateway.lovable.dev
+site: https://lovable.dev
+category: inference
+changelog_url: https://docs.lovable.dev/changelog
+sources:
+  - kind: gateway_models
+    url: https://ai.gateway.lovable.dev/v1/models

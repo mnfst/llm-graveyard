@@ -1,0 +1,8 @@
+model: meta/llama-3.2-11b-vision-instruct
+title: meta/llama-3.2-11b-vision-instruct is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#nvidia
+published_at: 2026-11-25T20:49:29.243Z
+updated_at: 2026-11-25T20:49:29.243Z

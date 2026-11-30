@@ -1,0 +1,16 @@
+model: GLM 5.1
+title: GLM 5.1 is deprecated
+outcome: fails
+replacement: Use GLM 5.2 instead.
+summary: >-
+  The provider has deprecated model GLM 5.1 without announcing a shutdown date. Calls targeting
+  model GLM 5.1 will fail once the retirement takes effect.
+migration_guide: Use GLM 5.2 instead.
+text_by: writer
+quote: GLM 5.1→replaced by GLM 5.2
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-10-23T15:36:13.936Z
+updated_at: 2026-10-26T23:37:24.284Z

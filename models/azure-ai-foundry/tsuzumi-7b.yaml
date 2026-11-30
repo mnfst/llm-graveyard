@@ -1,0 +1,19 @@
+model: tsuzumi-7b
+title: tsuzumi-7b stops working
+outcome: fails
+shutdown_on: 2026-08-31
+replacement: Move to tsuzumi2, recommended by Microsoft.
+summary: >-
+  On August 31, 2026, model tsuzumi-7b was retired on Azure AI Foundry. Calls targeting this model
+  fail since that date. The change affects version 2 of the model, which reached legacy lifecycle
+  status prior to retirement.
+migration_guide: Move to tsuzumi2, as recommended by Microsoft.
+text_by: writer
+quote: >-
+  Model: tsuzumi-7b; Version: 2; Lifecycle: Legacy; Retirement date: 2026-08-31; Replacement:
+  tsuzumi2
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-05T11:45:44.591Z

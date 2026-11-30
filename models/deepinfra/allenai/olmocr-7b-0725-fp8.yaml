@@ -1,0 +1,16 @@
+model: allenai/olmocr-7b-0725-fp8
+title: allenai/olmocr-7b-0725-fp8 stops working
+outcome: fails
+shutdown_on: 2026-05-07
+replacement: Move to google/gemma-4-31B-it, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model allenai/olmocr-7b-0725-fp8 on May 7, 2026. Calls specifying this model
+  fail since that date. Any application relying on this model identifier no longer receives
+  responses.
+migration_guide: DeepInfra recommends moving to google/gemma-4-31B-it as a replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T08:56:46.752Z

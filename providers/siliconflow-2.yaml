@@ -1,0 +1,8 @@
+name: SiliconFlow (api.siliconflow.com)
+host: api.siliconflow.com
+site: https://siliconflow.com
+category: inference
+changelog_url: https://docs.siliconflow.com/en/release-notes/overview.md
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#siliconflow

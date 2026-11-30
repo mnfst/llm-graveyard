@@ -1,0 +1,23 @@
+model: meta-llama/llama-4-scout-17b-16e
+title: meta-llama/llama-4-scout-17b-16e stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: >-
+  meta-llama/llama-4-scout-17b-16e-instruct, named first, stopped working on 2026-02-06. No
+  replacement that holds is named yet.
+summary: >-
+  Requests to model meta-llama/llama-4-scout-17b-16e fail since July 29, 2026. The provider retired
+  the model on api.together.xyz on that day. Any API calls still targeting this identifier are no
+  longer served.
+migration_guide: >-
+  The initially suggested replacement, meta-llama/llama-4-scout-17b-16e-instruct, stopped working on
+  February 6, 2026. No replacement that holds is named yet.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: meta-llama/Llama-4-Scout-17B-16E; Suggested replacement:
+  meta-llama/Llama-4-Scout-17B-16E-Instruct
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T15:15:13.431Z

@@ -1,0 +1,86 @@
+{
+  "logo": "8d09daf9b6c651d1cb53c150e429bcfca136a08095d8c8b5ede74c31f5c0f769",
+  "models": {
+    "jamba-large-1.5-2024-08": {
+      "model": "jamba-large-1.5-2024-08",
+      "outcome": "fails",
+      "published_at": "2026-10-26T16:26:51.155Z",
+      "quote": "Model: Jamba Large 1.5; Snapshot: 2024-08; API Endpoint: jamba-large-1.5-2024-08; Deprecation Date: 2025-05-06",
+      "shutdown_on": "2025-05-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.ai21.com/docs/jamba-foundation-models"
+      },
+      "title": "jamba-large-1.5-2024-08 stops working",
+      "updated_at": "2026-11-04T01:19:55.288Z"
+    },
+    "jamba-large-1.6-2025-03": {
+      "model": "jamba-large-1.6-2025-03",
+      "outcome": "fails",
+      "published_at": "2026-10-26T16:26:51.155Z",
+      "quote": "Model: Jamba Large 1.6; Snapshot: 2025-03; API Endpoint: jamba-large-1.6-2025-03; Deprecation Date: 2025-08-03",
+      "shutdown_on": "2025-08-03",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.ai21.com/docs/jamba-foundation-models"
+      },
+      "title": "jamba-large-1.6-2025-03 stops working",
+      "updated_at": "2026-11-04T01:19:55.288Z"
+    },
+    "jamba-mini-1.5-2024-08": {
+      "model": "jamba-mini-1.5-2024-08",
+      "outcome": "fails",
+      "published_at": "2026-10-26T16:26:51.155Z",
+      "quote": "Model: Jamba Mini 1.5; Snapshot: 2024-08; API Endpoint: jamba-mini-1.5-2024-08; Deprecation Date: 2025-05-06",
+      "shutdown_on": "2025-05-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.ai21.com/docs/jamba-foundation-models"
+      },
+      "title": "jamba-mini-1.5-2024-08 stops working",
+      "updated_at": "2026-11-04T01:19:55.288Z"
+    },
+    "jamba-mini-1.6-2025-03": {
+      "model": "jamba-mini-1.6-2025-03",
+      "outcome": "fails",
+      "published_at": "2026-10-26T16:26:51.155Z",
+      "quote": "Model: Jamba Mini 1.6; Snapshot: 2025-03; API Endpoint: jamba-mini-1.6-2025-03; Deprecation Date: 2025-08-03",
+      "shutdown_on": "2025-08-03",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.ai21.com/docs/jamba-foundation-models"
+      },
+      "title": "jamba-mini-1.6-2025-03 stops working",
+      "updated_at": "2026-11-04T01:19:55.288Z"
+    },
+    "jamba-mini-1.7-2025-08": {
+      "model": "jamba-mini-1.7-2025-08",
+      "outcome": "fails",
+      "published_at": "2026-10-26T16:26:51.155Z",
+      "quote": "Model: Jamba Mini 1.7; Snapshot: 2025-07; API Endpoint: jamba-mini-1.7-2025-08; Deprecation Date: 2026-02-01",
+      "shutdown_on": "2026-02-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.ai21.com/docs/jamba-foundation-models"
+      },
+      "title": "jamba-mini-1.7-2025-08 stops working",
+      "updated_at": "2026-11-04T01:19:55.288Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.ai21.com",
+    "name": "AI21 Labs",
+    "site": "https://ai21.com",
+    "sources": [
+      {
+        "kind": "model_deprecations",
+        "url": "https://docs.ai21.com/docs/jamba-foundation-models"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#ai21"
+      }
+    ]
+  }
+}

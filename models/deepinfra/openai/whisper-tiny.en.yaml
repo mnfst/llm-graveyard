@@ -1,0 +1,15 @@
+model: openai/whisper-tiny.en
+title: openai/whisper-tiny.en stops working
+outcome: fails
+shutdown_on: 2024-07-26
+replacement: Move to openai/whisper-large-v3, recommended by DeepInfra.
+summary: >-
+  On July 26, 2024, DeepInfra retired model openai/whisper-tiny.en. Requests calling model
+  openai/whisper-tiny.en fail after that date.
+migration_guide: Move to openai/whisper-large-v3, recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-10-25T05:33:03.309Z

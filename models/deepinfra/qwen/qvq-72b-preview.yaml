@@ -1,0 +1,16 @@
+model: qwen/qvq-72b-preview
+title: qwen/qvq-72b-preview stops working
+outcome: fails
+shutdown_on: 2026-10-01
+replacement: Move to google/gemma-4-31B-it-turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model qwen/qvq-72b-preview on October 1, 2026. Calls targeting model
+  qwen/qvq-72b-preview fail since that date. The change took effect on api.deepinfra.com without
+  backward compatibility for requests sent to this model identifier.
+migration_guide: Move to google/gemma-4-31B-it-turbo, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T05:07:37.326Z

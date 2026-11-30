@@ -1,0 +1,19 @@
+model: gpt-image-2-2026-04-21
+title: gpt-image-2-2026-04-21 stops working
+outcome: fails
+shutdown_on: 2027-02-10
+replacement: Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.
+summary: >-
+  On February 10, 2027, the model gpt-image-2-2026-04-21 will be shut down. Calls specifying model
+  gpt-image-2-2026-04-21 will fail after that date.
+migration_guide: Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Feb 10, 2027; Affected model: gpt-image-2 , gpt-image-2-2026-04-21; Status:
+  Deprecated; Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date:
+  Nov 10, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-11-10T13:41:35.414Z
+updated_at: 2026-11-13T18:12:53.665Z

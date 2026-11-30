@@ -1,0 +1,12 @@
+model: deepcogito/cogito-v2-1-671b
+title: deepcogito/cogito-v2-1-671b stops working
+outcome: fails
+shutdown_on: 2026-08-21
+quote: >-
+  Removal date: 2026-08-21; Model: deepcogito/cogito-v2-1-671b; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

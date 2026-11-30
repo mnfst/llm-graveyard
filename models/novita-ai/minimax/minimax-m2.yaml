@@ -1,0 +1,16 @@
+model: minimax/minimax-m2
+title: minimax/minimax-m2 stops working
+outcome: fails
+shutdown_on: 2026-10-09
+replacement: Move to minimax/minimax-m3, recommended by Novita.
+summary: >-
+  Requests using model minimax/minimax-m2 fail since October 9, 2026. Novita AI retired the model on
+  that date, and calls specifying this model identifier no longer work.
+migration_guide: Move to the recommended replacement model minimax/minimax-m3.
+text_by: writer
+quote: "Model ID: minimax/minimax-m2; Retirement date: Oct 9, 2026; Replacement model: minimax/minimax-m3"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-05T04:07:34.243Z

@@ -1,29 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: chatgpt-image-latest
-name: ChatGPT Image latest
-description: >-
-  A floating pointer to whichever image model ChatGPT was using, for products
-  that wanted to match what users saw in the app. Like every other -latest
-  pointer OpenAI has shipped, it was retired on a shorter notice than the pinned
-  ids it pointed at.
-deprecated_on: 2026-06-02
+title: chatgpt-image-latest stops working
+outcome: fails
 shutdown_on: 2026-12-01
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-image-2.5-sunburst
-    recommended: true
-    note: >-
-      Move to a pinned id. OpenAI names Sunburst or Flare; each has a dated
-      snapshot (-2026-09-08) to pin to.
-  - provider: openai
-    model: gpt-image-2.5-flare
-    note: >-
-      The other replacement OpenAI names: its fastest model for everyday image
-      generation, at the same token rates as Sunburst.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-10-16
-last_verified: 2026-10-16
+replacement: Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.
+summary: >-
+  On December 1, 2026, OpenAI will shut down the chatgpt-image-latest model. Requests targeting
+  model chatgpt-image-latest will fail after this date. The model is currently marked as deprecated
+  ahead of the retirement.
+migration_guide: Update requests to use gpt-image-2.6-sunburst or gpt-image-2.6-flare as the replacement model.
+text_by: writer
+quote: >-
+  Shutdown date: Dec 1, 2026; Affected model: chatgpt-image-latest; Status: Deprecated; Recommended
+  replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T17:11:55.881Z

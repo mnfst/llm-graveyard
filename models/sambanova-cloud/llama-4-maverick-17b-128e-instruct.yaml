@@ -1,0 +1,18 @@
+model: llama-4-maverick-17b-128e-instruct
+title: llama-4-maverick-17b-128e-instruct stops working
+outcome: fails
+shutdown_on: 2026-06-09
+replacement: Move to gemma-4-31B-it, recommended by SambaNova.
+summary: >-
+  On June 9, 2026, SambaNova Cloud retired model llama-4-maverick-17b-128e-instruct. Calls targeting
+  this model fail since that day. Requests are not redirected to a newer version.
+migration_guide: Move to gemma-4-31B-it, which is recommended by SambaNova.
+text_by: writer
+quote: >-
+  Model ID: Llama-4-Maverick-17B-128E-Instruct; Removal date: 6/9/2026; Recommended replacement:
+  gemma-4-31B-it
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-06T05:50:09.968Z

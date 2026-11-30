@@ -1,0 +1,18 @@
+model: veo-2.0-generate-001
+title: veo-2.0-generate-001 stops working
+outcome: fails
+shutdown_on: 2026-06-30
+replacement: Move to veo-3.1-generate-001, recommended by Google.
+summary: >-
+  On June 30, 2026, the model veo-2.0-generate-001 was retired on Vertex AI. Any calls targeting
+  model veo-2.0-generate-001 fail since that date.
+migration_guide: Move to veo-3.1-generate-001, which is recommended by Google.
+text_by: writer
+quote: >-
+  Model ID: veo-2.0-generate-001; Release date: May 27, 2025; Retirement date: June 30, 2026;
+  Recommended upgrade: veo-3.1-generate-001
+source:
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-10-21T20:24:35.739Z
+updated_at: 2026-11-06T01:50:18.624Z

@@ -1,0 +1,10 @@
+model: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-bf16
+title: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-bf16 stops working
+outcome: fails
+shutdown_on: 2026-09-11
+quote: "Removal date: 2026-09-11; Model: nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-11-05T04:08:11.728Z
+updated_at: 2026-11-05T04:08:11.728Z

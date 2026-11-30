@@ -1,0 +1,17 @@
+model: deepseek-r1-0528
+title: deepseek-r1-0528 stops working
+outcome: fails
+shutdown_on: 2026-04-14
+replacement: Move to gpt-oss-120b, recommended by SambaNova.
+summary: >-
+  On April 14, 2026, SambaNova Cloud retired the model deepseek-r1-0528. Requests specifying this
+  model fail since that date. The removal affects all calls directed to api.sambanova.ai using this
+  model ID.
+migration_guide: Move to gpt-oss-120b, which is recommended by SambaNova as the replacement.
+text_by: writer
+quote: "Model ID: DeepSeek-R1-0528; Removal date: 4/14/2026; Recommended replacement: gpt-oss-120b"
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-06T11:02:20.413Z

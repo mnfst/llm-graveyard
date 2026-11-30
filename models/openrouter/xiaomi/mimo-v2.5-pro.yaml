@@ -1,0 +1,17 @@
+model: xiaomi/mimo-v2.5-pro
+title: xiaomi/mimo-v2.5-pro stops working
+outcome: fails
+shutdown_on: 2026-10-21
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On October 21, 2026, OpenRouter retired the model xiaomi/mimo-v2.5-pro. Calls targeting this model
+  fail since that date.
+migration_guide: >-
+  OpenRouter stopped serving this model. Update your integration to use another model listed by
+  OpenRouter.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-10-14T20:15:45.292Z
+updated_at: 2026-11-05T01:07:36.268Z

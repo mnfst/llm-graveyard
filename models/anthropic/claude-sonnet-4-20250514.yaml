@@ -1,25 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: anthropic
 model: claude-sonnet-4-20250514
-name: Claude Sonnet 4
-aliases: [claude-sonnet-4-0]
-description: >-
-  The workhorse of the Claude 4 generation, and for a year the default in Claude
-  Code. Retired June 15, 2026 in the same announcement as Opus 4.
-released_on: 2025-05-14
-deprecated_on: 2026-04-14
+title: claude-sonnet-4-20250514 stops working
+outcome: fails
+announced_on: 2026-04-14
 shutdown_on: 2026-06-15
-status: retired
-replacements:
-  - provider: anthropic
-    model: claude-sonnet-5-5
-    recommended: true
-    note: >-
-      Sonnet 5.5 raises the context window to 1M tokens. Its adaptive thinking
-      replaces the explicit thinking budget Sonnet 4 used, so any code setting
-      thinking.budget_tokens needs review.
-sources:
-  - url: https://platform.claude.com/docs/en/about-claude/model-deprecations
-    title: Anthropic model deprecations
-    accessed: 2026-10-16
-last_verified: 2026-10-16
+replacement: Move to claude-sonnet-5-5, recommended by Anthropic.
+summary: >-
+  Calls to model claude-sonnet-4-20250514 fail since June 15, 2026. The model was deprecated on
+  April 14, 2026, and is now retired. Any requests specifying this model ID no longer succeed.
+migration_guide: Move to claude-sonnet-5-5, which is recommended by Anthropic.
+text_by: writer
+quote: >-
+  API model name: claude-sonnet-4-20250514; Current state: Retired; Deprecated: April 14, 2026;
+  Tentative retirement date: June 15, 2026
+source:
+  kind: model_deprecations
+  url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+published_at: 2026-10-14T20:16:04.245Z
+updated_at: 2026-11-06T02:50:16.080Z

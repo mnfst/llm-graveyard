@@ -1,0 +1,58 @@
+name: Publish
+
+# On main: build the catalogue, put it on the dist branch (what the websites
+# and programs read), then ask the websites to rebuild.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "models/**"
+      - "providers/**"
+      - "intros/**"
+      - "logos/**"
+      - ".scout/_moved.json"
+      - ".scout/_meta.json"
+      - "catalog.config.yaml"
+      - "redirects/**"
+      - "src/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - run: npm ci
+      - run: npm run build
+
+      - name: Push dist
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ github.token }}
+          publish_dir: ./dist
+          publish_branch: dist
+          force_orphan: true
+          commit_message: "dist: ${{ github.sha }}"
+
+      - name: Ask the websites to rebuild
+        env:
+          HOOKS: ${{ secrets.SITE_DEPLOY_HOOKS }}
+        run: |
+          # SITE_DEPLOY_HOOKS: one deploy hook URL per line (Vercel, Cloudflare); none set, none called
+          printf '%s\n' "$HOOKS" | while IFS= read -r hook; do
+            [ -n "$hook" ] && curl --fail --silent --show-error -X POST "$hook" > /dev/null && echo "called a deploy hook"
+          done || true

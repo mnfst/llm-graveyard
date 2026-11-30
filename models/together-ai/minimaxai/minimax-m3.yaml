@@ -1,0 +1,18 @@
+model: minimaxai/minimax-m3
+title: minimaxai/minimax-m3 stops working
+outcome: fails
+shutdown_on: 2026-11-06
+replacement: Move to MiniMaxAI/MiniMax-M3.1-Flash, recommended by Together AI.
+summary: >-
+  Together AI retired model minimaxai/minimax-m3 on November 6, 2026. Requests calling model
+  minimaxai/minimax-m3 fail since that date.
+migration_guide: Move to MiniMaxAI/MiniMax-M3.1-Flash, which Together AI recommends as the replacement.
+text_by: writer
+quote: >-
+  Removal date: 2026-11-06; Model: MiniMaxAI/MiniMax-M3; Recommended replacement:
+  MiniMaxAI/MiniMax-M3.1-Flash; Supported by on-demand dedicated endpoints: Yes
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-26T21:37:41.961Z
+updated_at: 2026-11-06T00:49:54.278Z

@@ -1,0 +1,18 @@
+model: Seedance 1.5 Pro
+title: Seedance 1.5 Pro is deprecated
+outcome: fails
+replacement: Use Seedance 2.0 Mini instead.
+summary: >-
+  The model Seedance 1.5 Pro is deprecated without a shutdown date. Calls specifying this model will
+  fail. The change affects all requests targeting model Seedance 1.5 Pro on api.venice.ai.
+migration_guide: Use Seedance 2.0 Mini instead.
+text_by: writer
+quote: >-
+  Seedance 1.5 Pro→replaced by [Seedance 2.0
+  Mini](https://basehub.venice.ai/models/seedance-2-0-mini-image-to-video-basic)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:14.180Z

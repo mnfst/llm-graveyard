@@ -1,0 +1,147 @@
+{
+  "logo": "49f74cfd61489397a1a8cd951dba4b5333566b34e1ebb8832fc80473df50dd2c",
+  "models": {
+    "claude-3-opus": {
+      "migration_guide": "Migrate to a supported active model to avoid service disruption.",
+      "model": "Claude 3 Opus",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:54:10.585Z",
+      "quote": "The following Anthropic model is deprecated from DigitalOcean Gradient™ AI Platform:\n\n- Claude 3 Opus",
+      "replacement": "Migrate to a supported active model to avoid service disruption.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.digitalocean.com/release-notes/ai-platform/"
+      },
+      "summary": "DigitalOcean deprecated model Claude 3 Opus on the Gradient AI Platform without a shutdown date. Calls referencing model Claude 3 Opus will fail once the deprecation takes full effect.",
+      "text_by": "writer",
+      "title": "Claude 3 Opus is deprecated",
+      "updated_at": "2026-10-25T13:33:12.665Z"
+    },
+    "claude-3.5-haiku": {
+      "migration_guide": "Migrate to a supported active model to avoid service disruption.",
+      "model": "Claude 3.5 Haiku",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:54:10.585Z",
+      "quote": "The following Anthropic models are deprecated from DigitalOcean Gradient™ AI Platform:\n\n- Claude 3.5 Haiku",
+      "replacement": "Migrate to a supported active model to avoid service disruption.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.digitalocean.com/release-notes/ai-platform/"
+      },
+      "summary": "DigitalOcean has deprecated model Claude 3.5 Haiku from the platform without specifying a shutdown date. Calls relying on this model are affected and will eventually fail once it is fully retired. Check your implementation to confirm whether your requests currently invoke this identifier.",
+      "text_by": "writer",
+      "title": "Claude 3.5 Haiku is deprecated",
+      "updated_at": "2026-10-25T13:33:09.997Z"
+    },
+    "claude-3.5-sonnet": {
+      "migration_guide": "Migrate to a supported active model to avoid service disruption.",
+      "model": "Claude 3.5 Sonnet",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:54:10.585Z",
+      "quote": "The following Anthropic models are deprecated from DigitalOcean Gradient™ AI Platform:\n\n- Claude 3.5 Sonnet",
+      "replacement": "Migrate to a supported active model to avoid service disruption.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.digitalocean.com/release-notes/ai-platform/"
+      },
+      "summary": "DigitalOcean has deprecated model Claude 3.5 Sonnet on the Gradient AI Platform without a shutdown date. Calls specifying this model will fail once retirement takes effect.",
+      "text_by": "writer",
+      "title": "Claude 3.5 Sonnet is deprecated",
+      "updated_at": "2026-10-25T13:33:13.193Z"
+    },
+    "gpt-5.1-codex-max": {
+      "announced_on": "2026-07-23",
+      "migration_guide": "Migrate to GPT-5.3-Codex (openai-gpt-5.3-codex) to avoid service disruption.",
+      "model": "GPT-5.1-Codex-Max",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:54:10.585Z",
+      "quote": "The following OpenAI model is deprecated from DigitalOcean Inference as of 23 July 2026:\n\n- GPT-5.1-Codex-Max",
+      "replacement": "Migrate to GPT-5.3-Codex ( openai-gpt-5.3-codex ) to avoid service disruption.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.digitalocean.com/release-notes/ai-platform/"
+      },
+      "summary": "On July 23, 2026, model GPT-5.1-Codex-Max was deprecated without a shutdown date. Calls using this model will eventually fail once the retirement is fully effective. This deprecation affects all requests sent to model GPT-5.1-Codex-Max.",
+      "text_by": "writer",
+      "title": "GPT-5.1-Codex-Max is deprecated",
+      "updated_at": "2026-10-25T13:33:15.602Z"
+    },
+    "gpt-image-1": {
+      "announced_on": "2026-10-26",
+      "migration_guide": "Migrate GPT Image 1 calls to GPT Image 2 ( openai-gpt-image-2 ) to avoid service disruption. If you also use o1 or o3-mini, migrate those models to GPT-5.6 Sol ( openai-gpt-5.6-sol ).",
+      "model": "GPT Image 1",
+      "outcome": "fails",
+      "published_at": "2026-10-27T11:38:29.386Z",
+      "quote": "The following OpenAI models are deprecated from DigitalOcean Inference as of 26 October 2026:\n\n- o1\n\n- o3-mini\n\n- GPT Image 1",
+      "replacement": "Migrate o1 and o3-mini to GPT-5.6 Sol ( openai-gpt-5.6-sol ) and GPT Image 1 to GPT Image 2 ( openai-gpt-image-2 ) to avoid service disruption.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.digitalocean.com/release-notes/ai-platform/"
+      },
+      "summary": "DigitalOcean deprecated model GPT Image 1 on October 26, 2026, without a shutdown date. The provider also marked o1 and o3-mini as deprecated at the same time. Calls targeting model GPT Image 1 will eventually fail once the model is retired.",
+      "text_by": "writer",
+      "title": "GPT Image 1 is deprecated",
+      "updated_at": "2026-10-27T12:37:12.736Z"
+    },
+    "kimi-k2.5": {
+      "announced_on": "2026-09-08",
+      "migration_guide": "Migrate Kimi K2.5 to Kimi K3 ( kimi-k3 ) to avoid service disruption.",
+      "model": "Kimi K2.5",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:54:10.585Z",
+      "quote": "The following models are deprecated from DigitalOcean Inference as of 8 September 2026:\n\n- Kimi K2.5",
+      "replacement": "Migrate Kimi K2.5 to Kimi K3 ( kimi-k3 ) to avoid service disruption.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.digitalocean.com/release-notes/ai-platform/"
+      },
+      "summary": "DigitalOcean deprecated model Kimi K2.5 as of September 8, 2026, without a shutdown date. Calls using this model will fail once retirement takes effect. This deprecation affects all requests sent to model Kimi K2.5.",
+      "text_by": "writer",
+      "title": "Kimi K2.5 is deprecated",
+      "updated_at": "2026-10-25T13:33:10.747Z"
+    },
+    "meta-llama-3.1-8b-instruct": {
+      "migration_guide": "Migrate to Llama 3.3 70B-Instruct (llama3.3-70b-instruct) or gpt-oss-20b (openai-gpt-oss-20b) to avoid service disruption.",
+      "model": "Meta Llama 3.1 8B-Instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-23T08:54:10.585Z",
+      "quote": "The following models are deprecated from DigitalOcean Gradient™ AI Platform:\n\n- Meta Llama 3.1 8B-Instruct",
+      "replacement": "Migrate to Llama 3.3 70B-Instruct ( llama3.3-70b-instruct ) and gpt-oss-20b ( openai-gpt-oss-20b ) models respectively, to avoid service disruption.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.digitalocean.com/release-notes/ai-platform/"
+      },
+      "summary": "DigitalOcean deprecated the model Meta Llama 3.1 8B-Instruct on the Gradient AI Platform without announcing a shutdown date. Calls targeting this model will eventually fail. The change applies to all requests utilizing model Meta Llama 3.1 8B-Instruct.",
+      "text_by": "writer",
+      "title": "Meta Llama 3.1 8B-Instruct is deprecated",
+      "updated_at": "2026-10-25T13:33:14.379Z"
+    }
+  },
+  "provider": {
+    "category": "cloud",
+    "host": "api.digitalocean.com",
+    "name": "DigitalOcean API",
+    "site": "https://digitalocean.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.digitalocean.com/release-notes/ai-platform/"
+      },
+      {
+        "kind": "changelog",
+        "url": "https://docs.digitalocean.com/release-notes/api/"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://api-engineering.nyc3.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml"
+      }
+    ]
+  }
+}

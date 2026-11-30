@@ -1,0 +1,18 @@
+model: gpt-5.4-nano-2026-03-17
+title: gpt-5.4-nano-2026-03-17 stops working
+outcome: fails
+shutdown_on: 2027-04-01
+replacement: Move to gpt-6-luna, recommended by OpenAI.
+summary: >-
+  On April 1, 2027, OpenAI will retire the model gpt-5.4-nano-2026-03-17. Requests that call model
+  gpt-5.4-nano-2026-03-17 will fail after that date.
+migration_guide: Move to gpt-6-luna, which is the replacement recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Apr 1, 2027; Affected model: gpt-5.4-nano , gpt-5.4-nano-2026-03-17; Status:
+  Deprecated; Recommended replacement: gpt-6-luna; Notice date: Oct 1, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-24T01:56:21.417Z
+updated_at: 2026-11-13T18:13:44.437Z

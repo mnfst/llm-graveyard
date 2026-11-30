@@ -1,0 +1,19 @@
+name: OpenAI
+host: api.openai.com
+site: https://openai.com
+category: inference
+changelog_url: https://developers.openai.com/api/docs/deprecations
+aliases:
+  - openai
+sources:
+  - kind: openapi
+    url: https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.json
+  - kind: model_deprecations
+    url: https://developers.openai.com/api/docs/deprecations
+  - kind: models_dev
+    url: https://models.dev/api.json#openai
+errors:
+  - body: >-
+      {"error":{"message":"The model `{model}` has been deprecated, learn more here:
+      https://platform.openai.com/docs/deprecations","type":"invalid_request_error","param":null,"code":"model_not_found"}}
+    status: 404

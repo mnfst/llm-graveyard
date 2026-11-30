@@ -1,0 +1,19 @@
+model: scribe_v1
+title: scribe_v1 stops working
+outcome: fails
+announced_on: 2026-06-08
+shutdown_on: 2026-07-09
+replacement: Move to scribe_v2, or scribe_v2_realtime for streaming.
+summary: >-
+  ElevenLabs retired the scribe_v1 model on July 9, 2026. Any API requests targeting model scribe_v1
+  fail since that date. The change took effect following an announcement on June 8, 2026.
+migration_guide: Move to scribe_v2, or use scribe_v2_realtime for streaming.
+text_by: writer
+quote: >-
+  The scribe_v1 model is deprecated and will be removed on July 9, 2026. Migrate to scribe_v2 or
+  scribe_v2_realtime before removal.
+source:
+  kind: archive
+  url: https://elevenlabs.io/docs/changelog/2026/6/8
+published_at: 2026-10-19T18:50:13.413Z
+updated_at: 2026-11-06T00:50:09.739Z

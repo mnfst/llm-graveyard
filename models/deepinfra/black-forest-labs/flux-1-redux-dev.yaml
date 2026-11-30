@@ -1,0 +1,15 @@
+model: black-forest-labs/flux-1-redux-dev
+title: black-forest-labs/flux-1-redux-dev stops working
+outcome: fails
+shutdown_on: 2026-10-23
+replacement: Move to black-forest-labs/FLUX-2-dev, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model black-forest-labs/flux-1-redux-dev on October 23, 2026. Calls to this
+  model fail since that date. Requests targeting this identifier are no longer served.
+migration_guide: Move to black-forest-labs/FLUX-2-dev, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T00:07:53.362Z

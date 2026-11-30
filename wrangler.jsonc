@@ -1,15 +1,9 @@
 {
   "name": "modeldeprecations-dev",
   "compatibility_date": "2026-10-01",
-  // Every page redirects to okapi.bot (src/worker/index.ts); the Worker runs
-  // first and serves the JSON API, the badges, the images, robots.txt and the
-  // sitemap from the static files.
+  // modeldeprecations.dev, the catalogue's first address: every URL redirects
+  // for good to its page on manifest.build (src/worker/index.ts). The build
+  // writes dist/redirects.json, which the Worker carries.
   "main": "src/worker/index.ts",
-  "assets": {
-    "directory": "./dist",
-    "binding": "ASSETS",
-    "run_worker_first": true,
-    // Serve dist/404.html with a real 404 status for unknown static files.
-    "not_found_handling": "404-page",
-  },
+  "build": { "command": "npm run build" },
 }

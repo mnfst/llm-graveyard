@@ -1,26 +1,19 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: o4-mini-deep-research
-name: o4-mini-deep-research
-aliases: [o4-mini-deep-research-2025-06-26]
-description: >-
-  The cheaper deep-research model, sized for research loops run at volume rather
-  than one report at a time. Retired July 23, 2026 alongside o3-deep-research.
-released_on: 2025-06-26
-deprecated_on: 2026-04-22
+title: o4-mini-deep-research stops working
+outcome: fails
 shutdown_on: 2026-07-23
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-5.6-sol,
-      recommended: true,
-      note: "No deep-research id exists in the current generation. Expect to rebuild the search-and-summarise loop in application code.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-sol, recommended by OpenAI.
+summary: >-
+  Requests using model o4-mini-deep-research fail since July 23, 2026. OpenAI shut down the model on
+  that day along with o4-mini-deep-research-2025-06-26. Any calls still targeting this identifier
+  now receive an error rather than being redirected to a newer version.
+migration_guide: Move to gpt-5.6-sol, which is the replacement recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jul 23, 2026; Affected model or feature: o4-mini-deep-research-2025-06-26 ,
+  o4-mini-deep-research; Listed replacement: gpt-5.6-sol; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:12:07.963Z

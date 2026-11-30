@@ -1,0 +1,10 @@
+model: qwen-plus-2024-11-27
+title: qwen-plus-2024-11-27 stops working
+outcome: fails
+shutdown_on: 2026-01-30
+replacement: Move to qwen-plus-2025-12-01.
+source:
+  kind: models_dev
+  url: https://modeldeprecations.dev/api/v1/models.json?provider=alibaba
+published_at: 2026-10-15T08:22:36.564Z
+updated_at: 2026-10-15T08:22:36.564Z

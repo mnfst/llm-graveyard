@@ -1,0 +1,18 @@
+model: openai/gpt-5-mini
+title: openai/gpt-5-mini is redirected to a newer model
+outcome: redirected
+shutdown_on: 2026-12-11
+replacement: "Lovable AI Gateway sends its calls to a replacement model: move to another model it lists."
+summary: >-
+  On December 11, 2026, Lovable AI Gateway will retire model openai/gpt-5-mini. Calls referencing
+  model openai/gpt-5-mini will not fail, but the provider will answer them from a newer model
+  instead.
+migration_guide: >-
+  Lovable AI Gateway sends these calls to a replacement model, so update your requests to move to
+  another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://ai.gateway.lovable.dev/v1/models
+published_at: 2026-10-14T20:15:40.770Z
+updated_at: 2026-10-22T19:24:18.074Z

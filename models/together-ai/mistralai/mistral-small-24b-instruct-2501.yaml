@@ -1,0 +1,12 @@
+model: mistralai/mistral-small-24b-instruct-2501
+title: mistralai/mistral-small-24b-instruct-2501 stops working
+outcome: fails
+shutdown_on: 2026-04-02
+quote: >-
+  Removal date: 2026-04-02; Model: mistralai/Mistral-Small-24B-Instruct-2501; Supported by on-demand
+  dedicated endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

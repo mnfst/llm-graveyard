@@ -1,0 +1,14 @@
+model: apac.twelvelabs.marengo-embed-3-0-v1:0
+title: apac.twelvelabs.marengo-embed-3-0-v1:0 stops working
+outcome: fails
+announced_on: 2026-09-22
+shutdown_on: 2027-03-22
+quote: >-
+  Model provider: TwelveLabs; Model name: Marengo Embed 3.0; Model ID:
+  twelvelabs.marengo-embed-3-0-v1:0; Regions: ap-northeast-2; Legacy date: September 22, 2026; EOL
+  date: March 22, 2027; Public extended access start date: —
+source:
+  kind: model_deprecations
+  url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
+published_at: 2026-10-20T19:48:43.232Z
+updated_at: 2026-11-04T04:15:31.652Z

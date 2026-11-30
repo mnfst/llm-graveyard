@@ -1,0 +1,12 @@
+model: sonic-multilingual
+title: sonic-multilingual stops working
+outcome: fails
+shutdown_on: 2026-06-01
+quote: >-
+  Model: sonic-multilingual; Snapshots affected: —; Sunsetted languages: All; Sunset date: June 1,
+  2026
+source:
+  kind: model_deprecations
+  url: https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes
+published_at: 2026-10-29T10:24:13.173Z
+updated_at: 2026-11-04T14:03:30.963Z

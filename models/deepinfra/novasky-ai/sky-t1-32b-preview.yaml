@@ -1,0 +1,16 @@
+model: novasky-ai/sky-t1-32b-preview
+title: novasky-ai/sky-t1-32b-preview stops working
+outcome: fails
+shutdown_on: 2025-07-26
+replacement: Move to Qwen/Qwen3-32B, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model novasky-ai/sky-t1-32b-preview on July 26, 2025. Requests targeting
+  this model fail since that date. Any application still calling model novasky-ai/sky-t1-32b-preview
+  must update to a supported alternative.
+migration_guide: DeepInfra recommends moving to Qwen/Qwen3-32B as a replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-07T00:34:08.311Z

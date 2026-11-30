@@ -1,0 +1,16 @@
+model: voxtral-mini-transcribe-realtime-2602
+title: voxtral-mini-transcribe-realtime-2602 stops working
+outcome: fails
+announced_on: 2026-10-31
+shutdown_on: 2027-04-30
+replacement: "Recommended by Mistral: Voxtral Mini Transcribe Realtime 3."
+summary: >-
+  On April 30, 2027, Mistral will retire the model voxtral-mini-transcribe-realtime-2602. Requests
+  targeting this model will fail after that day. The deprecation was announced on October 31, 2026.
+migration_guide: Mistral recommends migrating to Voxtral Mini Transcribe Realtime 3.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-10-31T02:21:02.793Z
+updated_at: 2026-11-01T07:42:06.962Z

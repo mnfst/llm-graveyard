@@ -1,0 +1,16 @@
+model: qwen/qwen3-0.6b
+title: qwen/qwen3-0.6b stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to Qwen/Qwen3.5-4B, recommended by Together AI.
+summary: >-
+  Model qwen/qwen3-0.6b was retired on July 29, 2026. Calls to this model fail since that date. The
+  removal affects any integration targeting the qwen/qwen3-0.6b model ID.
+migration_guide: Move to Qwen/Qwen3.5-4B, recommended by Together AI.
+text_by: writer
+quote: "Removal date: 2026-07-29; Model: Qwen/Qwen3-0.6B; Suggested replacement: Qwen/Qwen3.5-4B"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-19T15:50:40.549Z

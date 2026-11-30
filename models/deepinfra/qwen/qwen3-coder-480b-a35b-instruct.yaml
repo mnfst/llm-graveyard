@@ -1,0 +1,15 @@
+model: qwen/qwen3-coder-480b-a35b-instruct
+title: qwen/qwen3-coder-480b-a35b-instruct stops working
+outcome: fails
+shutdown_on: 2026-04-30
+replacement: Move to Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model qwen/qwen3-coder-480b-a35b-instruct on April 30, 2026. Calls using this
+  model fail since that date. The change affects all requests directed to this model identifier.
+migration_guide: DeepInfra recommends moving to Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T08:57:00.204Z

@@ -1,0 +1,15 @@
+model: tencent/hy4-preview
+title: tencent/hy4-preview stops working
+outcome: fails
+shutdown_on: 2026-11-27
+replacement: Move to tencent/Hy4, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model tencent/hy4-preview on November 27, 2026. Calls to model
+  tencent/hy4-preview fail since that date.
+migration_guide: DeepInfra recommends moving to tencent/Hy4.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-11-22T17:49:44.006Z
+updated_at: 2026-11-27T00:50:24.189Z

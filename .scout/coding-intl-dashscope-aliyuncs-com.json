@@ -1,0 +1,39 @@
+{
+  "logo": null,
+  "models": {
+    "glm-4.7": {
+      "model": "glm-4.7",
+      "outcome": "fails",
+      "published_at": "2026-10-26T09:36:39.091Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-coding-plan"
+      },
+      "title": "glm-4.7 is deprecated",
+      "updated_at": "2026-10-26T09:36:39.091Z"
+    },
+    "qwen3.5-plus": {
+      "model": "qwen3.5-plus",
+      "outcome": "fails",
+      "published_at": "2026-11-25T05:52:15.981Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-coding-plan"
+      },
+      "title": "qwen3.5-plus is deprecated",
+      "updated_at": "2026-11-25T05:52:15.981Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "coding-intl.dashscope.aliyuncs.com",
+    "name": "coding-intl.dashscope.aliyuncs.com",
+    "site": "https://aliyuncs.com",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-coding-plan"
+      }
+    ]
+  }
+}

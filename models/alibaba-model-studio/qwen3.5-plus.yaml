@@ -1,0 +1,8 @@
+model: qwen3.5-plus
+title: qwen3.5-plus is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#alibaba-cn
+published_at: 2026-11-24T21:49:12.588Z
+updated_at: 2026-11-24T21:49:12.588Z

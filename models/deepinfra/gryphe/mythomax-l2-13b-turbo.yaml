@@ -1,0 +1,15 @@
+model: gryphe/mythomax-l2-13b-turbo
+title: gryphe/mythomax-l2-13b-turbo stops working
+outcome: fails
+shutdown_on: 2026-10-29
+replacement: Move to Sao10K/L3-8B-Lunaris-v1-Turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model gryphe/mythomax-l2-13b-turbo on October 29, 2026. Calls requesting
+  model gryphe/mythomax-l2-13b-turbo fail since that date.
+migration_guide: DeepInfra recommends moving to Sao10K/L3-8B-Lunaris-v1-Turbo.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-04T23:07:32.498Z

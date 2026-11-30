@@ -1,0 +1,8 @@
+model: glm-5.3-flash-free
+title: glm-5.3-flash-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-11-18T15:49:23.326Z
+updated_at: 2026-11-18T15:49:23.326Z

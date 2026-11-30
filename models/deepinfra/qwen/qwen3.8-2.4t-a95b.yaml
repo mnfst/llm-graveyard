@@ -1,0 +1,16 @@
+model: qwen/qwen3.8-2.4t-a95b
+title: qwen/qwen3.8-2.4t-a95b stops working
+outcome: fails
+shutdown_on: 2026-10-12
+replacement: Move to zai-org/GLM-5.3, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model qwen/qwen3.8-2.4t-a95b on October 12, 2026. Calls specifying this
+  model fail since that date. Any requests sent to api.deepinfra.com targeting this model are no
+  longer processed.
+migration_guide: Move to zai-org/GLM-5.3, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-05T03:07:49.551Z

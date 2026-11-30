@@ -1,0 +1,18 @@
+model: embed-v-4-0
+title: embed-v-4-0 stops working
+outcome: fails
+shutdown_on: 2027-06-01
+replacement: "Recommended by Microsoft: Coher-embed-v5-fast, Cohere-embed-v5-pro."
+summary: >-
+  On June 1, 2027, model embed-v-4-0 will be retired across Azure AI Foundry. Calls using this model
+  will fail after that day. The change applies to version 1 of the model.
+migration_guide: Migrate your calls to Coher-embed-v5-fast or Cohere-embed-v5-pro as recommended by Microsoft.
+text_by: writer
+quote: >-
+  Model: embed-v-4-0; Version: 1; Lifecycle: GA; Retirement date: 2027-06-01; Replacement:
+  Coher-embed-v5-fast, Cohere-embed-v5-pro
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-04T02:15:49.010Z

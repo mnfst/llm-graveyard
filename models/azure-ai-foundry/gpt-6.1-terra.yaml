@@ -1,0 +1,12 @@
+model: gpt-6.1-terra
+title: gpt-6.1-terra stops working
+outcome: fails
+shutdown_on: 2027-10-26
+quote: >-
+  Model: gpt-6.1-terra; Version: 2026-10-26; Lifecycle: GA; Retirement date: 2027-10-26;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-11-19T12:53:03.610Z

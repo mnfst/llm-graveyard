@@ -1,0 +1,20 @@
+model: Qwen/Qwen2-57B-A14B-Instruct
+title: Qwen/Qwen2-57B-A14B-Instruct stops working
+outcome: fails
+announced_on: 2024-10-09
+shutdown_on: 2024-11-22
+replacement: Please migrate to other models available on the platform as soon as possible.
+summary: >-
+  SiliconFlow took model Qwen/Qwen2-57B-A14B-Instruct offline on November 22, 2024. Requests
+  specifying this model fail since that day. The change affects all API calls directed to model
+  Qwen/Qwen2-57B-A14B-Instruct on api.siliconflow.cn.
+migration_guide: Migrate your integrations to other models available on the platform as soon as possible.
+text_by: writer
+quote: >-
+  To provide more stable, high-quality, and sustainable services, the following models will be
+  offline on November 22, 2024: - Qwen/Qwen2-57B-A14B-Instruct
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-11-24T07:56:45.566Z
+updated_at: 2026-11-24T08:48:49.519Z

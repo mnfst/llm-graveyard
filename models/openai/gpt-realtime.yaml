@@ -1,25 +1,18 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-realtime
-name: GPT Realtime
-description: >-
-  The first realtime model to leave preview, in late 2025 — and deprecated less
-  than a year later. Voice models have the shortest lifecycles on the platform,
-  which matters more than usual because a realtime integration is a protocol,
-  not just an id.
-deprecated_on: 2026-07-20
+title: gpt-realtime stops working
+outcome: fails
 shutdown_on: 2027-01-20
-status: deprecated
-replacements:
-  - provider: openai
-    model: gpt-realtime-2.1
-    recommended: true
-    note: >-
-      Six months of notice, which is the most generous window in the current
-      OpenAI deprecation wave. Use it — realtime migrations touch session
-      handling, not just a model string.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-realtime-2.1, recommended by OpenAI.
+summary: >-
+  On January 20, 2027, the gpt-realtime model will be retired. Requests specifying model
+  gpt-realtime will fail after that day. The shutdown also affects gpt-realtime-2025-08-28.
+migration_guide: Move to gpt-realtime-2.1, which is recommended by OpenAI.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 20, 2027; Affected model: gpt-realtime , gpt-realtime-2025-08-28; Status:
+  Deprecated; Recommended replacement: gpt-realtime-2.1; Notice date: Jul 20, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T18:12:07.997Z

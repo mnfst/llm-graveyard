@@ -1,25 +1,20 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: chatgpt-4o-latest
-name: ChatGPT-4o latest
-description: >-
-  The id that exposed the exact GPT-4o variant serving ChatGPT, complete with the
-  personality tuning the API models did not have. It was popular for chat
-  products that wanted ChatGPT's voice, and it was retired in February 2026.
-deprecated_on: 2025-11-18
+title: chatgpt-4o-latest stops working
+outcome: fails
 shutdown_on: 2026-02-17
-status: retired
-replacements:
-  [
-    {
-      provider: openai,
-      model: gpt-5.1-chat-latest,
-      recommended: true,
-      note: "OpenAI named gpt-5.1-chat-latest as the successor — but that id has since been retired too. The chain currently ends at gpt-5.6-sol.",
-    },
-  ]
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-07-30
-last_verified: 2026-07-30
+replacement: Move to gpt-5.6-sol. gpt-5.1-chat-latest, named first, stopped working on 2026-07-23.
+summary: >-
+  Calls to model chatgpt-4o-latest fail since February 17, 2026. OpenAI shut down the model on that
+  day, making requests to it return errors.
+migration_guide: >-
+  Move to gpt-5.6-sol. The originally listed replacement, gpt-5.1-chat-latest, stopped working on
+  July 23, 2026.
+text_by: writer
+quote: >-
+  Shutdown date: Feb 17, 2026; Affected model or feature: chatgpt-4o-latest; Listed replacement:
+  gpt-5.1-chat-latest; Notice date: Nov 18, 2025
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-20T21:48:38.442Z

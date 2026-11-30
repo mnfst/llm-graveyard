@@ -1,0 +1,19 @@
+model: deepseek-ai/deepseek-v4.1-flash
+title: deepseek-ai/deepseek-v4.1-flash stops working
+outcome: fails
+shutdown_on: 2026-11-09
+replacement: Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, recommended by Nebius.
+summary: >-
+  Nebius retired model deepseek-ai/deepseek-v4.1-flash on November 9, 2026. Any requests targeting
+  this model fail since that date. The change affects all API calls routed to the
+  deepseek-ai/deepseek-v4.1-flash model identifier.
+migration_guide: Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, which is the replacement recommended by Nebius.
+text_by: writer
+quote: >-
+  Deprecating Model: deepseek-ai/DeepSeek-V4.1-Flash; Recommended Replacement:
+  deepseek-ai/DeepSeek-V4.1-Flash-1017
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-10-27T09:37:45.875Z
+updated_at: 2026-11-10T15:13:01.525Z

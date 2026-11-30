@@ -1,0 +1,18 @@
+model: gpt-4o-realtime-preview-2024-12-17
+title: gpt-4o-realtime-preview-2024-12-17 stops working
+outcome: fails
+shutdown_on: 2026-05-07
+replacement: Move to gpt-realtime-1.5, recommended by OpenAI.
+summary: >-
+  On May 7, 2026, the model gpt-4o-realtime-preview-2024-12-17 was retired. Calls specifying this
+  model fail since that day.
+migration_guide: Move to gpt-realtime-1.5, which OpenAI recommends as the replacement.
+text_by: writer
+quote: >-
+  Shutdown date: May 7, 2026; Affected model or feature: gpt-4o-realtime-preview-2024-12-17; Listed
+  replacement: gpt-realtime-1.5; Notice date: Sep 15, 2025
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T20:12:28.242Z

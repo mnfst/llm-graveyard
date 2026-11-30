@@ -1,0 +1,7 @@
+name: dashscope-us.aliyuncs.com
+host: dashscope-us.aliyuncs.com
+site: https://aliyuncs.com
+category: inference
+sources:
+  - kind: changelog
+    url: https://www.alibabacloud.com/help/en/model-studio/newly-released-models

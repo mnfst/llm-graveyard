@@ -1,0 +1,9 @@
+name: Alibaba Model Studio (dashscope-intl.aliyuncs.com)
+host: dashscope-intl.aliyuncs.com
+site: https://aliyuncs.com
+category: inference
+sources:
+  - kind: changelog
+    url: https://www.alibabacloud.com/help/en/model-studio/model-release-notes
+  - kind: models_dev
+    url: https://models.dev/api.json#alibaba

@@ -1,0 +1,15 @@
+model: ft-gpt-4.1-nano
+title: ft-gpt-4.1-nano stops working
+outcome: fails
+shutdown_on: 2026-10-23
+replacement: Move to gpt-5.6-luna, recommended by OpenAI.
+summary: >-
+  On October 23, 2026, the model ft-gpt-4.1-nano was retired. API requests targeting ft-gpt-4.1-nano
+  fail since that day. Update any configurations or workflows that still reference this model.
+migration_guide: Move to gpt-5.6-luna, recommended by OpenAI.
+text_by: writer
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-19T22:50:15.565Z
+updated_at: 2026-11-05T01:07:29.080Z

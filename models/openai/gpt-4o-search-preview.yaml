@@ -1,0 +1,19 @@
+model: gpt-4o-search-preview
+title: gpt-4o-search-preview stops working
+outcome: fails
+shutdown_on: 2026-07-23
+replacement: Move to gpt-5.6-terra, recommended by OpenAI.
+summary: >-
+  On July 23, 2026, the model gpt-4o-search-preview was retired and ceased working. Requests
+  targeting this model fail since that date. The change directly impacts all API calls specifying
+  model gpt-4o-search-preview.
+migration_guide: Move to gpt-5.6-terra, which OpenAI recommends as the replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Jul 23, 2026; Affected model or feature: gpt-4o-search-preview-2025-03-11; Listed
+  replacement: gpt-5.6-terra; Notice date: Apr 22, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-19T22:50:15.565Z
+updated_at: 2026-11-13T20:12:17.423Z

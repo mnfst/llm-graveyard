@@ -1,0 +1,12 @@
+model: qwen-qwen2-5-14b-instruct-lora
+title: qwen-qwen2-5-14b-instruct-lora stops working
+outcome: fails
+shutdown_on: 2026-02-06
+quote: >-
+  Removal date: 2026-02-06; Model: qwen-qwen2-5-14b-instruct-lora; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

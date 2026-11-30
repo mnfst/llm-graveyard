@@ -1,0 +1,17 @@
+model: veo-001-preview-0815
+title: veo-001-preview-0815 is deprecated
+outcome: fails
+announced_on: 2026-03-03
+shutdown_on: 2026-04-02
+replacement: We recommend updating your model endpoints before April 2, 2026, to avoid service disruption.
+summary: >-
+  On April 2, 2026, the model veo-001-preview-0815 was retired. Calls targeting model
+  veo-001-preview-0815 fail since that date.
+migration_guide: Update your model endpoints to veo-2.0-generate-001 to avoid service disruption.
+text_by: writer
+quote: "| `veo-001-preview-0815` | `veo-2.0-generate-001` |"
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/docs/release-notes
+published_at: 2026-11-02T22:42:58.131Z
+updated_at: 2026-11-06T13:02:18.429Z

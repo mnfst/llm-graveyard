@@ -1,0 +1,20 @@
+model: en-US-Studio-M
+title: en-US-Studio-M is redirected to a newer model
+outcome: redirected
+announced_on: 2023-11-06
+shutdown_on: 2023-11-13
+replacement: Use speaker en-US-Studio-Q.
+summary: >-
+  On November 13, 2023, the model en-US-Studio-M was retired. Calls targeting this model are now
+  redirected to a newer model instead of failing. The provider routes all incoming requests for
+  en-US-Studio-M to speaker en-US-Studio-Q.
+migration_guide: Use speaker en-US-Studio-Q instead.
+text_by: writer
+quote: >-
+  As of November 13 2023, speaker en-US-Studio-M will no longer be available. All requests sent to
+  en-US-Studio-M will be routed to speaker en-US-Studio-Q . There is no action needed.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/text-to-speech/docs/release-notes
+published_at: 2026-10-23T15:39:57.849Z
+updated_at: 2026-10-25T09:32:58.172Z

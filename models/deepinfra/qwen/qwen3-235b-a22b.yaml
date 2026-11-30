@@ -1,0 +1,15 @@
+model: qwen/qwen3-235b-a22b
+title: qwen/qwen3-235b-a22b stops working
+outcome: fails
+shutdown_on: 2025-10-09
+replacement: Move to Qwen/Qwen3-235B-A22B-Instruct-2507, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model qwen/qwen3-235b-a22b on October 9, 2025. Calls using this model fail since
+  that date. Any requests targeted at this specific identifier are no longer served.
+migration_guide: DeepInfra recommends moving to Qwen/Qwen3-235B-A22B-Instruct-2507 as the replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T21:34:05.140Z

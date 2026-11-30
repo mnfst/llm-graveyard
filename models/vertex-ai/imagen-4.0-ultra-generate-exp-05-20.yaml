@@ -1,0 +1,13 @@
+model: imagen-4.0-ultra-generate-exp-05-20
+title: imagen-4.0-ultra-generate-exp-05-20 stops working
+outcome: fails
+announced_on: 2025-06-11
+shutdown_on: 2025-07-07
+quote: >-
+  To avoid service interruption, migrate from imagen-4.0-ultra-generate-exp-05-20 and
+  imagen-4.0-generate-preview-05-20 before 2025-07-07.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/docs/release-notes
+published_at: 2026-10-23T15:40:48.165Z
+updated_at: 2026-10-23T15:40:48.165Z

@@ -1,0 +1,17 @@
+model: qwen/qwen3-4b
+title: qwen/qwen3-4b stops working
+outcome: fails
+shutdown_on: 2026-05-22
+replacement: Move to qwen/qwen3.5-27b, qwen/qwen3.6-27b, recommended by Novita.
+summary: >-
+  On May 22, 2026, Novita AI retired the model qwen/qwen3-4b. Requests sent to model qwen/qwen3-4b
+  fail since that date. The provider listed the model as deprecated and no longer serves requests
+  directed to it.
+migration_guide: Move to qwen/qwen3.5-27b or qwen/qwen3.6-27b, which Novita recommends as replacements.
+text_by: writer
+quote: "Deprecated model: qwen/qwen3-4b; Recommended alternatives: qwen/qwen3.5-27b, qwen/qwen3.6-27b"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-06T06:50:11.581Z

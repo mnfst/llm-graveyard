@@ -1,0 +1,13 @@
+model: deepseek-r1-distill-llama-70b
+title: deepseek-r1-distill-llama-70b stops working
+outcome: fails
+announced_on: 2026-01-16
+shutdown_on: 2026-04-16
+quote: >-
+  Provider: Deepseek; Model string: deepseek-r1-distill-llama-70b; Deprecation date: January 16,
+  2026; EOL date: April 16, 2026; Requests routed to model: llama-3.3-70b-instruct
+source:
+  kind: model_deprecations
+  url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
+published_at: 2026-10-27T09:37:44.150Z
+updated_at: 2026-11-04T14:03:40.220Z

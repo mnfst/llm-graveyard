@@ -1,0 +1,18 @@
+model: meta-llama/llama-4-maverick-17b-128e-instruct
+title: meta-llama/llama-4-maverick-17b-128e-instruct stops working
+outcome: fails
+shutdown_on: 2026-03-09
+replacement: Move to openai/gpt-oss-120b, recommended by Groq.
+summary: >-
+  On March 9, 2026, Groq retired the model meta-llama/llama-4-maverick-17b-128e-instruct. API
+  requests sent to model meta-llama/llama-4-maverick-17b-128e-instruct fail since that date.
+migration_guide: Update your requests to use the recommended replacement model openai/gpt-oss-120b.
+text_by: writer
+quote: >-
+  Deprecated Model: meta-llama/llama-4-maverick-17b-128e-instruct; Shutdown Date: 03/09/26;
+  Recommended Replacement Model ID: openai/gpt-oss-120b
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-06T15:02:10.261Z

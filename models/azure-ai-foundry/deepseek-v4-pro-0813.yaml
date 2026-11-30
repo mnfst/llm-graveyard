@@ -1,0 +1,12 @@
+model: deepseek-v4-pro-0813
+title: deepseek-v4-pro-0813 stops working
+outcome: fails
+shutdown_on: 2026-12-15
+quote: >-
+  Model: DeepSeek-V4-Pro-0813; Version: 2026-08-13; Lifecycle: Preview; Retirement date: 2026-12-15;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-11-19T12:53:03.610Z

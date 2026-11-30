@@ -1,0 +1,17 @@
+name: xAI
+host: api.x.ai
+site: https://x.ai
+category: inference
+changelog_url: https://docs.x.ai/developers/release-notes
+aliases:
+  - xai
+sources:
+  - kind: archive
+    url: https://docs.x.ai/developers/rest-api-reference/inference/legacy
+  - kind: model_index
+    url: https://docs.x.ai/llms.txt#model-retirement
+  - kind: models_dev
+    url: https://models.dev/api.json#xai
+errors:
+  - body: "{\"code\":\"invalid-argument\",\"error\":\"Model not found: {model}\"}"
+    status: 400

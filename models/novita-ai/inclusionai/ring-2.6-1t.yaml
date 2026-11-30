@@ -1,0 +1,19 @@
+model: inclusionai/ring-2.6-1t
+title: inclusionai/ring-2.6-1t stops working
+outcome: fails
+shutdown_on: 2026-08-24
+replacement: Move to inclusionai/ling-3.0-flash, recommended by Novita.
+summary: >-
+  On August 24, 2026, Novita AI retired the model inclusionai/ring-2.6-1t. Requests sent to model
+  inclusionai/ring-2.6-1t fail after that date. Any calls targeting this identifier are no longer
+  served.
+migration_guide: Update your requests to use inclusionai/ling-3.0-flash as recommended by Novita.
+text_by: writer
+quote: >-
+  Model ID: inclusionai/ring-2.6-1t; Retirement time: Aug 24, 2026, 09:00 UTC; Replacement model:
+  inclusionai/ling-3.0-flash; Notes: Released on May 8, 2026
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-05T12:45:35.365Z

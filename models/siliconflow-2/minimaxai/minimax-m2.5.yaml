@@ -1,0 +1,8 @@
+model: minimaxai/minimax-m2.5
+title: minimaxai/minimax-m2.5 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#siliconflow
+published_at: 2026-10-21T20:26:44.448Z
+updated_at: 2026-10-21T20:26:44.448Z

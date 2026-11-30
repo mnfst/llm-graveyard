@@ -1,0 +1,22 @@
+model: mai-image-2e
+title: mai-image-2e stops working
+outcome: fails
+shutdown_on: 2026-08-28
+replacement: >-
+  mai-image-2.5-flash, named first, stopped working on 2026-11-24. No replacement that holds is
+  named yet.
+summary: >-
+  On August 28, 2026, the model mai-image-2e was retired. Calls targeting model mai-image-2e fail
+  since that date. The provider shut down the model without redirecting traffic to a newer version.
+migration_guide: >-
+  The initial replacement mai-image-2.5-flash stopped working on November 24, 2026. No replacement
+  that holds is named yet.
+text_by: writer
+quote: >-
+  Model: MAI-Image-2e; Version: 2026-04-09; Lifecycle: Retired; Retirement date: 2026-08-28;
+  Replacement: MAI-Image-2.5-Flash
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-25T19:48:41.104Z

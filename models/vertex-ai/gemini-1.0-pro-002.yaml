@@ -1,0 +1,21 @@
+model: gemini-1.0-pro-002
+title: gemini-1.0-pro-002 stops working
+outcome: fails
+shutdown_on: 2025-04-21
+replacement: Move to gemini-3.8-flash. gemini-2.5-flash, named first, stopped working on 2026-10-20.
+summary: >-
+  On April 21, 2025, model gemini-1.0-pro-002 was retired on Vertex AI. Calls specifying this model
+  ID have failed since that date. The retirement affects all requests targeting model
+  gemini-1.0-pro-002 at aiplatform.googleapis.com.
+migration_guide: >-
+  Move to gemini-3.8-flash. The originally recommended upgrade, gemini-2.5-flash, stopped working on
+  October 20, 2026.
+text_by: writer
+quote: >-
+  Model ID: gemini-1.0-pro-002; Release date: April 9, 2024; Retirement date: April 21, 2025;
+  Recommended upgrade: gemini-2.5-flash
+source:
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-10-19T18:50:17.968Z
+updated_at: 2026-11-07T02:34:11.826Z

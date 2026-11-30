@@ -1,0 +1,8 @@
+model: claude-sonnet-4
+title: claude-sonnet-4 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-10-21T20:25:30.095Z
+updated_at: 2026-10-21T20:25:30.095Z

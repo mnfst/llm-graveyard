@@ -1,0 +1,16 @@
+model: minimax-m3
+title: minimax-m3 stops working
+outcome: fails
+shutdown_on: 2026-10-23
+replacement: Move to MiniMax-M3.1-Flash, recommended by SambaNova.
+summary: >-
+  On October 23, 2026, SambaNova Cloud retired the model minimax-m3. Requests specifying this model
+  fail since that date. Calls targeting this model identifier are no longer served.
+migration_guide: Move to the recommended replacement MiniMax-M3.1-Flash.
+text_by: writer
+quote: "Model ID: MiniMax-M3; Removal date: 10/23/2026; Recommended replacement: MiniMax-M3.1-Flash"
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-11-20T00:52:42.631Z
+updated_at: 2026-11-20T01:49:20.986Z

@@ -1,0 +1,18 @@
+model: deepseek-ai/deepseek-v4-pro-0813
+title: deepseek-ai/deepseek-v4-pro-0813 stops working
+outcome: fails
+shutdown_on: 2026-12-09
+replacement: Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, recommended by Together AI.
+summary: >-
+  On December 9, 2026, Together AI will retire model deepseek-ai/deepseek-v4-pro-0813. Requests
+  targeting this model will fail after that date.
+migration_guide: Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, recommended by Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-12-09; Model: deepseek-ai/DeepSeek-V4-Pro-0813; Recommended replacement:
+  deepseek-ai/DeepSeek-V4.1-Flash-1017; Supported by on-demand dedicated endpoints: Yes
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-11-26T20:51:11.992Z
+updated_at: 2026-11-26T21:50:28.465Z

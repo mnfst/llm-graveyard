@@ -1,0 +1,16 @@
+model: fastvideo/ltx2-distilled-diffusers
+title: fastvideo/ltx2-distilled-diffusers stops working
+outcome: fails
+shutdown_on: 2026-06-24
+replacement: Move to FastVideo/LTX-2.3-Distilled-Diffusers, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model fastvideo/ltx2-distilled-diffusers on June 24, 2026. Calls specifying
+  this model fail since that date. The change affects all requests directed to model
+  fastvideo/ltx2-distilled-diffusers.
+migration_guide: DeepInfra recommends moving to FastVideo/LTX-2.3-Distilled-Diffusers as the replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T02:50:08.459Z

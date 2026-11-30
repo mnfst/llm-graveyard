@@ -1,0 +1,19 @@
+model: xiaomimimo/mimo-v2.5
+title: xiaomimimo/mimo-v2.5 stops working
+outcome: fails
+shutdown_on: 2026-10-23
+replacement: Move to xiaomimimo/mimo-v2.6-flash, recommended by Novita.
+summary: >-
+  Model xiaomimimo/mimo-v2.5 was retired on October 23, 2026. Calls specifying this model fail since
+  that date. The change affects any requests sent to the Novita AI API targeting the deprecated
+  model identifier.
+migration_guide: Move to xiaomimimo/mimo-v2.6-flash, which Novita recommends as the replacement model.
+text_by: writer
+quote: >-
+  Model ID: xiaomimimo/mimo-v2.5; Retirement time: Oct 23, 2026, 00:00 UTC; Replacement model:
+  xiaomimimo/mimo-v2.6-flash
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-22T21:24:32.060Z
+updated_at: 2026-11-05T01:07:29.189Z

@@ -1,0 +1,15 @@
+model: zai-org/glm-4.5-air
+title: zai-org/glm-4.5-air stops working
+outcome: fails
+shutdown_on: 2025-10-07
+replacement: Move to openai/gpt-oss-20b, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model zai-org/glm-4.5-air on October 7, 2025. Requests targeting model
+  zai-org/glm-4.5-air fail since that date.
+migration_guide: Move to openai/gpt-oss-20b, recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-11-06T21:34:06.750Z

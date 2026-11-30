@@ -1,0 +1,15 @@
+name: Anthropic
+host: api.anthropic.com
+site: https://anthropic.com
+category: inference
+changelog_url: https://platform.claude.com/docs/en/release-notes/overview
+aliases:
+  - anthropic
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#anthropic
+  - kind: model_deprecations
+    url: https://platform.claude.com/docs/en/about-claude/model-deprecations
+errors:
+  - body: "{\"type\":\"error\",\"error\":{\"type\":\"not_found_error\",\"message\":\"model: {model}\"}}"
+    status: 404

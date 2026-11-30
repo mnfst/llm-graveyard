@@ -1,0 +1,18 @@
+model: gemini-3.7-flash
+title: gemini-3.7-flash stops working
+outcome: fails
+shutdown_on: 2027-01-28
+replacement: Move to gemini-4-hydrogen, recommended by Google.
+summary: >-
+  On January 28, 2027, model gemini-3.7-flash will be retired on Vertex AI. Calls using model
+  gemini-3.7-flash will fail after that date.
+migration_guide: Move to the replacement model gemini-4-hydrogen, as recommended by Google.
+text_by: writer
+quote: >-
+  Model ID: gemini-3.7-flash; Release date: August 13, 2026; Retirement date: January 28, 2027;
+  Replacement model ID: gemini-4-hydrogen
+source:
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-10-19T18:50:17.968Z
+updated_at: 2026-11-21T19:48:44.704Z

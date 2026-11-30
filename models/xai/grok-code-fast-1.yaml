@@ -1,24 +1,20 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: xai
 model: grok-code-fast-1
-name: Grok Code Fast 1
-description: >-
-  xAI's first dedicated coding model, given away free through GitHub Copilot and
-  Cursor for long enough to build real habits around it. It is the only id in the
-  May 2026 wave that does not route to grok-4.3 - coding traffic goes to
-  grok-build-0.1 instead.
+title: grok-code-fast-1 is redirected to a newer model
+outcome: redirected
 shutdown_on: 2026-05-15
-status: retired
-replacements:
-  - provider: xai
-    model: grok-build-0.1
-    recommended: true
-    note: >-
-      The context window shrinks from 256k on both sides, but grok-build-0.1 is
-      a different model rather than a tuned reasoning effort, so agent prompts
-      are worth re-testing rather than lifting straight across.
-sources:
-  - url: https://docs.x.ai/developers/migration/may-15-retirement
-    title: Grok Model Retirement on May 15, 2026
-    accessed: 2026-08-03
-last_verified: 2026-08-03
+replacement: >-
+  grok-build-0.1, named first, stopped working on 2026-11-19. No replacement that holds is named
+  yet.
+summary: >-
+  On May 15, 2026, the model grok-code-fast-1 was retired. Requests targeting model grok-code-fast-1
+  are no longer served by the original model and are redirected to grok-build-0.1 instead.
+migration_guide: >-
+  The original target grok-build-0.1 stopped working on November 19, 2026. No replacement that holds
+  is named yet.
+text_by: writer
+quote: "Model being retired: grok-code-fast-1; Redirect target after May 15: grok-build-0.1"
+source:
+  kind: model_index
+  url: https://docs.x.ai/llms.txt#model-retirement
+published_at: 2026-10-14T20:16:06.372Z
+updated_at: 2026-11-21T19:48:37.845Z

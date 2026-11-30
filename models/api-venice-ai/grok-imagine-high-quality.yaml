@@ -1,0 +1,17 @@
+model: Grok Imagine High Quality
+title: Grok Imagine High Quality is deprecated
+outcome: fails
+replacement: Use Grok Imagine 2.0 instead.
+summary: >-
+  The provider has deprecated the Grok Imagine High Quality model without announcing a shutdown
+  date. Calls specifying this model are set to fail as it is being replaced. Developers using model
+  Grok Imagine High Quality will need to update their integrations to avoid disruptions.
+migration_guide: Use Grok Imagine 2.0 instead.
+text_by: writer
+quote: Grok Imagine High Quality→replaced byGrok Imagine 2.0
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:10.415Z

@@ -1,0 +1,20 @@
+model: mistral-document-ai-2505
+title: mistral-document-ai-2505 stops working
+outcome: fails
+shutdown_on: 2026-07-20
+replacement: Move to mistral-ocr-4-0. mistral-document-ai-2512, also named, stops working on 2027-02-15.
+summary: >-
+  Model mistral-document-ai-2505 was retired on July 20, 2026. Calls targeting this model fail since
+  that date. The change affects calls to model mistral-document-ai-2505.
+migration_guide: >-
+  Move to mistral-ocr-4-0. The replacement mistral-document-ai-2512 is also named, but it stops
+  working on February 15, 2027.
+text_by: writer
+quote: >-
+  Model: mistral-document-ai-2505; Version: 1; Lifecycle: Retired; Retirement date: 2026-07-20;
+  Replacement: mistral-document-ai-2512, mistral-ocr-4-0
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-06T03:49:54.319Z

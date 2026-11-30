@@ -1,0 +1,8 @@
+model: gpt-3.5-turbo-1106
+title: gpt-3.5-turbo-1106 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#azure-cognitive-services
+published_at: 2026-10-28T17:19:28.244Z
+updated_at: 2026-10-28T17:19:28.244Z

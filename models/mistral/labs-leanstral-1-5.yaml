@@ -1,0 +1,10 @@
+model: labs-leanstral-1-5
+title: labs-leanstral-1-5 stops working
+outcome: fails
+announced_on: 2026-09-29
+shutdown_on: 2026-09-30
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-10-19T18:50:14.951Z
+updated_at: 2026-10-19T18:50:14.951Z

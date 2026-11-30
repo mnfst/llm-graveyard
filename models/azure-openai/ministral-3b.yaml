@@ -1,0 +1,8 @@
+model: ministral-3b
+title: ministral-3b is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#azure
+published_at: 2026-11-25T22:49:13.730Z
+updated_at: 2026-11-25T22:49:13.730Z

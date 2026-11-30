@@ -1,0 +1,23 @@
+model: mistralai/mistral-7b-instruct-v0.2
+title: mistralai/mistral-7b-instruct-v0.2 stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: >-
+  mistralai/mixtral-8x7b-instruct-v0.1, named first, stopped working on 2026-04-16. No replacement
+  that holds is named yet.
+summary: >-
+  On July 29, 2026, Together AI retired mistralai/mistral-7b-instruct-v0.2. Calls to model
+  mistralai/mistral-7b-instruct-v0.2 fail since that day. The change directly affects any
+  integration requesting this specific model.
+migration_guide: >-
+  The originally suggested replacement, mistralai/mixtral-8x7b-instruct-v0.1, stopped working on
+  April 16, 2026. No replacement that holds is named yet.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: mistralai/Mistral-7B-Instruct-v0.2; Suggested replacement:
+  mistralai/Mixtral-8x7B-Instruct-v0.1
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T15:15:18.016Z

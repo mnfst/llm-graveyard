@@ -1,0 +1,10 @@
+model: groq/compound-mini
+title: groq/compound-mini stops working
+outcome: fails
+shutdown_on: 2026-09-21
+quote: "Deprecated Model: groq/compound-mini; Shutdown Date: 09/21/26; Recommended Replacement Model ID: —"
+source:
+  kind: model_deprecations
+  url: https://console.groq.com/docs/deprecations
+published_at: 2026-10-14T20:16:07.372Z
+updated_at: 2026-11-04T01:19:57.049Z

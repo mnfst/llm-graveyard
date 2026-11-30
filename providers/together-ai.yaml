@@ -1,0 +1,13 @@
+name: Together AI
+host: api.together.xyz
+site: https://together.xyz
+category: inference
+sources:
+  - kind: changelog
+    url: https://docs.together.ai/docs/changelog
+  - kind: openapi
+    url: https://docs.together.ai/openapi.yaml
+  - kind: model_deprecations
+    url: https://docs.together.ai/docs/deprecations
+  - kind: models_dev
+    url: https://models.dev/api.json#togetherai

@@ -1,0 +1,29 @@
+model: GPT Image 1
+title: GPT Image 1 is deprecated
+outcome: fails
+announced_on: 2026-10-26
+replacement: >-
+  Migrate o1 and o3-mini to GPT-5.6 Sol ( openai-gpt-5.6-sol ) and GPT Image 1 to GPT Image 2 (
+  openai-gpt-image-2 ) to avoid service disruption.
+summary: >-
+  DigitalOcean deprecated model GPT Image 1 on October 26, 2026, without a shutdown date. The
+  provider also marked o1 and o3-mini as deprecated at the same time. Calls targeting model GPT
+  Image 1 will eventually fail once the model is retired.
+migration_guide: >-
+  Migrate GPT Image 1 calls to GPT Image 2 ( openai-gpt-image-2 ) to avoid service disruption. If
+  you also use o1 or o3-mini, migrate those models to GPT-5.6 Sol ( openai-gpt-5.6-sol ).
+text_by: writer
+quote: |-
+  The following OpenAI models are deprecated from DigitalOcean Inference as of 26 October 2026:
+
+  - o1
+
+  - o3-mini
+
+  - GPT Image 1
+source:
+  kind: changelog
+  url: https://docs.digitalocean.com/release-notes/ai-platform/
+shortfall: []
+published_at: 2026-10-27T11:38:29.386Z
+updated_at: 2026-10-27T12:37:12.736Z

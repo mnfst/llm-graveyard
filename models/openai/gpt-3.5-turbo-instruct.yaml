@@ -1,30 +1,26 @@
-# yaml-language-server: $schema=https://modeldeprecations.dev/api/v1/schema.json
-provider: openai
 model: gpt-3.5-turbo-instruct
-name: GPT-3.5 Turbo Instruct
-description: >-
-  The last completions-endpoint model OpenAI shipped, kept alive years past the
-  rest of the /v1/completions family because logprobs and raw continuation
-  behaviour had no equivalent in chat. Its shutdown on September 28, 2026 closed
-  out the completions era entirely.
-released_on: 2023-09-18
-deprecated_on: 2025-09-26
+title: gpt-3.5-turbo-instruct stops working
+outcome: fails
 shutdown_on: 2026-09-28
-status: retired
-replacements:
-  - provider: openai
-    model: gpt-5.6-terra
-    recommended: true
-    api_change: >-
-      gpt-5.6-terra is not served on /v1/completions. Move the call to Chat
-      Completions (/v1/chat/completions) or the Responses API (/v1/responses):
-      the prompt string becomes messages or input, and the text comes back in a
-      message rather than choices[].text.
-    note: >-
-      Raw continuation behaviour has no direct equivalent on a chat model, and
-      suffix (insertion) has none either.
-sources:
-  - url: https://developers.openai.com/api/docs/deprecations
-    title: OpenAI API deprecations
-    accessed: 2026-10-19
-last_verified: 2026-10-19
+replacement: Move to gpt-5.6-terra, recommended by OpenAI.
+replacement_change: >-
+  gpt-5.6-terra is not served on /v1/completions. Move the call to Chat Completions
+  (/v1/chat/completions) or the Responses API (/v1/responses): the prompt string becomes messages or
+  input, and the text comes back in a message rather than choices[].text.
+summary: >-
+  On September 28, 2026, model gpt-3.5-turbo-instruct was retired. Calls targeting this model fail
+  since that date. The shutdown affects requests sent to api.openai.com.
+migration_guide: >-
+  Move to the recommended replacement gpt-5.6-terra. Because gpt-5.6-terra is not served on
+  /v1/completions, moving requires updating the call to Chat Completions (/v1/chat/completions) or
+  the Responses API (/v1/responses), changing the prompt string to messages or input, and reading
+  responses from a message rather than choices[].text.
+text_by: writer
+quote: >-
+  Shutdown date: Sep 28, 2026; Affected model or feature: gpt-3.5-turbo-instruct; Listed
+  replacement: gpt-5.6-terra; Notice date: Sep 26, 2025
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T19:13:01.171Z

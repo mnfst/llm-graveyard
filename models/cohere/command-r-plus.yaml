@@ -1,0 +1,17 @@
+model: command-r-plus
+title: command-r-plus stops working
+outcome: fails
+shutdown_on: 2025-09-15
+replacement: Move to command-r-08-2024 or command-r-plus-08-2024 or command-a-03-2025, recommended by Cohere.
+summary: >-
+  Cohere retired model command-r-plus on September 15, 2025. Calls using model command-r-plus fail
+  since that date. Any application still targeting this model now receives an error.
+migration_guide: >-
+  Move to command-r-08-2024, command-r-plus-08-2024, or command-a-03-2025, which Cohere recommends
+  as replacements.
+text_by: writer
+source:
+  kind: model_deprecations
+  url: https://docs.cohere.com/docs/deprecations
+published_at: 2026-10-20T10:30:28.787Z
+updated_at: 2026-11-06T23:33:55.587Z

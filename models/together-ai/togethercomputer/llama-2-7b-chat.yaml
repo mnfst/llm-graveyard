@@ -1,0 +1,20 @@
+model: togethercomputer/llama-2-7b-chat
+title: togethercomputer/llama-2-7b-chat stops working
+outcome: fails
+shutdown_on: 2026-07-29
+replacement: Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.
+summary: >-
+  Requests to model togethercomputer/llama-2-7b-chat fail since July 29, 2026. Together AI retired
+  the model on that date, meaning any calls targeting it no longer receive responses.
+migration_guide: >-
+  Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, which Together AI recommends as the
+  replacement.
+text_by: writer
+quote: >-
+  Removal date: 2026-07-29; Model: togethercomputer/llama-2-7b-chat; Suggested replacement:
+  meta-llama/Meta-Llama-3.1-8B-Instruct-Reference
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-05T14:00:16.476Z

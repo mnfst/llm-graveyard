@@ -1,0 +1,18 @@
+model: code-cushman-001
+title: code-cushman-001 stops working
+outcome: fails
+shutdown_on: 2023-03-23
+replacement: Move to gpt-6-luna. gpt-4o, named first, stops working on 2027-01-14.
+summary: >-
+  On March 23, 2023, the model code-cushman-001 was shut down. Requests targeting model
+  code-cushman-001 fail since that date.
+migration_guide: Move to gpt-6-luna. Note that gpt-4o, named first, stops working on January 14, 2027.
+text_by: writer
+quote: >-
+  Shutdown date: Mar 23, 2023; Affected model or feature: code-cushman-001; Listed replacement:
+  gpt-4o; Notice date: Mar 20, 2023
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T22:12:10.940Z

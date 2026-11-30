@@ -1,0 +1,10 @@
+model: meta-llama-guard-3-8b
+title: meta-llama-guard-3-8b stops working
+outcome: fails
+shutdown_on: 2025-06-25
+quote: "Model ID: Meta-Llama-Guard-3-8B; Removal date: 6/25/2025; Recommended replacement: N/A"
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-04T14:03:38.485Z

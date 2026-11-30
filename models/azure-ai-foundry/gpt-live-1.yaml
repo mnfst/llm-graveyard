@@ -1,0 +1,10 @@
+model: gpt-live-1
+title: gpt-live-1 stops working
+outcome: fails
+shutdown_on: 2027-09-10
+quote: "Model: gpt-live-1; Version: 2026-09-10; Lifecycle: GA; Retirement date: 2027-09-10; Replacement: —"
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-11-19T12:53:03.610Z

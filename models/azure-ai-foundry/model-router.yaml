@@ -1,0 +1,12 @@
+model: model-router
+title: model-router stops working
+outcome: fails
+shutdown_on: 2027-01-27
+quote: >-
+  Model: model-router; Version: 2025-05-19; Lifecycle: Preview; Retirement date: 2027-01-27;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-10-28T17:19:29.198Z
+updated_at: 2026-11-10T06:15:48.283Z

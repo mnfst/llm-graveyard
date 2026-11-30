@@ -1,0 +1,19 @@
+model: Hermes 3 Llama 3.1 405b
+title: Hermes 3 Llama 3.1 405b is deprecated
+outcome: fails
+replacement: Use DeepSeek V4.1 Flash instead.
+summary: >-
+  The provider has deprecated the model Hermes 3 Llama 3.1 405b without a shutdown date. Calls using
+  this model will fail once the retirement takes effect. This change directly affects any
+  integrations targeting the Hermes 3 Llama 3.1 405b model.
+migration_guide: Use DeepSeek V4.1 Flash instead.
+text_by: writer
+quote: >-
+  Hermes 3 Llama 3.1 405b→replaced by [DeepSeek V4.1
+  Flash](https://basehub.venice.ai/models/deepseek-v4-1-flash)
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-11-01T21:44:44.308Z
+updated_at: 2026-11-01T22:42:16.500Z

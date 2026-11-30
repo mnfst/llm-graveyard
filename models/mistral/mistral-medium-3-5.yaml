@@ -1,0 +1,16 @@
+model: mistral-medium-3-5
+title: mistral-medium-3-5 stops working
+outcome: fails
+announced_on: 2026-10-31
+shutdown_on: 2027-04-30
+replacement: "Recommended by Mistral: Mistral Large 4."
+summary: >-
+  Mistral will retire model mistral-medium-3-5 on April 30, 2027. Requests specifying model
+  mistral-medium-3-5 will fail after that day. The retirement was announced on October 31, 2026.
+migration_guide: Mistral recommends migrating to Mistral Large 4.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-10-31T02:21:02.793Z
+updated_at: 2026-11-01T07:42:08.828Z

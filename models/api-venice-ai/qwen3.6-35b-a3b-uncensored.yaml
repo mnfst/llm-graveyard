@@ -1,0 +1,16 @@
+model: Qwen3.6 35B A3B Uncensored
+title: Qwen3.6 35B A3B Uncensored is deprecated
+outcome: fails
+replacement: Use Gemma 4 26B A4B Uncensored instead.
+summary: >-
+  The provider has deprecated the model Qwen3.6 35B A3B Uncensored without a shutdown date. Calls
+  referencing this model fail. The model is marked as replaced by Gemma 4 26B A4B Uncensored.
+migration_guide: Use Gemma 4 26B A4B Uncensored instead.
+text_by: writer
+quote: Qwen3.6 35B A3B Uncensored→replaced by Gemma 4 26B A4B Uncensored
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-10-23T15:36:13.936Z
+updated_at: 2026-10-26T23:37:23.828Z

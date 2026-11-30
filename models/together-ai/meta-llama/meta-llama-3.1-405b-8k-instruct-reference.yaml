@@ -1,0 +1,10 @@
+model: meta-llama/meta-llama-3.1-405b-8k-instruct-reference
+title: meta-llama/meta-llama-3.1-405b-8k-instruct-reference stops working
+outcome: fails
+shutdown_on: 2026-07-29
+quote: "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-405B-8k-Instruct-Reference"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-10-19T18:49:51.342Z
+updated_at: 2026-11-04T03:15:52.773Z

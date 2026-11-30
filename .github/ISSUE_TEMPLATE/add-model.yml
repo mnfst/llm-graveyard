@@ -1,37 +1,32 @@
-name: Add a model
-description: A model is missing from the catalog.
-title: "[add] "
-labels: ["data", "new model"]
+name: Missing model
+description: A provider deprecated or retired a model that the catalogue does not list.
+title: "[data] "
+labels: ["data"]
 body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider
+      placeholder: OpenAI
+    validations:
+      required: true
   - type: input
     id: model
     attributes:
       label: Model id
-      description: Exactly as the provider's API expects it.
-      placeholder: gemini-2.5-pro
+      description: The id a caller sends to the provider.
+      placeholder: gpt-4o-mini-tts
     validations:
       required: true
   - type: input
-    id: provider
+    id: shutdown
     attributes:
-      label: Provider slug
-      placeholder: google
-    validations:
-      required: true
+      label: Shutdown day, if the provider gives one
+      placeholder: "2027-01-06"
   - type: input
     id: source
     attributes:
-      label: Provider documentation URL
-      description: Where its lifecycle status and dates are published.
+      label: Where does the provider say so?
+      description: A link to the provider's own page.
     validations:
       required: true
-  - type: textarea
-    id: dates
-    attributes:
-      label: Known dates
-      description: >-
-        Release, deprecation and shutdown dates, if published. Leave anything you
-        cannot source blank — an omitted field is better than a guess.
-      placeholder: |
-        released_on: 2025-06-17
-        shutdown_on: 2026-10-16 (Google publishes this as an earliest date)

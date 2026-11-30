@@ -1,0 +1,8 @@
+model: deepseek-v4-flash-vision-exp
+title: deepseek-v4-flash-vision-exp is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#deepseek
+published_at: 2026-10-19T18:50:00.107Z
+updated_at: 2026-10-19T18:50:00.107Z

@@ -1,0 +1,18 @@
+model: gpt-4o-mini-realtime
+title: gpt-4o-mini-realtime stops working
+outcome: fails
+shutdown_on: 2027-01-20
+replacement: Move to gpt-realtime-2.1-mini, recommended by OpenAI.
+summary: >-
+  On January 20, 2027, the gpt-4o-mini-realtime model will be shut down. Calls made using model
+  gpt-4o-mini-realtime will fail after that date.
+migration_guide: Move to gpt-realtime-2.1-mini, which is recommended by OpenAI as the replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Jan 20, 2027; Affected model: gpt-4o-mini-realtime; Status: Deprecated; Recommended
+  replacement: gpt-realtime-2.1-mini; Notice date: Jul 20, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-10-14T20:16:10.537Z
+updated_at: 2026-11-13T18:11:52.543Z

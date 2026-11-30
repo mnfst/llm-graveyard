@@ -1,0 +1,11 @@
+model: Google Gemini 2.5 Flash and Pro
+title: Google Gemini 2.5 Flash and Pro are scheduled for retirement
+outcome: fails
+quote: Google Gemini 2.5 Flash and Pro are scheduled for retirement
+source:
+  kind: changelog
+  url: https://docs.databricks.com/aws/en/release-notes/product/
+shortfall:
+  - no_migration
+published_at: 2026-10-28T13:11:24.331Z
+updated_at: 2026-10-28T13:11:24.331Z

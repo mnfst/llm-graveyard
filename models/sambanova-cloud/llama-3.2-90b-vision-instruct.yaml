@@ -1,0 +1,22 @@
+model: llama-3.2-90b-vision-instruct
+title: llama-3.2-90b-vision-instruct stops working
+outcome: fails
+shutdown_on: 2025-04-14
+replacement: >-
+  Move to gemma-4-31b-it. llama-4-maverick-17b-128e-instruct, named first, stopped working on
+  2026-06-09.
+summary: >-
+  Model llama-3.2-90b-vision-instruct stopped working on April 14, 2025. API requests targeting this
+  model fail since that day.
+migration_guide: >-
+  Move to gemma-4-31b-it. The model llama-4-maverick-17b-128e-instruct was named first, but it
+  stopped working on June 9, 2026.
+text_by: writer
+quote: >-
+  Model ID: Llama-3.2-90B-Vision-Instruct; Removal date: 4/14/2025; Recommended replacement:
+  Llama-4-Maverick-17B-128E-Instruct
+source:
+  kind: model_deprecations
+  url: https://docs.sambanova.ai/docs/en/models/deprecations
+published_at: 2026-10-26T09:35:30.193Z
+updated_at: 2026-11-07T03:34:00.499Z

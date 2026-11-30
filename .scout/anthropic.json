@@ -1,0 +1,867 @@
+{
+  "logo": "22339486df29e1b7f1348062df8259ee6bcfbf93b3459436a6e4f2e3afb90ce2",
+  "models": {
+    "claude-1.0": {
+      "migration_guide": "Update your calls to use claude-haiku-4-5-20251001, which is the replacement recommended by Anthropic.",
+      "model": "claude-1.0",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: November 6, 2024; Deprecated model: claude-1.0; Recommended replacement: claude-haiku-4-5-20251001",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2024-11-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On November 6, 2024, Anthropic retired model claude-1.0. Requests using this model fail since that date. Any API calls targeting model claude-1.0 receive errors instead of responses.",
+      "text_by": "writer",
+      "title": "claude-1.0 stops working",
+      "updated_at": "2026-11-21T06:48:42.186Z"
+    },
+    "claude-1.1": {
+      "migration_guide": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "model": "claude-1.1",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: November 6, 2024; Deprecated model: claude-1.1; Recommended replacement: claude-haiku-4-5-20251001",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2024-11-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls to model claude-1.1 fail since November 6, 2024. The model reached its retirement date on that day and was shut down completely.",
+      "text_by": "writer",
+      "title": "claude-1.1 stops working",
+      "updated_at": "2026-11-07T05:34:06.101Z"
+    },
+    "claude-1.2": {
+      "migration_guide": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "model": "claude-1.2",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: November 6, 2024; Deprecated model: claude-1.2; Recommended replacement: claude-haiku-4-5-20251001",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2024-11-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On November 6, 2024, Anthropic retired the claude-1.2 model. API calls specifying model claude-1.2 fail since that date.",
+      "text_by": "writer",
+      "title": "claude-1.2 stops working",
+      "updated_at": "2026-11-07T05:34:04.827Z"
+    },
+    "claude-1.3": {
+      "migration_guide": "Move to claude-haiku-4-5-20251001, which is recommended by Anthropic.",
+      "model": "claude-1.3",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: November 6, 2024; Deprecated model: claude-1.3; Recommended replacement: claude-haiku-4-5-20251001",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2024-11-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On November 6, 2024, Anthropic retired the claude-1.3 model. Requests to model claude-1.3 fail since that date. The change affects any integration still relying on this model identifier.",
+      "text_by": "writer",
+      "title": "claude-1.3 stops working",
+      "updated_at": "2026-11-07T05:34:04.082Z"
+    },
+    "claude-2.0": {
+      "migration_guide": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "model": "claude-2.0",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: July 21, 2025; Deprecated model: claude-2.0; Recommended replacement: claude-opus-4-8",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2025-07-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls to model claude-2.0 fail since July 21, 2025. Anthropic retired the model on that date, meaning requests specifying this identifier no longer succeed.",
+      "text_by": "writer",
+      "title": "claude-2.0 stops working",
+      "updated_at": "2026-11-07T01:33:47.807Z"
+    },
+    "claude-2.1": {
+      "migration_guide": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "model": "claude-2.1",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: July 21, 2025; Deprecated model: claude-2.1; Recommended replacement: claude-opus-4-8",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2025-07-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls to model claude-2.1 were retired on July 21, 2025. Following that date, requests targeting this model fail. The change applies to all API calls relying on this deprecated identifier.",
+      "text_by": "writer",
+      "title": "claude-2.1 stops working",
+      "updated_at": "2026-11-07T01:33:48.735Z"
+    },
+    "claude-3-5-haiku": {
+      "announced_on": "2025-12-19",
+      "migration_guide": "Move to claude-haiku-4-5-20251001, which is recommended by Anthropic.",
+      "model": "claude-3-5-haiku",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-3-5-haiku-20241022; Current state: Retired; Deprecated: December 19, 2025; Tentative retirement date: February 19, 2026",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2026-02-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Requests using model claude-3-5-haiku fail since February 19, 2026. The model was deprecated on December 19, 2025, and reached its retirement date. Any calls targeting this model now fail.",
+      "text_by": "writer",
+      "title": "claude-3-5-haiku stops working",
+      "updated_at": "2026-11-06T16:02:14.054Z"
+    },
+    "claude-3-5-haiku-20241022": {
+      "announced_on": "2025-12-19",
+      "migration_guide": "Move to claude-haiku-4-5-20251001, which is recommended by Anthropic.",
+      "model": "claude-3-5-haiku-20241022",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "API model name: claude-3-5-haiku-20241022; Current state: Retired; Deprecated: December 19, 2025; Tentative retirement date: February 19, 2026",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2026-02-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Anthropic retired model claude-3-5-haiku-20241022 on February 19, 2026. Requests specifying this model fail since that date. The deprecation was initially announced on December 19, 2025.",
+      "text_by": "writer",
+      "title": "claude-3-5-haiku-20241022 stops working",
+      "updated_at": "2026-11-06T16:02:08.468Z"
+    },
+    "claude-3-5-haiku-latest": {
+      "announced_on": "2025-12-19",
+      "migration_guide": "Move to claude-haiku-4-5-20251001, which is recommended by Anthropic.",
+      "model": "claude-3-5-haiku-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.597Z",
+      "quote": "API model name: claude-3-5-haiku-20241022; Current state: Retired; Deprecated: December 19, 2025; Tentative retirement date: February 19, 2026",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2026-02-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Requests specifying model claude-3-5-haiku-latest fail since February 19, 2026. The model was deprecated on December 19, 2025, and reached its retirement date on that day. Any API calls sent to it after February 19, 2026, receive an error.",
+      "text_by": "writer",
+      "title": "claude-3-5-haiku-latest stops working",
+      "updated_at": "2026-11-06T16:02:10.886Z"
+    },
+    "claude-3-5-sonnet": {
+      "migration_guide": "Update requests to use the recommended replacement claude-sonnet-5-5.",
+      "model": "claude-3-5-sonnet",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "Retirement date: October 28, 2025; Deprecated model: claude-3-5-sonnet-20240620; Recommended replacement: claude-sonnet-5-5",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2025-10-28",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On October 28, 2025, Anthropic retired model claude-3-5-sonnet. Calls using this model fail since that date. The deprecation applies to calls targeting claude-3-5-sonnet-20240620.",
+      "text_by": "writer",
+      "title": "claude-3-5-sonnet stops working",
+      "updated_at": "2026-11-06T20:02:32.449Z"
+    },
+    "claude-3-5-sonnet-20240620": {
+      "migration_guide": "Move to claude-sonnet-5-5, which is recommended by Anthropic as the replacement.",
+      "model": "claude-3-5-sonnet-20240620",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: October 28, 2025; Deprecated model: claude-3-5-sonnet-20240620; Recommended replacement: claude-sonnet-5-5",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2025-10-28",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Model claude-3-5-sonnet-20240620 was retired on October 28, 2025. Calls targeting this model fail since that date. The retirement affects all requests specifying claude-3-5-sonnet-20240620 on api.anthropic.com.",
+      "text_by": "writer",
+      "title": "claude-3-5-sonnet-20240620 stops working",
+      "updated_at": "2026-11-06T20:02:30.996Z"
+    },
+    "claude-3-5-sonnet-20241022": {
+      "migration_guide": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "model": "claude-3-5-sonnet-20241022",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: October 28, 2025; Deprecated model: claude-3-5-sonnet-20241022; Recommended replacement: claude-sonnet-5-5",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2025-10-28",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Model claude-3-5-sonnet-20241022 stopped working on October 28, 2025. Calls using model claude-3-5-sonnet-20241022 fail since that date. The model was retired and is no longer available.",
+      "text_by": "writer",
+      "title": "claude-3-5-sonnet-20241022 stops working",
+      "updated_at": "2026-11-06T20:02:29.110Z"
+    },
+    "claude-3-5-sonnet-latest": {
+      "migration_guide": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "model": "claude-3-5-sonnet-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.597Z",
+      "quote": "Retirement date: October 28, 2025; Deprecated model: claude-3-5-sonnet-20240620; Recommended replacement: claude-sonnet-5-5",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2025-10-28",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Requests using model claude-3-5-sonnet-latest fail since October 28, 2025. Anthropic retired this model on that date, causing subsequent calls to stop working.",
+      "text_by": "writer",
+      "title": "claude-3-5-sonnet-latest stops working",
+      "updated_at": "2026-11-06T20:02:33.080Z"
+    },
+    "claude-3-7-sonnet": {
+      "announced_on": "2025-10-28",
+      "migration_guide": "Move to claude-sonnet-5-5, which Anthropic recommends as the replacement.",
+      "model": "claude-3-7-sonnet",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-3-7-sonnet-20250219; Current state: Retired; Deprecated: October 28, 2025; Tentative retirement date: February 19, 2026",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2026-02-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls to model claude-3-7-sonnet fail since February 19, 2026. The retirement was announced on October 28, 2025, and requests using this model no longer succeed.",
+      "text_by": "writer",
+      "title": "claude-3-7-sonnet stops working",
+      "updated_at": "2026-11-06T16:02:14.138Z"
+    },
+    "claude-3-7-sonnet-20250219": {
+      "announced_on": "2025-10-28",
+      "migration_guide": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "model": "claude-3-7-sonnet-20250219",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "API model name: claude-3-7-sonnet-20250219; Current state: Retired; Deprecated: October 28, 2025; Tentative retirement date: February 19, 2026",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2026-02-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Model claude-3-7-sonnet-20250219 was retired on February 19, 2026, following its deprecation on October 28, 2025. API requests specifying model claude-3-7-sonnet-20250219 fail since that date.",
+      "text_by": "writer",
+      "title": "claude-3-7-sonnet-20250219 stops working",
+      "updated_at": "2026-11-06T15:02:39.321Z"
+    },
+    "claude-3-7-sonnet-latest": {
+      "announced_on": "2025-10-28",
+      "migration_guide": "Move to claude-sonnet-5-5, which is recommended by Anthropic.",
+      "model": "claude-3-7-sonnet-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.597Z",
+      "quote": "API model name: claude-3-7-sonnet-20250219; Current state: Retired; Deprecated: October 28, 2025; Tentative retirement date: February 19, 2026",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2026-02-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Requests using model claude-3-7-sonnet-latest fail since February 19, 2026. Anthropic deprecated the model on October 28, 2025, and reached its tentative retirement date in February. Any API calls targeted at this identifier now fail rather than returning responses.",
+      "text_by": "writer",
+      "title": "claude-3-7-sonnet-latest stops working",
+      "updated_at": "2026-11-06T16:02:11.150Z"
+    },
+    "claude-3-haiku": {
+      "announced_on": "2026-02-19",
+      "migration_guide": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "model": "claude-3-haiku",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-3-haiku-20240307; Current state: Retired; Deprecated: February 19, 2026; Tentative retirement date: April 20, 2026",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2026-04-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Anthropic retired model claude-3-haiku on April 20, 2026, following its deprecation on February 19, 2026. Calls targeting this model fail since that date.",
+      "text_by": "writer",
+      "title": "claude-3-haiku stops working",
+      "updated_at": "2026-11-06T10:02:32.844Z"
+    },
+    "claude-3-haiku-20240307": {
+      "announced_on": "2026-02-19",
+      "migration_guide": "Move to claude-haiku-4-5-20251001, which is recommended by Anthropic.",
+      "model": "claude-3-haiku-20240307",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "API model name: claude-3-haiku-20240307; Current state: Retired; Deprecated: February 19, 2026; Tentative retirement date: April 20, 2026",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2026-04-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On April 20, 2026, Anthropic retired the model claude-3-haiku-20240307 following its deprecation on February 19, 2026. Any requests specifying model claude-3-haiku-20240307 fail since that date.",
+      "text_by": "writer",
+      "title": "claude-3-haiku-20240307 stops working",
+      "updated_at": "2026-11-06T10:02:32.849Z"
+    },
+    "claude-3-haiku-latest": {
+      "announced_on": "2026-02-19",
+      "migration_guide": "Move to claude-haiku-4-5-20251001, which is recommended by Anthropic.",
+      "model": "claude-3-haiku-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-3-haiku-20240307; Current state: Retired; Deprecated: February 19, 2026; Tentative retirement date: April 20, 2026",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2026-04-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Anthropic retired model claude-3-haiku-latest on April 20, 2026, after deprecating it on February 19, 2026. Calls to model claude-3-haiku-latest fail since that day.",
+      "text_by": "writer",
+      "title": "claude-3-haiku-latest stops working",
+      "updated_at": "2026-11-06T10:02:37.855Z"
+    },
+    "claude-3-opus": {
+      "migration_guide": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "model": "claude-3-opus",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "Retirement date: January 5, 2026; Deprecated model: claude-3-opus-20240229; Recommended replacement: claude-opus-4-8",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2026-01-05",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On January 5, 2026, the model claude-3-opus was retired and stopped working. API requests using this model fail since that date. Anthropic listed claude-3-opus-20240229 as the deprecated model.",
+      "text_by": "writer",
+      "title": "claude-3-opus stops working",
+      "updated_at": "2026-11-06T17:02:34.098Z"
+    },
+    "claude-3-opus-20240229": {
+      "migration_guide": "Move to claude-opus-4-8, which is the replacement recommended by Anthropic.",
+      "model": "claude-3-opus-20240229",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: January 5, 2026; Deprecated model: claude-3-opus-20240229; Recommended replacement: claude-opus-4-8",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2026-01-05",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On January 5, 2026, the model claude-3-opus-20240229 reached its retirement date and stopped working. API requests specifying model claude-3-opus-20240229 fail since that day. Anthropic permanently shut down access without redirecting traffic to newer versions.",
+      "text_by": "writer",
+      "title": "claude-3-opus-20240229 stops working",
+      "updated_at": "2026-11-06T17:02:26.332Z"
+    },
+    "claude-3-opus-latest": {
+      "migration_guide": "Move to claude-opus-4-8, which Anthropic recommends as the replacement.",
+      "model": "claude-3-opus-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "Retirement date: January 5, 2026; Deprecated model: claude-3-opus-20240229; Recommended replacement: claude-opus-4-8",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2026-01-05",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Model claude-3-opus-latest was retired on January 5, 2026. Calls targeting this model fail since that date. The deprecation also applies to claude-3-opus-20240229.",
+      "text_by": "writer",
+      "title": "claude-3-opus-latest stops working",
+      "updated_at": "2026-11-06T17:02:27.105Z"
+    },
+    "claude-3-sonnet": {
+      "migration_guide": "Move to claude-sonnet-5-5, which is recommended by Anthropic.",
+      "model": "claude-3-sonnet",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "Retirement date: July 21, 2025; Deprecated model: claude-3-sonnet-20240229; Recommended replacement: claude-sonnet-5-5",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2025-07-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls to model claude-3-sonnet were retired on July 21, 2025. Following that date, requests specifying this model fail. The change affects all integrations invoking claude-3-sonnet against api.anthropic.com.",
+      "text_by": "writer",
+      "title": "claude-3-sonnet stops working",
+      "updated_at": "2026-11-07T01:33:49.440Z"
+    },
+    "claude-3-sonnet-20240229": {
+      "migration_guide": "Move to claude-sonnet-5-5, which is recommended by Anthropic.",
+      "model": "claude-3-sonnet-20240229",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: July 21, 2025; Deprecated model: claude-3-sonnet-20240229; Recommended replacement: claude-sonnet-5-5",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2025-07-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls to model claude-3-sonnet-20240229 fail since July 21, 2025. Anthropic retired this model on that date, and requests using it are no longer served.",
+      "text_by": "writer",
+      "title": "claude-3-sonnet-20240229 stops working",
+      "updated_at": "2026-11-07T01:33:46.720Z"
+    },
+    "claude-3-sonnet-latest": {
+      "migration_guide": "Move to claude-sonnet-5-5, which is recommended by Anthropic.",
+      "model": "claude-3-sonnet-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "Retirement date: July 21, 2025; Deprecated model: claude-3-sonnet-20240229; Recommended replacement: claude-sonnet-5-5",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2025-07-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Requests specifying model claude-3-sonnet-latest fail since July 21, 2025. Anthropic retired the model on that date, and calls to it are no longer served.",
+      "text_by": "writer",
+      "title": "claude-3-sonnet-latest stops working",
+      "updated_at": "2026-11-07T01:33:50.952Z"
+    },
+    "claude-instant-1.0": {
+      "migration_guide": "Move to claude-haiku-4-5-20251001, which is recommended by Anthropic.",
+      "model": "claude-instant-1.0",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: November 6, 2024; Deprecated model: claude-instant-1.0; Recommended replacement: claude-haiku-4-5-20251001",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2024-11-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On November 6, 2024, Anthropic retired the claude-instant-1.0 model. Requests calling model claude-instant-1.0 fail since that date.",
+      "text_by": "writer",
+      "title": "claude-instant-1.0 stops working",
+      "updated_at": "2026-11-07T05:34:02.898Z"
+    },
+    "claude-instant-1.1": {
+      "migration_guide": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "model": "claude-instant-1.1",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: November 6, 2024; Deprecated model: claude-instant-1.1; Recommended replacement: claude-haiku-4-5-20251001",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2024-11-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On November 6, 2024, Anthropic retired model claude-instant-1.1. Calls specifying model claude-instant-1.1 fail since that date.",
+      "text_by": "writer",
+      "title": "claude-instant-1.1 stops working",
+      "updated_at": "2026-11-07T05:34:07.280Z"
+    },
+    "claude-instant-1.2": {
+      "migration_guide": "Move to claude-haiku-4-5-20251001, which is recommended by Anthropic.",
+      "model": "claude-instant-1.2",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "Retirement date: November 6, 2024; Deprecated model: claude-instant-1.2; Recommended replacement: claude-haiku-4-5-20251001",
+      "replacement": "Move to claude-haiku-4-5-20251001, recommended by Anthropic.",
+      "shutdown_on": "2024-11-06",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls to model claude-instant-1.2 fail since November 6, 2024. Anthropic retired the model on that day, and subsequent requests specifying this model identifier are no longer served.",
+      "text_by": "writer",
+      "title": "claude-instant-1.2 stops working",
+      "updated_at": "2026-11-07T05:34:04.794Z"
+    },
+    "claude-opus-4": {
+      "announced_on": "2026-04-14",
+      "migration_guide": "Move to claude-opus-4-8, which Anthropic recommends as the replacement.",
+      "model": "claude-opus-4",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-opus-4-20250514; Current state: Retired; Deprecated: April 14, 2026; Tentative retirement date: June 15, 2026",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2026-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Anthropic retired model claude-opus-4 on June 15, 2026, following its deprecation on April 14, 2026. Calls specifying this model fail since that date. Requests made to this model are no longer served.",
+      "text_by": "writer",
+      "title": "claude-opus-4 stops working",
+      "updated_at": "2026-11-06T03:49:59.346Z"
+    },
+    "claude-opus-4-0": {
+      "announced_on": "2026-04-14",
+      "migration_guide": "Move to claude-opus-4-8, which is recommended by Anthropic.",
+      "model": "claude-opus-4-0",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.597Z",
+      "quote": "API model name: claude-opus-4-20250514; Current state: Retired; Deprecated: April 14, 2026; Tentative retirement date: June 15, 2026",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2026-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On June 15, 2026, the model claude-opus-4-0 was retired. Calls specifying this model fail since that date. Anthropic announced the deprecation on April 14, 2026.",
+      "text_by": "writer",
+      "title": "claude-opus-4-0 stops working",
+      "updated_at": "2026-11-06T03:49:57.809Z"
+    },
+    "claude-opus-4-1": {
+      "announced_on": "2026-06-05",
+      "migration_guide": "Move to claude-opus-4-8, which is recommended by Anthropic.",
+      "model": "claude-opus-4-1",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.597Z",
+      "quote": "API model name: claude-opus-4-1-20250805; Current state: Retired; Deprecated: June 5, 2026; Tentative retirement date: August 5, 2026",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2026-08-05",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Anthropic retired model claude-opus-4-1 on August 5, 2026, following its deprecation on June 5, 2026. Calls specifying this model fail since that date. The change affects all requests targeting claude-opus-4-1 directly.",
+      "text_by": "writer",
+      "title": "claude-opus-4-1 stops working",
+      "updated_at": "2026-11-05T12:45:54.058Z"
+    },
+    "claude-opus-4-1-0": {
+      "announced_on": "2026-06-05",
+      "migration_guide": "Move to claude-opus-4-8, which is recommended by Anthropic.",
+      "model": "claude-opus-4-1-0",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-opus-4-1-20250805; Current state: Retired; Deprecated: June 5, 2026; Tentative retirement date: August 5, 2026",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2026-08-05",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls to model claude-opus-4-1-0 fail since August 5, 2026. The model was deprecated on June 5, 2026, and is now retired. Any requests specifying this model identifier are no longer served.",
+      "text_by": "writer",
+      "title": "claude-opus-4-1-0 stops working",
+      "updated_at": "2026-11-05T12:45:54.143Z"
+    },
+    "claude-opus-4-1-20250805": {
+      "announced_on": "2026-06-05",
+      "migration_guide": "Move to claude-opus-4-8, which is recommended by Anthropic.",
+      "model": "claude-opus-4-1-20250805",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "API model name: claude-opus-4-1-20250805; Current state: Retired; Deprecated: June 5, 2026; Tentative retirement date: August 5, 2026",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2026-08-05",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Model claude-opus-4-1-20250805 was retired on August 5, 2026, after its deprecation on June 5, 2026. Calls requesting model claude-opus-4-1-20250805 fail since that date. The model is no longer available to serve API traffic.",
+      "text_by": "writer",
+      "title": "claude-opus-4-1-20250805 stops working",
+      "updated_at": "2026-11-05T12:45:53.518Z"
+    },
+    "claude-opus-4-1-latest": {
+      "announced_on": "2026-06-05",
+      "migration_guide": "Move to claude-opus-4-8, which Anthropic recommends as the replacement.",
+      "model": "claude-opus-4-1-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-opus-4-1-20250805; Current state: Retired; Deprecated: June 5, 2026; Tentative retirement date: August 5, 2026",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2026-08-05",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Requests using model claude-opus-4-1-latest fail since August 5, 2026. The model was deprecated on June 5, 2026, and is now retired. Any API calls targeting this model identifier no longer succeed.",
+      "text_by": "writer",
+      "title": "claude-opus-4-1-latest stops working",
+      "updated_at": "2026-11-05T12:45:56.513Z"
+    },
+    "claude-opus-4-20250514": {
+      "announced_on": "2026-04-14",
+      "migration_guide": "Move to claude-opus-4-8, which Anthropic recommends as the replacement.",
+      "model": "claude-opus-4-20250514",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "API model name: claude-opus-4-20250514; Current state: Retired; Deprecated: April 14, 2026; Tentative retirement date: June 15, 2026",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2026-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Model claude-opus-4-20250514 was retired on June 15, 2026, following its deprecation on April 14, 2026. Any calls specifying model claude-opus-4-20250514 now fail.",
+      "text_by": "writer",
+      "title": "claude-opus-4-20250514 stops working",
+      "updated_at": "2026-11-06T03:49:54.172Z"
+    },
+    "claude-opus-4-5": {
+      "announced_on": "2026-11-23",
+      "migration_guide": "Move to claude-opus-5-5, recommended by Anthropic.",
+      "model": "claude-opus-4-5",
+      "outcome": "fails",
+      "published_at": "2026-11-23T23:50:39.222Z",
+      "quote": "API model name: claude-opus-4-5-20251101; Current state: Deprecated; Deprecated: November 23, 2026; Tentative retirement date: January 22, 2027",
+      "replacement": "Move to claude-opus-5-5, recommended by Anthropic.",
+      "shutdown_on": "2027-01-22",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On January 22, 2027, model claude-opus-4-5 will be retired and requests using it will fail. Anthropic deprecated the model on November 23, 2026.",
+      "text_by": "writer",
+      "title": "claude-opus-4-5 stops working",
+      "updated_at": "2026-11-24T00:48:38.732Z"
+    },
+    "claude-opus-4-5-0": {
+      "announced_on": "2026-11-23",
+      "migration_guide": "Move to claude-opus-5-5, which is recommended by Anthropic.",
+      "model": "claude-opus-4-5-0",
+      "outcome": "fails",
+      "published_at": "2026-11-23T23:50:39.222Z",
+      "quote": "API model name: claude-opus-4-5-20251101; Current state: Deprecated; Deprecated: November 23, 2026; Tentative retirement date: January 22, 2027",
+      "replacement": "Move to claude-opus-5-5, recommended by Anthropic.",
+      "shutdown_on": "2027-01-22",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls to model claude-opus-4-5-0 will fail starting on January 22, 2027. Anthropic deprecated this model on November 23, 2026, ahead of its scheduled retirement date. After January 22, 2027, requests targeting this model will no longer be served.",
+      "text_by": "writer",
+      "title": "claude-opus-4-5-0 stops working",
+      "updated_at": "2026-11-24T00:48:40.970Z"
+    },
+    "claude-opus-4-5-20251101": {
+      "announced_on": "2026-11-23",
+      "migration_guide": "Move to claude-opus-5-5, which is recommended by Anthropic.",
+      "model": "claude-opus-4-5-20251101",
+      "outcome": "fails",
+      "published_at": "2026-11-23T23:50:39.222Z",
+      "quote": "API model name: claude-opus-4-5-20251101; Current state: Deprecated; Deprecated: November 23, 2026; Tentative retirement date: January 22, 2027",
+      "replacement": "Move to claude-opus-5-5, recommended by Anthropic.",
+      "shutdown_on": "2027-01-22",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On January 22, 2027, Anthropic will retire the model claude-opus-4-5-20251101, which was deprecated on November 23, 2026. Calls specifying this model will fail after that date.",
+      "text_by": "writer",
+      "title": "claude-opus-4-5-20251101 stops working",
+      "updated_at": "2026-11-24T00:48:38.656Z"
+    },
+    "claude-opus-4-5-latest": {
+      "announced_on": "2026-11-23",
+      "migration_guide": "Move to claude-opus-5-5, which is recommended by Anthropic.",
+      "model": "claude-opus-4-5-latest",
+      "outcome": "fails",
+      "published_at": "2026-11-23T23:50:39.222Z",
+      "quote": "API model name: claude-opus-4-5-20251101; Current state: Deprecated; Deprecated: November 23, 2026; Tentative retirement date: January 22, 2027",
+      "replacement": "Move to claude-opus-5-5, recommended by Anthropic.",
+      "shutdown_on": "2027-01-22",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls using model claude-opus-4-5-latest will fail starting January 22, 2027. Anthropic deprecated the model on November 23, 2026, marking it for retirement. Requests targeting this model identifier will stop working once the retirement date arrives.",
+      "text_by": "writer",
+      "title": "claude-opus-4-5-latest stops working",
+      "updated_at": "2026-11-24T00:48:39.579Z"
+    },
+    "claude-opus-4-latest": {
+      "announced_on": "2026-04-14",
+      "migration_guide": "Move to claude-opus-4-8, which is recommended by Anthropic.",
+      "model": "claude-opus-4-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-opus-4-20250514; Current state: Retired; Deprecated: April 14, 2026; Tentative retirement date: June 15, 2026",
+      "replacement": "Move to claude-opus-4-8, recommended by Anthropic.",
+      "shutdown_on": "2026-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Model claude-opus-4-latest was retired on June 15, 2026, following its deprecation on April 14, 2026. Calls targeting this model fail since that date.",
+      "text_by": "writer",
+      "title": "claude-opus-4-latest stops working",
+      "updated_at": "2026-11-06T03:49:59.874Z"
+    },
+    "claude-sonnet-4": {
+      "announced_on": "2026-04-14",
+      "migration_guide": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "model": "claude-sonnet-4",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-sonnet-4-20250514; Current state: Retired; Deprecated: April 14, 2026; Tentative retirement date: June 15, 2026",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2026-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On June 15, 2026, model claude-sonnet-4 was retired. Calls targeting this model fail since that date. The deprecation was initially announced on April 14, 2026.",
+      "text_by": "writer",
+      "title": "claude-sonnet-4 stops working",
+      "updated_at": "2026-11-06T03:49:59.678Z"
+    },
+    "claude-sonnet-4-0": {
+      "announced_on": "2026-04-14",
+      "migration_guide": "Move to claude-sonnet-5-5, which is recommended by Anthropic.",
+      "model": "claude-sonnet-4-0",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.597Z",
+      "quote": "API model name: claude-sonnet-4-20250514; Current state: Retired; Deprecated: April 14, 2026; Tentative retirement date: June 15, 2026",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2026-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Anthropic retired the model claude-sonnet-4-0 on June 15, 2026. Calls specifying this model fail since that date. The deprecation was initially announced on April 14, 2026.",
+      "text_by": "writer",
+      "title": "claude-sonnet-4-0 stops working",
+      "updated_at": "2026-11-06T03:49:57.073Z"
+    },
+    "claude-sonnet-4-20250514": {
+      "announced_on": "2026-04-14",
+      "migration_guide": "Move to claude-sonnet-5-5, which is recommended by Anthropic.",
+      "model": "claude-sonnet-4-20250514",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "API model name: claude-sonnet-4-20250514; Current state: Retired; Deprecated: April 14, 2026; Tentative retirement date: June 15, 2026",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2026-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls to model claude-sonnet-4-20250514 fail since June 15, 2026. The model was deprecated on April 14, 2026, and is now retired. Any requests specifying this model ID no longer succeed.",
+      "text_by": "writer",
+      "title": "claude-sonnet-4-20250514 stops working",
+      "updated_at": "2026-11-06T02:50:16.080Z"
+    },
+    "claude-sonnet-4-5": {
+      "announced_on": "2026-09-30",
+      "migration_guide": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "model": "claude-sonnet-4-5",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-sonnet-4-5-20250929; Current state: Deprecated; Deprecated: September 30, 2026; Tentative retirement date: November 30, 2026",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2026-11-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Anthropic deprecated model claude-sonnet-4-5 on September 30, 2026, and will retire it on November 30, 2026. Calls specifying this model will fail after that date. The deprecation affects requests made to api.anthropic.com using model claude-sonnet-4-5.",
+      "text_by": "writer",
+      "title": "claude-sonnet-4-5 stops working",
+      "updated_at": "2026-11-04T10:01:41.891Z"
+    },
+    "claude-sonnet-4-5-0": {
+      "announced_on": "2026-09-30",
+      "migration_guide": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "model": "claude-sonnet-4-5-0",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-sonnet-4-5-20250929; Current state: Deprecated; Deprecated: September 30, 2026; Tentative retirement date: November 30, 2026",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2026-11-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On November 30, 2026, calls to model claude-sonnet-4-5-0 will fail. The model was deprecated on September 30, 2026, and will be retired on that date.",
+      "text_by": "writer",
+      "title": "claude-sonnet-4-5-0 stops working",
+      "updated_at": "2026-11-04T10:01:42.692Z"
+    },
+    "claude-sonnet-4-5-20250929": {
+      "announced_on": "2026-09-30",
+      "migration_guide": "Move to claude-sonnet-5-5, as recommended by Anthropic.",
+      "model": "claude-sonnet-4-5-20250929",
+      "outcome": "fails",
+      "published_at": "2026-10-14T20:16:04.245Z",
+      "quote": "API model name: claude-sonnet-4-5-20250929; Current state: Deprecated; Deprecated: September 30, 2026; Tentative retirement date: November 30, 2026",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2026-11-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On November 30, 2026, the model claude-sonnet-4-5-20250929 will be retired. Anthropic deprecated the model on September 30, 2026. Any calls using model claude-sonnet-4-5-20250929 after November 30, 2026 will fail.",
+      "text_by": "writer",
+      "title": "claude-sonnet-4-5-20250929 stops working",
+      "updated_at": "2026-11-04T10:01:39.618Z"
+    },
+    "claude-sonnet-4-5-latest": {
+      "announced_on": "2026-09-30",
+      "migration_guide": "Move to claude-sonnet-5-5, which is recommended by Anthropic.",
+      "model": "claude-sonnet-4-5-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-sonnet-4-5-20250929; Current state: Deprecated; Deprecated: September 30, 2026; Tentative retirement date: November 30, 2026",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2026-11-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "On November 30, 2026, model claude-sonnet-4-5-latest will be retired. Calls made using this model will fail after that day. The deprecation was announced on September 30, 2026.",
+      "text_by": "writer",
+      "title": "claude-sonnet-4-5-latest stops working",
+      "updated_at": "2026-11-04T10:01:41.475Z"
+    },
+    "claude-sonnet-4-latest": {
+      "announced_on": "2026-04-14",
+      "migration_guide": "Move to claude-sonnet-5-5, which is recommended by Anthropic.",
+      "model": "claude-sonnet-4-latest",
+      "outcome": "fails",
+      "published_at": "2026-10-19T22:50:11.676Z",
+      "quote": "API model name: claude-sonnet-4-20250514; Current state: Retired; Deprecated: April 14, 2026; Tentative retirement date: June 15, 2026",
+      "replacement": "Move to claude-sonnet-5-5, recommended by Anthropic.",
+      "shutdown_on": "2026-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      },
+      "summary": "Calls targeting the model claude-sonnet-4-latest fail since June 15, 2026. Anthropic deprecated the model on April 14, 2026, before reaching its retirement date. Requests sent with this model identifier no longer succeed.",
+      "text_by": "writer",
+      "title": "claude-sonnet-4-latest stops working",
+      "updated_at": "2026-11-06T03:50:01.623Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "host": "api.anthropic.com",
+    "name": "Anthropic",
+    "site": "https://anthropic.com",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#anthropic"
+      },
+      {
+        "kind": "model_deprecations",
+        "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+model: google/gemini-2.5-flash-lite
+title: google/gemini-2.5-flash-lite is redirected to a newer model
+outcome: redirected
+shutdown_on: 2026-10-20
+replacement: "Lovable AI Gateway sends its calls to a replacement model: move to another model it lists."
+summary: >-
+  On October 20, 2026, Lovable AI Gateway retired model google/gemini-2.5-flash-lite. The provider
+  now answers requests sent to this model by redirecting them to a newer model instead of failing.
+  Any integrations targeting model google/gemini-2.5-flash-lite are affected by this automatic
+  routing change.
+migration_guide: >-
+  Lovable AI Gateway sends its calls to a replacement model. To handle the transition, move your
+  requests to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://ai.gateway.lovable.dev/v1/models
+published_at: 2026-10-14T20:15:40.770Z
+updated_at: 2026-11-05T02:07:53.287Z

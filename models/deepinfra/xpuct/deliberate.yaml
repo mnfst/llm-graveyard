@@ -1,0 +1,15 @@
+model: xpuct/deliberate
+title: xpuct/deliberate stops working
+outcome: fails
+shutdown_on: 2024-09-27
+replacement: Move to stabilityai/sdxl-turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired model xpuct/deliberate on September 27, 2024. Requests using this model stopped
+  working on that day and now fail. Calls to model xpuct/deliberate are affected.
+migration_guide: Move to stabilityai/sdxl-turbo, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-10-19T18:49:40.115Z
+updated_at: 2026-10-25T04:33:02.059Z

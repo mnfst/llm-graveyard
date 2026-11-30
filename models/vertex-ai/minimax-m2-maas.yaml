@@ -1,0 +1,19 @@
+model: minimax-m2-maas
+title: minimax-m2-maas stops working
+outcome: fails
+announced_on: 2026-07-21
+shutdown_on: 2026-10-21
+replacement: "Recommended by Google: Self-deploy MiniMax M2 on Model Garden."
+summary: >-
+  On October 21, 2026, the model minimax-m2-maas on Vertex AI was retired. Requests targeting model
+  minimax-m2-maas fail since that day. The deprecation was originally announced on July 21, 2026.
+migration_guide: Google recommends that you self-deploy MiniMax M2 on Model Garden.
+text_by: writer
+quote: >-
+  Model ID: minimax-m2-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026;
+  Self-deploy alternative: Self-deploy MiniMax M2 on Model Garden
+source:
+  kind: model_deprecations
+  url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
+published_at: 2026-10-19T18:50:19.169Z
+updated_at: 2026-11-05T02:07:32.735Z

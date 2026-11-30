@@ -1,0 +1,20 @@
+model: deepseek/deepseek-v3.1-terminus
+title: deepseek/deepseek-v3.1-terminus stops working
+outcome: fails
+shutdown_on: 2026-09-29
+replacement: Move to deepseek/deepseek-v4.1-flash, recommended by Novita.
+summary: >-
+  On September 29, 2026, the model deepseek/deepseek-v3.1-terminus reached its retirement date and
+  stopped working. Requests targeting model deepseek/deepseek-v3.1-terminus fail since that day.
+migration_guide: >-
+  Update requests to use deepseek/deepseek-v4.1-flash, which Novita recommends as the replacement
+  model.
+text_by: writer
+quote: >-
+  Model ID: deepseek/deepseek-v3.1-terminus; Retirement date: Sep 29, 2026; Replacement model:
+  deepseek/deepseek-v4.1-flash
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-10-19T18:50:26.292Z
+updated_at: 2026-11-05T06:07:47.051Z
