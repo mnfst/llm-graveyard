@@ -1,0 +1,7 @@
+name: Tencentmaas
+host: tokenhub.tencentmaas.com
+site: https://tencentmaas.com
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#tencent-tokenhub

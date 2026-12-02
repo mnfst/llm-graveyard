@@ -4,12 +4,15 @@ outcome: fails
 shutdown_on: 2026-12-02
 replacement: "Lovable AI Gateway stops serving it: move to another model it lists."
 summary: >-
-  On December 2, 2026, Lovable AI Gateway will retire model anthropic/claude-haiku-4-5. Any calls
-  referencing model anthropic/claude-haiku-4-5 will fail after that date.
-migration_guide: Lovable AI Gateway stops serving it, so you must move to another model it lists.
+  On December 2, 2026, the model anthropic/claude-haiku-4-5 was retired on the Lovable AI Gateway.
+  Calls using model anthropic/claude-haiku-4-5 fail starting on that day. The gateway no longer
+  serves requests directed to this identifier.
+migration_guide: >-
+  Lovable AI Gateway stops serving it, so update your configuration to move to another model it
+  lists.
 text_by: writer
 source:
   kind: gateway_models
   url: https://ai.gateway.lovable.dev/v1/models
 published_at: 2026-11-26T19:55:46.412Z
-updated_at: 2026-11-26T20:50:24.374Z
+updated_at: 2026-12-02T00:25:37.793Z

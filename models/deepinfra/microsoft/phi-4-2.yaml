@@ -1,0 +1,8 @@
+model: microsoft/phi-4
+title: microsoft/phi-4 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#deepinfra
+published_at: 2026-12-02T03:26:16.365Z
+updated_at: 2026-12-02T03:26:16.365Z

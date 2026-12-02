@@ -1,0 +1,18 @@
+model: Decart
+title: Decart is deprecated
+outcome: fails
+shutdown_on: 2026-12-27
+replacement: Move to another model on fal.
+summary: >-
+  Fal is deprecating the Decart model. Starting December 27, 2026, calls to model Decart will fail.
+  Developers relying on this model must update their integrations before this shutdown takes effect.
+migration_guide: Move to another model on fal.
+text_by: writer
+quote: |-
+  Decart is being deprecated
+  Stops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to another model on fal.
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-01T22:29:26.444Z
+updated_at: 2026-12-01T23:25:38.492Z

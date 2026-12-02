@@ -114,7 +114,7 @@
       "updated_at": "2026-11-11T00:11:49.499Z"
     },
     "google/gemini-2.5-flash": {
-      "migration_guide": "OpenRouter stops serving it, so you must move your calls to another model it lists.",
+      "migration_guide": "OpenRouter stops serving it, so update your configuration to another model it lists.",
       "model": "google/gemini-2.5-flash",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:45.292Z",
@@ -124,10 +124,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 1, 2026, the model google/gemini-2.5-flash will stop working on OpenRouter. Requests specifying model google/gemini-2.5-flash will fail after this date.",
+      "summary": "Requests specifying model google/gemini-2.5-flash fail since December 1, 2026. OpenRouter retired this model on that date, and calls referencing it are no longer served.",
       "text_by": "writer",
       "title": "google/gemini-2.5-flash stops working",
-      "updated_at": "2026-11-26T01:48:39.129Z"
+      "updated_at": "2026-12-01T00:25:35.251Z"
     },
     "google/gemini-2.5-flash-batch": {
       "migration_guide": "OpenRouter stopped serving it, so move to another model it lists.",
@@ -162,7 +162,7 @@
       "updated_at": "2026-11-05T02:07:49.426Z"
     },
     "google/gemini-2.5-pro": {
-      "migration_guide": "OpenRouter stops serving it, so you must update your requests to use another model listed by the provider.",
+      "migration_guide": "OpenRouter stopped serving this model, so you must update your requests to another model it lists.",
       "model": "google/gemini-2.5-pro",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:45.292Z",
@@ -172,10 +172,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 1, 2026, the model google/gemini-2.5-pro will be retired on OpenRouter. Requests specifying model google/gemini-2.5-pro will fail after that day.",
+      "summary": "On December 1, 2026, OpenRouter retired the model google/gemini-2.5-pro. Any requests specifying model google/gemini-2.5-pro fail since that day. The provider no longer serves traffic for this identifier.",
       "text_by": "writer",
       "title": "google/gemini-2.5-pro stops working",
-      "updated_at": "2026-11-26T01:48:42.686Z"
+      "updated_at": "2026-12-01T00:25:33.763Z"
     },
     "google/gemini-2.5-pro-batch": {
       "migration_guide": "OpenRouter stopped serving this model, so update requests to use another model it lists.",
@@ -385,6 +385,22 @@
       "title": "meta-llama/llama-3.2-3b-instruct stops working",
       "updated_at": "2026-11-20T00:48:38.603Z"
     },
+    "microsoft/phi-4": {
+      "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
+      "model": "microsoft/phi-4",
+      "outcome": "fails",
+      "published_at": "2026-12-02T05:26:51.176Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 31, 2026, OpenRouter will retire model microsoft/phi-4. Calls requesting model microsoft/phi-4 will fail after that date.",
+      "text_by": "writer",
+      "title": "microsoft/phi-4 stops working",
+      "updated_at": "2026-12-02T06:25:37.981Z"
+    },
     "minimax/minimax-01": {
       "migration_guide": "OpenRouter stopped serving it, so update your configuration to use another model it lists.",
       "model": "minimax/minimax-01",
@@ -529,6 +545,22 @@
       "title": "mistralai/mistral-medium-3.5-20260430 stops working",
       "updated_at": "2026-11-17T17:36:11.950Z"
     },
+    "moonshotai/kimi-k2-0905": {
+      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "model": "moonshotai/kimi-k2-0905",
+      "outcome": "fails",
+      "published_at": "2026-12-02T05:26:51.176Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 31, 2026, OpenRouter will retire model moonshotai/kimi-k2-0905. Requests targeting this model will fail after that date.",
+      "text_by": "writer",
+      "title": "moonshotai/kimi-k2-0905 stops working",
+      "updated_at": "2026-12-02T06:25:38.340Z"
+    },
     "nousresearch/hermes-3-llama-3.1-405b": {
       "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
       "model": "nousresearch/hermes-3-llama-3.1-405b",
@@ -658,7 +690,7 @@
       "updated_at": "2026-11-12T15:12:56.316Z"
     },
     "openai/gpt-5-image-mini": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter stops serving it, so update your configuration to move to another model it lists.",
       "model": "openai/gpt-5-image-mini",
       "outcome": "fails",
       "published_at": "2026-11-05T08:08:33.682Z",
@@ -668,10 +700,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 1, 2026, OpenRouter will retire model openai/gpt-5-image-mini. Requests sent to this model after that day will fail. This change impacts all integrations currently routing traffic to openai/gpt-5-image-mini.",
+      "summary": "On December 1, 2026, the model openai/gpt-5-image-mini was retired. Requests targeting model openai/gpt-5-image-mini fail since that day. OpenRouter no longer serves requests for this identifier.",
       "text_by": "writer",
       "title": "openai/gpt-5-image-mini stops working",
-      "updated_at": "2026-11-05T09:59:17.418Z"
+      "updated_at": "2026-12-01T00:25:55.196Z"
     },
     "openai/gpt-5-mini": {
       "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
@@ -1041,6 +1073,38 @@
       "title": "qwen/qwen3.5-9b-20260310 stops working",
       "updated_at": "2026-11-05T01:07:39.065Z"
     },
+    "sao10k/l3-lunaris-8b": {
+      "migration_guide": "OpenRouter stopped serving this model, so update your configuration to use another model it lists.",
+      "model": "sao10k/l3-lunaris-8b",
+      "outcome": "fails",
+      "published_at": "2026-12-01T04:26:50.577Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-01",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "Calls to model sao10k/l3-lunaris-8b fail starting on December 1, 2026. OpenRouter retired the model on this day, and requests sent to it no longer succeed.",
+      "text_by": "writer",
+      "title": "sao10k/l3-lunaris-8b stops working",
+      "updated_at": "2026-12-01T05:25:32.696Z"
+    },
+    "sao10k/l3.1-euryale-70b": {
+      "migration_guide": "OpenRouter stopped serving this model, so update your configuration to move to another model it lists.",
+      "model": "sao10k/l3.1-euryale-70b",
+      "outcome": "fails",
+      "published_at": "2026-12-01T04:26:50.577Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-01",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 1, 2026, OpenRouter retired the model sao10k/l3.1-euryale-70b. Calls targeting model sao10k/l3.1-euryale-70b fail since that date. The provider no longer serves requests directed to this identifier.",
+      "text_by": "writer",
+      "title": "sao10k/l3.1-euryale-70b stops working",
+      "updated_at": "2026-12-01T05:25:33.288Z"
+    },
     "stepfun/step-3.5-flash": {
       "migration_guide": "OpenRouter stopped serving this model, so update your requests to another model it lists.",
       "model": "stepfun/step-3.5-flash",
@@ -1280,6 +1344,38 @@
       "text_by": "writer",
       "title": "~unbiased/pareto-latest stops working",
       "updated_at": "2026-11-25T00:48:40.443Z"
+    },
+    "upstage/solar-mini4": {
+      "migration_guide": "OpenRouter stops serving this model, so you should update your calls to use another model it lists.",
+      "model": "upstage/solar-mini4",
+      "outcome": "fails",
+      "published_at": "2026-12-01T04:26:50.577Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-03",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 3, 2026, the model upstage/solar-mini4 will be retired on OpenRouter. Requests targeting model upstage/solar-mini4 will fail after that date.",
+      "text_by": "writer",
+      "title": "upstage/solar-mini4 stops working",
+      "updated_at": "2026-12-01T05:25:33.019Z"
+    },
+    "upstage/solar-mini4-20260922": {
+      "migration_guide": "OpenRouter stops serving it, so update your configuration to move to another model it lists.",
+      "model": "upstage/solar-mini4-20260922",
+      "outcome": "fails",
+      "published_at": "2026-12-01T04:26:50.577Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-03",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 3, 2026, the model upstage/solar-mini4-20260922 will be retired. Calls using model upstage/solar-mini4-20260922 will fail after this date. OpenRouter will no longer process requests sent to this model.",
+      "text_by": "writer",
+      "title": "upstage/solar-mini4-20260922 stops working",
+      "updated_at": "2026-12-01T05:25:34.559Z"
     },
     "upstage/solar-pro-3": {
       "migration_guide": "OpenRouter stopped serving this model, so you need to move to another model it lists.",

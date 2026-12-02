@@ -1,0 +1,8 @@
+model: deepseek-v4.1-flash
+title: deepseek-v4.1-flash is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#kimchi
+published_at: 2026-12-02T01:26:43.158Z
+updated_at: 2026-12-02T01:26:43.158Z

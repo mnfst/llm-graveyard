@@ -7,3 +7,5 @@ sources:
     url: https://docs.cloud.google.com/text-to-speech/docs/release-notes
   - kind: discovery
     url: https://texttospeech.googleapis.com/$discovery/rest?version=v1
+  - kind: discovery
+    url: https://texttospeech.googleapis.com/$discovery/rest?version=v1beta1

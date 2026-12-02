@@ -1,17 +1,6 @@
 {
   "logo": null,
   "models": {
-    "glm-4.7": {
-      "model": "glm-4.7",
-      "outcome": "fails",
-      "published_at": "2026-10-20T19:50:42.329Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#alibaba-coding-plan-cn"
-      },
-      "title": "glm-4.7 is deprecated",
-      "updated_at": "2026-10-20T19:50:42.329Z"
-    },
     "qwen3.5-plus": {
       "model": "qwen3.5-plus",
       "outcome": "fails",

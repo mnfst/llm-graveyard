@@ -1,0 +1,8 @@
+model: sao10k/l3.1-70b-euryale-v2.2
+title: sao10k/l3.1-70b-euryale-v2.2 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#deepinfra
+published_at: 2026-12-01T02:26:23.357Z
+updated_at: 2026-12-01T02:26:23.357Z

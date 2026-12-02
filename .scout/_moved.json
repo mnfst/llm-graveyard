@@ -28,10 +28,6 @@
     "to": "/models/alibaba-model-studio/qwen3-max-preview/"
   },
   {
-    "from": "/models/alibaba-model-studio-2/qwen3-vl-30b-a3b/",
-    "to": "/models/alibaba-model-studio/qwen3-vl-30b-a3b/"
-  },
-  {
     "from": "/models/alibaba-model-studio-2/qwen3-vl-8b-instruct/",
     "to": "/models/alibaba-model-studio/qwen3-vl-8b-instruct/"
   },
@@ -2112,6 +2108,78 @@
     "to": "/models/amazon-bedrock/zai.glm-4.7/"
   },
   {
+    "from": "/models/azure-openai-5/claude-sonnet-4-5/",
+    "to": "/models/azure-openai/claude-sonnet-4-5/"
+  },
+  {
+    "from": "/models/azure-openai-5/cohere-embed-v3-english/",
+    "to": "/models/azure-openai/cohere-embed-v3-english/"
+  },
+  {
+    "from": "/models/azure-openai-5/cohere-embed-v3-multilingual/",
+    "to": "/models/azure-openai/cohere-embed-v3-multilingual/"
+  },
+  {
+    "from": "/models/azure-openai-5/deepseek-v4.1-flash/",
+    "to": "/models/azure-openai/deepseek-v4.1-flash/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-3.5-turbo-0125/",
+    "to": "/models/azure-openai/gpt-3.5-turbo-0125/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-3.5-turbo-1106/",
+    "to": "/models/azure-openai/gpt-3.5-turbo-1106/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-3.5-turbo-instruct/",
+    "to": "/models/azure-openai/gpt-3.5-turbo-instruct/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-4-turbo-vision/",
+    "to": "/models/azure-openai/gpt-4-turbo-vision/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-4-turbo/",
+    "to": "/models/azure-openai/gpt-4-turbo/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-4.1-mini/",
+    "to": "/models/azure-openai/gpt-4.1-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-4.1-nano/",
+    "to": "/models/azure-openai/gpt-4.1-nano/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-4.1/",
+    "to": "/models/azure-openai/gpt-4.1/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-4o-mini/",
+    "to": "/models/azure-openai/gpt-4o-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-4o/",
+    "to": "/models/azure-openai/gpt-4o/"
+  },
+  {
+    "from": "/models/azure-openai-5/ministral-3b/",
+    "to": "/models/azure-openai/ministral-3b/"
+  },
+  {
+    "from": "/models/azure-openai-5/mistral-medium-2505/",
+    "to": "/models/azure-openai/mistral-medium-2505/"
+  },
+  {
+    "from": "/models/azure-openai-5/mistral-small-2503/",
+    "to": "/models/azure-openai/mistral-small-2503/"
+  },
+  {
+    "from": "/models/azure-openai-5/o4-mini/",
+    "to": "/models/azure-openai/o4-mini/"
+  },
+  {
     "from": "/models/cohere-2/c4ai-aya-expanse-8b/",
     "to": "/models/cohere/c4ai-aya-expanse-8b/"
   },
@@ -3752,10 +3820,6 @@
     "to": "/models/vertex-ai/claude-sonnet-4-20250514/"
   },
   {
-    "from": "/models/vertex-ai-2/claude-sonnet-4-5-20250929/",
-    "to": "/models/vertex-ai/claude-sonnet-4-5-20250929/"
-  },
-  {
     "from": "/models/vertex-ai-2/claude-sonnet-4-5/",
     "to": "/models/vertex-ai/claude-sonnet-4-5/"
   },
@@ -4082,13 +4146,5 @@
   {
     "from": "/models/vertex-ai-2/veo-3.1-generate-preview/",
     "to": "/models/vertex-ai/veo-3.1-generate-preview/"
-  },
-  {
-    "from": "/models/vertex-ai-2/xai/grok-4.1-fast-non-reasoning/",
-    "to": "/models/vertex-ai/xai/grok-4.1-fast-non-reasoning/"
-  },
-  {
-    "from": "/models/vertex-ai-2/xai/grok-4.1-fast-reasoning/",
-    "to": "/models/vertex-ai/xai/grok-4.1-fast-reasoning/"
   }
 ]

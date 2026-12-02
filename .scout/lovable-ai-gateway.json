@@ -2,7 +2,7 @@
   "logo": "8c21b6cc26c989196c9a31bf02885b9c568b0db60f3d2fd52dbfe189e9fb082b",
   "models": {
     "anthropic/claude-haiku-4-5": {
-      "migration_guide": "Lovable AI Gateway stops serving it, so you must move to another model it lists.",
+      "migration_guide": "Lovable AI Gateway stops serving it, so update your configuration to move to another model it lists.",
       "model": "anthropic/claude-haiku-4-5",
       "outcome": "fails",
       "published_at": "2026-11-26T19:55:46.412Z",
@@ -12,10 +12,10 @@
         "kind": "gateway_models",
         "url": "https://ai.gateway.lovable.dev/v1/models"
       },
-      "summary": "On December 2, 2026, Lovable AI Gateway will retire model anthropic/claude-haiku-4-5. Any calls referencing model anthropic/claude-haiku-4-5 will fail after that date.",
+      "summary": "On December 2, 2026, the model anthropic/claude-haiku-4-5 was retired on the Lovable AI Gateway. Calls using model anthropic/claude-haiku-4-5 fail starting on that day. The gateway no longer serves requests directed to this identifier.",
       "text_by": "writer",
       "title": "anthropic/claude-haiku-4-5 stops working",
-      "updated_at": "2026-11-26T20:50:24.374Z"
+      "updated_at": "2026-12-02T00:25:37.793Z"
     },
     "google/gemini-2.5-flash": {
       "migration_guide": "Lovable AI Gateway automatically sends calls to a replacement model. To update your integration, move to another model that the gateway lists.",
@@ -286,7 +286,7 @@
       "updated_at": "2026-10-16T12:10:36.421Z"
     },
     "openai/gpt-image-1-mini": {
-      "migration_guide": "Lovable AI Gateway stops serving this model, so update your configuration to move to another model it lists.",
+      "migration_guide": "Lovable AI Gateway stops serving it, so move to another model it lists.",
       "model": "openai/gpt-image-1-mini",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:40.770Z",
@@ -296,10 +296,10 @@
         "kind": "gateway_models",
         "url": "https://ai.gateway.lovable.dev/v1/models"
       },
-      "summary": "On December 1, 2026, the model openai/gpt-image-1-mini will stop working on the Lovable AI Gateway. Requests sent to model openai/gpt-image-1-mini will fail after that date.",
+      "summary": "On December 1, 2026, the model openai/gpt-image-1-mini was retired on Lovable AI Gateway. Calls specifying model openai/gpt-image-1-mini fail since that date. The gateway no longer serves requests directed to this model.",
       "text_by": "writer",
       "title": "openai/gpt-image-1-mini stops working",
-      "updated_at": "2026-10-22T19:24:08.528Z"
+      "updated_at": "2026-12-01T00:25:33.424Z"
     }
   },
   "provider": {

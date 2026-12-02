@@ -2,15 +2,16 @@ model: grok-4-0709
 title: grok-4-0709 is redirected to a newer model
 outcome: redirected
 shutdown_on: 2026-05-15
-replacement: Move to grok-4.3 with low reasoning effort, recommended by xAI.
+replacement: Move to grok-4.3 with low reasoning effort.
 summary: >-
-  On May 15, 2026, model grok-4-0709 was retired. Calls targeting this model are now redirected to
-  grok-4.3 with low reasoning effort instead of being served by the original model.
-migration_guide: Move to grok-4.3 with low reasoning effort, as recommended by xAI.
+  Requests specifying model grok-4-0709 were redirected starting on May 15, 2026. The provider
+  retired this model and now answers these requests using grok-4.3 with low reasoning effort
+  instead.
+migration_guide: Move to grok-4.3 with low reasoning effort.
 text_by: writer
 quote: "Model being retired: grok-4-0709; Redirect target after May 15: grok-4.3 with low reasoning effort"
 source:
   kind: model_index
   url: https://docs.x.ai/llms.txt#model-retirement
 published_at: 2026-10-14T20:16:06.372Z
-updated_at: 2026-11-06T07:50:05.572Z
+updated_at: 2026-12-01T03:25:33.396Z

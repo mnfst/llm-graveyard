@@ -1,0 +1,18 @@
+model: Wan
+title: Wan is deprecated
+outcome: fails
+shutdown_on: 2027-01-04
+replacement: Move to H3 Max Turbo.
+summary: >-
+  Fal will retire the model Wan on January 4, 2027. Calls targeting model Wan will fail after this
+  date. This shutdown takes effect at 00:00 PT (08:00 UTC).
+migration_guide: Move to H3 Max Turbo instead.
+text_by: writer
+quote: |-
+  Wan is being deprecated
+  Stops on Jan 4, 2027 at 00:00 PT (08:00 UTC). Move to H3 Max Turbo.
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-01T22:29:26.444Z
+updated_at: 2026-12-01T23:25:38.987Z

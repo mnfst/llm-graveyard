@@ -1,0 +1,102 @@
+{
+  "logo": null,
+  "models": {
+    "boreal": {
+      "migration_guide": "Move to MiniMax H3 Max Text to Video.",
+      "model": "Boreal",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:29:26.444Z",
+      "quote": "Boreal has been removed\nStopped on Nov 30, 2026. API requests no longer work. Move to MiniMax H3 Max Text to Video.",
+      "replacement": "Move to MiniMax H3 Max Text to Video.",
+      "shutdown_on": "2026-11-30",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "summary": "Fal retired model Boreal on November 30, 2026. Calls to this model fail and API requests no longer work after this shutdown date.",
+      "text_by": "writer",
+      "title": "Boreal stops working",
+      "updated_at": "2026-12-01T23:25:42.960Z"
+    },
+    "decart": {
+      "migration_guide": "Move to another model on fal.",
+      "model": "Decart",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:29:26.444Z",
+      "quote": "Decart is being deprecated\nStops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to another model on fal.",
+      "replacement": "Move to another model on fal.",
+      "shutdown_on": "2026-12-27",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "summary": "Fal is deprecating the Decart model. Starting December 27, 2026, calls to model Decart will fail. Developers relying on this model must update their integrations before this shutdown takes effect.",
+      "text_by": "writer",
+      "title": "Decart is deprecated",
+      "updated_at": "2026-12-01T23:25:38.492Z"
+    },
+    "pika": {
+      "migration_guide": "See each endpoint for its replacement.",
+      "model": "Pika",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:29:26.444Z",
+      "quote": "Pika has been removed\nStopped on Oct 29, 2026. API requests no longer work. See each endpoint for its replacement.",
+      "replacement": "See each endpoint for its replacement.",
+      "shutdown_on": "2026-10-29",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "summary": "Fal retired model Pika on October 29, 2026. Calls to model Pika fail since that date because API requests no longer work.",
+      "text_by": "writer",
+      "title": "Pika stops working",
+      "updated_at": "2026-12-01T23:25:43.331Z"
+    },
+    "vace": {
+      "migration_guide": "Move to another model on fal.",
+      "model": "Vace",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:29:26.444Z",
+      "quote": "Vace is being deprecated\nStops on Jan 4, 2027 at 00:00 PT (08:00 UTC). Move to another model on fal.",
+      "replacement": "Move to another model on fal.",
+      "shutdown_on": "2027-01-04",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "summary": "Fal will retire the model Vace on January 4, 2027. Any calls targeting model Vace after that date will fail. The service will stop responding to requests sent to this model starting at 00:00 PT (08:00 UTC).",
+      "text_by": "writer",
+      "title": "Vace is deprecated",
+      "updated_at": "2026-12-01T23:25:40.379Z"
+    },
+    "wan": {
+      "migration_guide": "Move to H3 Max Turbo instead.",
+      "model": "Wan",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:29:26.444Z",
+      "quote": "Wan is being deprecated\nStops on Jan 4, 2027 at 00:00 PT (08:00 UTC). Move to H3 Max Turbo.",
+      "replacement": "Move to H3 Max Turbo.",
+      "shutdown_on": "2027-01-04",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "summary": "Fal will retire the model Wan on January 4, 2027. Calls targeting model Wan will fail after this date. This shutdown takes effect at 00:00 PT (08:00 UTC).",
+      "text_by": "writer",
+      "title": "Wan is deprecated",
+      "updated_at": "2026-12-01T23:25:38.987Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "fal.run",
+    "name": "Fal",
+    "site": "https://fal.run",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      }
+    ]
+  }
+}

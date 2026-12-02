@@ -1,0 +1,8 @@
+model: sao10k/l3-8b-lunaris-v1-turbo
+title: sao10k/l3-8b-lunaris-v1-turbo is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#deepinfra
+published_at: 2026-12-01T02:26:23.357Z
+updated_at: 2026-12-01T02:26:23.357Z

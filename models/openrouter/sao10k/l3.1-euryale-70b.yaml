@@ -1,0 +1,18 @@
+model: sao10k/l3.1-euryale-70b
+title: sao10k/l3.1-euryale-70b stops working
+outcome: fails
+shutdown_on: 2026-12-01
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On December 1, 2026, OpenRouter retired the model sao10k/l3.1-euryale-70b. Calls targeting model
+  sao10k/l3.1-euryale-70b fail since that date. The provider no longer serves requests directed to
+  this identifier.
+migration_guide: >-
+  OpenRouter stopped serving this model, so update your configuration to move to another model it
+  lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-01T04:26:50.577Z
+updated_at: 2026-12-01T05:25:33.288Z

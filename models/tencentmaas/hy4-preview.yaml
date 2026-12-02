@@ -1,0 +1,8 @@
+model: hy4-preview
+title: hy4-preview is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#tencent-tokenhub
+published_at: 2026-11-30T20:29:08.465Z
+updated_at: 2026-11-30T20:29:08.465Z

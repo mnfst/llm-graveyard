@@ -65,21 +65,21 @@
       "updated_at": "2026-11-20T21:48:38.442Z"
     },
     "chatgpt-image-latest": {
-      "migration_guide": "Update requests to use gpt-image-2.6-sunburst or gpt-image-2.6-flare as the replacement model.",
+      "migration_guide": "Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.",
       "model": "chatgpt-image-latest",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: Dec 1, 2026; Affected model: chatgpt-image-latest; Status: Deprecated; Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026",
+      "quote": "Shutdown date: Dec 1, 2026; Affected model or feature: chatgpt-image-latest; Listed replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026",
       "replacement": "Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 1, 2026, OpenAI will shut down the chatgpt-image-latest model. Requests targeting model chatgpt-image-latest will fail after this date. The model is currently marked as deprecated ahead of the retirement.",
+      "summary": "On December 1, 2026, OpenAI retired model chatgpt-image-latest. Requests targeting this model fail starting on that day. Any systems still relying on this model identifier no longer receive responses.",
       "text_by": "writer",
       "title": "chatgpt-image-latest stops working",
-      "updated_at": "2026-11-13T17:11:55.881Z"
+      "updated_at": "2026-12-01T06:25:33.255Z"
     },
     "code-cushman-001": {
       "migration_guide": "Move to gpt-6-luna. Note that gpt-4o, named first, stops working on January 14, 2027.",
@@ -300,38 +300,38 @@
       "updated_at": "2026-10-16T12:15:02.474Z"
     },
     "dall-e-2": {
-      "migration_guide": "Move to gpt-image-2.6-sunburst. Note that gpt-image-1 stopped working on October 23, 2026, while gpt-image-1-mini stops working on December 1, 2026, and gpt-image-2 stops working on February 10, 2027.",
+      "migration_guide": "Consult the Image generation guide recommended by OpenAI for alternatives.",
       "model": "dall-e-2",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: May 12, 2026; Affected model or feature: dall-e-2; Listed replacement: gpt-image-2 , gpt-image-1 , or gpt-image-1-mini; Notice date: Nov 14, 2025",
-      "replacement": "Move to gpt-image-2.6-sunburst. gpt-image-2, named first, stops working on 2027-02-10. gpt-image-1, named first, stopped working on 2026-10-23. gpt-image-1-mini, named first, stops working on 2026-12-01.",
+      "quote": "Shutdown date: May 12, 2026; Affected model or feature: dall-e-2; Listed replacement: Image generation guide; Notice date: Nov 14, 2025",
+      "replacement": "Recommended by OpenAI: Image generation guide.",
       "shutdown_on": "2026-05-12",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "The model dall-e-2 was retired on May 12, 2026. Calls requesting model dall-e-2 fail since that day. This shutdown removes access to the model across all API requests.",
+      "summary": "On May 12, 2026, OpenAI retired model dall-e-2. Any requests using this model fail since that date. The change affects all API calls specifying model dall-e-2.",
       "text_by": "writer",
       "title": "dall-e-2 stops working",
-      "updated_at": "2026-11-13T20:12:20.988Z"
+      "updated_at": "2026-12-01T06:25:47.432Z"
     },
     "dall-e-3": {
-      "migration_guide": "Move to gpt-image-2.6-sunburst. While gpt-image-2 stops working on February 10, 2027 and gpt-image-1-mini stops working on December 1, 2026, gpt-image-1 already stopped working on October 23, 2026.",
+      "migration_guide": "Consult the Image generation guide recommended by OpenAI for migration instructions.",
       "model": "dall-e-3",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: May 12, 2026; Affected model or feature: dall-e-3; Listed replacement: gpt-image-2 , gpt-image-1 , or gpt-image-1-mini; Notice date: Nov 14, 2025",
-      "replacement": "Move to gpt-image-2.6-sunburst. gpt-image-2, named first, stops working on 2027-02-10. gpt-image-1, named first, stopped working on 2026-10-23. gpt-image-1-mini, named first, stops working on 2026-12-01.",
+      "quote": "Shutdown date: May 12, 2026; Affected model or feature: dall-e-3; Listed replacement: Image generation guide; Notice date: Nov 14, 2025",
+      "replacement": "Recommended by OpenAI: Image generation guide.",
       "shutdown_on": "2026-05-12",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "Calls to model dall-e-3 fail since May 12, 2026. The provider retired the model on that day, causing requests targeting it to fail rather than redirecting to a newer alternative.",
+      "summary": "Requests using model dall-e-3 fail since May 12, 2026. The model reached its shutdown date on that day and was retired. Calls targeting this model no longer succeed.",
       "text_by": "writer",
       "title": "dall-e-3 stops working",
-      "updated_at": "2026-11-27T21:41:23.476Z"
+      "updated_at": "2026-12-01T06:25:46.445Z"
     },
     "davinci": {
       "announced_on": "2023-07-06",
@@ -1557,38 +1557,38 @@
       "updated_at": "2026-11-13T18:13:31.190Z"
     },
     "gpt-5": {
-      "migration_guide": "Move to gpt-6.1-sol, recommended by OpenAI.",
+      "migration_guide": "Move to gpt-6.2-sol, recommended by OpenAI.",
       "model": "gpt-5",
       "outcome": "fails",
       "published_at": "2026-10-19T22:50:15.565Z",
-      "quote": "Shutdown date: Dec 11, 2026; Affected model: gpt-5 , gpt-5-2025-08-07; Status: Deprecated; Recommended replacement: gpt-6.1-sol; Notice date: Jun 11, 2026",
-      "replacement": "Move to gpt-6.1-sol, recommended by OpenAI.",
+      "quote": "Shutdown date: Dec 11, 2026; Affected model: gpt-5 , gpt-5-2025-08-07; Status: Deprecated; Recommended replacement: gpt-6.2-sol; Notice date: Jun 11, 2026",
+      "replacement": "Move to gpt-6.2-sol, recommended by OpenAI.",
       "shutdown_on": "2026-12-11",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 11, 2026, OpenAI will retire the model gpt-5. API requests calling model gpt-5 will fail after this date. Update any applications using this model before the shutdown to prevent disruption.",
+      "summary": "Calls to model gpt-5 will shut down on December 11, 2026. After that date, requests targeting this model will fail. The retirement also affects gpt-5-2025-08-07.",
       "text_by": "writer",
       "title": "gpt-5 stops working",
-      "updated_at": "2026-11-13T17:12:39.359Z"
+      "updated_at": "2026-12-01T06:25:42.965Z"
     },
     "gpt-5-2025-08-07": {
-      "migration_guide": "Move to gpt-6.1-sol, which is the replacement recommended by OpenAI.",
+      "migration_guide": "Update your requests to use gpt-6.2-sol, which is the replacement recommended by OpenAI.",
       "model": "gpt-5-2025-08-07",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: Dec 11, 2026; Affected model: gpt-5 , gpt-5-2025-08-07; Status: Deprecated; Recommended replacement: gpt-6.1-sol; Notice date: Jun 11, 2026",
-      "replacement": "Move to gpt-6.1-sol, recommended by OpenAI.",
+      "quote": "Shutdown date: Dec 11, 2026; Affected model: gpt-5 , gpt-5-2025-08-07; Status: Deprecated; Recommended replacement: gpt-6.2-sol; Notice date: Jun 11, 2026",
+      "replacement": "Move to gpt-6.2-sol, recommended by OpenAI.",
       "shutdown_on": "2026-12-11",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 11, 2026, the model gpt-5-2025-08-07 will be shut down. Calls targeting this model will fail after that day.",
+      "summary": "OpenAI will retire model gpt-5-2025-08-07 on December 11, 2026. After this date, requests targeting this model will fail. The change directly affects any integration specifying this model identifier.",
       "text_by": "writer",
       "title": "gpt-5-2025-08-07 stops working",
-      "updated_at": "2026-11-13T17:12:00.298Z"
+      "updated_at": "2026-12-01T06:25:35.643Z"
     },
     "gpt-5-chat-latest": {
       "migration_guide": "Move to gpt-5.6-sol, which is the replacement recommended by OpenAI.",
@@ -1693,72 +1693,72 @@
       "updated_at": "2026-11-13T17:12:20.722Z"
     },
     "gpt-5-pro": {
-      "migration_guide": "Move to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, which OpenAI lists as the recommended replacement.",
+      "migration_guide": "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI.",
       "model": "gpt-5-pro",
       "outcome": "fails",
       "published_at": "2026-10-19T22:50:15.565Z",
-      "quote": "Shutdown date: Dec 11, 2026; Affected model: gpt-5-pro , gpt-5-pro-2025-10-06; Status: Deprecated; Recommended replacement: gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API; Notice date: Jun 11, 2026",
-      "replacement": "Move to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI.",
+      "quote": "Shutdown date: Dec 11, 2026; Affected model: gpt-5-pro , gpt-5-pro-2025-10-06; Status: Deprecated; Recommended replacement: gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API; Notice date: Jun 11, 2026",
+      "replacement": "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI.",
       "shutdown_on": "2026-12-11",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 11, 2026, model gpt-5-pro will shut down. Requests targeting this model will fail after that date. The deprecation also covers gpt-5-pro-2025-10-06.",
+      "summary": "On December 11, 2026, the model gpt-5-pro will be retired. Calls directed to model gpt-5-pro will fail after that day. The shutdown also affects gpt-5-pro-2025-10-06.",
       "text_by": "writer",
       "title": "gpt-5-pro stops working",
-      "updated_at": "2026-11-13T17:12:37.298Z"
+      "updated_at": "2026-12-01T06:25:39.539Z"
     },
     "gpt-5-pro-2025-10-06": {
-      "migration_guide": "Move to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, which is recommended by OpenAI.",
+      "migration_guide": "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API as recommended by OpenAI.",
       "model": "gpt-5-pro-2025-10-06",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: Dec 11, 2026; Affected model: gpt-5-pro , gpt-5-pro-2025-10-06; Status: Deprecated; Recommended replacement: gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API; Notice date: Jun 11, 2026",
-      "replacement": "Move to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI.",
+      "quote": "Shutdown date: Dec 11, 2026; Affected model: gpt-5-pro , gpt-5-pro-2025-10-06; Status: Deprecated; Recommended replacement: gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API; Notice date: Jun 11, 2026",
+      "replacement": "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI.",
       "shutdown_on": "2026-12-11",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 11, 2026, the model gpt-5-pro-2025-10-06 will be retired. Calls targeting this model will fail after that date. Update existing integrations before the shutdown to prevent service disruptions.",
+      "summary": "On December 11, 2026, OpenAI will shut down the model gpt-5-pro-2025-10-06. Requests using model gpt-5-pro-2025-10-06 will fail after that date. This retirement also affects gpt-5-pro.",
       "text_by": "writer",
       "title": "gpt-5-pro-2025-10-06 stops working",
-      "updated_at": "2026-11-13T17:11:59.726Z"
+      "updated_at": "2026-12-01T06:25:36.782Z"
     },
     "gpt-5.1": {
-      "migration_guide": "Move to gpt-6-sol, which is the replacement recommended by OpenAI.",
+      "migration_guide": "Move to gpt-6.2-sol, recommended by OpenAI.",
       "model": "gpt-5.1",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: Apr 1, 2027; Affected model: gpt-5.1 , gpt-5.1-2025-11-13; Status: Deprecated; Recommended replacement: gpt-6-sol; Notice date: Oct 1, 2026",
-      "replacement": "Move to gpt-6-sol, recommended by OpenAI.",
+      "quote": "Shutdown date: Apr 1, 2027; Affected model: gpt-5.1 , gpt-5.1-2025-11-13; Status: Deprecated; Recommended replacement: gpt-6.2-sol; Notice date: Oct 1, 2026",
+      "replacement": "Move to gpt-6.2-sol, recommended by OpenAI.",
       "shutdown_on": "2027-04-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On April 1, 2027, OpenAI will retire the model gpt-5.1. Requests using this model will fail after that date. The retirement also affects gpt-5.1-2025-11-13.",
+      "summary": "On April 1, 2027, model gpt-5.1 will be retired. Calls targeting model gpt-5.1 will fail after this date. OpenAI has marked the model as deprecated ahead of this shutdown.",
       "text_by": "writer",
       "title": "gpt-5.1 stops working",
-      "updated_at": "2026-11-13T18:13:37.113Z"
+      "updated_at": "2026-12-01T06:25:43.452Z"
     },
     "gpt-5.1-2025-11-13": {
-      "migration_guide": "Move to gpt-6-sol, which is recommended by OpenAI.",
+      "migration_guide": "Move to gpt-6.2-sol, which is the replacement recommended by OpenAI.",
       "model": "gpt-5.1-2025-11-13",
       "outcome": "fails",
       "published_at": "2026-10-24T01:56:21.417Z",
-      "quote": "Shutdown date: Apr 1, 2027; Affected model: gpt-5.1 , gpt-5.1-2025-11-13; Status: Deprecated; Recommended replacement: gpt-6-sol; Notice date: Oct 1, 2026",
-      "replacement": "Move to gpt-6-sol, recommended by OpenAI.",
+      "quote": "Shutdown date: Apr 1, 2027; Affected model: gpt-5.1 , gpt-5.1-2025-11-13; Status: Deprecated; Recommended replacement: gpt-6.2-sol; Notice date: Oct 1, 2026",
+      "replacement": "Move to gpt-6.2-sol, recommended by OpenAI.",
       "shutdown_on": "2027-04-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "Calls to model gpt-5.1-2025-11-13 will fail on April 1, 2027. The model is deprecated and will reach its shutdown date on that day.",
+      "summary": "On April 1, 2027, model gpt-5.1-2025-11-13 will be retired. Calls using this model will fail after that date. The model is currently marked as deprecated.",
       "text_by": "writer",
       "title": "gpt-5.1-2025-11-13 stops working",
-      "updated_at": "2026-11-13T18:13:43.390Z"
+      "updated_at": "2026-12-01T06:25:43.256Z"
     },
     "gpt-5.1-chat-latest": {
       "migration_guide": "Move to gpt-5.6-sol, which is recommended by OpenAI.",
@@ -1880,21 +1880,21 @@
       "updated_at": "2026-11-13T20:11:53.864Z"
     },
     "gpt-5.3-codex": {
-      "migration_guide": "Update your requests to use gpt-6-sol, which is the recommended replacement from OpenAI.",
+      "migration_guide": "Move to gpt-6.2-sol, which OpenAI recommends as the replacement.",
       "model": "gpt-5.3-codex",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: Apr 1, 2027; Affected model: gpt-5.3-codex; Status: Deprecated; Recommended replacement: gpt-6-sol; Notice date: Oct 1, 2026",
-      "replacement": "Move to gpt-6-sol, recommended by OpenAI.",
+      "quote": "Shutdown date: Apr 1, 2027; Affected model: gpt-5.3-codex; Status: Deprecated; Recommended replacement: gpt-6.2-sol; Notice date: Oct 1, 2026",
+      "replacement": "Move to gpt-6.2-sol, recommended by OpenAI.",
       "shutdown_on": "2027-04-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On April 1, 2027, OpenAI will shut down the model gpt-5.3-codex. Any requests directed to model gpt-5.3-codex will fail after this date. The model is currently marked as deprecated.",
+      "summary": "On April 1, 2027, OpenAI will shut down the model gpt-5.3-codex. Any requests directed to model gpt-5.3-codex after this date will fail.",
       "text_by": "writer",
       "title": "gpt-5.3-codex stops working",
-      "updated_at": "2026-11-13T18:13:36.897Z"
+      "updated_at": "2026-12-01T06:25:42.107Z"
     },
     "gpt-5.4-cyber": {
       "migration_guide": "Switch requests to the most capable cyber model available to you.",
@@ -2049,6 +2049,28 @@
       "title": "gpt-audio-mini-2025-12-15 stops working",
       "updated_at": "2026-11-13T18:13:33.354Z"
     },
+    "gpt-daybreak-blue-latest": {
+      "model": "gpt-daybreak-blue-latest",
+      "outcome": "fails",
+      "published_at": "2026-12-02T03:26:21.781Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#openai"
+      },
+      "title": "gpt-daybreak-blue-latest is deprecated",
+      "updated_at": "2026-12-02T03:26:21.781Z"
+    },
+    "gpt-daybreak-red-latest": {
+      "model": "gpt-daybreak-red-latest",
+      "outcome": "fails",
+      "published_at": "2026-12-02T03:26:21.781Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#openai"
+      },
+      "title": "gpt-daybreak-red-latest is deprecated",
+      "updated_at": "2026-12-02T03:26:21.781Z"
+    },
     "gpt-image-1": {
       "migration_guide": "Move to gpt-image-2.5-sunburst or gpt-image-2.5-flare, recommended by OpenAI.",
       "model": "gpt-image-1",
@@ -2071,51 +2093,45 @@
       "model": "gpt-image-1-mini",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: Dec 1, 2026; Affected model: gpt-image-1-mini; Status: Deprecated; Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026",
+      "quote": "Shutdown date: Dec 1, 2026; Affected model or feature: gpt-image-1-mini; Listed replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026",
       "replacement": "Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 1, 2026, OpenAI will retire the model gpt-image-1-mini. Any API requests targeting model gpt-image-1-mini will fail after that date.",
+      "summary": "On December 1, 2026, OpenAI retired the model gpt-image-1-mini. Requests using model gpt-image-1-mini fail since that day.",
       "text_by": "writer",
       "title": "gpt-image-1-mini stops working",
-      "updated_at": "2026-11-13T17:11:56.984Z"
+      "updated_at": "2026-12-01T06:25:33.721Z"
     },
     "gpt-image-1.5": {
-      "migration_guide": "Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, which OpenAI recommends as replacements.",
       "model": "gpt-image-1.5",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: Dec 1, 2026; Affected model: gpt-image-1.5 , gpt-image-1.5-2025-12-16; Status: Deprecated; Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026",
+      "quote": "Shutdown date: Dec 1, 2026; Affected model or feature: gpt-image-1.5 , gpt-image-1.5-2025-12-16; Listed replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026",
       "replacement": "Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 1, 2026, OpenAI will shut down the model gpt-image-1.5. Any API calls requesting model gpt-image-1.5 will fail after that day. The shutdown also impacts model gpt-image-1.5-2025-12-16.",
-      "text_by": "writer",
       "title": "gpt-image-1.5 stops working",
-      "updated_at": "2026-11-13T17:11:50.464Z"
+      "updated_at": "2026-12-01T05:28:36.488Z"
     },
     "gpt-image-1.5-2025-12-16": {
-      "migration_guide": "Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, which OpenAI recommends as replacements.",
       "model": "gpt-image-1.5-2025-12-16",
       "outcome": "fails",
       "published_at": "2026-10-24T01:56:21.417Z",
-      "quote": "Shutdown date: Dec 1, 2026; Affected model: gpt-image-1.5 , gpt-image-1.5-2025-12-16; Status: Deprecated; Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026",
+      "quote": "Shutdown date: Dec 1, 2026; Affected model or feature: gpt-image-1.5 , gpt-image-1.5-2025-12-16; Listed replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026",
       "replacement": "Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 1, 2026, OpenAI will shut down model gpt-image-1.5-2025-12-16. Requests specifying this model will fail after that date.",
-      "text_by": "writer",
       "title": "gpt-image-1.5-2025-12-16 stops working",
-      "updated_at": "2026-11-13T17:12:21.033Z"
+      "updated_at": "2026-12-01T05:28:36.488Z"
     },
     "gpt-image-2": {
       "migration_guide": "Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.",
@@ -2151,6 +2167,23 @@
       "title": "gpt-image-2-2026-04-21 stops working",
       "updated_at": "2026-11-13T18:12:53.665Z"
     },
+    "gpt-live-1": {
+      "migration_guide": "Move to gpt-live-1.1, which is the recommended replacement.",
+      "model": "gpt-live-1",
+      "outcome": "fails",
+      "published_at": "2026-12-02T06:28:24.271Z",
+      "quote": "Shutdown date: Jun 1, 2027; Affected model: gpt-live-1; Status: Deprecated; Recommended replacement: gpt-live-1.1; Notice date: Dec 1, 2026",
+      "replacement": "Move to gpt-live-1.1, recommended by OpenAI.",
+      "shutdown_on": "2027-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      },
+      "summary": "On June 1, 2027, OpenAI will shut down the model gpt-live-1. Any calls requesting model gpt-live-1 will fail after this date. The model is currently marked as deprecated.",
+      "text_by": "writer",
+      "title": "gpt-live-1 stops working",
+      "updated_at": "2026-12-02T07:25:40.237Z"
+    },
     "gpt-realtime": {
       "migration_guide": "Move to gpt-realtime-2.1, which is recommended by OpenAI.",
       "model": "gpt-realtime",
@@ -2167,6 +2200,23 @@
       "text_by": "writer",
       "title": "gpt-realtime stops working",
       "updated_at": "2026-11-13T18:12:07.997Z"
+    },
+    "gpt-realtime-2": {
+      "migration_guide": "Move to gpt-realtime-2.1, recommended by OpenAI.",
+      "model": "gpt-realtime-2",
+      "outcome": "fails",
+      "published_at": "2026-12-02T06:28:24.271Z",
+      "quote": "Shutdown date: Jun 1, 2027; Affected model: gpt-realtime-2; Status: Deprecated; Recommended replacement: gpt-realtime-2.1; Notice date: Dec 1, 2026",
+      "replacement": "Move to gpt-realtime-2.1, recommended by OpenAI.",
+      "shutdown_on": "2027-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://developers.openai.com/api/docs/deprecations"
+      },
+      "summary": "On June 1, 2027, OpenAI will retire model gpt-realtime-2. Calls requesting model gpt-realtime-2 will fail after that date. The model is currently deprecated ahead of its permanent shutdown.",
+      "text_by": "writer",
+      "title": "gpt-realtime-2 stops working",
+      "updated_at": "2026-12-02T07:26:40.691Z"
     },
     "gpt-realtime-2025-08-28": {
       "migration_guide": "Move to gpt-realtime-2.1, recommended by OpenAI.",
@@ -2288,21 +2338,21 @@
       "updated_at": "2026-11-27T22:41:24.921Z"
     },
     "o1-preview": {
-      "migration_guide": "Move to gpt-6.1-sol. The provider originally listed o3, which stops working on December 11, 2026.",
+      "migration_guide": "Move to gpt-6.2-sol. While o3 was listed as the initial replacement, it stops working on December 11, 2026.",
       "model": "o1-preview",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
       "quote": "Shutdown date: Jul 28, 2025; Affected model or feature: o1-preview; Listed replacement: o3; Notice date: Apr 28, 2025",
-      "replacement": "Move to gpt-6.1-sol. o3, named first, stops working on 2026-12-11.",
+      "replacement": "Move to gpt-6.2-sol. o3, named first, stops working on 2026-12-11.",
       "shutdown_on": "2025-07-28",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "Requests using model o1-preview fail since July 28, 2025. OpenAI shut down the model on that date, causing subsequent calls targeting it to stop working.",
+      "summary": "Calls to model o1-preview fail since July 28, 2025. OpenAI retired this model on that date, and any requests sent to it now return an error. This shutdown affects all integrations relying on the o1-preview identifier.",
       "text_by": "writer",
       "title": "o1-preview stops working",
-      "updated_at": "2026-11-13T21:12:01.491Z"
+      "updated_at": "2026-12-01T06:25:48.463Z"
     },
     "o1-pro": {
       "migration_guide": "Move to gpt-5.6-sol (reasoning.mode: pro), which is recommended by OpenAI.",
@@ -2339,38 +2389,38 @@
       "updated_at": "2026-11-13T19:12:17.509Z"
     },
     "o3": {
-      "migration_guide": "Move to gpt-6.1-sol, which is the replacement recommended by OpenAI.",
+      "migration_guide": "Move to gpt-6.2-sol, which is the replacement recommended by OpenAI.",
       "model": "o3",
       "outcome": "fails",
       "published_at": "2026-10-19T22:50:15.565Z",
-      "quote": "Shutdown date: Dec 11, 2026; Affected model: o3 , o3-2025-04-16; Status: Deprecated; Recommended replacement: gpt-6.1-sol; Notice date: Jun 11, 2026",
-      "replacement": "Move to gpt-6.1-sol, recommended by OpenAI.",
+      "quote": "Shutdown date: Dec 11, 2026; Affected model: o3 , o3-2025-04-16; Status: Deprecated; Recommended replacement: gpt-6.2-sol; Notice date: Jun 11, 2026",
+      "replacement": "Move to gpt-6.2-sol, recommended by OpenAI.",
       "shutdown_on": "2026-12-11",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 11, 2026, OpenAI will shut down the o3 model. Requests specifying model o3 will fail after this date. This change affects calls targeting the deprecated model directly.",
+      "summary": "On December 11, 2026, OpenAI will retire the model o3. Calls requesting model o3 will fail after that day. The deprecation notice also lists o3-2025-04-16 under the shutdown schedule.",
       "text_by": "writer",
       "title": "o3 stops working",
-      "updated_at": "2026-11-13T17:12:24.493Z"
+      "updated_at": "2026-12-01T06:25:40.256Z"
     },
     "o3-2025-04-16": {
-      "migration_guide": "Update your requests to use gpt-6.1-sol, which is the recommended replacement.",
+      "migration_guide": "Move to gpt-6.2-sol, which OpenAI recommends as the replacement.",
       "model": "o3-2025-04-16",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: Dec 11, 2026; Affected model: o3 , o3-2025-04-16; Status: Deprecated; Recommended replacement: gpt-6.1-sol; Notice date: Jun 11, 2026",
-      "replacement": "Move to gpt-6.1-sol, recommended by OpenAI.",
+      "quote": "Shutdown date: Dec 11, 2026; Affected model: o3 , o3-2025-04-16; Status: Deprecated; Recommended replacement: gpt-6.2-sol; Notice date: Jun 11, 2026",
+      "replacement": "Move to gpt-6.2-sol, recommended by OpenAI.",
       "shutdown_on": "2026-12-11",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 11, 2026, the model o3-2025-04-16 will be shut down. Requests sent to model o3-2025-04-16 will fail after that date.",
+      "summary": "On December 11, 2026, the model o3-2025-04-16 will be shut down and retired. Calls using model o3-2025-04-16 will fail after that date.",
       "text_by": "writer",
       "title": "o3-2025-04-16 stops working",
-      "updated_at": "2026-11-13T17:12:04.563Z"
+      "updated_at": "2026-12-01T06:25:38.274Z"
     },
     "o3-deep-research": {
       "migration_guide": "Move to gpt-5.6-sol, which OpenAI lists as the replacement.",
@@ -2441,38 +2491,35 @@
       "updated_at": "2026-11-13T19:12:07.000Z"
     },
     "o3-pro": {
-      "migration_guide": "Move to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI.",
       "model": "o3-pro",
       "outcome": "fails",
       "published_at": "2026-10-19T22:50:15.565Z",
-      "quote": "Shutdown date: Dec 11, 2026; Affected model: o3-pro , o3-pro-2025-06-10; Status: Deprecated; Recommended replacement: gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API; Notice date: Jun 11, 2026",
-      "replacement": "Move to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI.",
+      "quote": "Shutdown date: Dec 11, 2026; Affected model: o3-pro , o3-pro-2025-06-10; Status: Deprecated; Recommended replacement: gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API; Notice date: Jun 11, 2026",
+      "replacement": "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI.",
       "shutdown_on": "2026-12-11",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 11, 2026, the model o3-pro will be retired and calls to it will fail. Requests targeting model o3-pro after that day will not be served.",
-      "text_by": "writer",
       "title": "o3-pro stops working",
-      "updated_at": "2026-11-13T17:12:42.536Z"
+      "updated_at": "2026-12-01T05:28:36.488Z"
     },
     "o3-pro-2025-06-10": {
-      "migration_guide": "Switch to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, which is the recommended replacement.",
+      "migration_guide": "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, which is the recommended replacement.",
       "model": "o3-pro-2025-06-10",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: Dec 11, 2026; Affected model: o3-pro , o3-pro-2025-06-10; Status: Deprecated; Recommended replacement: gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API; Notice date: Jun 11, 2026",
-      "replacement": "Move to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI.",
+      "quote": "Shutdown date: Dec 11, 2026; Affected model: o3-pro , o3-pro-2025-06-10; Status: Deprecated; Recommended replacement: gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API; Notice date: Jun 11, 2026",
+      "replacement": "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI.",
       "shutdown_on": "2026-12-11",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On December 11, 2026, the model o3-pro-2025-06-10 will be shut down and retired. Any requests directed to model o3-pro-2025-06-10 after this date will fail.",
+      "summary": "OpenAI will shut down the model o3-pro-2025-06-10 on December 11, 2026. Calls specifying this model will fail after that date. The change affects any requests still targeting this deprecated identifier.",
       "text_by": "writer",
       "title": "o3-pro-2025-06-10 stops working",
-      "updated_at": "2026-11-13T17:12:01.726Z"
+      "updated_at": "2026-12-01T06:25:37.823Z"
     },
     "o4-mini": {
       "migration_guide": "Move to gpt-5.6-terra, recommended by OpenAI.",

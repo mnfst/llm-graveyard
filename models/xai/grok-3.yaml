@@ -2,16 +2,15 @@ model: grok-3
 title: grok-3 is redirected to a newer model
 outcome: redirected
 shutdown_on: 2026-05-15
-replacement: Move to grok-4.3 with none reasoning effort, recommended by xAI.
+replacement: Move to grok-4.3 with none reasoning effort.
 summary: >-
-  On May 15, 2026, the model grok-3 was retired. Calls specifying model grok-3 are now redirected to
-  grok-4.3 with none reasoning effort rather than failing. The provider serves responses using this
-  newer target model.
-migration_guide: Update requests to use grok-4.3 with none reasoning effort as recommended by xAI.
+  On May 15, 2026, the model grok-3 was retired. Calls specifying grok-3 are no longer served by the
+  original model and are redirected to grok-4.3 with none reasoning effort.
+migration_guide: Move to grok-4.3 with none reasoning effort.
 text_by: writer
 quote: "Model being retired: grok-3; Redirect target after May 15: grok-4.3 with none reasoning effort"
 source:
   kind: model_index
   url: https://docs.x.ai/llms.txt#model-retirement
 published_at: 2026-10-14T20:16:06.372Z
-updated_at: 2026-11-06T07:50:08.178Z
+updated_at: 2026-12-01T03:25:38.097Z

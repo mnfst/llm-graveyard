@@ -1,8 +1,0 @@
-name: Orcarouter
-host: api.orcarouter.ai
-site: https://orcarouter.ai
-category: inference
-changelog_url: https://docs.orcarouter.ai/introduction.md
-sources:
-  - kind: models_dev
-    url: https://models.dev/api.json#orcarouter

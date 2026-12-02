@@ -1,0 +1,8 @@
+model: openai/sora-2
+title: openai/sora-2 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#poe
+published_at: 2026-11-30T21:33:11.692Z
+updated_at: 2026-11-30T21:33:11.692Z

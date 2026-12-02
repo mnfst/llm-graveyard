@@ -1,0 +1,18 @@
+model: Pika
+title: Pika stops working
+outcome: fails
+shutdown_on: 2026-10-29
+replacement: See each endpoint for its replacement.
+summary: >-
+  Fal retired model Pika on October 29, 2026. Calls to model Pika fail since that date because API
+  requests no longer work.
+migration_guide: See each endpoint for its replacement.
+text_by: writer
+quote: |-
+  Pika has been removed
+  Stopped on Oct 29, 2026. API requests no longer work. See each endpoint for its replacement.
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-01T22:29:26.444Z
+updated_at: 2026-12-01T23:25:43.331Z

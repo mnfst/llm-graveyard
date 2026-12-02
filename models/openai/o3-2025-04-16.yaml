@@ -2,17 +2,17 @@ model: o3-2025-04-16
 title: o3-2025-04-16 stops working
 outcome: fails
 shutdown_on: 2026-12-11
-replacement: Move to gpt-6.1-sol, recommended by OpenAI.
+replacement: Move to gpt-6.2-sol, recommended by OpenAI.
 summary: >-
-  On December 11, 2026, the model o3-2025-04-16 will be shut down. Requests sent to model
+  On December 11, 2026, the model o3-2025-04-16 will be shut down and retired. Calls using model
   o3-2025-04-16 will fail after that date.
-migration_guide: Update your requests to use gpt-6.1-sol, which is the recommended replacement.
+migration_guide: Move to gpt-6.2-sol, which OpenAI recommends as the replacement.
 text_by: writer
 quote: >-
   Shutdown date: Dec 11, 2026; Affected model: o3 , o3-2025-04-16; Status: Deprecated; Recommended
-  replacement: gpt-6.1-sol; Notice date: Jun 11, 2026
+  replacement: gpt-6.2-sol; Notice date: Jun 11, 2026
 source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-11-13T17:12:04.563Z
+updated_at: 2026-12-01T06:25:38.274Z

@@ -238,17 +238,6 @@
       "title": "claude-sonnet-4-5 stops working",
       "updated_at": "2026-11-05T06:08:00.532Z"
     },
-    "claude-sonnet-4-5-20250929": {
-      "model": "claude-sonnet-4-5@20250929",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:20.608Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#google-vertex"
-      },
-      "title": "claude-sonnet-4-5@20250929 is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
-    },
     "code-gecko": {
       "migration_guide": "Move to gemini-3.8-flash instead. The earlier recommended upgrade, gemini-2.5-flash-lite, stopped working on October 20, 2026.",
       "model": "code-gecko",
@@ -1606,28 +1595,6 @@
       "text_by": "writer",
       "title": "veo-3.1-generate-preview is deprecated",
       "updated_at": "2026-11-06T13:02:15.962Z"
-    },
-    "xai/grok-4.1-fast-non-reasoning": {
-      "model": "xai/grok-4.1-fast-non-reasoning",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:20.608Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#google-vertex"
-      },
-      "title": "xai/grok-4.1-fast-non-reasoning is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
-    },
-    "xai/grok-4.1-fast-reasoning": {
-      "model": "xai/grok-4.1-fast-reasoning",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:20.608Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#google-vertex"
-      },
-      "title": "xai/grok-4.1-fast-reasoning is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
     }
   },
   "provider": {

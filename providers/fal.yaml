@@ -1,0 +1,7 @@
+name: Fal
+host: fal.run
+site: https://fal.run
+category: inference
+sources:
+  - kind: changelog
+    url: https://fal.ai/docs/changelog

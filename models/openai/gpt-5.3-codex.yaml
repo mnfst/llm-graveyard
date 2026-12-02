@@ -2,17 +2,17 @@ model: gpt-5.3-codex
 title: gpt-5.3-codex stops working
 outcome: fails
 shutdown_on: 2027-04-01
-replacement: Move to gpt-6-sol, recommended by OpenAI.
+replacement: Move to gpt-6.2-sol, recommended by OpenAI.
 summary: >-
   On April 1, 2027, OpenAI will shut down the model gpt-5.3-codex. Any requests directed to model
-  gpt-5.3-codex will fail after this date. The model is currently marked as deprecated.
-migration_guide: Update your requests to use gpt-6-sol, which is the recommended replacement from OpenAI.
+  gpt-5.3-codex after this date will fail.
+migration_guide: Move to gpt-6.2-sol, which OpenAI recommends as the replacement.
 text_by: writer
 quote: >-
   Shutdown date: Apr 1, 2027; Affected model: gpt-5.3-codex; Status: Deprecated; Recommended
-  replacement: gpt-6-sol; Notice date: Oct 1, 2026
+  replacement: gpt-6.2-sol; Notice date: Oct 1, 2026
 source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-11-13T18:13:36.897Z
+updated_at: 2026-12-01T06:25:42.107Z

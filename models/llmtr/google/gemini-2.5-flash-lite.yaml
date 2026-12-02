@@ -1,8 +1,0 @@
-model: google/gemini-2.5-flash-lite
-title: google/gemini-2.5-flash-lite is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#llmtr
-published_at: 2026-10-21T20:24:55.826Z
-updated_at: 2026-10-21T20:24:55.826Z

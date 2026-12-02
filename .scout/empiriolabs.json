@@ -1,0 +1,39 @@
+{
+  "logo": "eb3a9de5a7b1450e94cc7980a2fab971b8a949847c7df8ed3dcf9b787e54aceb",
+  "models": {
+    "qwen3-5-397b-a17b": {
+      "model": "qwen3-5-397b-a17b",
+      "outcome": "fails",
+      "published_at": "2026-11-30T20:29:10.651Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#empiriolabs"
+      },
+      "title": "qwen3-5-397b-a17b is deprecated",
+      "updated_at": "2026-11-30T20:29:10.651Z"
+    },
+    "qwen3-5-plus": {
+      "model": "qwen3-5-plus",
+      "outcome": "fails",
+      "published_at": "2026-11-30T20:29:10.651Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#empiriolabs"
+      },
+      "title": "qwen3-5-plus is deprecated",
+      "updated_at": "2026-11-30T20:29:10.651Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.empiriolabs.ai",
+    "name": "Empiriolabs",
+    "site": "https://empiriolabs.ai",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#empiriolabs"
+      }
+    ]
+  }
+}

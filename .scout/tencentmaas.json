@@ -1,0 +1,39 @@
+{
+  "logo": null,
+  "models": {
+    "hy3": {
+      "model": "hy3",
+      "outcome": "fails",
+      "published_at": "2026-11-30T20:29:08.465Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#tencent-tokenhub"
+      },
+      "title": "hy3 is deprecated",
+      "updated_at": "2026-11-30T20:29:08.465Z"
+    },
+    "hy4-preview": {
+      "model": "hy4-preview",
+      "outcome": "fails",
+      "published_at": "2026-11-30T20:29:08.465Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#tencent-tokenhub"
+      },
+      "title": "hy4-preview is deprecated",
+      "updated_at": "2026-11-30T20:29:08.465Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "tokenhub.tencentmaas.com",
+    "name": "Tencentmaas",
+    "site": "https://tencentmaas.com",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#tencent-tokenhub"
+      }
+    ]
+  }
+}

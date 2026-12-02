@@ -2,15 +2,16 @@ model: microsoft/phi-4-reasoning-plus
 title: microsoft/phi-4-reasoning-plus stops working
 outcome: fails
 shutdown_on: 2025-08-11
-replacement: Move to microsoft/phi-4, recommended by DeepInfra.
+replacement: Move to google/gemma-4-26b-a4b-it. microsoft/phi-4, named first, stops working on 2026-12-31.
 summary: >-
-  DeepInfra retired the model microsoft/phi-4-reasoning-plus on August 11, 2025. Requests using this
-  model fail since that date. Any application calling model microsoft/phi-4-reasoning-plus is
-  affected.
-migration_guide: DeepInfra recommends moving to microsoft/phi-4.
+  DeepInfra retired the model microsoft/phi-4-reasoning-plus on August 11, 2025. Calls using model
+  microsoft/phi-4-reasoning-plus fail since that date.
+migration_guide: >-
+  Move to google/gemma-4-26b-a4b-it. Note that microsoft/phi-4, named first, stops working on
+  December 31, 2026.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-19T18:49:40.115Z
-updated_at: 2026-11-07T00:34:00.632Z
+updated_at: 2026-12-02T02:25:59.424Z

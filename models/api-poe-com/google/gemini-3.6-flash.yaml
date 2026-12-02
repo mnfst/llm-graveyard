@@ -1,0 +1,8 @@
+model: google/gemini-3.6-flash
+title: google/gemini-3.6-flash is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#poe
+published_at: 2026-12-01T22:33:46.090Z
+updated_at: 2026-12-01T22:33:46.090Z

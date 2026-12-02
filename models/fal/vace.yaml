@@ -1,0 +1,19 @@
+model: Vace
+title: Vace is deprecated
+outcome: fails
+shutdown_on: 2027-01-04
+replacement: Move to another model on fal.
+summary: >-
+  Fal will retire the model Vace on January 4, 2027. Any calls targeting model Vace after that date
+  will fail. The service will stop responding to requests sent to this model starting at 00:00 PT
+  (08:00 UTC).
+migration_guide: Move to another model on fal.
+text_by: writer
+quote: |-
+  Vace is being deprecated
+  Stops on Jan 4, 2027 at 00:00 PT (08:00 UTC). Move to another model on fal.
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-01T22:29:26.444Z
+updated_at: 2026-12-01T23:25:40.379Z

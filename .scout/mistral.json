@@ -35,6 +35,28 @@
       "title": "codestral-2501 stops working",
       "updated_at": "2026-11-06T19:02:11.431Z"
     },
+    "codestral-2508": {
+      "model": "codestral-2508",
+      "outcome": "fails",
+      "published_at": "2026-12-01T01:26:05.358Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#mistral"
+      },
+      "title": "codestral-2508 is deprecated",
+      "updated_at": "2026-12-01T01:26:05.358Z"
+    },
+    "codestral-latest": {
+      "model": "codestral-latest",
+      "outcome": "fails",
+      "published_at": "2026-12-01T01:26:05.358Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#mistral"
+      },
+      "title": "codestral-latest is deprecated",
+      "updated_at": "2026-12-01T01:26:05.358Z"
+    },
     "devstral-2512": {
       "announced_on": "2026-05-22",
       "migration_guide": "Mistral recommends migrating to Mistral Medium 3.5.",
@@ -102,17 +124,6 @@
       "text_by": "writer",
       "title": "devstral-small-2507 stops working",
       "updated_at": "2026-11-06T06:49:55.330Z"
-    },
-    "glm-5-2": {
-      "model": "glm-5-2",
-      "outcome": "fails",
-      "published_at": "2026-10-19T18:50:11.175Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#mistral"
-      },
-      "title": "glm-5-2 is deprecated",
-      "updated_at": "2026-10-19T18:50:11.175Z"
     },
     "labs-devstral-small-2512": {
       "announced_on": "2026-02-27",

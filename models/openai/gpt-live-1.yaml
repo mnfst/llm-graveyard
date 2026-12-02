@@ -1,0 +1,18 @@
+model: gpt-live-1
+title: gpt-live-1 stops working
+outcome: fails
+shutdown_on: 2027-06-01
+replacement: Move to gpt-live-1.1, recommended by OpenAI.
+summary: >-
+  On June 1, 2027, OpenAI will shut down the model gpt-live-1. Any calls requesting model gpt-live-1
+  will fail after this date. The model is currently marked as deprecated.
+migration_guide: Move to gpt-live-1.1, which is the recommended replacement.
+text_by: writer
+quote: >-
+  Shutdown date: Jun 1, 2027; Affected model: gpt-live-1; Status: Deprecated; Recommended
+  replacement: gpt-live-1.1; Notice date: Dec 1, 2026
+source:
+  kind: model_deprecations
+  url: https://developers.openai.com/api/docs/deprecations
+published_at: 2026-12-02T06:28:24.271Z
+updated_at: 2026-12-02T07:25:40.237Z

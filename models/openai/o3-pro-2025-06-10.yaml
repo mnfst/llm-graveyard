@@ -2,20 +2,21 @@ model: o3-pro-2025-06-10
 title: o3-pro-2025-06-10 stops working
 outcome: fails
 shutdown_on: 2026-12-11
-replacement: "Move to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI."
+replacement: "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI."
 summary: >-
-  On December 11, 2026, the model o3-pro-2025-06-10 will be shut down and retired. Any requests
-  directed to model o3-pro-2025-06-10 after this date will fail.
+  OpenAI will shut down the model o3-pro-2025-06-10 on December 11, 2026. Calls specifying this
+  model will fail after that date. The change affects any requests still targeting this deprecated
+  identifier.
 migration_guide: >-
-  Switch to gpt-6.1-sol (reasoning.mode: pro) in the Responses API, which is the recommended
+  Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, which is the recommended
   replacement.
 text_by: writer
 quote: >-
   Shutdown date: Dec 11, 2026; Affected model: o3-pro , o3-pro-2025-06-10; Status: Deprecated;
-  Recommended replacement: gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API; Notice date:
+  Recommended replacement: gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API; Notice date:
   Jun 11, 2026
 source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-11-13T17:12:01.726Z
+updated_at: 2026-12-01T06:25:37.823Z

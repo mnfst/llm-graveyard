@@ -1,0 +1,16 @@
+model: upstage/solar-mini4-20260922
+title: upstage/solar-mini4-20260922 stops working
+outcome: fails
+shutdown_on: 2026-12-03
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On December 3, 2026, the model upstage/solar-mini4-20260922 will be retired. Calls using model
+  upstage/solar-mini4-20260922 will fail after this date. OpenRouter will no longer process requests
+  sent to this model.
+migration_guide: OpenRouter stops serving it, so update your configuration to move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-01T04:26:50.577Z
+updated_at: 2026-12-01T05:25:34.559Z

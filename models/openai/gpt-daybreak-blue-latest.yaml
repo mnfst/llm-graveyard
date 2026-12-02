@@ -1,0 +1,8 @@
+model: gpt-daybreak-blue-latest
+title: gpt-daybreak-blue-latest is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#openai
+published_at: 2026-12-02T03:26:21.781Z
+updated_at: 2026-12-02T03:26:21.781Z
