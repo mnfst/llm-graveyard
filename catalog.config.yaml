@@ -12,3 +12,21 @@ exclude_providers:
   - hetzner-cloud-api
   - pinecone-api
   - shotstack-api
+
+# Providers whose shutdowns lead the README: the labs that make the models and
+# the clouds most people call them on. The others (gateways, resellers) repeat
+# those models and are folded away.
+featured_providers:
+  - openai
+  - anthropic
+  - gemini-api
+  - vertex-ai
+  - xai
+  - mistral
+  - deepseek
+  - cohere
+  - moonshot-ai
+  - minimax
+  - alibaba-model-studio
+  - amazon-bedrock
+  - azure-openai
