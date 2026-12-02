@@ -74,9 +74,3 @@ export function insteadCell(instead: string | null): string {
 }
 
 export const OUTCOME = { fails: "❌ fails", redirected: "🔀 redirected" } as const;
-
-export function badge(label: string, message: string, color: string): string {
-  const esc = (s: string) => encodeURIComponent(s.replace(/-/g, "--").replace(/_/g, "__"));
-  const src = `https://img.shields.io/badge/${esc(label)}-${esc(message)}-${color}?style=flat-square`;
-  return `\t<img alt="${label}: ${message}" src="${src}">`;
-}

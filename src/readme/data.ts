@@ -4,7 +4,7 @@ import type { Board, BoardRow } from "./board.js";
 import { mainIds } from "./cells.js";
 
 export const CALENDAR_URL =
-  "https://raw.githubusercontent.com/mnfst/model-deprecations/dist/shutdowns.ics";
+  "https://raw.githubusercontent.com/mnfst/llm-graveyard/dist/shutdowns.ics";
 
 /** The example skips a row whose replacement sentence would not fit on a screen. */
 const SHORT_REPLACEMENT = 90;
