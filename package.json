@@ -1,5 +1,5 @@
 {
-  "name": "model-deprecations",
+  "name": "llm-graveyard",
   "version": "0.1.0",
   "description": "An open catalogue of AI model deprecations: which models are going away, when, and what replaces them. By Manifest.",
   "type": "module",
@@ -7,11 +7,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mnfst/model-deprecations.git"
+    "url": "git+https://github.com/mnfst/llm-graveyard.git"
   },
   "homepage": "https://manifest.build/models/",
   "bugs": {
-    "url": "https://github.com/mnfst/model-deprecations/issues"
+    "url": "https://github.com/mnfst/llm-graveyard/issues"
   },
   "engines": {
     "node": ">=20.0.0"

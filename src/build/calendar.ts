@@ -63,7 +63,7 @@ export function calendarOf(catalog: Catalog, generatedAt: string): string {
     "PRODID:-//Manifest//Model deprecations//EN",
     "CALSCALE:GREGORIAN",
     "X-WR-CALNAME:AI model shutdowns",
-    "X-WR-CALDESC:Every AI model shutdown in the open catalogue github.com/mnfst/model-deprecations",
+    "X-WR-CALDESC:Every AI model shutdown in the open catalogue github.com/mnfst/llm-graveyard",
     "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
     ...allRows(catalog, generatedAt.slice(0, 10))
       .filter((r) => r.days >= -KEPT_DAYS)

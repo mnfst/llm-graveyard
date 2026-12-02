@@ -1,25 +1,11 @@
-<h1 align="center">🪦 Model deprecations</h1>
+<h1 align="center">🪦 LLM Graveyard</h1>
 
 <p align="center"><b>Every AI model about to stop working, the day it goes, and what to use instead.</b></p>
-
-<p align="center">
-	<a href="https://manifest.build/models/">Browse the site</a> ·
-	<a href="CONTRIBUTING.md">Fix a date</a> ·
-	<a href="https://manifest.build/">Made by Manifest</a>
-</p>
 
 <!-- board:start: written every day by `npm run readme`, edits here are lost -->
 <!-- prettier-ignore-start -->
 
-<p align="center">
-	<img alt="next 30 days: 70 shutdowns" src="https://img.shields.io/badge/next%2030%20days-70%20shutdowns-d73a49?style=flat-square">
-	<img alt="scheduled: 613 models" src="https://img.shields.io/badge/scheduled-613%20models-fb8c00?style=flat-square">
-	<img alt="already retired: 1,457" src="https://img.shields.io/badge/already%20retired-1%2C457-6a737d?style=flat-square">
-	<img alt="providers: 60" src="https://img.shields.io/badge/providers-60-0366d6?style=flat-square">
-	<img alt="updated: 2026-12-02" src="https://img.shields.io/badge/updated-2026--12--02-2ea44f?style=flat-square">
-</p>
-
-## ⏳ Shutting down in the next 30 days
+## ⏳ Buried in the next 30 days
 
 | When | Provider | Model | After that | Use instead |
 | :-- | :-- | :-- | :-- | :-- |
@@ -84,10 +70,10 @@ curl https://manifest.build/models/catalog.json
 ## 📅 Add the shutdowns to your calendar
 
 ```text
-https://raw.githubusercontent.com/mnfst/model-deprecations/dist/shutdowns.ics
+https://raw.githubusercontent.com/mnfst/llm-graveyard/dist/shutdowns.ics
 ```
 
-## 🗓️ Shutting down later, month by month
+## 🗓️ Buried later, month by month
 
 <details open>
 <summary><b>January 2027: 43 models</b></summary>
@@ -159,7 +145,7 @@ https://raw.githubusercontent.com/mnfst/model-deprecations/dist/shutdowns.ics
 
 </details>
 
-## 🪦 Retired in the last 30 days
+## 🪦 Buried in the last 30 days
 
 | Retired | Provider | Model | Now | Use instead |
 | :-- | :-- | :-- | :-- | :-- |

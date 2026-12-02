@@ -4,7 +4,6 @@ import { type Board, type BoardRow, type ProviderLine, RETIRED_DAYS } from "./bo
 import {
   OUTCOME,
   at,
-  badge,
   cell,
   count,
   insteadCell,
@@ -29,22 +28,9 @@ function table(rows: BoardRow[], today: string, whenTitle = "When", afterTitle =
   ].join("\n");
 }
 
-function badges(board: Board): string {
-  const t = board.totals;
-  return [
-    '<p align="center">',
-    badge(`next ${board.imminentDays} days`, `${count(t.soon)} shutdowns`, "d73a49"),
-    badge("scheduled", `${count(t.scheduled)} models`, "fb8c00"),
-    badge("already retired", count(t.retired), "6a737d"),
-    badge("providers", count(t.providers), "0366d6"),
-    badge("updated", board.today, "2ea44f"),
-    "</p>",
-  ].join("\n");
-}
-
 function soonSection(board: Board): string {
   const parts = [
-    `## ⏳ Shutting down in the next ${board.imminentDays} days`,
+    `## ⏳ Buried in the next ${board.imminentDays} days`,
     board.soon.length
       ? table(board.soon, board.today)
       : "_Nothing from the main providers. Enjoy it._",
@@ -71,13 +57,13 @@ function laterSection(board: Board): string {
     const open = i === 0 ? " open" : "";
     return `<details${open}>\n<summary>${title}</summary>\n\n${table(rows, board.today)}\n\n</details>`;
   });
-  return ["## 🗓️ Shutting down later, month by month", ...folds].join("\n\n");
+  return ["## 🗓️ Buried later, month by month", ...folds].join("\n\n");
 }
 
 function retiredSection(board: Board): string {
   if (!board.retired.length) return "";
   return [
-    `## 🪦 Retired in the last ${RETIRED_DAYS} days`,
+    `## 🪦 Buried in the last ${RETIRED_DAYS} days`,
     table(board.retired, board.today, "Retired", "Now"),
   ].join("\n\n");
 }
@@ -99,7 +85,6 @@ function providersSection(board: Board): string {
 /** The board's Markdown, without the markers around it. */
 export function renderBoard(board: Board): string {
   return [
-    badges(board),
     soonSection(board),
     dataSections(board),
     laterSection(board),
