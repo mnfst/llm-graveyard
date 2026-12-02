@@ -135,8 +135,6 @@ describe("renderBoard", () => {
   const md = renderBoard(boardOf(catalog, TODAY));
 
   it("says what goes next, and when", () => {
-    expect(md).toContain("**Next to go:** [`gpt-5`]");
-    expect(md).toContain("on OpenAI, in 9 days (Dec 11)");
     expect(md).toContain(
       "| 🟠 **Dec 11** · in 9 days | [OpenAI](https://manifest.build/models/openai/)",
     );
@@ -145,7 +143,8 @@ describe("renderBoard", () => {
 
   it("writes every section", () => {
     for (const heading of ["## ⏳", "## 🗓️", "## 🪦", "## 🏢"]) expect(md).toContain(heading);
-    expect(md).toContain("<b>January 2027</b>: 1 model id");
+    expect(md).toContain("<b>January 2027: 1 model</b>");
+    expect(md).not.toContain("<sub>");
     expect(md).toContain("| 🔀 redirected |");
   });
 
@@ -159,7 +158,22 @@ describe("renderBoard", () => {
     const text = row ? modelsCell(row) : "";
     expect(text).toContain("`anthropic.claude-x-v1:0`");
     expect(text).not.toContain("`us.anthropic");
-    expect(text).toContain("and 2 regional ids");
+    expect(text).toContain("+2 regional");
+  });
+});
+
+describe("the data sections", () => {
+  const md = renderBoard(boardOf(catalog, TODAY));
+
+  it("follow the first table, with the next model to go as the example", () => {
+    const soon = md.indexOf("## ⏳");
+    const data = md.indexOf("## 🔌 Use the data");
+    expect(soon).toBeLessThan(data);
+    expect(data).toBeLessThan(md.indexOf("## 🗓️"));
+    expect(md).toContain("curl https://manifest.build/models/catalog.json");
+    expect(md).toContain('"model": "gpt-5"');
+    expect(md).toContain('"shutdown_on": "2026-12-11"');
+    expect(md).toContain("## 📅 Add the shutdowns to your calendar");
   });
 });
 

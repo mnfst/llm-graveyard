@@ -140,6 +140,30 @@ describe("importSnapshot", () => {
     expect(existsSync(file(root, "models/groq/llama.yaml"))).toBe(false);
   });
 
+  it("keeps a model whose shutdown has passed when the scout stops listing it", () => {
+    const past = snapshot(
+      [api("openai")],
+      [change("openai", "gpt-4", { effectiveAt: "2026-11-01" }), change("openai", "gpt-3")],
+    );
+    importSnapshot(root, past, { today: "2026-12-02" });
+    const result = importSnapshot(root, snapshot([api("openai")], [change("openai", "gpt-3")]), {
+      today: "2026-12-02",
+    });
+    expect(model(root, GPT).shutdown_on).toBe("2026-11-01");
+    expect(countsOf(result)).toMatchObject({ removed: 0, providers: 0 });
+    expect(needsReview(countsOf(result))).toBe(false);
+  });
+
+  it("lets undated notices go, however many, without refusing the import", () => {
+    const undated = ["a", "b", "c", "d", "e"].map((m) =>
+      change("openai", m, { effectiveAt: null }),
+    );
+    importSnapshot(root, snapshot([api("openai")], [...first().breakingChanges, ...undated]));
+    const result = importSnapshot(root, first());
+    expect(existsSync(file(root, "models/openai/a.yaml"))).toBe(false);
+    expect(countsOf(result).removed).toBe(5);
+  });
+
   it("refuses a snapshot without a single model", () => {
     expect(() =>
       importSnapshot(root, snapshot([api("openai")], [change("openai", "x", { model: null })])),

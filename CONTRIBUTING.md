@@ -50,11 +50,51 @@ Delete its file and say why in the pull request. The scout will not bring it bac
 - `.scout/` is the scout's memory. CI refuses hand edits there.
 - `redirects/legacy-map.json` is a frozen list of old URLs.
 
+## How the data gets here
+
+- **A scout.** Every day a program reads the providers' deprecation pages, changelogs and model lists, and opens a
+  pull request here with what changed. It merges by itself when nothing needs a person's eye.
+- **People.** Anyone can correct a date, add a replacement or add a model the scout missed.
+
+The scout remembers what it last said about each field (`.scout/`). A field someone has changed since is left alone;
+when the scout later disagrees with it, the pull request says so instead of changing the file.
+
+When the scout stops listing a model, an untouched file whose shutdown day has passed stays (it is history); an
+undated or future one goes (the notice was withdrawn). An import that would drop more than 10% of a provider's dated
+models (at least 3) is refused as a broken read.
+
+## Layout
+
+| Path                            | What it holds                                                                  |
+| ------------------------------- | ------------------------------------------------------------------------------ |
+| `models/<provider>/<slug>.yaml` | One model's retirement. Its page is `manifest.build/models/<provider>/<slug>/` |
+| `providers/<slug>.yaml`         | A provider: name, host, sources, the error its API returns for a retired model |
+| `intros/<slug>.md`              | A provider's deprecation policy in plain words                                 |
+| `logos/<slug>.png`              | A provider's logo                                                              |
+| `catalog.config.yaml`           | Settings: the site's address, what "imminent" means, providers featured or out |
+| `.scout/`                       | What the scout last said. Never edited by hand                                 |
+| `redirects/legacy-map.json`     | The URLs of modeldeprecations.dev, the first address, all redirected for good  |
+
+Every field of a model's file is described in [`src/schema/model.ts`](src/schema/model.ts).
+
+## The published files
+
+The build puts these on the `dist` branch: `catalog.json` (one line per model, served at
+`manifest.build/models/catalog.json`), `snapshot.json` (everything the pages show), `schema.json` (the JSON Schema
+of the YAML files) and `shutdowns.ics` (the calendar). In `catalog.json`, `outcome` is `fails` or `redirected`,
+`shutdown_on` is `null` for a deprecation announced without a day, and fields are only ever added to version 1.
+
+The top of the README is written by `npm run readme`, every morning, by a workflow. Edit `src/readme/`, not the
+README's tables.
+
 ## Code
 
 ```bash
 npm ci
 npm run lint && npm run typecheck && npm test && npm run build
+npm run readme                                       # the README's countdown
+npm run scout:import -- --snapshot <file or URL>     # the scout's data (maintainers)
+npm run worker:dev                                   # the old domain's redirects, locally
 ```
 
 Files stay under 300 lines and functions under 50. Tests live in `tests/` and run against temporary catalogues, plus

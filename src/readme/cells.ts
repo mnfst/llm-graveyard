@@ -62,8 +62,8 @@ export function modelsCell(row: BoardRow): string {
   const shown = main.slice(0, SHOWN_IDS).map((m) => `[${code(m.id)}](${m.url})`);
   const more = main.length - SHOWN_IDS;
   if (more > 0) shown.push(`[+${count(more)} more](${row.providerUrl})`);
-  const copies = regional ? `<br><sub>and ${plural(regional, "regional id")}</sub>` : "";
-  return `${shown.join(", ")}${copies}`;
+  if (regional) shown.push(`+${count(regional)} regional`);
+  return shown.join(", ");
 }
 
 export function insteadCell(instead: string | null): string {
