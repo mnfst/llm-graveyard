@@ -170,7 +170,10 @@ describe("the data sections", () => {
     const data = md.indexOf("## 🔌 Use the data");
     expect(soon).toBeLessThan(data);
     expect(data).toBeLessThan(md.indexOf("## 🗓️"));
-    expect(md).toContain("curl https://manifest.build/models/catalog.json");
+    expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/openai\.json +# one provider/);
+    expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/openai\/gpt-5\.json +# one model/);
+    expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/catalog\.json +# every model/);
+    expect(md).toContain('"version": 1');
     expect(md).toContain('"model": "gpt-5"');
     expect(md).toContain('"shutdown_on": "2026-12-11"');
     expect(md).toContain("## 📅 Add the shutdowns to your calendar");

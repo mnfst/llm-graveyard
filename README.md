@@ -53,14 +53,19 @@
 ## 🔌 Use the data
 
 ```bash
-curl https://manifest.build/models/catalog.json
+curl https://manifest.build/models/openai.json             # one provider
+curl https://manifest.build/models/openai/gpt-5-mini.json  # one model
+curl https://manifest.build/models/catalog.json            # every model
 ```
 
 ```json
 {
+  "version": 1,
+  "generated_at": "2026-12-02T11:20:36.700Z",
   "provider": "openai",
   "model": "gpt-5-mini",
   "outcome": "fails",
+  "announced_on": null,
   "shutdown_on": "2026-12-11",
   "replacement": "Move to gpt-6.1-terra, recommended by OpenAI.",
   "url": "https://manifest.build/models/openai/gpt-5-mini/"

@@ -4,6 +4,7 @@
 // when no file does. --check exits 1 when the README is not up to date.
 import { readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
+import { META_FILE, readJson } from "../data/files.js";
 import { CatalogError, loadCatalog } from "../data/load.js";
 import { boardOf } from "./board.js";
 import { renderBoard } from "./render.js";
@@ -24,7 +25,8 @@ export function spliceBoard(readme: string, board: string): string {
 /** The README as it should read on `today`. */
 export function readmeOf(root: string, today: string): string {
   const readme = readFileSync(join(root, "README.md"), "utf8");
-  return spliceBoard(readme, renderBoard(boardOf(loadCatalog(root), today)));
+  const meta = readJson<{ generated_at?: string }>(join(root, META_FILE), {});
+  return spliceBoard(readme, renderBoard(boardOf(loadCatalog(root), today, meta.generated_at)));
 }
 
 function arg(flag: string): string | undefined {
