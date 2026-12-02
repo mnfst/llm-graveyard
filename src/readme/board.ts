@@ -16,6 +16,7 @@ export interface BoardModel {
   url: string;
   /** The provider's replacement sentence, whole. */
   replacement: string | null;
+  announced: string | null;
 }
 
 export interface BoardRow {
@@ -44,6 +45,8 @@ export interface ProviderLine {
 export interface Board {
   /** The site's address, without a trailing slash. */
   site: string;
+  /** When the scout's data was read: the files' `generated_at`. */
+  generatedAt: string;
   today: string;
   imminentDays: number;
   totals: { tracked: number; scheduled: number; soon: number; retired: number; providers: number };
@@ -73,6 +76,7 @@ function rowsOf(models: Dated[], catalog: Catalog, site: string): BoardRow[] {
       id: m.entry.model,
       url: `${site}${pagePath(m.provider, m.slug)}`,
       replacement: m.entry.replacement ?? null,
+      announced: m.entry.announced_on ?? null,
     };
     const row = rows.get(key);
     if (row) row.models.push(model);
@@ -135,7 +139,11 @@ export function allRows(catalog: Catalog, today: string): BoardRow[] {
 }
 
 /** The board as it stands on `today` (YYYY-MM-DD, UTC). */
-export function boardOf(catalog: Catalog, today: string): Board {
+export function boardOf(
+  catalog: Catalog,
+  today: string,
+  generatedAt = `${today}T00:00:00.000Z`,
+): Board {
   const site = siteOf(catalog);
   const soonDays = catalog.config.imminent_days;
   const featured = new Set(catalog.config.featured_providers);
@@ -146,6 +154,7 @@ export function boardOf(catalog: Catalog, today: string): Board {
   const pick = (keep: (m: Dated) => boolean) => rowsOf(dated.filter(keep), catalog, site);
   return {
     site,
+    generatedAt,
     today,
     imminentDays: soonDays,
     totals: {
