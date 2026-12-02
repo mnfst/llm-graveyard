@@ -1,0 +1,16 @@
+model: sao10k/l3.1-70b-euryale-v2.2
+title: sao10k/l3.1-70b-euryale-v2.2 stops working
+outcome: fails
+shutdown_on: 2026-12-01
+replacement: Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model sao10k/l3.1-70b-euryale-v2.2 on December 1, 2026. Calls targeting this
+  model fail as of that date. The retirement affects all requests specifying model
+  sao10k/l3.1-70b-euryale-v2.2.
+migration_guide: Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-01T00:26:14.983Z
+updated_at: 2026-12-01T01:25:33.686Z

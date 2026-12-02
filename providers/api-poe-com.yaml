@@ -1,0 +1,7 @@
+name: api.poe.com
+host: api.poe.com
+site: https://poe.com
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#poe

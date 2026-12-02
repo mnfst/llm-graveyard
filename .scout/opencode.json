@@ -1,6 +1,17 @@
 {
   "logo": "c76c2913b058e2fde9a694d305356bc3bb48e68f46f73169d20e7ce2d3aafc41",
   "models": {
+    "beam-free": {
+      "model": "beam-free",
+      "outcome": "fails",
+      "published_at": "2026-12-02T03:26:23.087Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "beam-free is deprecated",
+      "updated_at": "2026-12-02T03:26:23.087Z"
+    },
     "cat-jam-free": {
       "model": "cat-jam-free",
       "outcome": "fails",

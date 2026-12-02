@@ -1,8 +1,0 @@
-model: nvidia/cosmos-reason2-8b
-title: nvidia/cosmos-reason2-8b is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#nvidia
-published_at: 2026-10-21T20:23:32.340Z
-updated_at: 2026-10-21T20:23:32.340Z

@@ -109,17 +109,6 @@
       "title": "Pro/internlm/internlm2_5-7b-chat stops working",
       "updated_at": "2026-11-24T08:48:46.376Z"
     },
-    "pro/moonshotai/kimi-k2.5": {
-      "model": "pro/moonshotai/kimi-k2.5",
-      "outcome": "fails",
-      "published_at": "2026-10-21T20:25:04.689Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#siliconflow-cn"
-      },
-      "title": "pro/moonshotai/kimi-k2.5 is deprecated",
-      "updated_at": "2026-10-21T20:25:04.689Z"
-    },
     "pro/thudm/chatglm3-6b": {
       "announced_on": "2024-10-09",
       "migration_guide": "Migrate to other models available on the platform as soon as possible.",

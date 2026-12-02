@@ -4,15 +4,15 @@ outcome: fails
 shutdown_on: 2026-12-01
 replacement: Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.
 summary: >-
-  On December 1, 2026, OpenAI will retire the model gpt-image-1-mini. Any API requests targeting
-  model gpt-image-1-mini will fail after that date.
+  On December 1, 2026, OpenAI retired the model gpt-image-1-mini. Requests using model
+  gpt-image-1-mini fail since that day.
 migration_guide: Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.
 text_by: writer
 quote: >-
-  Shutdown date: Dec 1, 2026; Affected model: gpt-image-1-mini; Status: Deprecated; Recommended
-  replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026
+  Shutdown date: Dec 1, 2026; Affected model or feature: gpt-image-1-mini; Listed replacement:
+  gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026
 source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-11-13T17:11:56.984Z
+updated_at: 2026-12-01T06:25:33.721Z

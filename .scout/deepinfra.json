@@ -162,20 +162,20 @@
       "updated_at": "2026-11-17T14:36:13.046Z"
     },
     "austism/chronos-hermes-13b-v2": {
-      "migration_guide": "Move to Sao10K/L3-8B-Lunaris-v1-Turbo, which is recommended by DeepInfra.",
+      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, as recommended by DeepInfra.",
       "model": "austism/chronos-hermes-13b-v2",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to Sao10K/L3-8B-Lunaris-v1-Turbo, recommended by DeepInfra.",
-      "shutdown_on": "2026-10-29",
+      "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model austism/chronos-hermes-13b-v2 on October 29, 2026. Any requests targeting this model fail since that date.",
+      "summary": "DeepInfra retired model austism/chronos-hermes-13b-v2 on December 1, 2026. Calls targeting this model fail since that date.",
       "text_by": "writer",
       "title": "austism/chronos-hermes-13b-v2 stops working",
-      "updated_at": "2026-11-04T23:07:33.472Z"
+      "updated_at": "2026-12-02T02:25:53.060Z"
     },
     "bigcode/starcoder2-15b-instruct-v0.1": {
       "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, as recommended by DeepInfra.",
@@ -290,20 +290,20 @@
       "updated_at": "2026-10-25T04:32:50.939Z"
     },
     "compvis/stable-diffusion-v1-4": {
-      "migration_guide": "Switch calls to use stabilityai/sdxl-turbo, which is recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
       "model": "compvis/stable-diffusion-v1-4",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to stabilityai/sdxl-turbo, recommended by DeepInfra.",
-      "shutdown_on": "2024-09-27",
+      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model compvis/stable-diffusion-v1-4 on September 27, 2024. Requests specifying model compvis/stable-diffusion-v1-4 now fail instead of returning results.",
+      "summary": "DeepInfra retired the model compvis/stable-diffusion-v1-4 on December 1, 2026. Calls requesting this model fail since that day.",
       "text_by": "writer",
       "title": "compvis/stable-diffusion-v1-4 stops working",
-      "updated_at": "2026-10-25T04:33:04.221Z"
+      "updated_at": "2026-12-02T02:25:52.880Z"
     },
     "deepinfra/airoboros-70b": {
       "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.",
@@ -723,36 +723,36 @@
       "updated_at": "2026-11-06T07:50:03.068Z"
     },
     "gryphe/mythomax-l2-13b": {
-      "migration_guide": "Move to Sao10K/L3-8B-Lunaris-v1-Turbo, which is recommended by DeepInfra.",
+      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, which is recommended by DeepInfra.",
       "model": "gryphe/mythomax-l2-13b",
       "outcome": "fails",
       "published_at": "2026-10-22T20:24:15.191Z",
-      "replacement": "Move to Sao10K/L3-8B-Lunaris-v1-Turbo, recommended by DeepInfra.",
-      "shutdown_on": "2026-10-29",
+      "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model gryphe/mythomax-l2-13b on October 29, 2026. Calls to this model fail since that day. Requests that continue targeting this identifier no longer receive responses.",
+      "summary": "DeepInfra retired model gryphe/mythomax-l2-13b on December 1, 2026. Any requests sent to model gryphe/mythomax-l2-13b fail since that date.",
       "text_by": "writer",
       "title": "gryphe/mythomax-l2-13b stops working",
-      "updated_at": "2026-11-04T23:07:40.388Z"
+      "updated_at": "2026-12-02T02:25:54.871Z"
     },
     "gryphe/mythomax-l2-13b-turbo": {
-      "migration_guide": "DeepInfra recommends moving to Sao10K/L3-8B-Lunaris-v1-Turbo.",
+      "migration_guide": "DeepInfra recommends moving to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo.",
       "model": "gryphe/mythomax-l2-13b-turbo",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to Sao10K/L3-8B-Lunaris-v1-Turbo, recommended by DeepInfra.",
-      "shutdown_on": "2026-10-29",
+      "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model gryphe/mythomax-l2-13b-turbo on October 29, 2026. Calls requesting model gryphe/mythomax-l2-13b-turbo fail since that date.",
+      "summary": "DeepInfra retired the model gryphe/mythomax-l2-13b-turbo on December 1, 2026. Any requests sent to this model fail since that day. Update existing integrations using this identifier to restore functionality.",
       "text_by": "writer",
       "title": "gryphe/mythomax-l2-13b-turbo stops working",
-      "updated_at": "2026-11-04T23:07:32.498Z"
+      "updated_at": "2026-12-02T02:25:46.831Z"
     },
     "ibm-granite/granite-4.2-30b": {
       "migration_guide": "Move to qwen/qwen3.5-9b instead. Note that ibm-granite/granite-4.2-8b, which was named first, stops working on December 3, 2026.",
@@ -878,52 +878,81 @@
       "updated_at": "2026-11-13T00:11:53.317Z"
     },
     "inworld-ai/inworld-tts-1.5-max": {
-      "migration_guide": "Move to inworld-ai/realtime-tts-1.5-max, which is recommended by DeepInfra.",
       "model": "inworld-ai/inworld-tts-1.5-max",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to inworld-ai/realtime-tts-1.5-max, recommended by DeepInfra.",
+      "replacement": "Move to inworld-ai/realtime-tts-2. inworld-ai/realtime-tts-1.5-max, named first, stops working on 2026-12-15.",
       "shutdown_on": "2026-05-05",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired model inworld-ai/inworld-tts-1.5-max on May 5, 2026. Calls specifying this model fail since that date.",
-      "text_by": "writer",
       "title": "inworld-ai/inworld-tts-1.5-max stops working",
-      "updated_at": "2026-11-06T08:56:51.694Z"
+      "updated_at": "2026-12-02T01:26:35.032Z"
     },
     "inworld-ai/inworld-tts-1.5-mini": {
-      "migration_guide": "Move to inworld-ai/realtime-tts-1.5-mini, which is recommended by DeepInfra.",
+      "migration_guide": "Move to inworld-ai/realtime-tts-2. Note that inworld-ai/realtime-tts-1.5-mini, named first, stops working on December 15, 2026.",
       "model": "inworld-ai/inworld-tts-1.5-mini",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to inworld-ai/realtime-tts-1.5-mini, recommended by DeepInfra.",
+      "replacement": "Move to inworld-ai/realtime-tts-2. inworld-ai/realtime-tts-1.5-mini, named first, stops working on 2026-12-15.",
       "shutdown_on": "2026-05-05",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model inworld-ai/inworld-tts-1.5-mini on May 5, 2026. Calls specifying this model fail since that date.",
+      "summary": "DeepInfra retired the model inworld-ai/inworld-tts-1.5-mini on May 5, 2026. Calls specifying this model fail since that date. Requests targeting this identifier are no longer served.",
       "text_by": "writer",
       "title": "inworld-ai/inworld-tts-1.5-mini stops working",
-      "updated_at": "2026-11-06T08:56:52.360Z"
+      "updated_at": "2026-12-02T02:25:54.876Z"
     },
-    "koboldai/llama2-13b-tiefighter": {
-      "migration_guide": "Move to Sao10K/L3-8B-Lunaris-v1-Turbo, which is recommended by DeepInfra.",
-      "model": "koboldai/llama2-13b-tiefighter",
+    "inworld-ai/realtime-tts-1.5-max": {
+      "migration_guide": "Move to inworld-ai/realtime-tts-2, as recommended by DeepInfra.",
+      "model": "inworld-ai/realtime-tts-1.5-max",
       "outcome": "fails",
-      "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to Sao10K/L3-8B-Lunaris-v1-Turbo, recommended by DeepInfra.",
-      "shutdown_on": "2026-10-29",
+      "published_at": "2026-12-02T01:26:35.032Z",
+      "replacement": "Move to inworld-ai/realtime-tts-2, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-15",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model koboldai/llama2-13b-tiefighter on October 29, 2026. Calls to model koboldai/llama2-13b-tiefighter fail since that day.",
+      "summary": "DeepInfra will retire the model inworld-ai/realtime-tts-1.5-max on December 15, 2026. Calls specifying this model will fail after that date.",
+      "text_by": "writer",
+      "title": "inworld-ai/realtime-tts-1.5-max stops working",
+      "updated_at": "2026-12-02T02:25:39.514Z"
+    },
+    "inworld-ai/realtime-tts-1.5-mini": {
+      "migration_guide": "Move to inworld-ai/realtime-tts-2, recommended by DeepInfra.",
+      "model": "inworld-ai/realtime-tts-1.5-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-02T01:26:35.032Z",
+      "replacement": "Move to inworld-ai/realtime-tts-2, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-15",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra is retiring the model inworld-ai/realtime-tts-1.5-mini on December 15, 2026. Calls specifying model inworld-ai/realtime-tts-1.5-mini will fail after this date. Update your integrations before the cutoff to prevent service disruptions.",
+      "text_by": "writer",
+      "title": "inworld-ai/realtime-tts-1.5-mini stops working",
+      "updated_at": "2026-12-02T02:25:38.696Z"
+    },
+    "koboldai/llama2-13b-tiefighter": {
+      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, which is recommended by DeepInfra.",
+      "model": "koboldai/llama2-13b-tiefighter",
+      "outcome": "fails",
+      "published_at": "2026-10-19T18:49:40.115Z",
+      "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra retired the model koboldai/llama2-13b-tiefighter on December 1, 2026. Calls to this model fail since that date.",
       "text_by": "writer",
       "title": "koboldai/llama2-13b-tiefighter stops working",
-      "updated_at": "2026-11-04T23:07:32.527Z"
+      "updated_at": "2026-12-02T02:25:43.918Z"
     },
     "lizpreciatior/lzlv_70b_fp16_hf": {
       "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which is recommended by DeepInfra.",
@@ -1229,6 +1258,33 @@
       "title": "microsoft/phi-3-medium-4k-instruct stops working",
       "updated_at": "2026-11-05T23:50:14.468Z"
     },
+    "microsoft/phi-4": {
+      "migration_guide": "Move to google/gemma-4-26B-A4B-it, which is recommended by DeepInfra.",
+      "model": "microsoft/phi-4",
+      "outcome": "fails",
+      "published_at": "2026-12-02T01:26:35.032Z",
+      "replacement": "Move to google/gemma-4-26B-A4B-it, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire the microsoft/phi-4 model on December 31, 2026. Calls specifying model microsoft/phi-4 will fail after this date.",
+      "text_by": "writer",
+      "title": "microsoft/phi-4 stops working",
+      "updated_at": "2026-12-02T02:25:37.953Z"
+    },
+    "microsoft/phi-4-2": {
+      "model": "microsoft/phi-4",
+      "outcome": "fails",
+      "published_at": "2026-12-02T03:26:16.365Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#deepinfra"
+      },
+      "title": "microsoft/phi-4 is deprecated",
+      "updated_at": "2026-12-02T03:26:16.365Z"
+    },
     "microsoft/phi-4-multimodal-instruct": {
       "migration_guide": "Move to google/gemma-3-12b-it, which is recommended by DeepInfra.",
       "model": "microsoft/phi-4-multimodal-instruct",
@@ -1246,36 +1302,36 @@
       "updated_at": "2026-11-07T00:34:00.956Z"
     },
     "microsoft/phi-4-reasoning-plus": {
-      "migration_guide": "DeepInfra recommends moving to microsoft/phi-4.",
+      "migration_guide": "Move to google/gemma-4-26b-a4b-it. Note that microsoft/phi-4, named first, stops working on December 31, 2026.",
       "model": "microsoft/phi-4-reasoning-plus",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to microsoft/phi-4, recommended by DeepInfra.",
+      "replacement": "Move to google/gemma-4-26b-a4b-it. microsoft/phi-4, named first, stops working on 2026-12-31.",
       "shutdown_on": "2025-08-11",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model microsoft/phi-4-reasoning-plus on August 11, 2025. Requests using this model fail since that date. Any application calling model microsoft/phi-4-reasoning-plus is affected.",
+      "summary": "DeepInfra retired the model microsoft/phi-4-reasoning-plus on August 11, 2025. Calls using model microsoft/phi-4-reasoning-plus fail since that date.",
       "text_by": "writer",
       "title": "microsoft/phi-4-reasoning-plus stops working",
-      "updated_at": "2026-11-07T00:34:00.632Z"
+      "updated_at": "2026-12-02T02:25:59.424Z"
     },
     "microsoft/wizardlm-2-7b": {
-      "migration_guide": "Move to microsoft/phi-4, which is recommended by DeepInfra.",
+      "migration_guide": "Move to google/gemma-4-26b-a4b-it. Note that microsoft/phi-4, named first, stops working on December 31, 2026.",
       "model": "microsoft/wizardlm-2-7b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to microsoft/phi-4, recommended by DeepInfra.",
+      "replacement": "Move to google/gemma-4-26b-a4b-it. microsoft/phi-4, named first, stops working on 2026-12-31.",
       "shutdown_on": "2025-01-15",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model microsoft/wizardlm-2-7b on January 15, 2025. Any API calls targeting this model now fail. Requests sent to this model are no longer processed by the provider.",
+      "summary": "DeepInfra retired model microsoft/wizardlm-2-7b on January 15, 2025. Calls using model microsoft/wizardlm-2-7b fail since that date.",
       "text_by": "writer",
       "title": "microsoft/wizardlm-2-7b stops working",
-      "updated_at": "2026-10-25T01:33:14.527Z"
+      "updated_at": "2026-12-02T02:25:56.367Z"
     },
     "microsoft/wizardlm-2-8x22b": {
       "migration_guide": "Move to deepseek-ai/DeepSeek-V3.2, recommended by DeepInfra.",
@@ -2577,116 +2633,186 @@
       "updated_at": "2026-11-07T01:33:56.367Z"
     },
     "runwayml/stable-diffusion-v1-5": {
-      "migration_guide": "Move to stabilityai/sdxl-turbo, which is recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.",
       "model": "runwayml/stable-diffusion-v1-5",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to stabilityai/sdxl-turbo, recommended by DeepInfra.",
-      "shutdown_on": "2024-09-27",
+      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model runwayml/stable-diffusion-v1-5 on September 27, 2024. Requests targeting this model fail after this date. Any integrations or workloads relying on runwayml/stable-diffusion-v1-5 are directly affected.",
+      "summary": "DeepInfra retired model runwayml/stable-diffusion-v1-5 on December 1, 2026. Any requests targeting this model fail since that day.",
       "text_by": "writer",
       "title": "runwayml/stable-diffusion-v1-5 stops working",
-      "updated_at": "2026-10-25T04:33:04.903Z"
+      "updated_at": "2026-12-02T02:25:39.665Z"
     },
     "sao10k/l3-70b-euryale-v2.1": {
-      "migration_guide": "Move to Sao10K/L3.1-70B-Euryale-v2.2, which DeepInfra recommends as the replacement.",
+      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which is recommended by DeepInfra.",
       "model": "sao10k/l3-70b-euryale-v2.1",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to Sao10K/L3.1-70B-Euryale-v2.2, recommended by DeepInfra.",
-      "shutdown_on": "2025-04-01",
+      "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model sao10k/l3-70b-euryale-v2.1 on April 1, 2025. Calls using model sao10k/l3-70b-euryale-v2.1 fail since that date.",
+      "summary": "DeepInfra retired model sao10k/l3-70b-euryale-v2.1 on December 1, 2026. Requests targeting this model fail since that date.",
       "text_by": "writer",
       "title": "sao10k/l3-70b-euryale-v2.1 stops working",
-      "updated_at": "2026-11-07T03:34:04.883Z"
+      "updated_at": "2026-12-02T02:25:49.710Z"
     },
     "sao10k/l3-8b-lunaris-v1": {
-      "migration_guide": "Move to Sao10K/L3.1-70B-Euryale-v2.2, which is recommended by DeepInfra.",
+      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which DeepInfra recommends as a replacement.",
       "model": "sao10k/l3-8b-lunaris-v1",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to Sao10K/L3.1-70B-Euryale-v2.2, recommended by DeepInfra.",
-      "shutdown_on": "2025-04-01",
+      "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model sao10k/l3-8b-lunaris-v1 on April 1, 2025. Any requests sent to model sao10k/l3-8b-lunaris-v1 fail since that date.",
+      "summary": "DeepInfra retired the model sao10k/l3-8b-lunaris-v1 on December 1, 2026. Calls targeting this model fail since that date.",
       "text_by": "writer",
       "title": "sao10k/l3-8b-lunaris-v1 stops working",
-      "updated_at": "2026-11-07T03:34:03.776Z"
+      "updated_at": "2026-12-02T02:25:41.984Z"
+    },
+    "sao10k/l3-8b-lunaris-v1-turbo": {
+      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, which DeepInfra recommends as the replacement.",
+      "model": "sao10k/l3-8b-lunaris-v1-turbo",
+      "outcome": "fails",
+      "published_at": "2026-12-01T00:26:14.983Z",
+      "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra retired the model sao10k/l3-8b-lunaris-v1-turbo on December 1, 2026. Calls targeting this model fail starting on that day. Any integrations using this specific model identifier no longer work.",
+      "text_by": "writer",
+      "title": "sao10k/l3-8b-lunaris-v1-turbo stops working",
+      "updated_at": "2026-12-01T01:25:33.909Z"
+    },
+    "sao10k/l3-8b-lunaris-v1-turbo-2": {
+      "model": "sao10k/l3-8b-lunaris-v1-turbo",
+      "outcome": "fails",
+      "published_at": "2026-12-01T02:26:23.357Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#deepinfra"
+      },
+      "title": "sao10k/l3-8b-lunaris-v1-turbo is deprecated",
+      "updated_at": "2026-12-01T02:26:23.357Z"
+    },
+    "sao10k/l3.1-70b-euryale-v2.2": {
+      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which is recommended by DeepInfra.",
+      "model": "sao10k/l3.1-70b-euryale-v2.2",
+      "outcome": "fails",
+      "published_at": "2026-12-01T00:26:14.983Z",
+      "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra retired the model sao10k/l3.1-70b-euryale-v2.2 on December 1, 2026. Calls targeting this model fail as of that date. The retirement affects all requests specifying model sao10k/l3.1-70b-euryale-v2.2.",
+      "text_by": "writer",
+      "title": "sao10k/l3.1-70b-euryale-v2.2 stops working",
+      "updated_at": "2026-12-01T01:25:33.686Z"
+    },
+    "sao10k/l3.1-70b-euryale-v2.2-2": {
+      "model": "sao10k/l3.1-70b-euryale-v2.2",
+      "outcome": "fails",
+      "published_at": "2026-12-01T02:26:23.357Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#deepinfra"
+      },
+      "title": "sao10k/l3.1-70b-euryale-v2.2 is deprecated",
+      "updated_at": "2026-12-01T02:26:23.357Z"
     },
     "sao10k/l3.3-70b-euryale-v2.3": {
-      "migration_guide": "Move to Sao10K/L3.1-70B-Euryale-v2.2, which is recommended by DeepInfra.",
+      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which is recommended by DeepInfra.",
       "model": "sao10k/l3.3-70b-euryale-v2.3",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to Sao10K/L3.1-70B-Euryale-v2.2, recommended by DeepInfra.",
-      "shutdown_on": "2026-05-07",
+      "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model sao10k/l3.3-70b-euryale-v2.3 on May 7, 2026. Calls targeting this model fail since that date. Any application relying on this specific model identifier no longer receives successful responses.",
+      "summary": "DeepInfra retired the model sao10k/l3.3-70b-euryale-v2.3 on December 1, 2026. Calls targeting this model fail since that date.",
       "text_by": "writer",
       "title": "sao10k/l3.3-70b-euryale-v2.3 stops working",
-      "updated_at": "2026-11-06T08:56:44.644Z"
+      "updated_at": "2026-12-02T02:25:53.586Z"
     },
     "stabilityai/sd3.5": {
-      "migration_guide": "Move to stabilityai/sdxl-turbo, which is recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
       "model": "stabilityai/sd3.5",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to stabilityai/sdxl-turbo, recommended by DeepInfra.",
-      "shutdown_on": "2025-10-23",
+      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the stabilityai/sd3.5 model on October 23, 2025. Any requests sent using model stabilityai/sd3.5 fail since that date. The change affects all callers using this model identifier.",
+      "summary": "DeepInfra retired model stabilityai/sd3.5 on December 1, 2026. Any requests targeting model stabilityai/sd3.5 fail since that date.",
       "text_by": "writer",
       "title": "stabilityai/sd3.5 stops working",
-      "updated_at": "2026-11-06T21:33:47.317Z"
+      "updated_at": "2026-12-02T02:25:51.269Z"
     },
     "stabilityai/sd3.5-medium": {
-      "migration_guide": "Move to stabilityai/sdxl-turbo, recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
       "model": "stabilityai/sd3.5-medium",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to stabilityai/sdxl-turbo, recommended by DeepInfra.",
-      "shutdown_on": "2025-10-23",
+      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired model stabilityai/sd3.5-medium on October 23, 2025. Calls using model stabilityai/sd3.5-medium fail since that date.",
+      "summary": "DeepInfra retired the stabilityai/sd3.5-medium model on December 1, 2026. Calls to model stabilityai/sd3.5-medium fail since that date.",
       "text_by": "writer",
       "title": "stabilityai/sd3.5-medium stops working",
-      "updated_at": "2026-11-06T21:33:46.988Z"
+      "updated_at": "2026-12-02T02:25:47.750Z"
+    },
+    "stabilityai/sdxl-turbo": {
+      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.",
+      "model": "stabilityai/sdxl-turbo",
+      "outcome": "fails",
+      "published_at": "2026-12-01T00:26:14.983Z",
+      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra retired the stabilityai/sdxl-turbo model on December 1, 2026. Requests to model stabilityai/sdxl-turbo fail since that date.",
+      "text_by": "writer",
+      "title": "stabilityai/sdxl-turbo stops working",
+      "updated_at": "2026-12-01T01:25:33.975Z"
     },
     "stabilityai/stable-diffusion-2-1": {
-      "migration_guide": "DeepInfra recommends moving to stabilityai/sdxl-turbo as a replacement.",
+      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.",
       "model": "stabilityai/stable-diffusion-2-1",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to stabilityai/sdxl-turbo, recommended by DeepInfra.",
-      "shutdown_on": "2024-09-27",
+      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "On September 27, 2024, DeepInfra retired model stabilityai/stable-diffusion-2-1. Requests targeting this model fail after this date. This change affects all calls specifying model stabilityai/stable-diffusion-2-1 on api.deepinfra.com.",
+      "summary": "DeepInfra retired model stabilityai/stable-diffusion-2-1 on December 1, 2026. Calls targeting this model fail since that date.",
       "text_by": "writer",
       "title": "stabilityai/stable-diffusion-2-1 stops working",
-      "updated_at": "2026-10-25T04:33:03.209Z"
+      "updated_at": "2026-12-02T02:25:49.721Z"
     },
     "stepfun-ai/step-3.5-flash": {
       "migration_guide": "Move to XiaomiMiMo/MiMo-V2.6-Flash, which is recommended by DeepInfra.",
@@ -2767,17 +2893,6 @@
       "text_by": "writer",
       "title": "tencent/hy4-preview stops working",
       "updated_at": "2026-11-27T00:50:24.189Z"
-    },
-    "tencent/hy4-preview-2": {
-      "model": "tencent/hy4-preview",
-      "outcome": "fails",
-      "published_at": "2026-11-24T21:49:12.004Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#deepinfra"
-      },
-      "title": "tencent/hy4-preview is deprecated",
-      "updated_at": "2026-11-24T21:49:12.004Z"
     },
     "thinkingmachines/inkling": {
       "migration_guide": "DeepInfra recommends moving to thinkingmachines/Inkling-Small as the replacement.",
@@ -2860,20 +2975,20 @@
       "updated_at": "2026-11-05T06:07:43.121Z"
     },
     "xpuct/deliberate": {
-      "migration_guide": "Move to stabilityai/sdxl-turbo, which is recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.",
       "model": "xpuct/deliberate",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to stabilityai/sdxl-turbo, recommended by DeepInfra.",
-      "shutdown_on": "2024-09-27",
+      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired model xpuct/deliberate on September 27, 2024. Requests using this model stopped working on that day and now fail. Calls to model xpuct/deliberate are affected.",
+      "summary": "DeepInfra retired model xpuct/deliberate on December 1, 2026. Calls to model xpuct/deliberate fail since that day. Requests are no longer served under this identifier.",
       "text_by": "writer",
       "title": "xpuct/deliberate stops working",
-      "updated_at": "2026-10-25T04:33:02.059Z"
+      "updated_at": "2026-12-02T02:25:44.073Z"
     },
     "zai-org/glm-4.5": {
       "migration_guide": "Move to zai-org/GLM-4.6, which is recommended by DeepInfra.",

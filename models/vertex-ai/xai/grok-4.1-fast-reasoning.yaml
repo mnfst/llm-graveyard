@@ -1,8 +1,0 @@
-model: xai/grok-4.1-fast-reasoning
-title: xai/grok-4.1-fast-reasoning is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#google-vertex
-published_at: 2026-10-19T18:50:20.608Z
-updated_at: 2026-10-19T18:50:20.608Z

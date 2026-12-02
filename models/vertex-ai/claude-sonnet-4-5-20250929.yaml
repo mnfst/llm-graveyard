@@ -1,8 +1,0 @@
-model: claude-sonnet-4-5@20250929
-title: claude-sonnet-4-5@20250929 is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#google-vertex
-published_at: 2026-10-19T18:50:20.608Z
-updated_at: 2026-10-19T18:50:20.608Z

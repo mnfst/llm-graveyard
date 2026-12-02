@@ -1,0 +1,8 @@
+model: qwen3-5-plus
+title: qwen3-5-plus is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#empiriolabs
+published_at: 2026-11-30T20:29:10.651Z
+updated_at: 2026-11-30T20:29:10.651Z

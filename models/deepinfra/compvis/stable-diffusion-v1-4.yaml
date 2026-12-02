@@ -1,15 +1,15 @@
 model: compvis/stable-diffusion-v1-4
 title: compvis/stable-diffusion-v1-4 stops working
 outcome: fails
-shutdown_on: 2024-09-27
-replacement: Move to stabilityai/sdxl-turbo, recommended by DeepInfra.
+shutdown_on: 2026-12-01
+replacement: Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.
 summary: >-
-  DeepInfra retired the model compvis/stable-diffusion-v1-4 on September 27, 2024. Requests
-  specifying model compvis/stable-diffusion-v1-4 now fail instead of returning results.
-migration_guide: Switch calls to use stabilityai/sdxl-turbo, which is recommended by DeepInfra.
+  DeepInfra retired the model compvis/stable-diffusion-v1-4 on December 1, 2026. Calls requesting
+  this model fail since that day.
+migration_guide: Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-19T18:49:40.115Z
-updated_at: 2026-10-25T04:33:04.221Z
+updated_at: 2026-12-02T02:25:52.880Z

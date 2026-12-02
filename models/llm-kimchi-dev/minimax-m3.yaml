@@ -1,0 +1,8 @@
+model: minimax-m3
+title: minimax-m3 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#kimchi
+published_at: 2026-12-02T01:26:43.158Z
+updated_at: 2026-12-02T01:26:43.158Z

@@ -1,39 +1,6 @@
 {
   "logo": "aa5b950824ed579065d8b60ca0efc6960d859724f081158f7fb0d09c3b4b723c",
   "models": {
-    "deepseek/deepseek-v3.2-exp": {
-      "model": "deepseek/deepseek-v3.2-exp",
-      "outcome": "fails",
-      "published_at": "2026-10-21T20:25:36.337Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#zenmux"
-      },
-      "title": "deepseek/deepseek-v3.2-exp is deprecated",
-      "updated_at": "2026-10-21T20:25:36.337Z"
-    },
-    "qwen/qwen3-coder-plus": {
-      "model": "qwen/qwen3-coder-plus",
-      "outcome": "fails",
-      "published_at": "2026-10-21T20:25:36.337Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#zenmux"
-      },
-      "title": "qwen/qwen3-coder-plus is deprecated",
-      "updated_at": "2026-10-21T20:25:36.337Z"
-    },
-    "qwen/qwen3-max": {
-      "model": "qwen/qwen3-max",
-      "outcome": "fails",
-      "published_at": "2026-10-21T20:25:36.337Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#zenmux"
-      },
-      "title": "qwen/qwen3-max is deprecated",
-      "updated_at": "2026-10-21T20:25:36.337Z"
-    },
     "volcengine/doubao-seed-1.8": {
       "model": "volcengine/doubao-seed-1.8",
       "outcome": "fails",
@@ -99,28 +66,6 @@
       },
       "title": "volcengine/doubao-seed-code is deprecated",
       "updated_at": "2026-10-19T18:50:24.766Z"
-    },
-    "xiaomi/mimo-v2.5": {
-      "model": "xiaomi/mimo-v2.5",
-      "outcome": "fails",
-      "published_at": "2026-10-21T20:25:36.337Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#zenmux"
-      },
-      "title": "xiaomi/mimo-v2.5 is deprecated",
-      "updated_at": "2026-10-21T20:25:36.337Z"
-    },
-    "xiaomi/mimo-v2.5-pro": {
-      "model": "xiaomi/mimo-v2.5-pro",
-      "outcome": "fails",
-      "published_at": "2026-10-21T20:25:36.337Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#zenmux"
-      },
-      "title": "xiaomi/mimo-v2.5-pro is deprecated",
-      "updated_at": "2026-10-21T20:25:36.337Z"
     }
   },
   "provider": {

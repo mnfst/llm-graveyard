@@ -1,0 +1,7 @@
+name: llm.kimchi.dev
+host: llm.kimchi.dev
+site: https://kimchi.dev
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#kimchi

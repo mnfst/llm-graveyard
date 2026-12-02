@@ -1,0 +1,15 @@
+model: stabilityai/sdxl-turbo
+title: stabilityai/sdxl-turbo stops working
+outcome: fails
+shutdown_on: 2026-12-01
+replacement: Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the stabilityai/sdxl-turbo model on December 1, 2026. Requests to model
+  stabilityai/sdxl-turbo fail since that date.
+migration_guide: Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-01T00:26:14.983Z
+updated_at: 2026-12-01T01:25:33.975Z

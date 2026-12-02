@@ -1,15 +1,15 @@
 model: gryphe/mythomax-l2-13b
 title: gryphe/mythomax-l2-13b stops working
 outcome: fails
-shutdown_on: 2026-10-29
-replacement: Move to Sao10K/L3-8B-Lunaris-v1-Turbo, recommended by DeepInfra.
+shutdown_on: 2026-12-01
+replacement: Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, recommended by DeepInfra.
 summary: >-
-  DeepInfra retired the model gryphe/mythomax-l2-13b on October 29, 2026. Calls to this model fail
-  since that day. Requests that continue targeting this identifier no longer receive responses.
-migration_guide: Move to Sao10K/L3-8B-Lunaris-v1-Turbo, which is recommended by DeepInfra.
+  DeepInfra retired model gryphe/mythomax-l2-13b on December 1, 2026. Any requests sent to model
+  gryphe/mythomax-l2-13b fail since that date.
+migration_guide: Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, which is recommended by DeepInfra.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-22T20:24:15.191Z
-updated_at: 2026-11-04T23:07:40.388Z
+updated_at: 2026-12-02T02:25:54.871Z

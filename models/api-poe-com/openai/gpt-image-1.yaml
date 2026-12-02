@@ -1,0 +1,8 @@
+model: openai/gpt-image-1
+title: openai/gpt-image-1 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#poe
+published_at: 2026-11-30T21:33:11.692Z
+updated_at: 2026-11-30T21:33:11.692Z

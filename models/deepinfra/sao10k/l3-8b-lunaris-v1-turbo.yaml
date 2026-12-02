@@ -1,0 +1,18 @@
+model: sao10k/l3-8b-lunaris-v1-turbo
+title: sao10k/l3-8b-lunaris-v1-turbo stops working
+outcome: fails
+shutdown_on: 2026-12-01
+replacement: Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, recommended by DeepInfra.
+summary: >-
+  DeepInfra retired the model sao10k/l3-8b-lunaris-v1-turbo on December 1, 2026. Calls targeting
+  this model fail starting on that day. Any integrations using this specific model identifier no
+  longer work.
+migration_guide: >-
+  Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, which DeepInfra recommends as the
+  replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-01T00:26:14.983Z
+updated_at: 2026-12-01T01:25:33.909Z

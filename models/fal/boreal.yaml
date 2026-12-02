@@ -1,0 +1,18 @@
+model: Boreal
+title: Boreal stops working
+outcome: fails
+shutdown_on: 2026-11-30
+replacement: Move to MiniMax H3 Max Text to Video.
+summary: >-
+  Fal retired model Boreal on November 30, 2026. Calls to this model fail and API requests no longer
+  work after this shutdown date.
+migration_guide: Move to MiniMax H3 Max Text to Video.
+text_by: writer
+quote: |-
+  Boreal has been removed
+  Stopped on Nov 30, 2026. API requests no longer work. Move to MiniMax H3 Max Text to Video.
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-01T22:29:26.444Z
+updated_at: 2026-12-01T23:25:42.960Z

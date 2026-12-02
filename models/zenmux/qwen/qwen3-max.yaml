@@ -1,8 +1,0 @@
-model: qwen/qwen3-max
-title: qwen/qwen3-max is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#zenmux
-published_at: 2026-10-21T20:25:36.337Z
-updated_at: 2026-10-21T20:25:36.337Z

@@ -1,0 +1,8 @@
+model: codestral-2508
+title: codestral-2508 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#mistral
+published_at: 2026-12-01T01:26:05.358Z
+updated_at: 2026-12-01T01:26:05.358Z

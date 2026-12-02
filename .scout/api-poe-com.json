@@ -1,0 +1,787 @@
+{
+  "logo": "83dce54cd70655bc8b801a62dacb11c21a594e458b298b0589494af8fceb9e03",
+  "models": {
+    "anthropic/claude-haiku-3": {
+      "model": "anthropic/claude-haiku-3",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "anthropic/claude-haiku-3 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "anthropic/claude-haiku-3.5": {
+      "model": "anthropic/claude-haiku-3.5",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "anthropic/claude-haiku-3.5 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "anthropic/claude-opus-4": {
+      "model": "anthropic/claude-opus-4",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "anthropic/claude-opus-4 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "anthropic/claude-opus-4.1": {
+      "model": "anthropic/claude-opus-4.1",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "anthropic/claude-opus-4.1 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "anthropic/claude-sonnet-3.5": {
+      "model": "anthropic/claude-sonnet-3.5",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "anthropic/claude-sonnet-3.5 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "anthropic/claude-sonnet-3.5-june": {
+      "model": "anthropic/claude-sonnet-3.5-june",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "anthropic/claude-sonnet-3.5-june is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "anthropic/claude-sonnet-3.7": {
+      "model": "anthropic/claude-sonnet-3.7",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "anthropic/claude-sonnet-3.7 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "anthropic/claude-sonnet-4": {
+      "model": "anthropic/claude-sonnet-4",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "anthropic/claude-sonnet-4 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "cerebras/llama-3.3-70b-cs": {
+      "model": "cerebras/llama-3.3-70b-cs",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "cerebras/llama-3.3-70b-cs is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "cerebras/qwen3-235b-2507-cs": {
+      "model": "cerebras/qwen3-235b-2507-cs",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "cerebras/qwen3-235b-2507-cs is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "cerebras/qwen3-32b-cs": {
+      "model": "cerebras/qwen3-32b-cs",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "cerebras/qwen3-32b-cs is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "fireworks-ai/kimi-k2.5-fw": {
+      "model": "fireworks-ai/kimi-k2.5-fw",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "fireworks-ai/kimi-k2.5-fw is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/gemini-2.0-flash": {
+      "model": "google/gemini-2.0-flash",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/gemini-2.0-flash is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/gemini-2.0-flash-lite": {
+      "model": "google/gemini-2.0-flash-lite",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/gemini-2.0-flash-lite is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/gemini-2.5-flash": {
+      "model": "google/gemini-2.5-flash",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/gemini-2.5-flash is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/gemini-2.5-flash-lite": {
+      "model": "google/gemini-2.5-flash-lite",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/gemini-2.5-flash-lite is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/gemini-2.5-pro": {
+      "model": "google/gemini-2.5-pro",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/gemini-2.5-pro is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/gemini-3.6-flash": {
+      "model": "google/gemini-3.6-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:33:46.090Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/gemini-3.6-flash is deprecated",
+      "updated_at": "2026-12-01T22:33:46.090Z"
+    },
+    "google/gemini-deep-research": {
+      "model": "google/gemini-deep-research",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/gemini-deep-research is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/imagen-3": {
+      "model": "google/imagen-3",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/imagen-3 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/imagen-3-fast": {
+      "model": "google/imagen-3-fast",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/imagen-3-fast is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/imagen-4-ultra": {
+      "model": "google/imagen-4-ultra",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/imagen-4-ultra is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/nano-banana": {
+      "model": "google/nano-banana",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/nano-banana is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/veo-2": {
+      "model": "google/veo-2",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/veo-2 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/veo-3": {
+      "model": "google/veo-3",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/veo-3 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "google/veo-3-fast": {
+      "model": "google/veo-3-fast",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "google/veo-3-fast is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "novita/glm-4.7": {
+      "model": "novita/glm-4.7",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "novita/glm-4.7 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "novita/kimi-k2-thinking": {
+      "model": "novita/kimi-k2-thinking",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "novita/kimi-k2-thinking is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "novita/kimi-k2.5": {
+      "model": "novita/kimi-k2.5",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "novita/kimi-k2.5 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/chatgpt-4o-latest": {
+      "model": "openai/chatgpt-4o-latest",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/chatgpt-4o-latest is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/dall-e-3": {
+      "model": "openai/dall-e-3",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/dall-e-3 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-3.5-turbo": {
+      "model": "openai/gpt-3.5-turbo",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-3.5-turbo is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-3.5-turbo-instruct": {
+      "model": "openai/gpt-3.5-turbo-instruct",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-3.5-turbo-instruct is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-3.5-turbo-raw": {
+      "model": "openai/gpt-3.5-turbo-raw",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-3.5-turbo-raw is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-4-turbo": {
+      "model": "openai/gpt-4-turbo",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-4-turbo is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-4.1-nano": {
+      "model": "openai/gpt-4.1-nano",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-4.1-nano is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-4o-mini-search": {
+      "model": "openai/gpt-4o-mini-search",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-4o-mini-search is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-4o-search": {
+      "model": "openai/gpt-4o-search",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:33:46.090Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-4o-search is deprecated",
+      "updated_at": "2026-12-01T22:33:46.090Z"
+    },
+    "openai/gpt-5-chat": {
+      "model": "openai/gpt-5-chat",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-5-chat is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-5-codex": {
+      "model": "openai/gpt-5-codex",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-5-codex is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-5.1-codex": {
+      "model": "openai/gpt-5.1-codex",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-5.1-codex is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-5.1-codex-max": {
+      "model": "openai/gpt-5.1-codex-max",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-5.1-codex-max is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-5.1-codex-mini": {
+      "model": "openai/gpt-5.1-codex-mini",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-5.1-codex-mini is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-5.1-instant": {
+      "model": "openai/gpt-5.1-instant",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-5.1-instant is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-5.2-codex": {
+      "model": "openai/gpt-5.2-codex",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-5.2-codex is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-5.2-instant": {
+      "model": "openai/gpt-5.2-instant",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-5.2-instant is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-5.3-instant": {
+      "model": "openai/gpt-5.3-instant",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-5.3-instant is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-image-1": {
+      "model": "openai/gpt-image-1",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-image-1 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/gpt-image-1-mini": {
+      "model": "openai/gpt-image-1-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:33:46.090Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-image-1-mini is deprecated",
+      "updated_at": "2026-12-01T22:33:46.090Z"
+    },
+    "openai/gpt-image-1.5": {
+      "model": "openai/gpt-image-1.5",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:33:46.090Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/gpt-image-1.5 is deprecated",
+      "updated_at": "2026-12-01T22:33:46.090Z"
+    },
+    "openai/o1": {
+      "model": "openai/o1",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/o1 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/o1-pro": {
+      "model": "openai/o1-pro",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/o1-pro is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/o3-deep-research": {
+      "model": "openai/o3-deep-research",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/o3-deep-research is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/o3-mini": {
+      "model": "openai/o3-mini",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/o3-mini is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/o3-mini-high": {
+      "model": "openai/o3-mini-high",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/o3-mini-high is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/o4-mini": {
+      "model": "openai/o4-mini",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/o4-mini is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/o4-mini-deep-research": {
+      "model": "openai/o4-mini-deep-research",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/o4-mini-deep-research is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/sora-2": {
+      "model": "openai/sora-2",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/sora-2 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "openai/sora-2-pro": {
+      "model": "openai/sora-2-pro",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "openai/sora-2-pro is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "runwayml/runway": {
+      "model": "runwayml/runway",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "runwayml/runway is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "runwayml/runway-gen-4-turbo": {
+      "model": "runwayml/runway-gen-4-turbo",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "runwayml/runway-gen-4-turbo is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "trytako/tako": {
+      "model": "trytako/tako",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:33:46.090Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "trytako/tako is deprecated",
+      "updated_at": "2026-12-01T22:33:46.090Z"
+    },
+    "xai/grok-3": {
+      "model": "xai/grok-3",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:33:46.090Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "xai/grok-3 is deprecated",
+      "updated_at": "2026-12-01T22:33:46.090Z"
+    },
+    "xai/grok-3-mini": {
+      "model": "xai/grok-3-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:33:46.090Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "xai/grok-3-mini is deprecated",
+      "updated_at": "2026-12-01T22:33:46.090Z"
+    },
+    "xai/grok-4": {
+      "model": "xai/grok-4",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "xai/grok-4 is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "xai/grok-4-fast-non-reasoning": {
+      "model": "xai/grok-4-fast-non-reasoning",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "xai/grok-4-fast-non-reasoning is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "xai/grok-4-fast-reasoning": {
+      "model": "xai/grok-4-fast-reasoning",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "xai/grok-4-fast-reasoning is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "xai/grok-4.1-fast-non-reasoning": {
+      "model": "xai/grok-4.1-fast-non-reasoning",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "xai/grok-4.1-fast-non-reasoning is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "xai/grok-4.1-fast-reasoning": {
+      "model": "xai/grok-4.1-fast-reasoning",
+      "outcome": "fails",
+      "published_at": "2026-11-30T21:33:11.692Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "xai/grok-4.1-fast-reasoning is deprecated",
+      "updated_at": "2026-11-30T21:33:11.692Z"
+    },
+    "xai/grok-code-fast-1": {
+      "model": "xai/grok-code-fast-1",
+      "outcome": "fails",
+      "published_at": "2026-12-01T22:33:46.090Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      },
+      "title": "xai/grok-code-fast-1 is deprecated",
+      "updated_at": "2026-12-01T22:33:46.090Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.poe.com",
+    "name": "api.poe.com",
+    "site": "https://poe.com",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#poe"
+      }
+    ]
+  }
+}

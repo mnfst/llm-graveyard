@@ -1,8 +1,0 @@
-model: qwen3-vl-30b-a3b
-title: qwen3-vl-30b-a3b is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#alibaba-cn
-published_at: 2026-10-20T19:49:35.431Z
-updated_at: 2026-10-20T19:49:35.431Z

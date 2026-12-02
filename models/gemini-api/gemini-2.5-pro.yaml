@@ -1,23 +1,24 @@
 model: gemini-2.5-pro
-title: gemini-2.5-pro is redirected to a newer model
-outcome: redirected
+title: gemini-2.5-pro stops working
+outcome: fails
 shutdown_on: 2026-12-01
-replacement: Move to gemini-3.8-flash. gemini-2.5-pro, also named, stops working on 2026-12-01.
+replacement: >-
+  Move to gemini-3.8-flash. gemini-2.5-pro, also named, stopped working on 2026-12-01. Effective
+  December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash.),
+  recommended by Google.
 summary: >-
-  On December 1, 2026, the provider will retire model gemini-2.5-pro. API calls targeting model
-  gemini-2.5-pro will not fail; instead, the provider will automatically redirect those requests to
-  gemini-3.8-flash.
-migration_guide: >-
-  Update your requests to target the recommended replacement, gemini-3.8-flash, before
-  gemini-2.5-pro stops working on December 1, 2026.
+  On December 1, 2026, the model gemini-2.5-pro was retired and stopped working. Calls targeting
+  model gemini-2.5-pro fail since that date, and the model is no longer available in Google AI
+  Studio. The endpoint automatically routes API requests to gemini-3.8-flash.
+migration_guide: Move to the recommended replacement gemini-3.8-flash.
 text_by: writer
 quote: >-
   Model: gemini-2.5-pro; Release date: June 17, 2025; Shutdown date: December 1, 2026; Recommended
-  replacement: gemini-3.8-flash (gemini-2.5-pro is no longer available in Google AI Studio;
-  effective December 1, 2026, API requests to gemini-2.5-pro will automatically route to
-  gemini-3.8-flash)
+  replacement: gemini-3.8-flash (gemini-2.5-pro is deprecated and is no longer available in Google
+  AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to
+  gemini-3.8-flash.)
 source:
   kind: model_deprecations
   url: https://ai.google.dev/gemini-api/docs/deprecations
 published_at: 2026-11-04T09:04:40.047Z
-updated_at: 2026-11-04T10:01:53.289Z
+updated_at: 2026-12-02T07:25:42.115Z

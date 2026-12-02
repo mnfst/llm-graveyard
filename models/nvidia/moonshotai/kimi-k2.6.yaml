@@ -1,8 +1,0 @@
-model: moonshotai/kimi-k2.6
-title: moonshotai/kimi-k2.6 is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#nvidia
-published_at: 2026-10-19T18:49:58.533Z
-updated_at: 2026-10-19T18:49:58.533Z

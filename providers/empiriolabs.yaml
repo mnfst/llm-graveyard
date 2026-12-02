@@ -1,0 +1,7 @@
+name: Empiriolabs
+host: api.empiriolabs.ai
+site: https://empiriolabs.ai
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#empiriolabs

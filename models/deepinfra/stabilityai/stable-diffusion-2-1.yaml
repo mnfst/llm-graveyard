@@ -1,16 +1,15 @@
 model: stabilityai/stable-diffusion-2-1
 title: stabilityai/stable-diffusion-2-1 stops working
 outcome: fails
-shutdown_on: 2024-09-27
-replacement: Move to stabilityai/sdxl-turbo, recommended by DeepInfra.
+shutdown_on: 2026-12-01
+replacement: Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.
 summary: >-
-  On September 27, 2024, DeepInfra retired model stabilityai/stable-diffusion-2-1. Requests
-  targeting this model fail after this date. This change affects all calls specifying model
-  stabilityai/stable-diffusion-2-1 on api.deepinfra.com.
-migration_guide: DeepInfra recommends moving to stabilityai/sdxl-turbo as a replacement.
+  DeepInfra retired model stabilityai/stable-diffusion-2-1 on December 1, 2026. Calls targeting this
+  model fail since that date.
+migration_guide: Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-19T18:49:40.115Z
-updated_at: 2026-10-25T04:33:03.209Z
+updated_at: 2026-12-02T02:25:49.721Z

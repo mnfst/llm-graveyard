@@ -1,8 +1,0 @@
-model: deepseek-r1-distill-qwen-14b
-title: deepseek-r1-distill-qwen-14b is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#alibaba-cn
-published_at: 2026-10-20T19:49:35.431Z
-updated_at: 2026-10-20T19:49:35.431Z

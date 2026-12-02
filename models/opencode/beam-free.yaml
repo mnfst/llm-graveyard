@@ -1,0 +1,8 @@
+model: beam-free
+title: beam-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-12-02T03:26:23.087Z
+updated_at: 2026-12-02T03:26:23.087Z

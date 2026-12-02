@@ -1,8 +1,0 @@
-model: openai/gpt-oss-120b
-title: openai/gpt-oss-120b is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#orcarouter
-published_at: 2026-10-26T16:26:49.546Z
-updated_at: 2026-10-26T16:26:49.546Z

@@ -1,0 +1,8 @@
+model: qwen3-5-397b-a17b
+title: qwen3-5-397b-a17b is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#empiriolabs
+published_at: 2026-11-30T20:29:10.651Z
+updated_at: 2026-11-30T20:29:10.651Z

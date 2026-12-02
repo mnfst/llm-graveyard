@@ -2,12 +2,12 @@ model: grok-4-fast-reasoning
 title: grok-4-fast-reasoning is redirected to a newer model
 outcome: redirected
 shutdown_on: 2026-05-15
-replacement: Move to grok-4.3 with low reasoning effort, recommended by xAI.
+replacement: Move to grok-4.3 with low reasoning effort.
 summary: >-
-  Calls to model grok-4-fast-reasoning are redirected starting May 15, 2026. After that date, the
-  provider answers these requests using grok-4.3 with low reasoning effort instead of the original
-  model.
-migration_guide: Move to grok-4.3 with low reasoning effort as recommended by xAI.
+  On May 15, 2026, the model grok-4-fast-reasoning was retired. Calls specifying model
+  grok-4-fast-reasoning are redirected to a newer model rather than failing. The provider answers
+  these requests using grok-4.3 with low reasoning effort.
+migration_guide: Move to grok-4.3 with low reasoning effort.
 text_by: writer
 quote: >-
   Model being retired: grok-4-fast-reasoning; Redirect target after May 15: grok-4.3 with low
@@ -16,4 +16,4 @@ source:
   kind: model_index
   url: https://docs.x.ai/llms.txt#model-retirement
 published_at: 2026-10-14T20:16:06.372Z
-updated_at: 2026-11-06T07:50:08.519Z
+updated_at: 2026-12-01T03:25:33.786Z

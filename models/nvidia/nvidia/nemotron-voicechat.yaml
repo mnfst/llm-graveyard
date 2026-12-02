@@ -1,8 +1,0 @@
-model: nvidia/nemotron-voicechat
-title: nvidia/nemotron-voicechat is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#nvidia
-published_at: 2026-11-25T20:49:29.243Z
-updated_at: 2026-11-25T20:49:29.243Z

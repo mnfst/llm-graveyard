@@ -1,8 +1,0 @@
-model: glm-4.7
-title: glm-4.7 is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#alibaba-coding-plan-cn
-published_at: 2026-10-20T19:50:42.329Z
-updated_at: 2026-10-20T19:50:42.329Z
