@@ -1,0 +1,49 @@
+name: README countdown
+
+# The README's board counts days, so it moves every day even when no file
+# does: rewrite it every morning (after the scout's import) and whenever the
+# catalogue changes on main, then commit it when it reads differently.
+
+on:
+  schedule:
+    - cron: "40 6 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "models/**"
+      - "providers/**"
+      - "intros/**"
+      - "catalog.config.yaml"
+      - "src/readme/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme
+  cancel-in-progress: false
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - run: npm ci
+      - run: npm run readme
+
+      - name: Commit the README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet && exit 0
+          git commit -m "docs: countdown as of $(date -u +%F)"
+          git pull --rebase origin main
+          git push
