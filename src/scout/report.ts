@@ -21,7 +21,7 @@ export function countsOf(result: ImportResult): Counts {
   ).length;
   return {
     providers: [...result.providers.values()].filter((actions) =>
-      actions.some((a) => a.kind !== "stays_deleted"),
+      actions.some((a) => a.kind !== "stays_deleted" && a.kind !== "retired"),
     ).length,
     added: of("added"),
     updated: of("updated"),

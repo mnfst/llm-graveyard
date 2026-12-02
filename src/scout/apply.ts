@@ -136,6 +136,7 @@ function planAll(
   scouts: Map<string, ScoutProvider>,
   excluded: readonly string[],
   rejected: Rejected[],
+  today: string,
 ) {
   const known = listFiles(join(root, DIRS.scout), ".json")
     .filter((f) => !f.startsWith("_"))
@@ -152,6 +153,7 @@ function planAll(
       ours,
       theirs,
       rejected: new Set([...broken, ...bad]),
+      today,
     });
     const why = excluded.includes(provider)
       ? null
@@ -209,6 +211,8 @@ function writePlanned(root: string, p: Planned): void {
 export interface ImportOptions {
   allowRemovals?: boolean;
   dryRun?: boolean;
+  /** The import's day, YYYY-MM-DD (UTC); today when not given. */
+  today?: string;
 }
 
 /** Runs an import of `snapshot` into the catalogue at `root`. Throws ImportRefused before writing anything. */
@@ -221,7 +225,8 @@ export function importSnapshot(
   const rejected: Rejected[] = [];
   const scouts = scoutProviders(snapshot, config.exclude_providers);
   if (!scouts.size) throw new ImportRefused(["the snapshot holds no model retirement at all"]);
-  const { planned, refusals } = planAll(root, scouts, config.exclude_providers, rejected);
+  const today = options.today ?? new Date().toISOString().slice(0, 10);
+  const { planned, refusals } = planAll(root, scouts, config.exclude_providers, rejected, today);
   if (refusals.length && !options.allowRemovals) throw new ImportRefused(refusals);
   if (!options.dryRun) {
     for (const p of planned) writePlanned(root, p);

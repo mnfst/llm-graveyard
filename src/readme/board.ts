@@ -14,6 +14,8 @@ export const RETIRED_DAYS = 30;
 export interface BoardModel {
   id: string;
   url: string;
+  /** The provider's replacement sentence, whole. */
+  replacement: string | null;
 }
 
 export interface BoardRow {
@@ -40,6 +42,8 @@ export interface ProviderLine {
 }
 
 export interface Board {
+  /** The site's address, without a trailing slash. */
+  site: string;
   today: string;
   imminentDays: number;
   totals: { tracked: number; scheduled: number; soon: number; retired: number; providers: number };
@@ -65,7 +69,11 @@ function rowsOf(models: Dated[], catalog: Catalog, site: string): BoardRow[] {
   for (const m of models) {
     const instead = shortReplacement(m.entry.replacement);
     const key = [m.provider, m.day, m.entry.outcome, instead].join("\n");
-    const model = { id: m.entry.model, url: `${site}${pagePath(m.provider, m.slug)}` };
+    const model = {
+      id: m.entry.model,
+      url: `${site}${pagePath(m.provider, m.slug)}`,
+      replacement: m.entry.replacement ?? null,
+    };
     const row = rows.get(key);
     if (row) row.models.push(model);
     else
@@ -137,6 +145,7 @@ export function boardOf(catalog: Catalog, today: string): Board {
   const upcoming = dated.filter((m) => m.days >= 0);
   const pick = (keep: (m: Dated) => boolean) => rowsOf(dated.filter(keep), catalog, site);
   return {
+    site,
     today,
     imminentDays: soonDays,
     totals: {
