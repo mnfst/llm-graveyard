@@ -12,9 +12,9 @@
 <!-- prettier-ignore-start -->
 
 <p align="center">
-	<img alt="next 30 days: 62 shutdowns" src="https://img.shields.io/badge/next%2030%20days-62%20shutdowns-d73a49?style=flat-square">
-	<img alt="scheduled: 601 models" src="https://img.shields.io/badge/scheduled-601%20models-fb8c00?style=flat-square">
-	<img alt="already retired: 1,450" src="https://img.shields.io/badge/already%20retired-1%2C450-6a737d?style=flat-square">
+	<img alt="next 30 days: 70 shutdowns" src="https://img.shields.io/badge/next%2030%20days-70%20shutdowns-d73a49?style=flat-square">
+	<img alt="scheduled: 613 models" src="https://img.shields.io/badge/scheduled-613%20models-fb8c00?style=flat-square">
+	<img alt="already retired: 1,457" src="https://img.shields.io/badge/already%20retired-1%2C457-6a737d?style=flat-square">
 	<img alt="providers: 60" src="https://img.shields.io/badge/providers-60-0366d6?style=flat-square">
 	<img alt="updated: 2026-12-02" src="https://img.shields.io/badge/updated-2026--12--02-2ea44f?style=flat-square">
 </p>
@@ -26,19 +26,20 @@
 | 🔴 **Dec 3** · tomorrow | [Gemini API](https://manifest.build/models/gemini-api/) | [`gemini-omni-1.1-flash`](https://manifest.build/models/gemini-api/gemini-omni-1.1-flash/) | ❌ fails | `gemini-omni-1.2-flash` |
 | 🟠 **Dec 11** · in 9 days | [OpenAI](https://manifest.build/models/openai/) | [`gpt-5-mini`](https://manifest.build/models/openai/gpt-5-mini/), [`gpt-5-mini-2025-08-07`](https://manifest.build/models/openai/gpt-5-mini-2025-08-07/) | ❌ fails | `gpt-6.1-terra` |
 | 🟠 **Dec 11** · in 9 days | [OpenAI](https://manifest.build/models/openai/) | [`gpt-5-nano`](https://manifest.build/models/openai/gpt-5-nano/), [`gpt-5-nano-2025-08-07`](https://manifest.build/models/openai/gpt-5-nano-2025-08-07/) | ❌ fails | `gpt-6-luna` |
-| 🟠 **Dec 11** · in 9 days | [OpenAI](https://manifest.build/models/openai/) | [`o3`](https://manifest.build/models/openai/o3/), [`gpt-5`](https://manifest.build/models/openai/gpt-5/), [`o3-2025-04-16`](https://manifest.build/models/openai/o3-2025-04-16/), [+1 more](https://manifest.build/models/openai/) | ❌ fails | `gpt-6.1-sol` |
-| 🟠 **Dec 11** · in 9 days | [OpenAI](https://manifest.build/models/openai/) | [`o3-pro`](https://manifest.build/models/openai/o3-pro/), [`gpt-5-pro`](https://manifest.build/models/openai/gpt-5-pro/), [`o3-pro-2025-06-10`](https://manifest.build/models/openai/o3-pro-2025-06-10/), [+1 more](https://manifest.build/models/openai/) | ❌ fails | gpt-6.1-sol (reasoning.mode: pro) in the Responses API |
+| 🟠 **Dec 11** · in 9 days | [OpenAI](https://manifest.build/models/openai/) | [`o3`](https://manifest.build/models/openai/o3/), [`gpt-5`](https://manifest.build/models/openai/gpt-5/), [`o3-2025-04-16`](https://manifest.build/models/openai/o3-2025-04-16/), [+1 more](https://manifest.build/models/openai/) | ❌ fails | `gpt-6.2-sol` |
+| 🟠 **Dec 11** · in 9 days | [OpenAI](https://manifest.build/models/openai/) | [`o3-pro`](https://manifest.build/models/openai/o3-pro/), [`gpt-5-pro`](https://manifest.build/models/openai/gpt-5-pro/), [`o3-pro-2025-06-10`](https://manifest.build/models/openai/o3-pro-2025-06-10/), [+1 more](https://manifest.build/models/openai/) | ❌ fails | gpt-6.2-sol (reasoning.mode: pro) in the Responses API |
 | 🟠 **Dec 13** · in 11 days | [Vertex AI](https://manifest.build/models/vertex-ai/) | [`gemini-live-2.5-flash-native-audio`](https://manifest.build/models/vertex-ai/gemini-live-2.5-flash-native-audio/) | ❌ fails | `gemini-3.8-live` |
 | 🟠 **Dec 18** · in 16 days | [Gemini API](https://manifest.build/models/gemini-api/) | [`gemini-2.5-pro-preview-tts`](https://manifest.build/models/gemini-api/gemini-2.5-pro-preview-tts/), [`gemini-2.5-flash-preview-tts`](https://manifest.build/models/gemini-api/gemini-2.5-flash-preview-tts/), [`gemini-3.1-flash-tts-preview`](https://manifest.build/models/gemini-api/gemini-3.1-flash-tts-preview/) | ❌ fails | `gemini-3.8-flash-tts` or `gemini-3.8-flash-lite-tts` |
 
 <details>
-<summary><b>On gateways and inference platforms: 45 more models</b></summary>
+<summary><b>On gateways and inference platforms: 53 more models</b></summary>
 
 | When | Provider | Model | After that | Use instead |
 | :-- | :-- | :-- | :-- | :-- |
 | 🔴 **Dec 2** · today | [Lovable AI Gateway](https://manifest.build/models/lovable-ai-gateway/) | [`anthropic/claude-haiku-4-5`](https://manifest.build/models/lovable-ai-gateway/anthropic/claude-haiku-4-5/) | ❌ fails | another model it lists |
 | 🔴 **Dec 3** · tomorrow | [Azure AI Foundry](https://manifest.build/models/azure-ai-foundry/) | [`deepseek-v4-flash-0731`](https://manifest.build/models/azure-ai-foundry/deepseek-v4-flash-0731/) | ❌ fails | — |
 | 🔴 **Dec 3** · tomorrow | [DeepInfra](https://manifest.build/models/deepinfra/) | [`ibm-granite/granite-4.2-8b`](https://manifest.build/models/deepinfra/ibm-granite/granite-4.2-8b/) | ❌ fails | `Qwen/Qwen3.5-9B` |
+| 🔴 **Dec 3** · tomorrow | [OpenRouter](https://manifest.build/models/openrouter/) | [`upstage/solar-mini4`](https://manifest.build/models/openrouter/upstage/solar-mini4/), [`upstage/solar-mini4-20260922`](https://manifest.build/models/openrouter/upstage/solar-mini4-20260922/) | ❌ fails | another model it lists |
 | 🔴 **Dec 4** · in 2 days | [Azure AI Foundry](https://manifest.build/models/azure-ai-foundry/) | [`mai-transcribe-2-streaming`](https://manifest.build/models/azure-ai-foundry/mai-transcribe-2-streaming/) | ❌ fails | — |
 | 🔴 **Dec 6** · in 4 days | [Novita AI](https://manifest.build/models/novita-ai/) | [`tencent/hy4-preview`](https://manifest.build/models/novita-ai/tencent/hy4-preview/) | ❌ fails | `tencent/hy4` |
 | 🔴 **Dec 9** · in 7 days | [Azure AI Foundry](https://manifest.build/models/azure-ai-foundry/) | [`ministral-3b`](https://manifest.build/models/azure-ai-foundry/ministral-3b/) | ❌ fails | `ministral-ministral-4b-instruct` |
@@ -54,9 +55,12 @@
 | 🟠 **Dec 11** · in 9 days | [Lovable AI Gateway](https://manifest.build/models/lovable-ai-gateway/) | [`openai/gpt-5`](https://manifest.build/models/lovable-ai-gateway/openai/gpt-5/), [`openai/gpt-5-mini`](https://manifest.build/models/lovable-ai-gateway/openai/gpt-5-mini/), [`openai/gpt-5-nano`](https://manifest.build/models/lovable-ai-gateway/openai/gpt-5-nano/) | 🔀 redirected | another model it lists |
 | 🟠 **Dec 11** · in 9 days | [OpenRouter](https://manifest.build/models/openrouter/) | [`openai/o3`](https://manifest.build/models/openrouter/openai/o3/), [`openai/gpt-5`](https://manifest.build/models/openrouter/openai/gpt-5/), [`openai/o3-pro`](https://manifest.build/models/openrouter/openai/o3-pro/), [+15 more](https://manifest.build/models/openrouter/) | ❌ fails | another model it lists |
 | 🟠 **Dec 15** · in 13 days | [Azure AI Foundry](https://manifest.build/models/azure-ai-foundry/) | [`tts-hd`](https://manifest.build/models/azure-ai-foundry/tts-hd/), [`cohere-parse-v5`](https://manifest.build/models/azure-ai-foundry/cohere-parse-v5/), [`deepseek-v4.1-flash`](https://manifest.build/models/azure-ai-foundry/deepseek-v4.1-flash/), [+1 more](https://manifest.build/models/azure-ai-foundry/) | ❌ fails | — |
+| 🟠 **Dec 15** · in 13 days | [DeepInfra](https://manifest.build/models/deepinfra/) | [`inworld-ai/realtime-tts-1.5-max`](https://manifest.build/models/deepinfra/inworld-ai/realtime-tts-1.5-max/), [`inworld-ai/realtime-tts-1.5-mini`](https://manifest.build/models/deepinfra/inworld-ai/realtime-tts-1.5-mini/) | ❌ fails | `inworld-ai/realtime-tts-2` |
 | 🟠 **Dec 24** · in 22 days | [Nebius](https://manifest.build/models/nebius/) | [`nvidia/nemotron-3-super-120b-a12b`](https://manifest.build/models/nebius/nvidia/nemotron-3-super-120b-a12b/) | ❌ fails | `nvidia/Nemotron-3.5-Super-VL` |
 | 🟠 **Dec 24** · in 22 days | [Nebius](https://manifest.build/models/nebius/) | [`nvidia/nvidia-nemotron-3-nano-30b-a3b`](https://manifest.build/models/nebius/nvidia/nvidia-nemotron-3-nano-30b-a3b/) | ❌ fails | `nvidia/Nemotron-3_5-Lightning` |
-| 🟠 **Dec 31** · in 29 days | [OpenRouter](https://manifest.build/models/openrouter/) | [`z-ai/glm-4.5`](https://manifest.build/models/openrouter/z-ai/glm-4.5/), [`z-ai/glm-4.5v`](https://manifest.build/models/openrouter/z-ai/glm-4.5v/) | ❌ fails | another model it lists |
+| 🟠 **Dec 27** · in 25 days | [Fal](https://manifest.build/models/fal/) | [`Decart`](https://manifest.build/models/fal/decart/) | ❌ fails | another |
+| 🟠 **Dec 31** · in 29 days | [DeepInfra](https://manifest.build/models/deepinfra/) | [`microsoft/phi-4`](https://manifest.build/models/deepinfra/microsoft/phi-4/) | ❌ fails | `google/gemma-4-26B-A4B-it` |
+| 🟠 **Dec 31** · in 29 days | [OpenRouter](https://manifest.build/models/openrouter/) | [`z-ai/glm-4.5`](https://manifest.build/models/openrouter/z-ai/glm-4.5/), [`z-ai/glm-4.5v`](https://manifest.build/models/openrouter/z-ai/glm-4.5v/), [`microsoft/phi-4`](https://manifest.build/models/openrouter/microsoft/phi-4/), [+1 more](https://manifest.build/models/openrouter/) | ❌ fails | another model it lists |
 
 </details>
 
@@ -134,7 +138,7 @@ https://raw.githubusercontent.com/mnfst/model-deprecations/dist/shutdowns.ics
 
 | When | Provider | Model | After that | Use instead |
 | :-- | :-- | :-- | :-- | :-- |
-| 🟡 **Apr 1, 2027** · in 120 days | [OpenAI](https://manifest.build/models/openai/) | [`gpt-5.1`](https://manifest.build/models/openai/gpt-5.1/), [`gpt-5.3-codex`](https://manifest.build/models/openai/gpt-5.3-codex/), [`gpt-5.1-2025-11-13`](https://manifest.build/models/openai/gpt-5.1-2025-11-13/) | ❌ fails | `gpt-6-sol` |
+| 🟡 **Apr 1, 2027** · in 120 days | [OpenAI](https://manifest.build/models/openai/) | [`gpt-5.1`](https://manifest.build/models/openai/gpt-5.1/), [`gpt-5.3-codex`](https://manifest.build/models/openai/gpt-5.3-codex/), [`gpt-5.1-2025-11-13`](https://manifest.build/models/openai/gpt-5.1-2025-11-13/) | ❌ fails | `gpt-6.2-sol` |
 | 🟡 **Apr 1, 2027** · in 120 days | [OpenAI](https://manifest.build/models/openai/) | [`gpt-5.4-nano`](https://manifest.build/models/openai/gpt-5.4-nano/), [`gpt-5.4-nano-2026-03-17`](https://manifest.build/models/openai/gpt-5.4-nano-2026-03-17/) | ❌ fails | `gpt-6-luna` |
 | 🟡 **Apr 1, 2027** · in 120 days | [Vertex AI](https://manifest.build/models/vertex-ai/) | [`text-embedding-004`](https://manifest.build/models/vertex-ai/text-embedding-004/), [`text-embedding-005`](https://manifest.build/models/vertex-ai/text-embedding-005/), [`text-multilingual-embedding-002`](https://manifest.build/models/vertex-ai/text-multilingual-embedding-002/) | ❌ fails | — |
 | 🟡 **Apr 8, 2027** · in 127 days | [Amazon Bedrock](https://manifest.build/models/amazon-bedrock/) | [`anthropic.claude-sonnet-4-5-20250929-v1:0`](https://manifest.build/models/amazon-bedrock/anthropic.claude-sonnet-4-5-20250929-v1-0/), +8 regional | ❌ fails | — |
@@ -160,8 +164,8 @@ https://raw.githubusercontent.com/mnfst/model-deprecations/dist/shutdowns.ics
 | Retired | Provider | Model | Now | Use instead |
 | :-- | :-- | :-- | :-- | :-- |
 | **Dec 1** · yesterday | [OpenAI](https://manifest.build/models/openai/) | [`gpt-image-1.5`](https://manifest.build/models/openai/gpt-image-1.5/), [`gpt-image-1-mini`](https://manifest.build/models/openai/gpt-image-1-mini/), [`chatgpt-image-latest`](https://manifest.build/models/openai/chatgpt-image-latest/), [+1 more](https://manifest.build/models/openai/) | ❌ fails | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` |
-| **Dec 1** · yesterday | [Gemini API](https://manifest.build/models/gemini-api/) | [`gemini-2.5-pro`](https://manifest.build/models/gemini-api/gemini-2.5-pro/) | 🔀 redirected | `gemini-3.8-flash` |
-| **Dec 1** · yesterday | [Gemini API](https://manifest.build/models/gemini-api/) | [`gemini-2.5-flash`](https://manifest.build/models/gemini-api/gemini-2.5-flash/) | 🔀 redirected | `gemini-3.5-flash-lite` |
+| **Dec 1** · yesterday | [Gemini API](https://manifest.build/models/gemini-api/) | [`gemini-2.5-pro`](https://manifest.build/models/gemini-api/gemini-2.5-pro/) | ❌ fails | `gemini-3.8-flash` |
+| **Dec 1** · yesterday | [Gemini API](https://manifest.build/models/gemini-api/) | [`gemini-2.5-flash`](https://manifest.build/models/gemini-api/gemini-2.5-flash/) | ❌ fails | `gemini-3.5-flash-lite` |
 | **Nov 30** · 2 days ago | [Vertex AI](https://manifest.build/models/vertex-ai/) | [`claude-sonnet-4-5`](https://manifest.build/models/vertex-ai/claude-sonnet-4-5/) | ❌ fails | — |
 | **Nov 30** · 2 days ago | [Anthropic](https://manifest.build/models/anthropic/) | [`claude-sonnet-4-5`](https://manifest.build/models/anthropic/claude-sonnet-4-5/), [`claude-sonnet-4-5-0`](https://manifest.build/models/anthropic/claude-sonnet-4-5-0/), [`claude-sonnet-4-5-latest`](https://manifest.build/models/anthropic/claude-sonnet-4-5-latest/), [+1 more](https://manifest.build/models/anthropic/) | ❌ fails | `claude-sonnet-5-5` |
 | **Nov 30** · 2 days ago | [Amazon Bedrock](https://manifest.build/models/amazon-bedrock/) | [`twelvelabs.marengo-embed-2-7-v1:0`](https://manifest.build/models/amazon-bedrock/twelvelabs.marengo-embed-2-7-v1-0/), +8 regional | ❌ fails | — |
@@ -173,15 +177,16 @@ https://raw.githubusercontent.com/mnfst/model-deprecations/dist/shutdowns.ics
 
 | Provider | Next 30 days | Scheduled | Next shutdown | How much notice they give |
 | :-- | --: | --: | :-- | :-- |
-| [OpenRouter](https://manifest.build/models/openrouter/) | 20 | 22 | Dec 11 | — |
-| [OpenAI](https://manifest.build/models/openai/) | 12 | 52 | Dec 11 | OpenAI gives at least 6 months' notice before it shuts down a generally available model. |
+| [OpenRouter](https://manifest.build/models/openrouter/) | 24 | 26 | Dec 3 | — |
+| [OpenAI](https://manifest.build/models/openai/) | 12 | 54 | Dec 11 | OpenAI gives at least 6 months' notice before it shuts down a generally available model. |
 | [Together AI](https://manifest.build/models/together-ai/) | 9 | 9 | Dec 9 | — |
 | [Azure AI Foundry](https://manifest.build/models/azure-ai-foundry/) | 8 | 128 | Dec 3 | — |
 | [Lovable AI Gateway](https://manifest.build/models/lovable-ai-gateway/) | 4 | 10 | Dec 2 | — |
 | [Gemini API](https://manifest.build/models/gemini-api/) | 4 | 8 | Dec 3 | Google lists each Gemini model's earliest shutdown day and gives the exact day ahead. |
+| [DeepInfra](https://manifest.build/models/deepinfra/) | 4 | 4 | Dec 3 | — |
 | [Nebius](https://manifest.build/models/nebius/) | 2 | 2 | Dec 24 | — |
 | [Vertex AI](https://manifest.build/models/vertex-ai/) | 1 | 8 | Dec 13 | Google posts Vertex AI retirement dates at least 45 days ahead, never moving them earlier. |
-| [DeepInfra](https://manifest.build/models/deepinfra/) | 1 | 1 | Dec 3 | — |
+| [Fal](https://manifest.build/models/fal/) | 1 | 3 | Dec 27 | — |
 | [Novita AI](https://manifest.build/models/novita-ai/) | 1 | 1 | Dec 6 | — |
 | [Amazon Bedrock](https://manifest.build/models/amazon-bedrock/) | — | 333 | Jan 8, 2027 | Amazon Bedrock gives 6 months' or 45 days' notice before a model reaches end of life. |
 | [OVHcloud AI Endpoints](https://manifest.build/models/ovhcloud-ai-endpoints/) | — | 10 | Jan 21, 2027 | — |
