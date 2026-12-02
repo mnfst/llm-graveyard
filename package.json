@@ -19,6 +19,7 @@
   "scripts": {
     "build": "tsx src/build/build.ts",
     "validate": "tsx src/data/validate.ts",
+    "readme": "tsx src/readme/generate.ts",
     "scout:import": "tsx src/scout/import.ts",
     "guard:data": "tsx src/data/guard.ts",
     "typecheck": "tsc --noEmit",

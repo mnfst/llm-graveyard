@@ -1,12 +1,14 @@
 // npm run build [-- --root dir] [--out dir]
 // Checks the catalogue and writes what others read: dist/snapshot.json (the
-// websites), dist/catalog.json (programs), dist/schema.json (editors) and
-// dist/redirects.json (the old domain's Worker).
+// websites), dist/catalog.json (programs), dist/schema.json (editors),
+// dist/redirects.json (the old domain's Worker) and dist/shutdowns.ics
+// (calendars).
 import { join, resolve } from "node:path";
 import { zodToJsonSchema } from "zod-to-json-schema";
 import { META_FILE, MOVED_FILE, readJson, write } from "../data/files.js";
 import { type Catalog, CatalogError, loadCatalog } from "../data/load.js";
 import { ModelEntry, ProviderEntry } from "../schema/model.js";
+import { calendarOf } from "./calendar.js";
 import { catalogOf } from "./catalog.js";
 import { type Move, pagePath, snapshotOf } from "./snapshot.js";
 import { settleMap } from "../redirects/settle.js";
@@ -46,6 +48,7 @@ export function build(root: string, out: string, now = new Date()) {
   write(join(out, "snapshot.json"), `${JSON.stringify(snapshot)}\n`);
   write(join(out, "catalog.json"), `${JSON.stringify(small)}\n`);
   write(join(out, "schema.json"), `${JSON.stringify(schemas(), null, 2)}\n`);
+  write(join(out, "shutdowns.ics"), calendarOf(catalog, generatedAt));
   write(
     join(out, "redirects.json"),
     `${JSON.stringify(redirectsOf(root, catalog, snapshot.moved))}\n`,

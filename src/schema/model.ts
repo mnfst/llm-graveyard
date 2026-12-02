@@ -139,6 +139,12 @@ export const CatalogConfig = z
     imminent_days: z.number().int().min(1).max(365),
     /** Providers of the scout that are not AI model providers: never imported. */
     exclude_providers: z.array(z.string().regex(PROVIDER_SLUG)).default([]),
+    /**
+     * Providers whose shutdowns lead the README, in its main tables: the labs
+     * that make the models and the clouds most people call them on. Gateways
+     * and resellers, which repeat those same models, go in a folded section.
+     */
+    featured_providers: z.array(z.string().regex(PROVIDER_SLUG)).default([]),
   })
   .strict();
 export type CatalogConfig = z.infer<typeof CatalogConfig>;

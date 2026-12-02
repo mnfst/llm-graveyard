@@ -27,6 +27,10 @@ describe("the catalogue", () => {
     for (const p of catalog.config.exclude_providers) expect(catalog.providers.has(p)).toBe(false);
   });
 
+  it("features only providers it has", () => {
+    for (const p of catalog.config.featured_providers) expect(catalog.providers.has(p)).toBe(true);
+  });
+
   it("gives every alias to one provider only", () => {
     const owners = new Map<string, string>();
     for (const p of catalog.providers.values()) {
