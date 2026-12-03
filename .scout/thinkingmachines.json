@@ -1,0 +1,105 @@
+{
+  "logo": null,
+  "models": {
+    "nvidia/nvidia-nemotron-3-ultra-550b-a55b-bf16": {
+      "model": "nvidia/nvidia-nemotron-3-ultra-550b-a55b-bf16",
+      "outcome": "fails",
+      "published_at": "2026-12-02T12:27:55.074Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#thinkingmachines"
+      },
+      "title": "nvidia/nvidia-nemotron-3-ultra-550b-a55b-bf16 is deprecated",
+      "updated_at": "2026-12-02T12:27:55.074Z"
+    },
+    "nvidia/nvidia-nemotron-3-ultra-550b-a55b-bf16-peft-262144": {
+      "model": "nvidia/nvidia-nemotron-3-ultra-550b-a55b-bf16:peft:262144",
+      "outcome": "fails",
+      "published_at": "2026-12-02T12:27:55.074Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#thinkingmachines"
+      },
+      "title": "nvidia/nvidia-nemotron-3-ultra-550b-a55b-bf16:peft:262144 is deprecated",
+      "updated_at": "2026-12-02T12:27:55.074Z"
+    },
+    "openai/gpt-oss-20b": {
+      "model": "openai/gpt-oss-20b",
+      "outcome": "fails",
+      "published_at": "2026-12-02T12:27:55.074Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#thinkingmachines"
+      },
+      "title": "openai/gpt-oss-20b is deprecated",
+      "updated_at": "2026-12-02T12:27:55.074Z"
+    },
+    "qwen/qwen3-8b": {
+      "model": "qwen/qwen3-8b",
+      "outcome": "fails",
+      "published_at": "2026-12-02T12:27:55.074Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#thinkingmachines"
+      },
+      "title": "qwen/qwen3-8b is deprecated",
+      "updated_at": "2026-12-02T12:27:55.074Z"
+    },
+    "qwen/qwen3.5-35b-a3b-base": {
+      "model": "qwen/qwen3.5-35b-a3b-base",
+      "outcome": "fails",
+      "published_at": "2026-12-02T12:27:55.074Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#thinkingmachines"
+      },
+      "title": "qwen/qwen3.5-35b-a3b-base is deprecated",
+      "updated_at": "2026-12-02T12:27:55.074Z"
+    },
+    "qwen/qwen3.5-9b-base": {
+      "model": "qwen/qwen3.5-9b-base",
+      "outcome": "fails",
+      "published_at": "2026-12-02T12:27:55.074Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#thinkingmachines"
+      },
+      "title": "qwen/qwen3.5-9b-base is deprecated",
+      "updated_at": "2026-12-02T12:27:55.074Z"
+    },
+    "thinkingmachines/inkling": {
+      "model": "thinkingmachines/inkling",
+      "outcome": "fails",
+      "published_at": "2026-12-02T12:27:55.074Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#thinkingmachines"
+      },
+      "title": "thinkingmachines/inkling is deprecated",
+      "updated_at": "2026-12-02T12:27:55.074Z"
+    },
+    "thinkingmachines/inkling-peft-262144": {
+      "model": "thinkingmachines/inkling:peft:262144",
+      "outcome": "fails",
+      "published_at": "2026-12-02T12:27:55.074Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#thinkingmachines"
+      },
+      "title": "thinkingmachines/inkling:peft:262144 is deprecated",
+      "updated_at": "2026-12-02T12:27:55.074Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "tinker.thinkingmachines.dev",
+    "name": "Thinkingmachines",
+    "site": "https://thinkingmachines.dev",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#thinkingmachines"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+name: Thinkingmachines
+host: tinker.thinkingmachines.dev
+site: https://thinkingmachines.dev
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#thinkingmachines

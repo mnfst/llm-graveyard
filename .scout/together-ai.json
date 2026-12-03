@@ -313,6 +313,19 @@
       "title": "black-forest-labs/flux.1-schnell-free stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "canopylabs/orpheus-3b-0.1-ft": {
+      "model": "canopylabs/orpheus-3b-0.1-ft",
+      "outcome": "fails",
+      "published_at": "2026-12-03T02:19:09.477Z",
+      "quote": "Removal date: 2026-12-01; Model: canopylabs/orpheus-3b-0.1-ft; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "canopylabs/orpheus-3b-0.1-ft stops working",
+      "updated_at": "2026-12-03T02:19:09.477Z"
+    },
     "codellama/codellama-13b-instruct-hf": {
       "model": "codellama/codellama-13b-instruct-hf",
       "outcome": "fails",

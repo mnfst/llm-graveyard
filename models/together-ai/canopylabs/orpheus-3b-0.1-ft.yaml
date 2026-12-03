@@ -1,0 +1,12 @@
+model: canopylabs/orpheus-3b-0.1-ft
+title: canopylabs/orpheus-3b-0.1-ft stops working
+outcome: fails
+shutdown_on: 2026-12-01
+quote: >-
+  Removal date: 2026-12-01; Model: canopylabs/orpheus-3b-0.1-ft; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-12-03T02:19:09.477Z
+updated_at: 2026-12-03T02:19:09.477Z
