@@ -225,6 +225,22 @@
       "title": "black-forest-labs/flux.1-kontext-dev stops working",
       "updated_at": "2026-11-05T04:07:52.787Z"
     },
+    "bosonai/higgsaudiov2.5": {
+      "migration_guide": "DeepInfra stops serving the model, so you must switch to another model it lists.",
+      "model": "bosonai/higgsaudiov2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-03T02:18:57.266Z",
+      "replacement": "DeepInfra stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-16",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire the model bosonai/higgsaudiov2.5 on December 16, 2026. Requests calling model bosonai/higgsaudiov2.5 will fail after that date.",
+      "text_by": "writer",
+      "title": "bosonai/higgsaudiov2.5 stops working",
+      "updated_at": "2026-12-03T03:18:18.863Z"
+    },
     "bria/fibo": {
       "migration_guide": "Move to Bria/fibo-2.0, recommended by DeepInfra.",
       "model": "bria/fibo",
@@ -787,7 +803,7 @@
       "updated_at": "2026-11-26T21:50:29.702Z"
     },
     "ibm-granite/granite-4.2-8b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-9B, as recommended by DeepInfra.",
+      "migration_guide": "Move to Qwen/Qwen3.5-9B, recommended by DeepInfra.",
       "model": "ibm-granite/granite-4.2-8b",
       "outcome": "fails",
       "published_at": "2026-11-26T20:51:02.911Z",
@@ -797,10 +813,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire the model ibm-granite/granite-4.2-8b on December 3, 2026. Calls requesting model ibm-granite/granite-4.2-8b will fail after this date.",
+      "summary": "DeepInfra retired the model ibm-granite/granite-4.2-8b on December 3, 2026. Calls to this model fail as of that date. Requests targeting this identifier are no longer served.",
       "text_by": "writer",
       "title": "ibm-granite/granite-4.2-8b stops working",
-      "updated_at": "2026-11-26T21:50:24.139Z"
+      "updated_at": "2026-12-03T00:18:36.825Z"
     },
     "ibm-granite/granite-4.2-8b-2": {
       "model": "ibm-granite/granite-4.2-8b",

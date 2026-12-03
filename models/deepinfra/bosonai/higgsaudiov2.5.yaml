@@ -1,0 +1,15 @@
+model: bosonai/higgsaudiov2.5
+title: bosonai/higgsaudiov2.5 stops working
+outcome: fails
+shutdown_on: 2026-12-16
+replacement: "DeepInfra stops serving it: move to another model it lists."
+summary: >-
+  DeepInfra will retire the model bosonai/higgsaudiov2.5 on December 16, 2026. Requests calling
+  model bosonai/higgsaudiov2.5 will fail after that date.
+migration_guide: DeepInfra stops serving the model, so you must switch to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-03T02:18:57.266Z
+updated_at: 2026-12-03T03:18:18.863Z

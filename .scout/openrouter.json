@@ -1346,7 +1346,7 @@
       "updated_at": "2026-11-25T00:48:40.443Z"
     },
     "upstage/solar-mini4": {
-      "migration_guide": "OpenRouter stops serving this model, so you should update your calls to use another model it lists.",
+      "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
       "model": "upstage/solar-mini4",
       "outcome": "fails",
       "published_at": "2026-12-01T04:26:50.577Z",
@@ -1356,10 +1356,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 3, 2026, the model upstage/solar-mini4 will be retired on OpenRouter. Requests targeting model upstage/solar-mini4 will fail after that date.",
+      "summary": "On December 3, 2026, the model upstage/solar-mini4 was retired. Requests targeting model upstage/solar-mini4 fail since that date.",
       "text_by": "writer",
       "title": "upstage/solar-mini4 stops working",
-      "updated_at": "2026-12-01T05:25:33.019Z"
+      "updated_at": "2026-12-03T00:18:20.122Z"
     },
     "upstage/solar-mini4-20260922": {
       "migration_guide": "OpenRouter stops serving it, so update your configuration to move to another model it lists.",
@@ -1372,10 +1372,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 3, 2026, the model upstage/solar-mini4-20260922 will be retired. Calls using model upstage/solar-mini4-20260922 will fail after this date. OpenRouter will no longer process requests sent to this model.",
+      "summary": "On December 3, 2026, the model upstage/solar-mini4-20260922 was retired. Calls specifying model upstage/solar-mini4-20260922 fail since that date. The provider no longer serves requests directed to this identifier.",
       "text_by": "writer",
       "title": "upstage/solar-mini4-20260922 stops working",
-      "updated_at": "2026-12-01T05:25:34.559Z"
+      "updated_at": "2026-12-03T00:18:23.995Z"
     },
     "upstage/solar-pro-3": {
       "migration_guide": "OpenRouter stopped serving this model, so you need to move to another model it lists.",

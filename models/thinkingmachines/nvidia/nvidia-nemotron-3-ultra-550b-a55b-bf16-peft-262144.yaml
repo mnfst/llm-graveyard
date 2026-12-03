@@ -1,0 +1,8 @@
+model: nvidia/nvidia-nemotron-3-ultra-550b-a55b-bf16:peft:262144
+title: nvidia/nvidia-nemotron-3-ultra-550b-a55b-bf16:peft:262144 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#thinkingmachines
+published_at: 2026-12-02T12:27:55.074Z
+updated_at: 2026-12-02T12:27:55.074Z
