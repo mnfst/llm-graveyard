@@ -1,6 +1,39 @@
 {
   "logo": "eb3a9de5a7b1450e94cc7980a2fab971b8a949847c7df8ed3dcf9b787e54aceb",
   "models": {
+    "qwen3-5-122b-a10b": {
+      "model": "qwen3-5-122b-a10b",
+      "outcome": "fails",
+      "published_at": "2026-12-03T23:22:31.390Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#empiriolabs"
+      },
+      "title": "qwen3-5-122b-a10b is deprecated",
+      "updated_at": "2026-12-03T23:22:31.390Z"
+    },
+    "qwen3-5-27b": {
+      "model": "qwen3-5-27b",
+      "outcome": "fails",
+      "published_at": "2026-12-03T23:22:31.390Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#empiriolabs"
+      },
+      "title": "qwen3-5-27b is deprecated",
+      "updated_at": "2026-12-03T23:22:31.390Z"
+    },
+    "qwen3-5-35b-a3b": {
+      "model": "qwen3-5-35b-a3b",
+      "outcome": "fails",
+      "published_at": "2026-12-03T23:22:31.390Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#empiriolabs"
+      },
+      "title": "qwen3-5-35b-a3b is deprecated",
+      "updated_at": "2026-12-03T23:22:31.390Z"
+    },
     "qwen3-5-397b-a17b": {
       "model": "qwen3-5-397b-a17b",
       "outcome": "fails",
@@ -11,6 +44,17 @@
       },
       "title": "qwen3-5-397b-a17b is deprecated",
       "updated_at": "2026-11-30T20:29:10.651Z"
+    },
+    "qwen3-5-flash": {
+      "model": "qwen3-5-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-03T23:22:31.390Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#empiriolabs"
+      },
+      "title": "qwen3-5-flash is deprecated",
+      "updated_at": "2026-12-03T23:22:31.390Z"
     },
     "qwen3-5-plus": {
       "model": "qwen3-5-plus",

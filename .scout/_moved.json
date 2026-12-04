@@ -4,8 +4,20 @@
     "to": "/models/alibaba-model-studio/gte-rerank/"
   },
   {
+    "from": "/models/alibaba-model-studio-2/qwen-flash/",
+    "to": "/models/alibaba-model-studio/qwen-flash/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen-max/",
+    "to": "/models/alibaba-model-studio/qwen-max/"
+  },
+  {
     "from": "/models/alibaba-model-studio-2/qwen-plus-2024-11-27/",
     "to": "/models/alibaba-model-studio/qwen-plus-2024-11-27/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen-plus/",
+    "to": "/models/alibaba-model-studio/qwen-plus/"
   },
   {
     "from": "/models/alibaba-model-studio-2/qwen-turbo-2024-09-19/",
@@ -14,6 +26,14 @@
   {
     "from": "/models/alibaba-model-studio-2/qwen3-30b-a3b/",
     "to": "/models/alibaba-model-studio/qwen3-30b-a3b/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-asr-flash/",
+    "to": "/models/alibaba-model-studio/qwen3-asr-flash/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-coder-flash/",
+    "to": "/models/alibaba-model-studio/qwen3-coder-flash/"
   },
   {
     "from": "/models/alibaba-model-studio-2/qwen3-max-2025-09-23/",
@@ -26,6 +46,10 @@
   {
     "from": "/models/alibaba-model-studio-2/qwen3-max-preview/",
     "to": "/models/alibaba-model-studio/qwen3-max-preview/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3-omni-flash/",
+    "to": "/models/alibaba-model-studio/qwen3-omni-flash/"
   },
   {
     "from": "/models/alibaba-model-studio-2/qwen3-vl-8b-instruct/",
@@ -48,8 +72,28 @@
     "to": "/models/alibaba-model-studio/qwen3-vl-flash/"
   },
   {
+    "from": "/models/alibaba-model-studio-2/qwen3-vl-plus/",
+    "to": "/models/alibaba-model-studio/qwen3-vl-plus/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3.5-122b-a10b/",
+    "to": "/models/alibaba-model-studio/qwen3.5-122b-a10b/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3.5-27b/",
+    "to": "/models/alibaba-model-studio/qwen3.5-27b/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3.5-35b-a3b/",
+    "to": "/models/alibaba-model-studio/qwen3.5-35b-a3b/"
+  },
+  {
     "from": "/models/alibaba-model-studio-2/qwen3.5-397b-a17b/",
     "to": "/models/alibaba-model-studio/qwen3.5-397b-a17b/"
+  },
+  {
+    "from": "/models/alibaba-model-studio-2/qwen3.5-flash/",
+    "to": "/models/alibaba-model-studio/qwen3.5-flash/"
   },
   {
     "from": "/models/alibaba-model-studio-2/qwen3.5-plus/",
@@ -2558,6 +2602,10 @@
   {
     "from": "/models/together-ai-2/black-forest-labs/flux.1-schnell/",
     "to": "/models/together-ai/black-forest-labs/flux.1-schnell/"
+  },
+  {
+    "from": "/models/together-ai-2/canopylabs/orpheus-3b-0.1-ft/",
+    "to": "/models/together-ai/canopylabs/orpheus-3b-0.1-ft/"
   },
   {
     "from": "/models/together-ai-2/codellama/codellama-13b-instruct-hf/",

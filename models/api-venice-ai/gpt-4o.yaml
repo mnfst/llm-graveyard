@@ -1,0 +1,16 @@
+model: GPT-4o
+title: GPT-4o is deprecated
+outcome: fails
+replacement: Use GPT-6 Luna instead.
+summary: >-
+  Venice deprecated the model GPT-4o without a shutdown date. Calls specifying model GPT-4o will
+  fail. The provider notes that it is replaced by GPT-6 Luna.
+migration_guide: Use GPT-6 Luna instead.
+text_by: writer
+quote: GPT-4o→replaced by GPT-6 Luna
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-12-04T00:26:28.482Z
+updated_at: 2026-12-04T01:18:18.419Z

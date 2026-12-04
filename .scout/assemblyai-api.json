@@ -1,0 +1,88 @@
+{
+  "logo": "cd82fa9625f78a580276ca87d5e396b440ad4239838dce9b27afafdd70fa200b",
+  "models": {
+    "claude-opus-4-5": {
+      "announced_on": "2026-11-24",
+      "model": "claude-opus-4-5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T00:22:37.790Z",
+      "quote": "claude-opus-4-5 on January 22, 2027",
+      "shutdown_on": "2027-01-22",
+      "source": {
+        "kind": "changelog",
+        "url": "https://www.assemblyai.com/changelog"
+      },
+      "title": "claude-opus-4-5 is deprecated",
+      "updated_at": "2026-12-04T00:22:37.790Z"
+    },
+    "gpt-4.1": {
+      "announced_on": "2026-11-24",
+      "model": "gpt-4.1",
+      "outcome": "fails",
+      "published_at": "2026-12-04T00:22:37.790Z",
+      "quote": "gpt-4.1 on January 14, 2027",
+      "shutdown_on": "2027-01-14",
+      "source": {
+        "kind": "changelog",
+        "url": "https://www.assemblyai.com/changelog"
+      },
+      "title": "gpt-4.1 is deprecated",
+      "updated_at": "2026-12-04T00:22:37.790Z"
+    },
+    "gpt-5": {
+      "announced_on": "2026-11-24",
+      "model": "gpt-5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T00:22:37.790Z",
+      "quote": "gpt-5, gpt-5-mini and gpt-5-nano on December 11, 2026",
+      "shutdown_on": "2026-12-11",
+      "source": {
+        "kind": "changelog",
+        "url": "https://www.assemblyai.com/changelog"
+      },
+      "title": "gpt-5 is deprecated",
+      "updated_at": "2026-12-04T00:22:37.790Z"
+    },
+    "gpt-5-mini": {
+      "announced_on": "2026-11-24",
+      "model": "gpt-5-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-04T00:22:37.790Z",
+      "quote": "gpt-5, gpt-5-mini and gpt-5-nano on December 11, 2026",
+      "shutdown_on": "2026-12-11",
+      "source": {
+        "kind": "changelog",
+        "url": "https://www.assemblyai.com/changelog"
+      },
+      "title": "gpt-5-mini is deprecated",
+      "updated_at": "2026-12-04T00:22:37.790Z"
+    },
+    "gpt-5-nano": {
+      "announced_on": "2026-11-24",
+      "model": "gpt-5-nano",
+      "outcome": "fails",
+      "published_at": "2026-12-04T00:22:37.790Z",
+      "quote": "gpt-5, gpt-5-mini and gpt-5-nano on December 11, 2026",
+      "shutdown_on": "2026-12-11",
+      "source": {
+        "kind": "changelog",
+        "url": "https://www.assemblyai.com/changelog"
+      },
+      "title": "gpt-5-nano is deprecated",
+      "updated_at": "2026-12-04T00:22:37.790Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://www.assemblyai.com/collection/releases",
+    "host": "api.assemblyai.com",
+    "name": "AssemblyAI API",
+    "site": "https://assemblyai.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://www.assemblyai.com/changelog"
+      }
+    ]
+  }
+}

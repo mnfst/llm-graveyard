@@ -1,0 +1,11 @@
+model: gpt-5-mini
+title: gpt-5-mini is deprecated
+outcome: fails
+announced_on: 2026-11-24
+shutdown_on: 2026-12-11
+quote: gpt-5, gpt-5-mini and gpt-5-nano on December 11, 2026
+source:
+  kind: changelog
+  url: https://www.assemblyai.com/changelog
+published_at: 2026-12-04T00:22:37.790Z
+updated_at: 2026-12-04T00:22:37.790Z

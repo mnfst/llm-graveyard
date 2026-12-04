@@ -1,0 +1,8 @@
+model: qwen3.5-35b-a3b
+title: qwen3.5-35b-a3b is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#alibaba-cn
+published_at: 2026-12-04T05:19:09.168Z
+updated_at: 2026-12-04T05:19:09.168Z

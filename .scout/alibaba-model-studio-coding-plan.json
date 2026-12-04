@@ -1,6 +1,39 @@
 {
   "logo": null,
   "models": {
+    "glm-5": {
+      "model": "glm-5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:18.036Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-coding-plan-cn"
+      },
+      "title": "glm-5 is deprecated",
+      "updated_at": "2026-12-04T05:19:18.036Z"
+    },
+    "kimi-k2.5": {
+      "model": "kimi-k2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:18.036Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-coding-plan-cn"
+      },
+      "title": "kimi-k2.5 is deprecated",
+      "updated_at": "2026-12-04T05:19:18.036Z"
+    },
+    "minimax-m2.5": {
+      "model": "minimax-m2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:18.036Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-coding-plan-cn"
+      },
+      "title": "minimax-m2.5 is deprecated",
+      "updated_at": "2026-12-04T05:19:18.036Z"
+    },
     "qwen3.5-plus": {
       "model": "qwen3.5-plus",
       "outcome": "fails",

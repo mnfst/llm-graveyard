@@ -545,22 +545,6 @@
       "title": "mistralai/mistral-medium-3.5-20260430 stops working",
       "updated_at": "2026-11-17T17:36:11.950Z"
     },
-    "moonshotai/kimi-k2-0905": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
-      "model": "moonshotai/kimi-k2-0905",
-      "outcome": "fails",
-      "published_at": "2026-12-02T05:26:51.176Z",
-      "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-12-31",
-      "source": {
-        "kind": "gateway_models",
-        "url": "https://openrouter.ai/api/v1/models"
-      },
-      "summary": "On December 31, 2026, OpenRouter will retire model moonshotai/kimi-k2-0905. Requests targeting this model will fail after that date.",
-      "text_by": "writer",
-      "title": "moonshotai/kimi-k2-0905 stops working",
-      "updated_at": "2026-12-02T06:25:38.340Z"
-    },
     "nousresearch/hermes-3-llama-3.1-405b": {
       "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
       "model": "nousresearch/hermes-3-llama-3.1-405b",

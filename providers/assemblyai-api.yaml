@@ -1,0 +1,8 @@
+name: AssemblyAI API
+host: api.assemblyai.com
+site: https://assemblyai.com
+category: inference
+changelog_url: https://www.assemblyai.com/collection/releases
+sources:
+  - kind: changelog
+    url: https://www.assemblyai.com/changelog

@@ -1,0 +1,26 @@
+model: gemini-4-argon
+title: gemini-4-argon is redirected to a newer model
+outcome: redirected
+shutdown_on: 2026-12-15
+replacement: >-
+  Move to gemini-4-carbon. gemini-4-argon, also named, stops working on 2026-12-15. Effective
+  December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider
+  gemini-4-neon for faster responses.), recommended by Google.
+summary: >-
+  On December 15, 2026, the model gemini-4-argon will be retired. Calls targeting model
+  gemini-4-argon will not fail, but the provider will automatically redirect them to gemini-4-carbon
+  instead.
+migration_guide: >-
+  Update requests to target the recommended replacement gemini-4-carbon. You can also consider
+  gemini-4-neon for faster responses.
+text_by: writer
+quote: >-
+  Model: gemini-4-argon; Release date: October 13, 2026; Shutdown date: December 15, 2026;
+  Recommended replacement: gemini-4-carbon (gemini-4-argon is deprecated. Effective December 15,
+  2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster
+  responses.)
+source:
+  kind: model_deprecations
+  url: https://ai.google.dev/gemini-api/docs/deprecations
+published_at: 2026-12-03T07:20:57.813Z
+updated_at: 2026-12-03T08:18:18.601Z

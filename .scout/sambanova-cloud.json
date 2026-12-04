@@ -491,6 +491,7 @@
       "updated_at": "2026-11-20T01:49:33.313Z"
     },
     "qwen3-32b": {
+      "migration_guide": "Move to minimax-m3.1-flash. The initially suggested replacement, minimax-m2.5, stopped working on May 18, 2026.",
       "model": "qwen3-32b",
       "outcome": "fails",
       "published_at": "2026-10-26T09:35:30.193Z",
@@ -501,8 +502,10 @@
         "kind": "model_deprecations",
         "url": "https://docs.sambanova.ai/docs/en/models/deprecations"
       },
+      "summary": "On April 6, 2026, SambaNova Cloud retired model qwen3-32b. Calls specifying this model fail since that day. This change affects all requests directed to this identifier.",
+      "text_by": "writer",
       "title": "qwen3-32b stops working",
-      "updated_at": "2026-11-20T00:52:42.631Z"
+      "updated_at": "2026-12-04T02:18:18.391Z"
     },
     "qwq-32b": {
       "migration_guide": "Update your requests to use one of the recommended replacements: DeepSeek-V3-0324 or Llama-4-Maverick-17B-128E-Instruct.",
