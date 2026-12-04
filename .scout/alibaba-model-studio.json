@@ -1,6 +1,17 @@
 {
   "logo": null,
   "models": {
+    "glm-5": {
+      "model": "glm-5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "glm-5 is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
     "gte-rerank": {
       "model": "gte-rerank",
       "outcome": "fails",
@@ -13,6 +24,72 @@
       },
       "title": "gte-rerank stops working",
       "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "kimi-k2.5": {
+      "model": "kimi-k2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "kimi-k2.5 is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
+    "minimax-m2.5": {
+      "model": "minimax-m2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "minimax-m2.5 is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
+    "qwen-flash": {
+      "model": "qwen-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen-flash is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
+    "qwen-long": {
+      "model": "qwen-long",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen-long is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
+    "qwen-max": {
+      "model": "qwen-max",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen-max is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
+    "qwen-plus": {
+      "model": "qwen-plus",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen-plus is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
     },
     "qwen-plus-2024-11-27": {
       "model": "qwen-plus-2024-11-27",
@@ -53,6 +130,28 @@
       "title": "qwen3-30b-a3b stops working",
       "updated_at": "2026-10-15T08:22:36.564Z"
     },
+    "qwen3-asr-flash": {
+      "model": "qwen3-asr-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen3-asr-flash is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
+    "qwen3-coder-flash": {
+      "model": "qwen3-coder-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen3-coder-flash is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
     "qwen3-max-2025-09-23": {
       "model": "qwen3-max-2025-09-23",
       "outcome": "fails",
@@ -91,6 +190,17 @@
       },
       "title": "qwen3-max-preview stops working",
       "updated_at": "2026-10-15T08:22:36.564Z"
+    },
+    "qwen3-omni-flash": {
+      "model": "qwen3-omni-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen3-omni-flash is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
     },
     "qwen3-vl-8b-instruct": {
       "model": "qwen3-vl-8b-instruct",
@@ -157,6 +267,50 @@
       "title": "qwen3-vl-flash-2026-01-22 stops working",
       "updated_at": "2026-10-15T08:22:36.564Z"
     },
+    "qwen3-vl-plus": {
+      "model": "qwen3-vl-plus",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen3-vl-plus is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
+    "qwen3.5-122b-a10b": {
+      "model": "qwen3.5-122b-a10b",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen3.5-122b-a10b is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
+    "qwen3.5-27b": {
+      "model": "qwen3.5-27b",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen3.5-27b is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
+    "qwen3.5-35b-a3b": {
+      "model": "qwen3.5-35b-a3b",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen3.5-35b-a3b is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
+    },
     "qwen3.5-397b-a17b": {
       "model": "qwen3.5-397b-a17b",
       "outcome": "fails",
@@ -167,6 +321,17 @@
       },
       "title": "qwen3.5-397b-a17b is deprecated",
       "updated_at": "2026-11-24T21:49:12.588Z"
+    },
+    "qwen3.5-flash": {
+      "model": "qwen3.5-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-04T05:19:09.168Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-cn"
+      },
+      "title": "qwen3.5-flash is deprecated",
+      "updated_at": "2026-12-04T05:19:09.168Z"
     },
     "qwen3.5-plus": {
       "model": "qwen3.5-plus",

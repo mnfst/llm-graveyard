@@ -1,0 +1,8 @@
+model: glm-5
+title: glm-5 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#alibaba-coding-plan-cn
+published_at: 2026-12-04T05:19:18.036Z
+updated_at: 2026-12-04T05:19:18.036Z

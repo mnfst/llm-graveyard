@@ -1,0 +1,17 @@
+model: MiMo-V2.5
+title: MiMo-V2.5 is deprecated
+outcome: fails
+replacement: Use MiMo-V2.6-Flash instead.
+summary: >-
+  The provider has deprecated model MiMo-V2.5 without a shutdown date. Calls referencing model
+  MiMo-V2.5 will fail as the model is retired. The provider indicates that the model is replaced by
+  MiMo-V2.6-Flash.
+migration_guide: Use MiMo-V2.6-Flash instead.
+text_by: writer
+quote: MiMo-V2.5→replaced by MiMo-V2.6-Flash
+source:
+  kind: changelog
+  url: https://venice.ai/changelog
+shortfall: []
+published_at: 2026-12-04T00:26:28.482Z
+updated_at: 2026-12-04T01:18:18.776Z

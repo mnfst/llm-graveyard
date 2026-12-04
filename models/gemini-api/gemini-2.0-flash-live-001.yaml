@@ -2,17 +2,17 @@ model: gemini-2.0-flash-live-001
 title: gemini-2.0-flash-live-001 stops working
 outcome: fails
 shutdown_on: 2025-12-09
-replacement: Move to gemini-3.8-live, recommended by Google.
+replacement: Move to gemini-4-live, recommended by Google.
 summary: >-
   Calls to model gemini-2.0-flash-live-001 fail since December 9, 2025. The model reached its
-  shutdown date on that day and is no longer available.
-migration_guide: Move to gemini-3.8-live, which is recommended by Google.
+  shutdown date on that day and was retired. Requests targeting this model no longer succeed.
+migration_guide: Move to gemini-4-live, which is recommended by Google as the replacement.
 text_by: writer
 quote: >-
   Model: gemini-2.0-flash-live-001; Release date: April 9, 2025; Shutdown date: December 9, 2025;
-  Recommended replacement: gemini-3.8-live
+  Recommended replacement: gemini-4-live
 source:
   kind: model_deprecations
   url: https://ai.google.dev/gemini-api/docs/deprecations
 published_at: 2026-10-14T20:15:59.464Z
-updated_at: 2026-11-06T18:02:23.084Z
+updated_at: 2026-12-03T08:18:23.565Z

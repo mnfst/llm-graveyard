@@ -1,0 +1,8 @@
+model: kimi-k2.5
+title: kimi-k2.5 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#alibaba-coding-plan-cn
+published_at: 2026-12-04T05:19:18.036Z
+updated_at: 2026-12-04T05:19:18.036Z

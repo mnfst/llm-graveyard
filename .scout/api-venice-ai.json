@@ -86,6 +86,23 @@
       "title": "GLM 5.1 is deprecated",
       "updated_at": "2026-10-26T23:37:24.284Z"
     },
+    "gpt-4o": {
+      "migration_guide": "Use GPT-6 Luna instead.",
+      "model": "GPT-4o",
+      "outcome": "fails",
+      "published_at": "2026-12-04T00:26:28.482Z",
+      "quote": "GPT-4o→replaced by GPT-6 Luna",
+      "replacement": "Use GPT-6 Luna instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "Venice deprecated the model GPT-4o without a shutdown date. Calls specifying model GPT-4o will fail. The provider notes that it is replaced by GPT-6 Luna.",
+      "text_by": "writer",
+      "title": "GPT-4o is deprecated",
+      "updated_at": "2026-12-04T01:18:18.419Z"
+    },
     "gpt-5.2-codex": {
       "migration_guide": "Use GPT-5.3 Codex instead.",
       "model": "GPT-5.2 Codex",
@@ -204,6 +221,23 @@
       "text_by": "writer",
       "title": "Inkling is deprecated",
       "updated_at": "2026-11-01T22:42:12.311Z"
+    },
+    "mimo-v2.5": {
+      "migration_guide": "Use MiMo-V2.6-Flash instead.",
+      "model": "MiMo-V2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T00:26:28.482Z",
+      "quote": "MiMo-V2.5→replaced by MiMo-V2.6-Flash",
+      "replacement": "Use MiMo-V2.6-Flash instead.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://venice.ai/changelog"
+      },
+      "summary": "The provider has deprecated model MiMo-V2.5 without a shutdown date. Calls referencing model MiMo-V2.5 will fail as the model is retired. The provider indicates that the model is replaced by MiMo-V2.6-Flash.",
+      "text_by": "writer",
+      "title": "MiMo-V2.5 is deprecated",
+      "updated_at": "2026-12-04T01:18:18.776Z"
     },
     "mistral-small-4": {
       "migration_guide": "Use Mistral Small 3.2 24B Instruct instead.",

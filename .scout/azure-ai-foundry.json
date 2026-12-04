@@ -555,21 +555,21 @@
       "updated_at": "2026-11-04T02:15:54.705Z"
     },
     "deepseek-v4-flash": {
-      "migration_guide": "The listed replacement is deepseek-v4-flash-0731, but it stops working on December 3, 2026. No replacement that holds is named yet.",
+      "migration_guide": "The initially listed replacement, deepseek-v4-flash-0731, stopped working on December 3, 2026. No replacement that holds is named yet.",
       "model": "deepseek-v4-flash",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
       "quote": "Model: DeepSeek-V4-Flash; Version: 2026-04-23; Lifecycle: GA; Retirement date: 2028-02-22; Replacement: DeepSeek-V4-Flash-0731",
-      "replacement": "deepseek-v4-flash-0731, named first, stops working on 2026-12-03. No replacement that holds is named yet.",
+      "replacement": "deepseek-v4-flash-0731, named first, stopped working on 2026-12-03. No replacement that holds is named yet.",
       "shutdown_on": "2028-02-22",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
-      "summary": "On February 22, 2028, Azure AI Foundry will retire model deepseek-v4-flash. Calls using this model will fail after that date. The change affects all requests sent to this model on the host.",
+      "summary": "On February 22, 2028, model deepseek-v4-flash will be retired. Calls using this model will fail after that date. The retirement affects workloads targeting version 2026-04-23 on Azure AI Foundry.",
       "text_by": "writer",
       "title": "deepseek-v4-flash stops working",
-      "updated_at": "2026-11-19T13:48:47.441Z"
+      "updated_at": "2026-12-04T03:18:20.311Z"
     },
     "deepseek-v4-flash-0731": {
       "model": "deepseek-v4-flash-0731",

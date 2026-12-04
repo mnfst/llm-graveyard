@@ -1,0 +1,8 @@
+model: minimax-m2.5
+title: minimax-m2.5 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#alibaba-cn
+published_at: 2026-12-04T05:19:09.168Z
+updated_at: 2026-12-04T05:19:09.168Z

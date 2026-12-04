@@ -360,21 +360,21 @@
       "updated_at": "2026-11-06T18:02:20.572Z"
     },
     "gemini-2.0-flash-live-001": {
-      "migration_guide": "Move to gemini-3.8-live, which is recommended by Google.",
+      "migration_guide": "Move to gemini-4-live, which is recommended by Google as the replacement.",
       "model": "gemini-2.0-flash-live-001",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:59.464Z",
-      "quote": "Model: gemini-2.0-flash-live-001; Release date: April 9, 2025; Shutdown date: December 9, 2025; Recommended replacement: gemini-3.8-live",
-      "replacement": "Move to gemini-3.8-live, recommended by Google.",
+      "quote": "Model: gemini-2.0-flash-live-001; Release date: April 9, 2025; Shutdown date: December 9, 2025; Recommended replacement: gemini-4-live",
+      "replacement": "Move to gemini-4-live, recommended by Google.",
       "shutdown_on": "2025-12-09",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "Calls to model gemini-2.0-flash-live-001 fail since December 9, 2025. The model reached its shutdown date on that day and is no longer available.",
+      "summary": "Calls to model gemini-2.0-flash-live-001 fail since December 9, 2025. The model reached its shutdown date on that day and was retired. Requests targeting this model no longer succeed.",
       "text_by": "writer",
       "title": "gemini-2.0-flash-live-001 stops working",
-      "updated_at": "2026-11-06T18:02:23.084Z"
+      "updated_at": "2026-12-03T08:18:23.565Z"
     },
     "gemini-2.0-flash-preview-image-generation": {
       "migration_guide": "Move to gemini-nano-banana-2.1, which is the recommended replacement.",
@@ -493,21 +493,21 @@
       "updated_at": "2026-11-06T13:02:28.221Z"
     },
     "gemini-2.5-flash-native-audio-preview-12-2025": {
-      "migration_guide": "Move to gemini-3.8-live, which is recommended by Google.",
+      "migration_guide": "Move to gemini-4-live, which is recommended by Google.",
       "model": "gemini-2.5-flash-native-audio-preview-12-2025",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:59.464Z",
-      "quote": "Model: gemini-2.5-flash-native-audio-preview-12-2025; Release date: December 12, 2025; Shutdown date: March 31, 2027; Recommended replacement: gemini-3.8-live",
-      "replacement": "Move to gemini-3.8-live, recommended by Google.",
+      "quote": "Model: gemini-2.5-flash-native-audio-preview-12-2025; Release date: December 12, 2025; Shutdown date: March 31, 2027; Recommended replacement: gemini-4-live",
+      "replacement": "Move to gemini-4-live, recommended by Google.",
       "shutdown_on": "2027-03-31",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "On March 31, 2027, the gemini-2.5-flash-native-audio-preview-12-2025 model will be shut down. This change affects all requests calling model gemini-2.5-flash-native-audio-preview-12-2025. After that date, these calls will fail.",
+      "summary": "On March 31, 2027, model gemini-2.5-flash-native-audio-preview-12-2025 will be retired. Calls targeting this model will fail after that day. The shutdown affects requests sent to the Gemini API host generativelanguage.googleapis.com.",
       "text_by": "writer",
       "title": "gemini-2.5-flash-native-audio-preview-12-2025 stops working",
-      "updated_at": "2026-11-14T17:28:24.057Z"
+      "updated_at": "2026-12-03T08:18:18.500Z"
     },
     "gemini-2.5-flash-preview-05-20": {
       "migration_guide": "Move to the recommended replacement gemini-3.6-flash.",
@@ -813,6 +813,23 @@
       "title": "gemini-3.1-flash-tts-preview stops working",
       "updated_at": "2026-11-14T17:29:19.113Z"
     },
+    "gemini-4-argon": {
+      "migration_guide": "Update requests to target the recommended replacement gemini-4-carbon. You can also consider gemini-4-neon for faster responses.",
+      "model": "gemini-4-argon",
+      "outcome": "redirected",
+      "published_at": "2026-12-03T07:20:57.813Z",
+      "quote": "Model: gemini-4-argon; Release date: October 13, 2026; Shutdown date: December 15, 2026; Recommended replacement: gemini-4-carbon (gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.)",
+      "replacement": "Move to gemini-4-carbon. gemini-4-argon, also named, stops working on 2026-12-15. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.), recommended by Google.",
+      "shutdown_on": "2026-12-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://ai.google.dev/gemini-api/docs/deprecations"
+      },
+      "summary": "On December 15, 2026, the model gemini-4-argon will be retired. Calls targeting model gemini-4-argon will not fail, but the provider will automatically redirect them to gemini-4-carbon instead.",
+      "text_by": "writer",
+      "title": "gemini-4-argon is redirected to a newer model",
+      "updated_at": "2026-12-03T08:18:18.601Z"
+    },
     "gemini-embedding-001": {
       "migration_guide": "Move to the recommended replacement gemini-embedding-2. The embedding spaces of gemini-embedding-001 and gemini-embedding-2 are incompatible, so you must re-embed all existing data. The task_type parameter is not supported, so put the task directly in the prompt.",
       "model": "gemini-embedding-001",
@@ -886,21 +903,21 @@
       "updated_at": "2026-11-06T20:02:28.248Z"
     },
     "gemini-live-2.5-flash-preview": {
-      "migration_guide": "Move to the recommended replacement gemini-3.8-live.",
+      "migration_guide": "Move to gemini-4-live, which is recommended by Google.",
       "model": "gemini-live-2.5-flash-preview",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:59.464Z",
-      "quote": "Model: gemini-live-2.5-flash-preview; Release date: June 17, 2025; Shutdown date: December 9, 2025; Recommended replacement: gemini-3.8-live",
-      "replacement": "Move to gemini-3.8-live, recommended by Google.",
+      "quote": "Model: gemini-live-2.5-flash-preview; Release date: June 17, 2025; Shutdown date: December 9, 2025; Recommended replacement: gemini-4-live",
+      "replacement": "Move to gemini-4-live, recommended by Google.",
       "shutdown_on": "2025-12-09",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "Google retired model gemini-live-2.5-flash-preview on December 9, 2025. Calls using this model fail since that date. The change affects all requests sent to the model gemini-live-2.5-flash-preview endpoint.",
+      "summary": "On December 9, 2025, the model gemini-live-2.5-flash-preview was retired. Calls targeting this model fail since that day.",
       "text_by": "writer",
       "title": "gemini-live-2.5-flash-preview stops working",
-      "updated_at": "2026-11-06T18:02:22.191Z"
+      "updated_at": "2026-12-03T08:18:19.108Z"
     },
     "gemini-omni-1.1-flash": {
       "migration_guide": "Move to gemini-omni-1.2-flash as recommended by Google. Effective December 3, 2026, the endpoint is automatically routing API requests to gemini-omni-1.2-flash.",

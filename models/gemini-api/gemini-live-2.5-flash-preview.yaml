@@ -2,18 +2,17 @@ model: gemini-live-2.5-flash-preview
 title: gemini-live-2.5-flash-preview stops working
 outcome: fails
 shutdown_on: 2025-12-09
-replacement: Move to gemini-3.8-live, recommended by Google.
+replacement: Move to gemini-4-live, recommended by Google.
 summary: >-
-  Google retired model gemini-live-2.5-flash-preview on December 9, 2025. Calls using this model
-  fail since that date. The change affects all requests sent to the model
-  gemini-live-2.5-flash-preview endpoint.
-migration_guide: Move to the recommended replacement gemini-3.8-live.
+  On December 9, 2025, the model gemini-live-2.5-flash-preview was retired. Calls targeting this
+  model fail since that day.
+migration_guide: Move to gemini-4-live, which is recommended by Google.
 text_by: writer
 quote: >-
   Model: gemini-live-2.5-flash-preview; Release date: June 17, 2025; Shutdown date: December 9,
-  2025; Recommended replacement: gemini-3.8-live
+  2025; Recommended replacement: gemini-4-live
 source:
   kind: model_deprecations
   url: https://ai.google.dev/gemini-api/docs/deprecations
 published_at: 2026-10-14T20:15:59.464Z
-updated_at: 2026-11-06T18:02:22.191Z
+updated_at: 2026-12-03T08:18:19.108Z
