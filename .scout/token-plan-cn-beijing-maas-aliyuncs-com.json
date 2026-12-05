@@ -1,0 +1,50 @@
+{
+  "logo": null,
+  "models": {
+    "glm-5": {
+      "model": "glm-5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T14:21:47.362Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-token-plan-cn"
+      },
+      "title": "glm-5 is deprecated",
+      "updated_at": "2026-12-04T14:21:47.362Z"
+    },
+    "kimi-k2.5": {
+      "model": "kimi-k2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T14:21:47.362Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-token-plan-cn"
+      },
+      "title": "kimi-k2.5 is deprecated",
+      "updated_at": "2026-12-04T14:21:47.362Z"
+    },
+    "minimax-m2.5": {
+      "model": "minimax-m2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-04T14:21:47.362Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-token-plan-cn"
+      },
+      "title": "minimax-m2.5 is deprecated",
+      "updated_at": "2026-12-04T14:21:47.362Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "token-plan.cn-beijing.maas.aliyuncs.com",
+    "name": "token-plan.cn-beijing.maas.aliyuncs.com",
+    "site": "https://aliyuncs.com",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#alibaba-token-plan-cn"
+      }
+    ]
+  }
+}

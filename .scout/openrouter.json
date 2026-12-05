@@ -529,6 +529,22 @@
       "title": "mistralai/mistral-medium-3-5 stops working",
       "updated_at": "2026-11-17T17:36:14.978Z"
     },
+    "mistralai/mistral-medium-3-5-batch": {
+      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "model": "mistralai/mistral-medium-3-5:batch",
+      "outcome": "fails",
+      "published_at": "2026-12-04T07:19:33.450Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-31",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 31, 2027, the mistralai/mistral-medium-3-5:batch model will be retired. Calls made to model mistralai/mistral-medium-3-5:batch will fail after this date. OpenRouter will no longer process requests directed to this identifier.",
+      "text_by": "writer",
+      "title": "mistralai/mistral-medium-3-5:batch stops working",
+      "updated_at": "2026-12-04T08:18:18.523Z"
+    },
     "mistralai/mistral-medium-3.5-20260430": {
       "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
       "model": "mistralai/mistral-medium-3.5-20260430",
