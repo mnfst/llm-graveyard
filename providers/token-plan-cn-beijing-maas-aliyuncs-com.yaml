@@ -1,0 +1,7 @@
+name: token-plan.cn-beijing.maas.aliyuncs.com
+host: token-plan.cn-beijing.maas.aliyuncs.com
+site: https://aliyuncs.com
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#alibaba-token-plan-cn

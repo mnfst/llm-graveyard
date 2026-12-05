@@ -1,0 +1,8 @@
+model: kimi-k2.5
+title: kimi-k2.5 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#alibaba-token-plan-cn
+published_at: 2026-12-04T14:21:47.362Z
+updated_at: 2026-12-04T14:21:47.362Z

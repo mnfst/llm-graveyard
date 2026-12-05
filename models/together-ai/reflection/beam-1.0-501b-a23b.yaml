@@ -1,0 +1,18 @@
+model: reflection/beam-1.0-501b-a23b
+title: reflection/beam-1.0-501b-a23b stops working
+outcome: fails
+shutdown_on: 2026-12-18
+replacement: Move to thinkingmachines/Inkling-2-Small, recommended by Together AI.
+summary: >-
+  Together AI will retire the model reflection/beam-1.0-501b-a23b on December 18, 2026. Calls to
+  this model will fail after that date.
+migration_guide: Move to thinkingmachines/Inkling-2-Small, which is recommended by Together AI.
+text_by: writer
+quote: >-
+  Removal date: 2026-12-18; Model: reflection/Beam-1.0-501B-A23B; Recommended replacement:
+  thinkingmachines/Inkling-2-Small; Supported by on-demand dedicated endpoints: Yes
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-12-05T04:19:28.549Z
+updated_at: 2026-12-05T05:18:21.340Z
