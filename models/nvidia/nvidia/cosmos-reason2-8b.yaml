@@ -1,0 +1,13 @@
+model: nvidia/cosmos-reason2-8b
+title: nvidia/cosmos-reason2-8b stops working
+outcome: fails
+shutdown_on: 2026-12-13
+replacement: Move to cosmos3-nano, recommended by NVIDIA.
+quote: >-
+  This API will be deprecated on 12/13/2026. It will no longer be supported after 12/13/2026. Please
+  transition to cosmos3-nano to avoid any service interruptions.
+source:
+  kind: nvidia_catalog
+  url: https://api.ngc.nvidia.com/v2/endpoints/qc69jvmznzxy/cosmos3-nano-reasoner/spec
+published_at: 2026-12-06T14:06:58.607Z
+updated_at: 2026-12-06T14:06:58.607Z
