@@ -3588,6 +3588,10 @@
     "to": "/models/together-ai/qwen/qwq-32b/"
   },
   {
+    "from": "/models/together-ai-2/reflection/beam-1.0-501b-a23b/",
+    "to": "/models/together-ai/reflection/beam-1.0-501b-a23b/"
+  },
+  {
     "from": "/models/together-ai-2/runwayml/stable-diffusion-v1-5/",
     "to": "/models/together-ai/runwayml/stable-diffusion-v1-5/"
   },

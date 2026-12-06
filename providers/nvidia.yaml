@@ -1,0 +1,11 @@
+name: NVIDIA
+host: integrate.api.nvidia.com
+site: https://nvidia.com
+category: inference
+sources:
+  - kind: gateway_models
+    url: https://integrate.api.nvidia.com/v1/models
+  - kind: nvidia_catalog
+    url: https://api.ngc.nvidia.com/v2/search/catalog/resources/ENDPOINT?q=%7B%22pageSize%22%3A1000%7D
+  - kind: models_dev
+    url: https://models.dev/api.json#nvidia

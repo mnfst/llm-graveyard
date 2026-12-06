@@ -1398,7 +1398,7 @@
       "updated_at": "2026-11-04T05:15:39.960Z"
     },
     "tencent/hy4-preview": {
-      "migration_guide": "Move to tencent/hy4, which is recommended by Novita.",
+      "migration_guide": "Switch calls to the recommended replacement model tencent/hy4.",
       "model": "tencent/hy4-preview",
       "outcome": "fails",
       "published_at": "2026-11-12T12:12:28.841Z",
@@ -1409,10 +1409,10 @@
         "kind": "model_index",
         "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
       },
-      "summary": "Novita AI will retire the model tencent/hy4-preview on December 6, 2026. Any requests sent to model tencent/hy4-preview will fail after that date.",
+      "summary": "Novita AI retired model tencent/hy4-preview on December 6, 2026. Calls to model tencent/hy4-preview fail since that date. Requests targeting this identifier are no longer served.",
       "text_by": "writer",
       "title": "tencent/hy4-preview stops working",
-      "updated_at": "2026-11-12T13:11:51.228Z"
+      "updated_at": "2026-12-06T00:18:50.119Z"
     },
     "thudm/glm-4-32b-0414": {
       "migration_guide": "Move to zai-org/glm-5.3-flash, recommended by Novita.",

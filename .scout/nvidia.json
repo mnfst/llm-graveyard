@@ -1,0 +1,39 @@
+{
+  "logo": "24c21375cca347d2f3e86b9bd27d7fdf4774ca7bd5d59482251723cb6dea82b0",
+  "models": {
+    "nvidia/cosmos-reason2-8b": {
+      "model": "nvidia/cosmos-reason2-8b",
+      "outcome": "fails",
+      "published_at": "2026-12-06T14:06:58.607Z",
+      "quote": "This API will be deprecated on 12/13/2026. It will no longer be supported after 12/13/2026. Please transition to cosmos3-nano to avoid any service interruptions.",
+      "replacement": "Move to cosmos3-nano, recommended by NVIDIA.",
+      "shutdown_on": "2026-12-13",
+      "source": {
+        "kind": "nvidia_catalog",
+        "url": "https://api.ngc.nvidia.com/v2/endpoints/qc69jvmznzxy/cosmos3-nano-reasoner/spec"
+      },
+      "title": "nvidia/cosmos-reason2-8b stops working",
+      "updated_at": "2026-12-06T14:06:58.607Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "integrate.api.nvidia.com",
+    "name": "NVIDIA",
+    "site": "https://nvidia.com",
+    "sources": [
+      {
+        "kind": "gateway_models",
+        "url": "https://integrate.api.nvidia.com/v1/models"
+      },
+      {
+        "kind": "nvidia_catalog",
+        "url": "https://api.ngc.nvidia.com/v2/search/catalog/resources/ENDPOINT?q=%7B%22pageSize%22%3A1000%7D"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#nvidia"
+      }
+    ]
+  }
+}

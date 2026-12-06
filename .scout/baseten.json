@@ -45,17 +45,6 @@
       "title": "nvidia/nvidia-nemotron-3-ultra-550b-a55b is deprecated",
       "updated_at": "2026-11-29T10:42:27.252Z"
     },
-    "openai/gpt-oss-120b": {
-      "model": "openai/gpt-oss-120b",
-      "outcome": "fails",
-      "published_at": "2026-11-29T10:42:27.252Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#baseten"
-      },
-      "title": "openai/gpt-oss-120b is deprecated",
-      "updated_at": "2026-11-29T10:42:27.252Z"
-    },
     "zai-org/glm-5.2-fast": {
       "model": "zai-org/glm-5.2-fast",
       "outcome": "fails",

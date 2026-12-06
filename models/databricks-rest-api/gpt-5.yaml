@@ -1,0 +1,10 @@
+model: GPT-5
+title: GPT-5 and GPT-5 mini will be retired on December 11, 2026
+outcome: fails
+shutdown_on: 2026-12-11
+quote: GPT-5 and GPT-5 mini will be retired on December 11, 2026
+source:
+  kind: changelog
+  url: https://docs.databricks.com/aws/en/release-notes/product/
+published_at: 2026-12-05T18:22:49.953Z
+updated_at: 2026-12-05T18:22:49.953Z
