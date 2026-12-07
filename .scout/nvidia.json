@@ -2,6 +2,7 @@
   "logo": "24c21375cca347d2f3e86b9bd27d7fdf4774ca7bd5d59482251723cb6dea82b0",
   "models": {
     "nvidia/cosmos-reason2-8b": {
+      "migration_guide": "Transition to cosmos3-nano, which is recommended by NVIDIA as the replacement.",
       "model": "nvidia/cosmos-reason2-8b",
       "outcome": "fails",
       "published_at": "2026-12-06T14:06:58.607Z",
@@ -12,8 +13,10 @@
         "kind": "nvidia_catalog",
         "url": "https://api.ngc.nvidia.com/v2/endpoints/qc69jvmznzxy/cosmos3-nano-reasoner/spec"
       },
+      "summary": "On December 13, 2026, the model nvidia/cosmos-reason2-8b will be retired. Calls using this model will fail after that day because it will no longer be supported. NVIDIA recommends transitioning workloads before the shutdown to avoid service interruptions.",
+      "text_by": "writer",
       "title": "nvidia/cosmos-reason2-8b stops working",
-      "updated_at": "2026-12-06T14:06:58.607Z"
+      "updated_at": "2026-12-06T15:03:39.953Z"
     }
   },
   "provider": {
