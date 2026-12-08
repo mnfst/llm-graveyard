@@ -1,0 +1,8 @@
+model: inclusionai/ling-3.0-flash
+title: inclusionai/ling-3.0-flash is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#deepinfra
+published_at: 2026-12-08T09:04:34.592Z
+updated_at: 2026-12-08T09:04:34.592Z

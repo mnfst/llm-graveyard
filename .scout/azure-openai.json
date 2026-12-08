@@ -1,6 +1,28 @@
 {
   "logo": "33a03200b71055b3eafcd46496b977612b1e28f828bdc2eaf1f8c78035ccc6ab",
   "models": {
+    "claude-haiku-4-5": {
+      "model": "claude-haiku-4-5",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:43.081Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "claude-haiku-4-5 is deprecated",
+      "updated_at": "2026-12-08T09:04:43.081Z"
+    },
+    "claude-opus-4-5": {
+      "model": "claude-opus-4-5",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:43.081Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "claude-opus-4-5 is deprecated",
+      "updated_at": "2026-12-08T09:04:43.081Z"
+    },
     "claude-sonnet-4-5": {
       "model": "claude-sonnet-4-5",
       "outcome": "fails",
@@ -11,6 +33,28 @@
       },
       "title": "claude-sonnet-4-5 is deprecated",
       "updated_at": "2026-11-25T22:49:13.730Z"
+    },
+    "codestral-2501": {
+      "model": "codestral-2501",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:43.081Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "codestral-2501 is deprecated",
+      "updated_at": "2026-12-08T09:04:43.081Z"
+    },
+    "cohere-command-a": {
+      "model": "cohere-command-a",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:43.081Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "cohere-command-a is deprecated",
+      "updated_at": "2026-12-08T09:04:43.081Z"
     },
     "cohere-embed-v3-english": {
       "model": "cohere-embed-v3-english",
@@ -210,6 +254,61 @@
       },
       "title": "o4-mini stops working",
       "updated_at": "2026-11-04T05:15:38.033Z"
+    },
+    "phi-4": {
+      "model": "phi-4",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:43.081Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "phi-4 is deprecated",
+      "updated_at": "2026-12-08T09:04:43.081Z"
+    },
+    "phi-4-mini": {
+      "model": "phi-4-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:43.081Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "phi-4-mini is deprecated",
+      "updated_at": "2026-12-08T09:04:43.081Z"
+    },
+    "phi-4-mini-reasoning": {
+      "model": "phi-4-mini-reasoning",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:43.081Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "phi-4-mini-reasoning is deprecated",
+      "updated_at": "2026-12-08T09:04:43.081Z"
+    },
+    "phi-4-multimodal": {
+      "model": "phi-4-multimodal",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:43.081Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "phi-4-multimodal is deprecated",
+      "updated_at": "2026-12-08T09:04:43.081Z"
+    },
+    "phi-4-reasoning": {
+      "model": "phi-4-reasoning",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:43.081Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure"
+      },
+      "title": "phi-4-reasoning is deprecated",
+      "updated_at": "2026-12-08T09:04:43.081Z"
     }
   },
   "provider": {

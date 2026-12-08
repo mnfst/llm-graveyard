@@ -2106,6 +2106,7 @@
       "updated_at": "2026-12-01T06:25:33.721Z"
     },
     "gpt-image-1.5": {
+      "migration_guide": "Update your requests to use gpt-image-2.6-sunburst or gpt-image-2.6-flare as the replacement model.",
       "model": "gpt-image-1.5",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
@@ -2116,10 +2117,13 @@
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
+      "summary": "The model gpt-image-1.5 was retired on December 1, 2026. Calls specifying this model fail since that date. Any requests sent to the affected model now return errors instead of processing image generations.",
+      "text_by": "writer",
       "title": "gpt-image-1.5 stops working",
-      "updated_at": "2026-12-01T05:28:36.488Z"
+      "updated_at": "2026-12-08T07:04:01.670Z"
     },
     "gpt-image-1.5-2025-12-16": {
+      "migration_guide": "Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.",
       "model": "gpt-image-1.5-2025-12-16",
       "outcome": "fails",
       "published_at": "2026-10-24T01:56:21.417Z",
@@ -2130,8 +2134,10 @@
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
+      "summary": "On December 1, 2026, the model gpt-image-1.5-2025-12-16 was retired. Calls specifying this model fail since that date. The shutdown also affected gpt-image-1.5.",
+      "text_by": "writer",
       "title": "gpt-image-1.5-2025-12-16 stops working",
-      "updated_at": "2026-12-01T05:28:36.488Z"
+      "updated_at": "2026-12-08T07:03:54.682Z"
     },
     "gpt-image-2": {
       "migration_guide": "Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.",
@@ -2491,6 +2497,7 @@
       "updated_at": "2026-11-13T19:12:07.000Z"
     },
     "o3-pro": {
+      "migration_guide": "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI.",
       "model": "o3-pro",
       "outcome": "fails",
       "published_at": "2026-10-19T22:50:15.565Z",
@@ -2501,8 +2508,10 @@
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
+      "summary": "On December 11, 2026, the model o3-pro will be retired. Calls using model o3-pro will fail after that day. The deprecation notice also covers o3-pro-2025-06-10.",
+      "text_by": "writer",
       "title": "o3-pro stops working",
-      "updated_at": "2026-12-01T05:28:36.488Z"
+      "updated_at": "2026-12-08T07:03:45.392Z"
     },
     "o3-pro-2025-06-10": {
       "migration_guide": "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, which is the recommended replacement.",

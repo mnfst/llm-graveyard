@@ -2152,8 +2152,24 @@
     "to": "/models/amazon-bedrock/zai.glm-4.7/"
   },
   {
+    "from": "/models/azure-openai-5/claude-haiku-4-5/",
+    "to": "/models/azure-openai/claude-haiku-4-5/"
+  },
+  {
+    "from": "/models/azure-openai-5/claude-opus-4-5/",
+    "to": "/models/azure-openai/claude-opus-4-5/"
+  },
+  {
     "from": "/models/azure-openai-5/claude-sonnet-4-5/",
     "to": "/models/azure-openai/claude-sonnet-4-5/"
+  },
+  {
+    "from": "/models/azure-openai-5/codestral-2501/",
+    "to": "/models/azure-openai/codestral-2501/"
+  },
+  {
+    "from": "/models/azure-openai-5/cohere-command-a/",
+    "to": "/models/azure-openai/cohere-command-a/"
   },
   {
     "from": "/models/azure-openai-5/cohere-embed-v3-english/",
@@ -2222,6 +2238,26 @@
   {
     "from": "/models/azure-openai-5/o4-mini/",
     "to": "/models/azure-openai/o4-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/phi-4-mini-reasoning/",
+    "to": "/models/azure-openai/phi-4-mini-reasoning/"
+  },
+  {
+    "from": "/models/azure-openai-5/phi-4-mini/",
+    "to": "/models/azure-openai/phi-4-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/phi-4-multimodal/",
+    "to": "/models/azure-openai/phi-4-multimodal/"
+  },
+  {
+    "from": "/models/azure-openai-5/phi-4-reasoning/",
+    "to": "/models/azure-openai/phi-4-reasoning/"
+  },
+  {
+    "from": "/models/azure-openai-5/phi-4/",
+    "to": "/models/azure-openai/phi-4/"
   },
   {
     "from": "/models/cohere-2/c4ai-aya-expanse-8b/",

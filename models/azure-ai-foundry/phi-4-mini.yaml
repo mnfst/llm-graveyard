@@ -1,0 +1,8 @@
+model: phi-4-mini
+title: phi-4-mini is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#azure-cognitive-services
+published_at: 2026-12-08T06:16:14.070Z
+updated_at: 2026-12-08T06:16:14.070Z

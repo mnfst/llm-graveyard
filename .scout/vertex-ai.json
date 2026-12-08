@@ -273,75 +273,75 @@
     },
     "deepseek-ocr-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Google recommends to Self-deploy DeepSeek-OCR on Model Garden.",
+      "migration_guide": "To migrate, use the recommended alternative to self-deploy DeepSeek-OCR in the model garden.",
       "model": "deepseek-ocr-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: deepseek-ocr-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-OCR on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy DeepSeek-OCR on Model Garden.",
+      "quote": "Model ID: deepseek-ocr-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-OCR in the model garden",
+      "replacement": "Recommended by Google: Self-deploy DeepSeek-OCR in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "On October 21, 2026, the model deepseek-ocr-maas was retired. It was deprecated on July 21, 2026, and all calls to this model fail since the retirement date.",
+      "summary": "On October 21, 2026, model deepseek-ocr-maas was retired. Calls using this model fail since that date. The deprecation was previously announced on July 21, 2026.",
       "text_by": "writer",
       "title": "deepseek-ocr-maas stops working",
-      "updated_at": "2026-11-05T02:07:34.962Z"
+      "updated_at": "2026-12-08T10:04:09.091Z"
     },
     "deepseek-r1-0528-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Self-deploy DeepSeek-R1 on Model Garden as the replacement.",
+      "migration_guide": "Self-deploy DeepSeek-R1 in the model garden as the recommended alternative.",
       "model": "deepseek-r1-0528-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: deepseek-r1-0528-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-R1 on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy DeepSeek-R1 on Model Garden.",
+      "quote": "Model ID: deepseek-r1-0528-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-R1 in the model garden",
+      "replacement": "Recommended by Google: Self-deploy DeepSeek-R1 in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "Google retired model deepseek-r1-0528-maas on October 21, 2026, following its deprecation on July 21, 2026. Calls specifying model deepseek-r1-0528-maas fail since that day. This retirement affects all workloads using this model identifier on the platform.",
+      "summary": "On October 21, 2026, model deepseek-r1-0528-maas was retired on Vertex AI. Calls to this model fail since that date. The model was previously deprecated on July 21, 2026.",
       "text_by": "writer",
       "title": "deepseek-r1-0528-maas stops working",
-      "updated_at": "2026-11-05T02:07:35.838Z"
+      "updated_at": "2026-12-08T10:04:17.282Z"
     },
     "deepseek-v3.1-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Self-deploy DeepSeek-V3.1 on Model Garden.",
+      "migration_guide": "Self-deploy DeepSeek-V3.1 in the model garden as the replacement.",
       "model": "deepseek-v3.1-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: deepseek-v3.1-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-V3.1 on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy DeepSeek-V3.1 on Model Garden.",
+      "quote": "Model ID: deepseek-v3.1-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-V3.1 in the model garden",
+      "replacement": "Recommended by Google: Self-deploy DeepSeek-V3.1 in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "On October 21, 2026, the model deepseek-v3.1-maas reached retirement on Vertex AI. Requests targeting this model fail since that date. The deprecation was initially announced on July 21, 2026.",
+      "summary": "Model deepseek-v3.1-maas was retired on October 21, 2026, following its deprecation on July 21, 2026. Calls to this model fail since that date. The retirement affects all requests targeting the deepseek-v3.1-maas identifier.",
       "text_by": "writer",
       "title": "deepseek-v3.1-maas stops working",
-      "updated_at": "2026-11-05T02:07:42.754Z"
+      "updated_at": "2026-12-08T10:04:54.141Z"
     },
     "deepseek-v3.2-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Google recommends to self-deploy DeepSeek-V3.2 on Model Garden as an alternative.",
+      "migration_guide": "Self-deploy DeepSeek-V3.2 in the model garden as recommended by Google.",
       "model": "deepseek-v3.2-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: deepseek-v3.2-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-V3.2 on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy DeepSeek-V3.2 on Model Garden.",
+      "quote": "Model ID: deepseek-v3.2-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy DeepSeek-V3.2 in the model garden",
+      "replacement": "Recommended by Google: Self-deploy DeepSeek-V3.2 in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "Calls to model deepseek-v3.2-maas on aiplatform.googleapis.com fail since October 21, 2026. Vertex AI deprecated this model on July 21, 2026, and permanently retired it on the October date. Any subsequent requests targeting this model id now fail.",
+      "summary": "On October 21, 2026, model deepseek-v3.2-maas was retired on Vertex AI following its deprecation on July 21, 2026. Calls targeting this model fail since that date. The change impacts any requests routed to the deepseek-v3.2-maas endpoint.",
       "text_by": "writer",
       "title": "deepseek-v3.2-maas stops working",
-      "updated_at": "2026-11-05T02:07:30.386Z"
+      "updated_at": "2026-12-08T10:04:06.730Z"
     },
     "gemini-1.0-pro-001": {
       "migration_guide": "Move to gemini-3.8-flash. The originally recommended upgrade gemini-2.5-flash stopped working on October 20, 2026.",
@@ -817,57 +817,57 @@
     },
     "glm-4.7-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Self-deploy GLM 4.7 on Model Garden as the replacement.",
+      "migration_guide": "Self-deploy GLM 4.7 in the model garden as an alternative.",
       "model": "glm-4.7-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: glm-4.7-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy GLM 4.7 on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy GLM 4.7 on Model Garden.",
+      "quote": "Model ID: glm-4.7-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy GLM 4.7 in the model garden",
+      "replacement": "Recommended by Google: Self-deploy GLM 4.7 in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "Google retired model glm-4.7-maas on October 21, 2026, following its deprecation on July 21, 2026. Calls targeting this model fail since that date. The retirement affects requests made to aiplatform.googleapis.com using this specific model identifier.",
+      "summary": "On October 21, 2026, model glm-4.7-maas was retired on Vertex AI. Calls to model glm-4.7-maas fail since that day. The deprecation was announced on July 21, 2026.",
       "text_by": "writer",
       "title": "glm-4.7-maas stops working",
-      "updated_at": "2026-11-05T02:07:33.326Z"
+      "updated_at": "2026-12-08T10:04:03.726Z"
     },
     "glm-5-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Google recommends to self-deploy GLM 5 on Model Garden as the replacement.",
+      "migration_guide": "Self-deploy GLM 5 in the model garden as an alternative.",
       "model": "glm-5-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: glm-5-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy GLM 5 on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy GLM 5 on Model Garden.",
+      "quote": "Model ID: glm-5-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy GLM 5 in the model garden",
+      "replacement": "Recommended by Google: Self-deploy GLM 5 in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "Google retired model glm-5-maas on October 21, 2026, following its deprecation on July 21, 2026. Calls to model glm-5-maas fail since that day. This shutdown directly affects any requests sent to this specific model.",
+      "summary": "On October 21, 2026, the glm-5-maas model on aiplatform.googleapis.com was retired following its deprecation on July 21, 2026. Calls using model glm-5-maas fail since that date.",
       "text_by": "writer",
       "title": "glm-5-maas stops working",
-      "updated_at": "2026-11-05T02:07:36.640Z"
+      "updated_at": "2026-12-08T10:04:19.590Z"
     },
     "gpt-oss-20b-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "To replace it, choose the option to Self-deploy GPT OSS on Model Garden.",
+      "migration_guide": "To replace this model, follow Google's recommendation to Self-deploy GPT OSS in the model garden.",
       "model": "gpt-oss-20b-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: gpt-oss-20b-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy GPT OSS on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy GPT OSS on Model Garden.",
+      "quote": "Model ID: gpt-oss-20b-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy GPT OSS in the model garden",
+      "replacement": "Recommended by Google: Self-deploy GPT OSS in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "On October 21, 2026, model gpt-oss-20b-maas was retired on Vertex AI. Calls to this model fail since that date, following its deprecation on July 21, 2026.",
+      "summary": "On October 21, 2026, Vertex AI retired model gpt-oss-20b-maas following its July 21, 2026 deprecation. Calls targeting model gpt-oss-20b-maas now fail.",
       "text_by": "writer",
       "title": "gpt-oss-20b-maas stops working",
-      "updated_at": "2026-11-05T02:07:37.192Z"
+      "updated_at": "2026-12-08T10:04:29.988Z"
     },
     "imagegeneration-002": {
       "announced_on": "2025-06-24",
@@ -1211,39 +1211,39 @@
     },
     "kimi-k2-thinking-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Google recommends to Self-deploy Kimi K2 on Model Garden.",
+      "migration_guide": "Self-deploy Kimi K2 in the model garden as an alternative.",
       "model": "kimi-k2-thinking-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: kimi-k2-thinking-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Kimi K2 on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy Kimi K2 on Model Garden.",
+      "quote": "Model ID: kimi-k2-thinking-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Kimi K2 in the model garden",
+      "replacement": "Recommended by Google: Self-deploy Kimi K2 in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "On October 21, 2026, model kimi-k2-thinking-maas was retired. Calls using this model fail since that date. The deprecation was previously announced on July 21, 2026.",
+      "summary": "The model kimi-k2-thinking-maas was retired on October 21, 2026, following its deprecation on July 21, 2026. Any calls targeting model kimi-k2-thinking-maas fail after that date.",
       "text_by": "writer",
       "title": "kimi-k2-thinking-maas stops working",
-      "updated_at": "2026-11-05T02:07:39.114Z"
+      "updated_at": "2026-12-08T10:04:46.491Z"
     },
     "llama-3.3-70b-instruct-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Google recommends to self-deploy Llama 3.3 on Model Garden as the alternative.",
+      "migration_guide": "Self-deploy Llama 3.3 in the model garden as recommended by Google.",
       "model": "llama-3.3-70b-instruct-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: llama-3.3-70b-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Llama 3.3 on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy Llama 3.3 on Model Garden.",
+      "quote": "Model ID: llama-3.3-70b-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Llama 3.3 in the model garden",
+      "replacement": "Recommended by Google: Self-deploy Llama 3.3 in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "On October 21, 2026, model llama-3.3-70b-instruct-maas was retired on Vertex AI. Calls targeting this model fail since that day. The deprecation was initially announced on July 21, 2026.",
+      "summary": "Calls to model llama-3.3-70b-instruct-maas fail since October 21, 2026. The model was previously deprecated on July 21, 2026, before reaching its complete retirement date.",
       "text_by": "writer",
       "title": "llama-3.3-70b-instruct-maas stops working",
-      "updated_at": "2026-11-05T02:07:38.238Z"
+      "updated_at": "2026-12-08T10:04:31.912Z"
     },
     "medlm": {
       "announced_on": "2025-05-14",
@@ -1261,21 +1261,21 @@
     },
     "minimax-m2-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Google recommends that you self-deploy MiniMax M2 on Model Garden.",
+      "migration_guide": "Self-deploy MiniMax M2 in the model garden as an alternative.",
       "model": "minimax-m2-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: minimax-m2-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy MiniMax M2 on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy MiniMax M2 on Model Garden.",
+      "quote": "Model ID: minimax-m2-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy MiniMax M2 in the model garden",
+      "replacement": "Recommended by Google: Self-deploy MiniMax M2 in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "On October 21, 2026, the model minimax-m2-maas on Vertex AI was retired. Requests targeting model minimax-m2-maas fail since that day. The deprecation was originally announced on July 21, 2026.",
+      "summary": "Model minimax-m2-maas on Vertex AI was retired on October 21, 2026, following its deprecation on July 21, 2026. Calls to model minimax-m2-maas fail since that day.",
       "text_by": "writer",
       "title": "minimax-m2-maas stops working",
-      "updated_at": "2026-11-05T02:07:32.735Z"
+      "updated_at": "2026-12-08T10:05:05.236Z"
     },
     "mistral-large-24.07": {
       "announced_on": "2025-01-30",
@@ -1311,111 +1311,111 @@
     },
     "multilingual-e5-large-instruct-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Google recommends using Self-deploy E5 Text Embedding on Model Garden as the alternative.",
+      "migration_guide": "To migrate, self-deploy E5 Text Embedding in the model garden as recommended by Google.",
       "model": "multilingual-e5-large-instruct-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: multilingual-e5-large-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy E5 Text Embedding on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy E5 Text Embedding on Model Garden.",
+      "quote": "Model ID: multilingual-e5-large-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy E5 Text Embedding in the model garden",
+      "replacement": "Recommended by Google: Self-deploy E5 Text Embedding in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "On October 21, 2026, model multilingual-e5-large-instruct-maas was retired on Vertex AI. Calls to this model fail since that date. The deprecation was previously announced on July 21, 2026.",
+      "summary": "Google retired model multilingual-e5-large-instruct-maas on October 21, 2026. Calls to this model fail since that date. The deprecation was previously announced on July 21, 2026.",
       "text_by": "writer",
       "title": "multilingual-e5-large-instruct-maas stops working",
-      "updated_at": "2026-11-05T02:07:28.217Z"
+      "updated_at": "2026-12-08T10:03:53.860Z"
     },
     "multilingual-e5-small-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Google recommends using Self-deploy E5 Text Embedding on Model Garden as the replacement.",
+      "migration_guide": "Self-deploy E5 Text Embedding in the model garden as an alternative.",
       "model": "multilingual-e5-small-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: multilingual-e5-small-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy E5 Text Embedding on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy E5 Text Embedding on Model Garden.",
+      "quote": "Model ID: multilingual-e5-small-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy E5 Text Embedding in the model garden",
+      "replacement": "Recommended by Google: Self-deploy E5 Text Embedding in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "Vertex AI retired model multilingual-e5-small-maas on October 21, 2026. Calls to this model fail since that date. The deprecation was previously announced on July 21, 2026.",
+      "summary": "Google retired model multilingual-e5-small-maas on October 21, 2026, following its deprecation on July 21, 2026. This change impacts all requests targeting model multilingual-e5-small-maas on aiplatform.googleapis.com. Calls to this model fail since that date.",
       "text_by": "writer",
       "title": "multilingual-e5-small-maas stops working",
-      "updated_at": "2026-11-05T02:07:28.400Z"
+      "updated_at": "2026-12-08T10:03:53.772Z"
     },
     "qwen3-235b-a22b-instruct-2507-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "To replace it, follow the recommended alternative to Self-deploy Qwen3 on Model Garden.",
+      "migration_guide": "Self-deploy Qwen3 in the model garden as an alternative.",
       "model": "qwen3-235b-a22b-instruct-2507-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: qwen3-235b-a22b-instruct-2507-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy Qwen3 on Model Garden.",
+      "quote": "Model ID: qwen3-235b-a22b-instruct-2507-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 in the model garden",
+      "replacement": "Recommended by Google: Self-deploy Qwen3 in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "On October 21, 2026, the model qwen3-235b-a22b-instruct-2507-maas was retired on Vertex AI following its deprecation on July 21, 2026. Requests targeting this model fail since that date. The change affects all calls referencing the qwen3-235b-a22b-instruct-2507-maas identifier on aiplatform.googleapis.com.",
+      "summary": "On October 21, 2026, the model qwen3-235b-a22b-instruct-2507-maas was retired on Vertex AI following its deprecation on July 21, 2026. Requests to model qwen3-235b-a22b-instruct-2507-maas fail since that date.",
       "text_by": "writer",
       "title": "qwen3-235b-a22b-instruct-2507-maas stops working",
-      "updated_at": "2026-11-05T02:07:31.153Z"
+      "updated_at": "2026-12-08T10:04:01.787Z"
     },
     "qwen3-coder-480b-a35b-instruct-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Google recommends to Self-deploy Qwen3 Coder on Model Garden.",
+      "migration_guide": "Self-deploy Qwen3 Coder in the model garden as recommended by Google.",
       "model": "qwen3-coder-480b-a35b-instruct-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: qwen3-coder-480b-a35b-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 Coder on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy Qwen3 Coder on Model Garden.",
+      "quote": "Model ID: qwen3-coder-480b-a35b-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 Coder in the model garden",
+      "replacement": "Recommended by Google: Self-deploy Qwen3 Coder in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "On October 21, 2026, model qwen3-coder-480b-a35b-instruct-maas was retired. The model was previously deprecated on July 21, 2026. Any calls sent to this model fail since the retirement date.",
+      "summary": "On October 21, 2026, model qwen3-coder-480b-a35b-instruct-maas was retired. Calls targeting this model fail since that date. The deprecation was previously announced on July 21, 2026.",
       "text_by": "writer",
       "title": "qwen3-coder-480b-a35b-instruct-maas stops working",
-      "updated_at": "2026-11-05T02:07:34.085Z"
+      "updated_at": "2026-12-08T10:05:07.248Z"
     },
     "qwen3-next-80b-a3b-instruct-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Google recommends to Self-deploy Qwen3 Next on Model Garden.",
+      "migration_guide": "Self-deploy Qwen3 Next in the model garden as an alternative.",
       "model": "qwen3-next-80b-a3b-instruct-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: qwen3-next-80b-a3b-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 Next on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy Qwen3 Next on Model Garden.",
+      "quote": "Model ID: qwen3-next-80b-a3b-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 Next in the model garden",
+      "replacement": "Recommended by Google: Self-deploy Qwen3 Next in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "Vertex AI retired model qwen3-next-80b-a3b-instruct-maas on October 21, 2026, following its deprecation on July 21, 2026. Calls using this model now fail.",
+      "summary": "On October 21, 2026, the model qwen3-next-80b-a3b-instruct-maas was retired on Vertex AI. Calls to this model fail since that date. The deprecation was previously announced on July 21, 2026.",
       "text_by": "writer",
       "title": "qwen3-next-80b-a3b-instruct-maas stops working",
-      "updated_at": "2026-11-05T02:07:30.975Z"
+      "updated_at": "2026-12-08T10:03:55.600Z"
     },
     "qwen3-next-80b-a3b-thinking-maas": {
       "announced_on": "2026-07-21",
-      "migration_guide": "Self-deploy Qwen3 Next on Model Garden as the recommended alternative.",
+      "migration_guide": "Google recommends to self-deploy Qwen3 Next in the model garden as an alternative.",
       "model": "qwen3-next-80b-a3b-thinking-maas",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:19.169Z",
-      "quote": "Model ID: qwen3-next-80b-a3b-thinking-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 Next on Model Garden",
-      "replacement": "Recommended by Google: Self-deploy Qwen3 Next on Model Garden.",
+      "quote": "Model ID: qwen3-next-80b-a3b-thinking-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 Next in the model garden",
+      "replacement": "Recommended by Google: Self-deploy Qwen3 Next in the model garden.",
       "shutdown_on": "2026-10-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models"
       },
-      "summary": "Model qwen3-next-80b-a3b-thinking-maas was retired on October 21, 2026, following its deprecation on July 21, 2026. Calls targeting model qwen3-next-80b-a3b-thinking-maas fail since that day.",
+      "summary": "Vertex AI retired model qwen3-next-80b-a3b-thinking-maas on October 21, 2026, following its deprecation on July 21, 2026. Calls to this model fail since that date. Any workload still targeting this model identifier must be updated.",
       "text_by": "writer",
       "title": "qwen3-next-80b-a3b-thinking-maas stops working",
-      "updated_at": "2026-11-05T02:07:41.257Z"
+      "updated_at": "2026-12-08T10:04:58.203Z"
     },
     "text-bison": {
       "migration_guide": "Move to gemini-3.8-flash instead. The previously recommended gemini-2.5-flash-lite stopped working on October 20, 2026.",

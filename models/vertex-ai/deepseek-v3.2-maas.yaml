@@ -3,18 +3,18 @@ title: deepseek-v3.2-maas stops working
 outcome: fails
 announced_on: 2026-07-21
 shutdown_on: 2026-10-21
-replacement: "Recommended by Google: Self-deploy DeepSeek-V3.2 on Model Garden."
+replacement: "Recommended by Google: Self-deploy DeepSeek-V3.2 in the model garden."
 summary: >-
-  Calls to model deepseek-v3.2-maas on aiplatform.googleapis.com fail since October 21, 2026. Vertex
-  AI deprecated this model on July 21, 2026, and permanently retired it on the October date. Any
-  subsequent requests targeting this model id now fail.
-migration_guide: Google recommends to self-deploy DeepSeek-V3.2 on Model Garden as an alternative.
+  On October 21, 2026, model deepseek-v3.2-maas was retired on Vertex AI following its deprecation
+  on July 21, 2026. Calls targeting this model fail since that date. The change impacts any requests
+  routed to the deepseek-v3.2-maas endpoint.
+migration_guide: Self-deploy DeepSeek-V3.2 in the model garden as recommended by Google.
 text_by: writer
 quote: >-
   Model ID: deepseek-v3.2-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026;
-  Self-deploy alternative: Self-deploy DeepSeek-V3.2 on Model Garden
+  Self-deploy alternative: Self-deploy DeepSeek-V3.2 in the model garden
 source:
   kind: model_deprecations
   url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
 published_at: 2026-10-19T18:50:19.169Z
-updated_at: 2026-11-05T02:07:30.386Z
+updated_at: 2026-12-08T10:04:06.730Z

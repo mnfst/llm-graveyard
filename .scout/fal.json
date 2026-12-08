@@ -18,6 +18,24 @@
       "title": "Boreal stops working",
       "updated_at": "2026-12-01T23:25:42.960Z"
     },
+    "creatify/boreal": {
+      "announced_on": "2026-11-24",
+      "migration_guide": "Move to MiniMax H3 Max Text to Video.",
+      "model": "creatify/boreal",
+      "outcome": "fails",
+      "published_at": "2026-12-08T04:07:04.165Z",
+      "quote": "Boreal (creatify/boreal) was sunset on Nov 30, 2026",
+      "replacement": "Move to MiniMax H3 Max Text to Video.",
+      "shutdown_on": "2026-11-30",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "summary": "Fal retired the model creatify/boreal on November 30, 2026. Calls to model creatify/boreal fail since that date. The change was announced on November 24, 2026, stating that Boreal was sunset.",
+      "text_by": "writer",
+      "title": "creatify/boreal stops working",
+      "updated_at": "2026-12-08T05:03:42.137Z"
+    },
     "decart": {
       "migration_guide": "Move to another model on fal.",
       "model": "Decart",

@@ -1,0 +1,16 @@
+model: wan-ai/wan2.6-image-edit
+title: wan-ai/wan2.6-image-edit stops working
+outcome: fails
+shutdown_on: 2026-12-14
+replacement: Move to Qwen/Qwen-Image-3.0-Pro, recommended by DeepInfra.
+summary: >-
+  DeepInfra will retire the model wan-ai/wan2.6-image-edit on December 14, 2026. After that date,
+  calls to model wan-ai/wan2.6-image-edit will fail. Update your requests before the shutdown to
+  prevent service interruptions.
+migration_guide: Move to Qwen/Qwen-Image-3.0-Pro, recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-08T07:04:32.162Z
+updated_at: 2026-12-08T08:03:43.964Z

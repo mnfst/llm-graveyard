@@ -3,17 +3,17 @@ title: multilingual-e5-large-instruct-maas stops working
 outcome: fails
 announced_on: 2026-07-21
 shutdown_on: 2026-10-21
-replacement: "Recommended by Google: Self-deploy E5 Text Embedding on Model Garden."
+replacement: "Recommended by Google: Self-deploy E5 Text Embedding in the model garden."
 summary: >-
-  On October 21, 2026, model multilingual-e5-large-instruct-maas was retired on Vertex AI. Calls to
-  this model fail since that date. The deprecation was previously announced on July 21, 2026.
-migration_guide: Google recommends using Self-deploy E5 Text Embedding on Model Garden as the alternative.
+  Google retired model multilingual-e5-large-instruct-maas on October 21, 2026. Calls to this model
+  fail since that date. The deprecation was previously announced on July 21, 2026.
+migration_guide: To migrate, self-deploy E5 Text Embedding in the model garden as recommended by Google.
 text_by: writer
 quote: >-
   Model ID: multilingual-e5-large-instruct-maas; Deprecation date: July 21, 2026; Retirement date:
-  October 21, 2026; Self-deploy alternative: Self-deploy E5 Text Embedding on Model Garden
+  October 21, 2026; Self-deploy alternative: Self-deploy E5 Text Embedding in the model garden
 source:
   kind: model_deprecations
   url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
 published_at: 2026-10-19T18:50:19.169Z
-updated_at: 2026-11-05T02:07:28.217Z
+updated_at: 2026-12-08T10:03:53.860Z

@@ -1,0 +1,16 @@
+model: inclusionai/ling-3.0-flash-vl
+title: inclusionai/ling-3.0-flash-vl stops working
+outcome: fails
+shutdown_on: 2026-12-15
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On December 15, 2026, the model inclusionai/ling-3.0-flash-vl will be retired on OpenRouter. Any
+  calls targeting model inclusionai/ling-3.0-flash-vl will fail after this date. Update any active
+  integrations using this identifier before the shutdown day.
+migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-08T11:04:36.310Z
+updated_at: 2026-12-08T12:03:55.841Z

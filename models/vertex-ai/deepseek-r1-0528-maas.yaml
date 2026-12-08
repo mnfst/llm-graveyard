@@ -3,18 +3,17 @@ title: deepseek-r1-0528-maas stops working
 outcome: fails
 announced_on: 2026-07-21
 shutdown_on: 2026-10-21
-replacement: "Recommended by Google: Self-deploy DeepSeek-R1 on Model Garden."
+replacement: "Recommended by Google: Self-deploy DeepSeek-R1 in the model garden."
 summary: >-
-  Google retired model deepseek-r1-0528-maas on October 21, 2026, following its deprecation on July
-  21, 2026. Calls specifying model deepseek-r1-0528-maas fail since that day. This retirement
-  affects all workloads using this model identifier on the platform.
-migration_guide: Self-deploy DeepSeek-R1 on Model Garden as the replacement.
+  On October 21, 2026, model deepseek-r1-0528-maas was retired on Vertex AI. Calls to this model
+  fail since that date. The model was previously deprecated on July 21, 2026.
+migration_guide: Self-deploy DeepSeek-R1 in the model garden as the recommended alternative.
 text_by: writer
 quote: >-
   Model ID: deepseek-r1-0528-maas; Deprecation date: July 21, 2026; Retirement date: October 21,
-  2026; Self-deploy alternative: Self-deploy DeepSeek-R1 on Model Garden
+  2026; Self-deploy alternative: Self-deploy DeepSeek-R1 in the model garden
 source:
   kind: model_deprecations
   url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
 published_at: 2026-10-19T18:50:19.169Z
-updated_at: 2026-11-05T02:07:35.838Z
+updated_at: 2026-12-08T10:04:17.282Z

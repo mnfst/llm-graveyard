@@ -3,14 +3,15 @@ title: cohere-rerank-v4.0-fast stops working
 outcome: fails
 shutdown_on: 2027-09-14
 replacement: >-
-  cohere-rerank-v5-fast, named first, stops working on 2027-02-12. No replacement that holds is
+  cohere-rerank-v5-fast, named first, stops working on 2027-08-10. No replacement that holds is
   named yet.
 summary: >-
-  On September 14, 2027, model cohere-rerank-v4.0-fast will be retired. Calls targeting model
-  cohere-rerank-v4.0-fast will fail after that date.
+  On September 14, 2027, the cohere-rerank-v4.0-fast model will be retired on Azure AI Foundry.
+  Calls specifying model cohere-rerank-v4.0-fast will fail after this date. This retirement affects
+  version 1 of the model under its general availability lifecycle.
 migration_guide: >-
-  Cohere-rerank-v5-fast is named as a replacement, but it stops working on February 12, 2027. No
-  replacement that holds is named yet.
+  The listed replacement is cohere-rerank-v5-fast, but it stops working earlier on August 10, 2027.
+  No replacement that holds past the retirement date is named yet.
 text_by: writer
 quote: >-
   Model: Cohere-rerank-v4.0-fast; Version: 1; Lifecycle: GA; Retirement date: 2027-09-14;
@@ -19,4 +20,4 @@ source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-19T13:48:44.859Z
+updated_at: 2026-12-08T07:03:50.584Z

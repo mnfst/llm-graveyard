@@ -56,6 +56,17 @@
       "title": "claude-sonnet-4 is deprecated",
       "updated_at": "2026-10-21T20:25:30.095Z"
     },
+    "claude-sonnet-4-5": {
+      "model": "claude-sonnet-4-5",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:42.142Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "claude-sonnet-4-5 is deprecated",
+      "updated_at": "2026-12-08T09:04:42.142Z"
+    },
     "crouton-alpha-free": {
       "model": "crouton-alpha-free",
       "outcome": "fails",
