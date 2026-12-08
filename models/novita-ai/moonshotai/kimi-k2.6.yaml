@@ -1,0 +1,19 @@
+model: moonshotai/kimi-k2.6
+title: moonshotai/kimi-k2.6 stops working
+outcome: fails
+shutdown_on: 2026-12-31
+replacement: Move to moonshotai/kimi-k3.1-pro, recommended by Novita.
+summary: >-
+  Novita AI will shut down the model moonshotai/kimi-k2.6 on December 31, 2026. Any requests sent to
+  this model after that date will fail. Update your integrations before the retirement to avoid
+  service disruptions.
+migration_guide: Switch to moonshotai/kimi-k3.1-pro, which is recommended by Novita.
+text_by: writer
+quote: >-
+  Model ID: moonshotai/kimi-k2.6; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model:
+  moonshotai/kimi-k3.1-pro
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-12-08T09:04:45.872Z
+updated_at: 2026-12-08T10:03:44.836Z

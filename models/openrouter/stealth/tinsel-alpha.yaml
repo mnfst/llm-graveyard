@@ -1,0 +1,16 @@
+model: stealth/tinsel-alpha
+title: stealth/tinsel-alpha stops working
+outcome: fails
+shutdown_on: 2026-12-08
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On December 8, 2026, stealth/tinsel-alpha was retired. Requests targeting model
+  stealth/tinsel-alpha fail since that day. The provider no longer serves requests for this
+  identifier.
+migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-08T11:04:36.310Z
+updated_at: 2026-12-08T12:03:43.715Z

@@ -1,0 +1,8 @@
+model: codestral-2501
+title: codestral-2501 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#azure
+published_at: 2026-12-08T09:04:43.081Z
+updated_at: 2026-12-08T09:04:43.081Z

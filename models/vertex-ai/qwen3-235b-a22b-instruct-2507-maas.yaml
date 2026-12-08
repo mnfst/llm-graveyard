@@ -3,19 +3,18 @@ title: qwen3-235b-a22b-instruct-2507-maas stops working
 outcome: fails
 announced_on: 2026-07-21
 shutdown_on: 2026-10-21
-replacement: "Recommended by Google: Self-deploy Qwen3 on Model Garden."
+replacement: "Recommended by Google: Self-deploy Qwen3 in the model garden."
 summary: >-
   On October 21, 2026, the model qwen3-235b-a22b-instruct-2507-maas was retired on Vertex AI
-  following its deprecation on July 21, 2026. Requests targeting this model fail since that date.
-  The change affects all calls referencing the qwen3-235b-a22b-instruct-2507-maas identifier on
-  aiplatform.googleapis.com.
-migration_guide: To replace it, follow the recommended alternative to Self-deploy Qwen3 on Model Garden.
+  following its deprecation on July 21, 2026. Requests to model qwen3-235b-a22b-instruct-2507-maas
+  fail since that date.
+migration_guide: Self-deploy Qwen3 in the model garden as an alternative.
 text_by: writer
 quote: >-
   Model ID: qwen3-235b-a22b-instruct-2507-maas; Deprecation date: July 21, 2026; Retirement date:
-  October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 on Model Garden
+  October 21, 2026; Self-deploy alternative: Self-deploy Qwen3 in the model garden
 source:
   kind: model_deprecations
   url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
 published_at: 2026-10-19T18:50:19.169Z
-updated_at: 2026-11-05T02:07:31.153Z
+updated_at: 2026-12-08T10:04:01.787Z

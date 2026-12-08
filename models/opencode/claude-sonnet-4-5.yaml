@@ -1,0 +1,8 @@
+model: claude-sonnet-4-5
+title: claude-sonnet-4-5 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-12-08T09:04:42.142Z
+updated_at: 2026-12-08T09:04:42.142Z

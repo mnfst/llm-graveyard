@@ -1,0 +1,15 @@
+model: wan-ai/wan2.6-t2v
+title: wan-ai/wan2.6-t2v stops working
+outcome: fails
+shutdown_on: 2026-12-14
+replacement: Move to Wan-AI/Wan3.0-Video, recommended by DeepInfra.
+summary: >-
+  DeepInfra will retire the model wan-ai/wan2.6-t2v on December 14, 2026. After this date, all
+  requests sent to model wan-ai/wan2.6-t2v will fail.
+migration_guide: Move to Wan-AI/Wan3.0-Video, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-08T07:04:32.162Z
+updated_at: 2026-12-08T08:03:42.280Z

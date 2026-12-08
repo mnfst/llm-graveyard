@@ -3,17 +3,17 @@ title: gpt-oss-20b-maas stops working
 outcome: fails
 announced_on: 2026-07-21
 shutdown_on: 2026-10-21
-replacement: "Recommended by Google: Self-deploy GPT OSS on Model Garden."
+replacement: "Recommended by Google: Self-deploy GPT OSS in the model garden."
 summary: >-
-  On October 21, 2026, model gpt-oss-20b-maas was retired on Vertex AI. Calls to this model fail
-  since that date, following its deprecation on July 21, 2026.
-migration_guide: To replace it, choose the option to Self-deploy GPT OSS on Model Garden.
+  On October 21, 2026, Vertex AI retired model gpt-oss-20b-maas following its July 21, 2026
+  deprecation. Calls targeting model gpt-oss-20b-maas now fail.
+migration_guide: To replace this model, follow Google's recommendation to Self-deploy GPT OSS in the model garden.
 text_by: writer
 quote: >-
   Model ID: gpt-oss-20b-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026;
-  Self-deploy alternative: Self-deploy GPT OSS on Model Garden
+  Self-deploy alternative: Self-deploy GPT OSS in the model garden
 source:
   kind: model_deprecations
   url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
 published_at: 2026-10-19T18:50:19.169Z
-updated_at: 2026-11-05T02:07:37.192Z
+updated_at: 2026-12-08T10:04:29.988Z

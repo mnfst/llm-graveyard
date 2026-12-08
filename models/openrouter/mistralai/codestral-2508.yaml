@@ -1,0 +1,16 @@
+model: mistralai/codestral-2508
+title: mistralai/codestral-2508 stops working
+outcome: fails
+shutdown_on: 2026-12-31
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On December 31, 2026, OpenRouter will retire model mistralai/codestral-2508. Calls targeting this
+  model will fail after that day. The provider will stop serving requests sent to this specific
+  model ID.
+migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-08T11:04:36.310Z
+updated_at: 2026-12-08T12:03:53.572Z

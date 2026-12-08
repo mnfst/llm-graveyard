@@ -1,12 +1,12 @@
 model: cohere-rerank-v5-pro
 title: cohere-rerank-v5-pro stops working
 outcome: fails
-shutdown_on: 2027-02-12
+shutdown_on: 2027-08-10
 quote: >-
-  Model: Cohere-rerank-v5-pro; Version: 1; Lifecycle: Preview; Retirement date: 2027-02-12;
-  Replacement: —
+  Model: Cohere-rerank-v5-pro; Version: 1; Lifecycle: GA; Retirement date: 2027-08-10; Replacement:
+  —
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-11-19T12:53:03.610Z
-updated_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-12-08T06:16:14.487Z

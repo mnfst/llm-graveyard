@@ -829,21 +829,75 @@
       "title": "ibm-granite/granite-4.2-8b is deprecated",
       "updated_at": "2026-11-26T22:51:03.818Z"
     },
+    "inclusionai/ling-3.0-flash": {
+      "migration_guide": "Move to inclusionAI/Ling-3.2-flash, which is recommended by DeepInfra.",
+      "model": "inclusionai/ling-3.0-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-08T07:04:32.162Z",
+      "replacement": "Move to inclusionAI/Ling-3.2-flash, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-15",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire the model inclusionai/ling-3.0-flash on December 15, 2026. Calls specifying model inclusionai/ling-3.0-flash will fail after that day. The shutdown affects all requests directed to this model on api.deepinfra.com.",
+      "text_by": "writer",
+      "title": "inclusionai/ling-3.0-flash stops working",
+      "updated_at": "2026-12-08T08:04:11.272Z"
+    },
+    "inclusionai/ling-3.0-flash-2": {
+      "model": "inclusionai/ling-3.0-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:34.592Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#deepinfra"
+      },
+      "title": "inclusionai/ling-3.0-flash is deprecated",
+      "updated_at": "2026-12-08T09:04:34.592Z"
+    },
     "inclusionai/ling-3.0-flash-fin": {
-      "migration_guide": "Move to inclusionAI/Ling-3.0-flash-VL, which is recommended by DeepInfra.",
+      "migration_guide": "Move to inclusionai/ling-3.2-flash. Note that inclusionai/ling-3.0-flash-vl stops working on December 15, 2026.",
       "model": "inclusionai/ling-3.0-flash-fin",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to inclusionAI/Ling-3.0-flash-VL, recommended by DeepInfra.",
+      "replacement": "Move to inclusionai/ling-3.2-flash. inclusionai/ling-3.0-flash-vl, named first, stops working on 2026-12-15.",
       "shutdown_on": "2026-10-09",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired model inclusionai/ling-3.0-flash-fin on October 9, 2026. Calls specifying this model fail since that date.",
+      "summary": "DeepInfra retired the model inclusionai/ling-3.0-flash-fin on October 9, 2026. Calls targeting this model fail since that day.",
       "text_by": "writer",
       "title": "inclusionai/ling-3.0-flash-fin stops working",
-      "updated_at": "2026-11-05T04:07:31.116Z"
+      "updated_at": "2026-12-08T08:04:28.434Z"
+    },
+    "inclusionai/ling-3.0-flash-vl": {
+      "migration_guide": "DeepInfra recommends switching to inclusionAI/Ling-3.2-flash as a replacement.",
+      "model": "inclusionai/ling-3.0-flash-vl",
+      "outcome": "fails",
+      "published_at": "2026-12-08T07:04:32.162Z",
+      "replacement": "Move to inclusionAI/Ling-3.2-flash, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-15",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire the model inclusionai/ling-3.0-flash-vl on December 15, 2026. Calls specifying this model will fail after that date.",
+      "text_by": "writer",
+      "title": "inclusionai/ling-3.0-flash-vl stops working",
+      "updated_at": "2026-12-08T08:03:56.836Z"
+    },
+    "inclusionai/ling-3.0-flash-vl-2": {
+      "model": "inclusionai/ling-3.0-flash-vl",
+      "outcome": "fails",
+      "published_at": "2026-12-08T09:04:34.592Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#deepinfra"
+      },
+      "title": "inclusionai/ling-3.0-flash-vl is deprecated",
+      "updated_at": "2026-12-08T09:04:34.592Z"
     },
     "inclusionai/ling-3.1-flash": {
       "migration_guide": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, which is recommended by DeepInfra.",
@@ -2957,6 +3011,86 @@
       "text_by": "writer",
       "title": "wan-ai/wan2.1-t2v-14b stops working",
       "updated_at": "2026-11-06T12:02:24.163Z"
+    },
+    "wan-ai/wan2.6-i2v": {
+      "migration_guide": "Move to Wan-AI/Wan3.0-Video, which is recommended by DeepInfra.",
+      "model": "wan-ai/wan2.6-i2v",
+      "outcome": "fails",
+      "published_at": "2026-12-08T07:04:32.162Z",
+      "replacement": "Move to Wan-AI/Wan3.0-Video, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-14",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire model wan-ai/wan2.6-i2v on December 14, 2026. Calls to this model will fail after that day. The change affects any requests targeting the wan-ai/wan2.6-i2v model ID.",
+      "text_by": "writer",
+      "title": "wan-ai/wan2.6-i2v stops working",
+      "updated_at": "2026-12-08T08:03:42.682Z"
+    },
+    "wan-ai/wan2.6-image-edit": {
+      "migration_guide": "Move to Qwen/Qwen-Image-3.0-Pro, recommended by DeepInfra.",
+      "model": "wan-ai/wan2.6-image-edit",
+      "outcome": "fails",
+      "published_at": "2026-12-08T07:04:32.162Z",
+      "replacement": "Move to Qwen/Qwen-Image-3.0-Pro, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-14",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire the model wan-ai/wan2.6-image-edit on December 14, 2026. After that date, calls to model wan-ai/wan2.6-image-edit will fail. Update your requests before the shutdown to prevent service interruptions.",
+      "text_by": "writer",
+      "title": "wan-ai/wan2.6-image-edit stops working",
+      "updated_at": "2026-12-08T08:03:43.964Z"
+    },
+    "wan-ai/wan2.6-t2i": {
+      "migration_guide": "DeepInfra recommends moving to Qwen/Qwen-Image-3.0-Pro.",
+      "model": "wan-ai/wan2.6-t2i",
+      "outcome": "fails",
+      "published_at": "2026-12-08T07:04:32.162Z",
+      "replacement": "Move to Qwen/Qwen-Image-3.0-Pro, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-14",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will shut down model wan-ai/wan2.6-t2i on December 14, 2026. Any requests sent to this model after that day will fail.",
+      "text_by": "writer",
+      "title": "wan-ai/wan2.6-t2i stops working",
+      "updated_at": "2026-12-08T08:03:44.409Z"
+    },
+    "wan-ai/wan2.6-t2v": {
+      "migration_guide": "Move to Wan-AI/Wan3.0-Video, which is recommended by DeepInfra.",
+      "model": "wan-ai/wan2.6-t2v",
+      "outcome": "fails",
+      "published_at": "2026-12-08T07:04:32.162Z",
+      "replacement": "Move to Wan-AI/Wan3.0-Video, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-14",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire the model wan-ai/wan2.6-t2v on December 14, 2026. After this date, all requests sent to model wan-ai/wan2.6-t2v will fail.",
+      "text_by": "writer",
+      "title": "wan-ai/wan2.6-t2v stops working",
+      "updated_at": "2026-12-08T08:03:42.280Z"
+    },
+    "wan-ai/wan2.7-r2v": {
+      "migration_guide": "Move to Wan-AI/Wan3.0-Video, which is recommended by DeepInfra.",
+      "model": "wan-ai/wan2.7-r2v",
+      "outcome": "fails",
+      "published_at": "2026-12-08T07:04:32.162Z",
+      "replacement": "Move to Wan-AI/Wan3.0-Video, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-14",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire model wan-ai/wan2.7-r2v on December 14, 2026. Requests targeting this model will fail after that date. Update any workflows relying on this model before the shutdown takes effect.",
+      "text_by": "writer",
+      "title": "wan-ai/wan2.7-r2v stops working",
+      "updated_at": "2026-12-08T08:03:42.421Z"
     },
     "xiaomimimo/mimo-v2.5": {
       "migration_guide": "Move to XiaomiMiMo/MiMo-V2.6-Flash, which is recommended by DeepInfra.",

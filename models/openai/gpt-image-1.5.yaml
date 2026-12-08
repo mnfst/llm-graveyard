@@ -3,6 +3,14 @@ title: gpt-image-1.5 stops working
 outcome: fails
 shutdown_on: 2026-12-01
 replacement: Move to gpt-image-2.6-sunburst or gpt-image-2.6-flare, recommended by OpenAI.
+summary: >-
+  The model gpt-image-1.5 was retired on December 1, 2026. Calls specifying this model fail since
+  that date. Any requests sent to the affected model now return errors instead of processing image
+  generations.
+migration_guide: >-
+  Update your requests to use gpt-image-2.6-sunburst or gpt-image-2.6-flare as the replacement
+  model.
+text_by: writer
 quote: >-
   Shutdown date: Dec 1, 2026; Affected model or feature: gpt-image-1.5 , gpt-image-1.5-2025-12-16;
   Listed replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare; Notice date: Jun 2, 2026
@@ -10,4 +18,4 @@ source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-12-01T05:28:36.488Z
+updated_at: 2026-12-08T07:04:01.670Z

@@ -3,17 +3,17 @@ title: deepseek-ocr-maas stops working
 outcome: fails
 announced_on: 2026-07-21
 shutdown_on: 2026-10-21
-replacement: "Recommended by Google: Self-deploy DeepSeek-OCR on Model Garden."
+replacement: "Recommended by Google: Self-deploy DeepSeek-OCR in the model garden."
 summary: >-
-  On October 21, 2026, the model deepseek-ocr-maas was retired. It was deprecated on July 21, 2026,
-  and all calls to this model fail since the retirement date.
-migration_guide: Google recommends to Self-deploy DeepSeek-OCR on Model Garden.
+  On October 21, 2026, model deepseek-ocr-maas was retired. Calls using this model fail since that
+  date. The deprecation was previously announced on July 21, 2026.
+migration_guide: To migrate, use the recommended alternative to self-deploy DeepSeek-OCR in the model garden.
 text_by: writer
 quote: >-
   Model ID: deepseek-ocr-maas; Deprecation date: July 21, 2026; Retirement date: October 21, 2026;
-  Self-deploy alternative: Self-deploy DeepSeek-OCR on Model Garden
+  Self-deploy alternative: Self-deploy DeepSeek-OCR in the model garden
 source:
   kind: model_deprecations
   url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
 published_at: 2026-10-19T18:50:19.169Z
-updated_at: 2026-11-05T02:07:34.962Z
+updated_at: 2026-12-08T10:04:09.091Z

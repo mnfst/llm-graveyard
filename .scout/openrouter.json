@@ -289,6 +289,38 @@
       "title": "inception/mercury-3-20261019 stops working",
       "updated_at": "2026-11-08T00:16:19.302Z"
     },
+    "inclusionai/ling-3.0-flash-vl": {
+      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "model": "inclusionai/ling-3.0-flash-vl",
+      "outcome": "fails",
+      "published_at": "2026-12-08T11:04:36.310Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-15",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 15, 2026, the model inclusionai/ling-3.0-flash-vl will be retired on OpenRouter. Any calls targeting model inclusionai/ling-3.0-flash-vl will fail after this date. Update any active integrations using this identifier before the shutdown day.",
+      "text_by": "writer",
+      "title": "inclusionai/ling-3.0-flash-vl stops working",
+      "updated_at": "2026-12-08T12:03:55.841Z"
+    },
+    "inclusionai/ling-3.0-flash-vl-20260910": {
+      "migration_guide": "OpenRouter stops serving this model, so you must switch your requests to another model it lists.",
+      "model": "inclusionai/ling-3.0-flash-vl-20260910",
+      "outcome": "fails",
+      "published_at": "2026-12-08T11:04:36.310Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-15",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 15, 2026, model inclusionai/ling-3.0-flash-vl-20260910 will be retired. Calls targeting this model will fail after that date.",
+      "text_by": "writer",
+      "title": "inclusionai/ling-3.0-flash-vl-20260910 stops working",
+      "updated_at": "2026-12-08T12:04:00.594Z"
+    },
     "liquid/lfm-2.5-2.6b": {
       "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
       "model": "liquid/lfm-2.5-2.6b",
@@ -513,53 +545,37 @@
       "title": "minimax/minimax-m2.7-20260318 stops working",
       "updated_at": "2026-11-05T00:07:23.339Z"
     },
-    "mistralai/mistral-medium-3-5": {
+    "mistralai/codestral-2508": {
       "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
-      "model": "mistralai/mistral-medium-3-5",
+      "model": "mistralai/codestral-2508",
       "outcome": "fails",
-      "published_at": "2026-11-17T17:12:20.058Z",
+      "published_at": "2026-12-08T11:04:36.310Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2027-01-31",
+      "shutdown_on": "2026-12-31",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On January 31, 2027, OpenRouter will retire model mistralai/mistral-medium-3-5. Calls specifying this model will fail after that date. The change affects all requests targeting this specific model identifier.",
+      "summary": "On December 31, 2026, OpenRouter will retire model mistralai/codestral-2508. Calls targeting this model will fail after that day. The provider will stop serving requests sent to this specific model ID.",
       "text_by": "writer",
-      "title": "mistralai/mistral-medium-3-5 stops working",
-      "updated_at": "2026-11-17T17:36:14.978Z"
+      "title": "mistralai/codestral-2508 stops working",
+      "updated_at": "2026-12-08T12:03:53.572Z"
     },
-    "mistralai/mistral-medium-3-5-batch": {
+    "mistralai/codestral-2508-batch": {
       "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
-      "model": "mistralai/mistral-medium-3-5:batch",
+      "model": "mistralai/codestral-2508:batch",
       "outcome": "fails",
-      "published_at": "2026-12-04T07:19:33.450Z",
+      "published_at": "2026-12-08T11:04:36.310Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2027-01-31",
+      "shutdown_on": "2026-12-31",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On January 31, 2027, the mistralai/mistral-medium-3-5:batch model will be retired. Calls made to model mistralai/mistral-medium-3-5:batch will fail after this date. OpenRouter will no longer process requests directed to this identifier.",
+      "summary": "On December 31, 2026, OpenRouter will retire model mistralai/codestral-2508:batch. Calls specifying this model will fail after that date.",
       "text_by": "writer",
-      "title": "mistralai/mistral-medium-3-5:batch stops working",
-      "updated_at": "2026-12-04T08:18:18.523Z"
-    },
-    "mistralai/mistral-medium-3.5-20260430": {
-      "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
-      "model": "mistralai/mistral-medium-3.5-20260430",
-      "outcome": "fails",
-      "published_at": "2026-11-17T17:12:20.058Z",
-      "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2027-01-31",
-      "source": {
-        "kind": "gateway_models",
-        "url": "https://openrouter.ai/api/v1/models"
-      },
-      "summary": "On January 31, 2027, OpenRouter will retire model mistralai/mistral-medium-3.5-20260430. Calls using this model will fail after that date.",
-      "text_by": "writer",
-      "title": "mistralai/mistral-medium-3.5-20260430 stops working",
-      "updated_at": "2026-11-17T17:36:11.950Z"
+      "title": "mistralai/codestral-2508:batch stops working",
+      "updated_at": "2026-12-08T12:04:44.803Z"
     },
     "nousresearch/hermes-3-llama-3.1-405b": {
       "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
@@ -624,6 +640,22 @@
       "text_by": "writer",
       "title": "nvidia/nemotron-3.5-content-safety-20260604 stops working",
       "updated_at": "2026-11-30T00:41:28.338Z"
+    },
+    "openai/gpt-4o-2024-05-13": {
+      "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
+      "model": "openai/gpt-4o-2024-05-13",
+      "outcome": "fails",
+      "published_at": "2026-12-08T11:04:36.310Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-13",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 13, 2027, OpenRouter will retire model openai/gpt-4o-2024-05-13. Requests targeting model openai/gpt-4o-2024-05-13 will fail after this date.",
+      "text_by": "writer",
+      "title": "openai/gpt-4o-2024-05-13 stops working",
+      "updated_at": "2026-12-08T12:04:25.481Z"
     },
     "openai/gpt-5": {
       "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
@@ -1105,6 +1137,22 @@
       "title": "sao10k/l3.1-euryale-70b stops working",
       "updated_at": "2026-12-01T05:25:33.288Z"
     },
+    "stealth/tinsel-alpha": {
+      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "model": "stealth/tinsel-alpha",
+      "outcome": "fails",
+      "published_at": "2026-12-08T11:04:36.310Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-08",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 8, 2026, stealth/tinsel-alpha was retired. Requests targeting model stealth/tinsel-alpha fail since that day. The provider no longer serves requests for this identifier.",
+      "text_by": "writer",
+      "title": "stealth/tinsel-alpha stops working",
+      "updated_at": "2026-12-08T12:03:43.715Z"
+    },
     "stepfun/step-3.5-flash": {
       "migration_guide": "OpenRouter stopped serving this model, so update your requests to another model it lists.",
       "model": "stepfun/step-3.5-flash",
@@ -1136,6 +1184,38 @@
       "text_by": "writer",
       "title": "tencent/hunyuan-a13b-instruct stops working",
       "updated_at": "2026-11-15T00:28:22.955Z"
+    },
+    "tencent/hy4-preview": {
+      "migration_guide": "OpenRouter stops serving it, so update your configuration to use another model it lists.",
+      "model": "tencent/hy4-preview",
+      "outcome": "fails",
+      "published_at": "2026-12-08T11:04:36.310Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-09",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 9, 2026, OpenRouter will retire model tencent/hy4-preview. Calls targeting this model will fail after that day.",
+      "text_by": "writer",
+      "title": "tencent/hy4-preview stops working",
+      "updated_at": "2026-12-08T12:03:51.497Z"
+    },
+    "tencent/hy4-preview-20260827": {
+      "migration_guide": "OpenRouter stops serving it, so you must move your calls to another model it lists.",
+      "model": "tencent/hy4-preview-20260827",
+      "outcome": "fails",
+      "published_at": "2026-12-08T11:04:36.310Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-09",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 9, 2026, the model tencent/hy4-preview-20260827 will stop working on OpenRouter. Requests sent to this model will fail after that day.",
+      "text_by": "writer",
+      "title": "tencent/hy4-preview-20260827 stops working",
+      "updated_at": "2026-12-08T12:03:44.879Z"
     },
     "thinkingmachines/inkling-2-small-20261107": {
       "migration_guide": "OpenRouter stopped serving this model, so you must transition your requests to another model it lists.",

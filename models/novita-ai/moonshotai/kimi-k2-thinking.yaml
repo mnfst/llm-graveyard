@@ -1,0 +1,18 @@
+model: moonshotai/kimi-k2-thinking
+title: moonshotai/kimi-k2-thinking stops working
+outcome: fails
+shutdown_on: 2026-12-31
+replacement: Move to moonshotai/kimi-k3.1-pro, recommended by Novita.
+summary: >-
+  Novita AI will retire the model moonshotai/kimi-k2-thinking on December 31, 2026. Calls specifying
+  this model will fail after that date.
+migration_guide: Switch to moonshotai/kimi-k3.1-pro, which Novita recommends as the replacement.
+text_by: writer
+quote: >-
+  Model ID: moonshotai/kimi-k2-thinking; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement
+  model: moonshotai/kimi-k3.1-pro
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-12-08T09:04:45.872Z
+updated_at: 2026-12-08T10:03:51.864Z

@@ -1,12 +1,12 @@
 model: deepseek-v4.1-flash
 title: deepseek-v4.1-flash stops working
 outcome: fails
-shutdown_on: 2026-12-15
+shutdown_on: 2027-03-06
 quote: >-
-  Model: DeepSeek-V4.1-Flash; Version: 2026-09-10; Lifecycle: Preview; Retirement date: 2026-12-15;
+  Model: DeepSeek-V4.1-Flash; Version: 2026-09-10; Lifecycle: Preview; Retirement date: 2027-03-06;
   Replacement: —
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-11-19T12:53:03.610Z
-updated_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-12-08T06:16:14.487Z

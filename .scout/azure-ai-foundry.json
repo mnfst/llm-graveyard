@@ -340,40 +340,40 @@
       "model": "cohere-embed-v5-fast",
       "outcome": "fails",
       "published_at": "2026-11-19T12:53:03.610Z",
-      "quote": "Model: Cohere-Embed-V5-Fast; Version: 1; Lifecycle: Preview; Retirement date: 2027-01-23; Replacement: —",
-      "shutdown_on": "2027-01-23",
+      "quote": "Model: Cohere-Embed-V5-Fast; Version: 1; Lifecycle: GA; Retirement date: 2027-08-10; Replacement: —",
+      "shutdown_on": "2027-08-10",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
       "title": "cohere-embed-v5-fast stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
+      "updated_at": "2026-12-08T06:16:14.487Z"
     },
     "cohere-embed-v5-pro": {
       "model": "cohere-embed-v5-pro",
       "outcome": "fails",
       "published_at": "2026-11-19T12:53:03.610Z",
-      "quote": "Model: Cohere-Embed-V5-Pro; Version: 1; Lifecycle: Preview; Retirement date: 2027-01-23; Replacement: —",
-      "shutdown_on": "2027-01-23",
+      "quote": "Model: Cohere-Embed-V5-Pro; Version: 1; Lifecycle: GA; Retirement date: 2027-08-10; Replacement: —",
+      "shutdown_on": "2027-08-10",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
       "title": "cohere-embed-v5-pro stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
+      "updated_at": "2026-12-08T06:16:14.487Z"
     },
     "cohere-parse-v5": {
       "model": "cohere-parse-v5",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: Cohere-parse-v5; Version: 1; Lifecycle: Preview; Retirement date: 2026-12-15; Replacement: —",
-      "shutdown_on": "2026-12-15",
+      "quote": "Model: Cohere-parse-v5; Version: 1; Lifecycle: Preview; Retirement date: 2027-01-15; Replacement: —",
+      "shutdown_on": "2027-01-15",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
       "title": "cohere-parse-v5 stops working",
-      "updated_at": "2026-11-04T01:19:54.141Z"
+      "updated_at": "2026-12-08T06:16:14.487Z"
     },
     "cohere-rerank-v3.5": {
       "migration_guide": "Microsoft recommends migrating to Cohere-rerank-v4.0-pro or Cohere-rerank-v4.0-fast.",
@@ -393,64 +393,64 @@
       "updated_at": "2026-11-06T07:50:15.816Z"
     },
     "cohere-rerank-v4.0-fast": {
-      "migration_guide": "Cohere-rerank-v5-fast is named as a replacement, but it stops working on February 12, 2027. No replacement that holds is named yet.",
+      "migration_guide": "The listed replacement is cohere-rerank-v5-fast, but it stops working earlier on August 10, 2027. No replacement that holds past the retirement date is named yet.",
       "model": "cohere-rerank-v4.0-fast",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
       "quote": "Model: Cohere-rerank-v4.0-fast; Version: 1; Lifecycle: GA; Retirement date: 2027-09-14; Replacement: Cohere-rerank-v5-fast",
-      "replacement": "cohere-rerank-v5-fast, named first, stops working on 2027-02-12. No replacement that holds is named yet.",
+      "replacement": "cohere-rerank-v5-fast, named first, stops working on 2027-08-10. No replacement that holds is named yet.",
       "shutdown_on": "2027-09-14",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
-      "summary": "On September 14, 2027, model cohere-rerank-v4.0-fast will be retired. Calls targeting model cohere-rerank-v4.0-fast will fail after that date.",
+      "summary": "On September 14, 2027, the cohere-rerank-v4.0-fast model will be retired on Azure AI Foundry. Calls specifying model cohere-rerank-v4.0-fast will fail after this date. This retirement affects version 1 of the model under its general availability lifecycle.",
       "text_by": "writer",
       "title": "cohere-rerank-v4.0-fast stops working",
-      "updated_at": "2026-11-19T13:48:44.859Z"
+      "updated_at": "2026-12-08T07:03:50.584Z"
     },
     "cohere-rerank-v4.0-pro": {
-      "migration_guide": "Cohere-rerank-v5-pro is listed as a replacement, but it stops working earlier on February 12, 2027. No replacement that holds is named yet.",
+      "migration_guide": "The listed replacement cohere-rerank-v5-pro stops working on August 10, 2027. No replacement that holds is named yet.",
       "model": "cohere-rerank-v4.0-pro",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
       "quote": "Model: Cohere-rerank-v4.0-pro; Version: 1; Lifecycle: GA; Retirement date: 2027-09-14; Replacement: Cohere-rerank-v5-pro",
-      "replacement": "cohere-rerank-v5-pro, named first, stops working on 2027-02-12. No replacement that holds is named yet.",
+      "replacement": "cohere-rerank-v5-pro, named first, stops working on 2027-08-10. No replacement that holds is named yet.",
       "shutdown_on": "2027-09-14",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
-      "summary": "On September 14, 2027, Azure AI Foundry will retire the model cohere-rerank-v4.0-pro. After that date, requests made to model cohere-rerank-v4.0-pro will fail.",
+      "summary": "On September 14, 2027, model cohere-rerank-v4.0-pro will reach retirement in Azure AI Foundry. Calls targeting this model will fail after that date.",
       "text_by": "writer",
       "title": "cohere-rerank-v4.0-pro stops working",
-      "updated_at": "2026-11-19T13:48:42.936Z"
+      "updated_at": "2026-12-08T07:03:42.586Z"
     },
     "cohere-rerank-v5-fast": {
       "model": "cohere-rerank-v5-fast",
       "outcome": "fails",
       "published_at": "2026-11-19T12:53:03.610Z",
-      "quote": "Model: Cohere-rerank-v5-fast; Version: 1; Lifecycle: Preview; Retirement date: 2027-02-12; Replacement: —",
-      "shutdown_on": "2027-02-12",
+      "quote": "Model: Cohere-rerank-v5-fast; Version: 1; Lifecycle: GA; Retirement date: 2027-08-10; Replacement: —",
+      "shutdown_on": "2027-08-10",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
       "title": "cohere-rerank-v5-fast stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
+      "updated_at": "2026-12-08T06:16:14.487Z"
     },
     "cohere-rerank-v5-pro": {
       "model": "cohere-rerank-v5-pro",
       "outcome": "fails",
       "published_at": "2026-11-19T12:53:03.610Z",
-      "quote": "Model: Cohere-rerank-v5-pro; Version: 1; Lifecycle: Preview; Retirement date: 2027-02-12; Replacement: —",
-      "shutdown_on": "2027-02-12",
+      "quote": "Model: Cohere-rerank-v5-pro; Version: 1; Lifecycle: GA; Retirement date: 2027-08-10; Replacement: —",
+      "shutdown_on": "2027-08-10",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
       "title": "cohere-rerank-v5-pro stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
+      "updated_at": "2026-12-08T06:16:14.487Z"
     },
     "deepseek-r1": {
       "migration_guide": "Move to DeepSeek-V4-Pro, which is recommended by Microsoft as the replacement.",
@@ -521,21 +521,21 @@
       "updated_at": "2026-11-06T00:50:07.743Z"
     },
     "deepseek-v3.2": {
-      "migration_guide": "The listed replacement deepseek-v4.1-flash stops working on December 15, 2026. No replacement that holds is named yet.",
+      "migration_guide": "DeepSeek-V4.1-Flash is named as the replacement, but deepseek-v4.1-flash stops working on March 6, 2027. No lasting replacement is currently named.",
       "model": "deepseek-v3.2",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
       "quote": "Model: DeepSeek-V3.2; Version: 1; Lifecycle: GA; Retirement date: 2027-11-02; Replacement: DeepSeek-V4.1-Flash",
-      "replacement": "deepseek-v4.1-flash, named first, stops working on 2026-12-15. No replacement that holds is named yet.",
+      "replacement": "deepseek-v4.1-flash, named first, stops working on 2027-03-06. No replacement that holds is named yet.",
       "shutdown_on": "2027-11-02",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
-      "summary": "On November 2, 2027, model deepseek-v3.2 will be retired on Azure AI Foundry. Calls to model deepseek-v3.2 will fail after that date.",
+      "summary": "On November 2, 2027, model deepseek-v3.2 will reach its retirement date on Azure AI Foundry. Calls using model deepseek-v3.2 will fail after this date. This change directly affects any workloads that currently target this specific model version.",
       "text_by": "writer",
       "title": "deepseek-v3.2 stops working",
-      "updated_at": "2026-11-19T13:48:44.951Z"
+      "updated_at": "2026-12-08T07:04:05.064Z"
     },
     "deepseek-v3.2-speciale": {
       "migration_guide": "Move to DeepSeek-V4-Pro, as recommended by Microsoft.",
@@ -555,34 +555,34 @@
       "updated_at": "2026-11-04T02:15:54.705Z"
     },
     "deepseek-v4-flash": {
-      "migration_guide": "The initially listed replacement, deepseek-v4-flash-0731, stopped working on December 3, 2026. No replacement that holds is named yet.",
+      "migration_guide": "The listed replacement is deepseek-v4-flash-0731, but it stops working on March 6, 2027. No lasting replacement has been named yet.",
       "model": "deepseek-v4-flash",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
       "quote": "Model: DeepSeek-V4-Flash; Version: 2026-04-23; Lifecycle: GA; Retirement date: 2028-02-22; Replacement: DeepSeek-V4-Flash-0731",
-      "replacement": "deepseek-v4-flash-0731, named first, stopped working on 2026-12-03. No replacement that holds is named yet.",
+      "replacement": "deepseek-v4-flash-0731, named first, stops working on 2027-03-06. No replacement that holds is named yet.",
       "shutdown_on": "2028-02-22",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
-      "summary": "On February 22, 2028, model deepseek-v4-flash will be retired. Calls using this model will fail after that date. The retirement affects workloads targeting version 2026-04-23 on Azure AI Foundry.",
+      "summary": "On February 22, 2028, model deepseek-v4-flash will be retired on Azure AI Foundry. Calls using this model will fail after that date.",
       "text_by": "writer",
       "title": "deepseek-v4-flash stops working",
-      "updated_at": "2026-12-04T03:18:20.311Z"
+      "updated_at": "2026-12-08T07:03:52.323Z"
     },
     "deepseek-v4-flash-0731": {
       "model": "deepseek-v4-flash-0731",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: DeepSeek-V4-Flash-0731; Version: 2026-07-31; Lifecycle: Preview; Retirement date: 2026-12-03; Replacement: —",
-      "shutdown_on": "2026-12-03",
+      "quote": "Model: DeepSeek-V4-Flash-0731; Version: 2026-07-31; Lifecycle: Preview; Retirement date: 2027-03-06; Replacement: —",
+      "shutdown_on": "2027-03-06",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
       "title": "deepseek-v4-flash-0731 stops working",
-      "updated_at": "2026-11-04T01:19:54.141Z"
+      "updated_at": "2026-12-08T06:16:14.487Z"
     },
     "deepseek-v4-pro": {
       "model": "deepseek-v4-pro",
@@ -614,14 +614,14 @@
       "model": "deepseek-v4.1-flash",
       "outcome": "fails",
       "published_at": "2026-11-19T12:53:03.610Z",
-      "quote": "Model: DeepSeek-V4.1-Flash; Version: 2026-09-10; Lifecycle: Preview; Retirement date: 2026-12-15; Replacement: —",
-      "shutdown_on": "2026-12-15",
+      "quote": "Model: DeepSeek-V4.1-Flash; Version: 2026-09-10; Lifecycle: Preview; Retirement date: 2027-03-06; Replacement: —",
+      "shutdown_on": "2027-03-06",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
       "title": "deepseek-v4.1-flash stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
+      "updated_at": "2026-12-08T06:16:14.487Z"
     },
     "deepseek-v4.1-flash-1017": {
       "model": "deepseek-v4.1-flash-1017",
@@ -2320,6 +2320,17 @@
       "title": "phi-4 stops working",
       "updated_at": "2026-11-04T02:15:30.506Z"
     },
+    "phi-4-mini": {
+      "model": "phi-4-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-08T06:16:14.070Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure-cognitive-services"
+      },
+      "title": "phi-4-mini is deprecated",
+      "updated_at": "2026-12-08T06:16:14.070Z"
+    },
     "phi-4-mini-instruct": {
       "migration_guide": "Migrate your workloads to microsoft--phi-4 (Foundry Managed Compute), which is the replacement recommended by Microsoft.",
       "model": "phi-4-mini-instruct",
@@ -2353,6 +2364,17 @@
       "text_by": "writer",
       "title": "phi-4-mini-reasoning stops working",
       "updated_at": "2026-11-04T02:15:44.660Z"
+    },
+    "phi-4-multimodal": {
+      "model": "phi-4-multimodal",
+      "outcome": "fails",
+      "published_at": "2026-12-08T06:16:14.070Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#azure-cognitive-services"
+      },
+      "title": "phi-4-multimodal is deprecated",
+      "updated_at": "2026-12-08T06:16:14.070Z"
     },
     "phi-4-multimodal-instruct": {
       "migration_guide": "Move to microsoft--phi-4 (Foundry Managed Compute), which is recommended by Microsoft.",

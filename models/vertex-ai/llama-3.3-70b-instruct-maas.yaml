@@ -3,17 +3,17 @@ title: llama-3.3-70b-instruct-maas stops working
 outcome: fails
 announced_on: 2026-07-21
 shutdown_on: 2026-10-21
-replacement: "Recommended by Google: Self-deploy Llama 3.3 on Model Garden."
+replacement: "Recommended by Google: Self-deploy Llama 3.3 in the model garden."
 summary: >-
-  On October 21, 2026, model llama-3.3-70b-instruct-maas was retired on Vertex AI. Calls targeting
-  this model fail since that day. The deprecation was initially announced on July 21, 2026.
-migration_guide: Google recommends to self-deploy Llama 3.3 on Model Garden as the alternative.
+  Calls to model llama-3.3-70b-instruct-maas fail since October 21, 2026. The model was previously
+  deprecated on July 21, 2026, before reaching its complete retirement date.
+migration_guide: Self-deploy Llama 3.3 in the model garden as recommended by Google.
 text_by: writer
 quote: >-
   Model ID: llama-3.3-70b-instruct-maas; Deprecation date: July 21, 2026; Retirement date: October
-  21, 2026; Self-deploy alternative: Self-deploy Llama 3.3 on Model Garden
+  21, 2026; Self-deploy alternative: Self-deploy Llama 3.3 in the model garden
 source:
   kind: model_deprecations
   url: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/deprecations/open-models
 published_at: 2026-10-19T18:50:19.169Z
-updated_at: 2026-11-05T02:07:38.238Z
+updated_at: 2026-12-08T10:04:31.912Z
