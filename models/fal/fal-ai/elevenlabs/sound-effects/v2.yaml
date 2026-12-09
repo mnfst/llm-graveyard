@@ -1,0 +1,19 @@
+model: fal-ai/elevenlabs/sound-effects/v2
+title: fal-ai/elevenlabs/sound-effects/v2 is deprecated
+outcome: fails
+shutdown_on: 2027-02-01
+replacement: Move to elevenlabs/sound-effects/v3.
+summary: >-
+  The model fal-ai/elevenlabs/sound-effects/v2 is scheduled for retirement on February 1, 2027.
+  Calls targeting this model will fail after that date. Update existing integrations before the
+  cutoff to prevent service interruptions.
+migration_guide: Move to elevenlabs/sound-effects/v3.
+text_by: writer
+quote: >-
+  2027-02-01 | Elevenlabs Sound Effects V2 | fal-ai/elevenlabs/sound-effects/v2 |
+  elevenlabs/sound-effects/v3
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-09T04:38:13.580Z
+updated_at: 2026-12-09T05:30:48.352Z

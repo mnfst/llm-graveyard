@@ -2,18 +2,18 @@ model: gemini-3.1-flash-image-preview
 title: gemini-3.1-flash-image-preview stops working
 outcome: fails
 shutdown_on: 2026-06-25
-replacement: Move to gemini-nano-banana-2.1, recommended by Google.
+replacement: Move to gemini-nano-banana-3, recommended by Google.
 summary: >-
-  On June 25, 2026, the model gemini-3.1-flash-image-preview reached its shutdown date. Requests
-  sent to model gemini-3.1-flash-image-preview fail since that day. This retirement directly affects
-  all calls targeting this preview model identifier.
-migration_guide: Move to gemini-nano-banana-2.1, which is recommended by Google as the replacement.
+  On June 25, 2026, the model gemini-3.1-flash-image-preview was retired. Calls using model
+  gemini-3.1-flash-image-preview fail since that date. The provider shut down the model after its
+  release earlier that year.
+migration_guide: Move to gemini-nano-banana-3, recommended by Google.
 text_by: writer
 quote: >-
   Model: gemini-3.1-flash-image-preview; Release date: February 26, 2026; Shutdown date: June 25,
-  2026; Recommended replacement: gemini-nano-banana-2.1
+  2026; Recommended replacement: gemini-nano-banana-3
 source:
   kind: model_deprecations
   url: https://ai.google.dev/gemini-api/docs/deprecations
 published_at: 2026-10-14T20:15:59.464Z
-updated_at: 2026-11-06T02:50:06.948Z
+updated_at: 2026-12-09T14:07:14.630Z

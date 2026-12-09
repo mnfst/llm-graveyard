@@ -4,9 +4,9 @@ outcome: fails
 shutdown_on: 2026-12-09
 replacement: Move to thinkingmachines/Inkling-2-Small, recommended by Together AI.
 summary: >-
-  On December 9, 2026, Together AI will shut down model thinkingmachines/inkling. Any calls
-  specifying this model will fail after that date. Update existing integrations before the removal
-  date to avoid disruptions.
+  Together AI retired the model thinkingmachines/inkling on December 9, 2026. Calls specifying this
+  model fail starting on that day. Any requests sent to thinkingmachines/inkling are no longer
+  served.
 migration_guide: Move to thinkingmachines/Inkling-2-Small, which is recommended by Together AI as the replacement.
 text_by: writer
 quote: >-
@@ -16,4 +16,4 @@ source:
   kind: model_deprecations
   url: https://docs.together.ai/docs/deprecations
 published_at: 2026-10-26T21:37:41.961Z
-updated_at: 2026-11-26T21:50:27.834Z
+updated_at: 2026-12-09T00:30:42.956Z

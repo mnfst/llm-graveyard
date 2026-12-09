@@ -6,11 +6,12 @@ replacement: >-
   mistral-medium-3-5, named first, stops working on 2027-10-01. No replacement that holds is named
   yet.
 summary: >-
-  On December 9, 2026, Azure AI Foundry will retire model mistral-medium-2505. Calls using this
-  model will fail after that date.
+  On December 9, 2026, Azure AI Foundry retired model mistral-medium-2505. Calls using model
+  mistral-medium-2505 fail starting on this date. The change affects version 1 of the model in its
+  general availability lifecycle.
 migration_guide: >-
   Migrate calls to mistral-medium-3-5, which stops working on October 1, 2027. No replacement that
-  holds beyond that date is named yet.
+  holds is named yet.
 text_by: writer
 quote: >-
   Model: mistral-medium-2505; Version: 1; Lifecycle: GA; Retirement date: 2026-12-09; Replacement:
@@ -19,4 +20,4 @@ source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-19T13:48:41.588Z
+updated_at: 2026-12-09T00:30:45.897Z

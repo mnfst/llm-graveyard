@@ -1,0 +1,71 @@
+{
+  "logo": "1665d8b0e5a5d7c52c964d54d9505ac07b09574605c424d41cc79cb8816f0084",
+  "models": {
+    "gpt-4.1": {
+      "announced_on": "2027-01-13",
+      "migration_guide": "Migrate your calls to Tell 1.",
+      "model": "GPT-4.1",
+      "outcome": "redirected",
+      "published_at": "2026-12-08T23:31:51.335Z",
+      "quote": "GPT-4.1 will be replaced with Tell 1, and GPT-4.1 mini with GPT-5.6 Luna. Test your agents with their replacement models before January 13.",
+      "replacement": "Migrate to Tell 1.",
+      "shutdown_on": "2027-01-13",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.retellai.com/deprecation-notice/overview"
+      },
+      "summary": "On January 13, 2027, the Retell AI API will retire model GPT-4.1. Calls specifying model GPT-4.1 will not fail, but the provider will answer them from a newer model instead. The provider plans to replace GPT-4.1 with Tell 1 starting on that date.",
+      "text_by": "writer",
+      "title": "GPT-4.1 is redirected to a newer model",
+      "updated_at": "2026-12-09T00:31:00.200Z"
+    }
+  },
+  "provider": {
+    "category": "communication",
+    "host": "api.retellai.com",
+    "name": "Retell AI API",
+    "site": "https://retellai.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.retellai.com/deprecation-notice/overview"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://docs.retellai.com/openapi.yaml"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.retellai.com/deprecation-notice/2026/03-31_phone_number_agent_fields"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.retellai.com/deprecation-notice/2026/06-15_legacy_list_endpoints"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.retellai.com/deprecation-notice/2026/07-20_agent_version_endpoints"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.retellai.com/deprecation-notice/2026/07-31_agent_list_endpoints"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.retellai.com/deprecation-notice/2026/08-31_update_call_ended_calls_only"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.retellai.com/deprecation-notice/2026/09-15_get_agent_versions"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.retellai.com/deprecation-notice/2026/09-30_create_web_call_v2"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.retellai.com/deprecation-notice/2026/12-15_multi_prompt_agents"
+      }
+    ]
+  }
+}

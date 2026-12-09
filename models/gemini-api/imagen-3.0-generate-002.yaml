@@ -2,17 +2,17 @@ model: imagen-3.0-generate-002
 title: imagen-3.0-generate-002 stops working
 outcome: fails
 shutdown_on: 2025-11-10
-replacement: Move to gemini-nano-banana-2.1, recommended by Google.
+replacement: Move to gemini-nano-banana-3, recommended by Google.
 summary: >-
-  The model imagen-3.0-generate-002 was shut down on November 10, 2025. Calls using model
+  On November 10, 2025, the model imagen-3.0-generate-002 was shut down. Requests sent to model
   imagen-3.0-generate-002 fail since that day.
-migration_guide: Move to gemini-nano-banana-2.1, recommended by Google.
+migration_guide: Move to gemini-nano-banana-3, which is the replacement recommended by Google.
 text_by: writer
 quote: >-
   Model: imagen-3.0-generate-002; Release date: February 6, 2025; Shutdown date: November 10, 2025;
-  Recommended replacement: gemini-nano-banana-2.1
+  Recommended replacement: gemini-nano-banana-3
 source:
   kind: model_deprecations
   url: https://ai.google.dev/gemini-api/docs/deprecations
 published_at: 2026-10-14T20:15:59.464Z
-updated_at: 2026-11-06T19:02:40.811Z
+updated_at: 2026-12-09T14:08:08.289Z

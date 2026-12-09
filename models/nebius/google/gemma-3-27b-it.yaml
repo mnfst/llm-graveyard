@@ -1,0 +1,11 @@
+model: google/gemma-3-27b-it
+title: google/gemma-3-27b-it stops working
+outcome: fails
+shutdown_on: 2026-12-23
+replacement: Move to zai-org/GLM-5.3-Flash, recommended by Nebius.
+quote: "Deprecating Model: google/gemma-3-27b-it; Recommended Replacement: zai-org/GLM-5.3-Flash"
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-12-09T18:34:59.470Z
+updated_at: 2026-12-09T18:34:59.470Z
