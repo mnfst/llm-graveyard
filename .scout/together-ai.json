@@ -772,10 +772,10 @@
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On December 9, 2026, Together AI will retire model deepseek-ai/deepseek-v4-pro-0813. Requests targeting this model will fail after that date.",
+      "summary": "On December 9, 2026, Together AI retired model deepseek-ai/deepseek-v4-pro-0813. Calls requesting model deepseek-ai/deepseek-v4-pro-0813 fail since that date.",
       "text_by": "writer",
       "title": "deepseek-ai/deepseek-v4-pro-0813 stops working",
-      "updated_at": "2026-11-26T21:50:28.465Z"
+      "updated_at": "2026-12-09T00:30:47.755Z"
     },
     "deepseek-r1": {
       "migration_guide": "Update your requests to use DeepSeek-R1-0528, as recommended by Together AI.",
@@ -2743,7 +2743,7 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "openai/gpt-oss-120b": {
-      "migration_guide": "Move to zai-org/GLM-5.3-Flash, which is the replacement recommended by Together AI.",
+      "migration_guide": "Move to zai-org/GLM-5.3-Flash, recommended by Together AI.",
       "model": "openai/gpt-oss-120b",
       "outcome": "fails",
       "published_at": "2026-11-26T20:51:11.992Z",
@@ -2754,10 +2754,10 @@
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On December 9, 2026, Together AI will retire model openai/gpt-oss-120b. Calls using model openai/gpt-oss-120b will fail after this date.",
+      "summary": "Together AI retired model openai/gpt-oss-120b on December 9, 2026. Calls requesting model openai/gpt-oss-120b fail since that date.",
       "text_by": "writer",
       "title": "openai/gpt-oss-120b stops working",
-      "updated_at": "2026-11-26T21:50:28.042Z"
+      "updated_at": "2026-12-09T00:30:54.574Z"
     },
     "openai/gpt-oss-20b": {
       "migration_guide": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
@@ -4126,10 +4126,10 @@
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On December 9, 2026, Together AI will shut down model thinkingmachines/inkling. Any calls specifying this model will fail after that date. Update existing integrations before the removal date to avoid disruptions.",
+      "summary": "Together AI retired the model thinkingmachines/inkling on December 9, 2026. Calls specifying this model fail starting on that day. Any requests sent to thinkingmachines/inkling are no longer served.",
       "text_by": "writer",
       "title": "thinkingmachines/inkling stops working",
-      "updated_at": "2026-11-26T21:50:27.834Z"
+      "updated_at": "2026-12-09T00:30:42.956Z"
     },
     "thinkingmachines/inkling-small": {
       "migration_guide": "Move to zai-org/GLM-5.3-Flash, which is the recommended replacement from Together AI.",

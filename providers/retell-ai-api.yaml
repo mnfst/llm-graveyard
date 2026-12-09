@@ -1,0 +1,25 @@
+name: Retell AI API
+host: api.retellai.com
+site: https://retellai.com
+category: communication
+sources:
+  - kind: changelog
+    url: https://docs.retellai.com/deprecation-notice/overview
+  - kind: openapi
+    url: https://docs.retellai.com/openapi.yaml
+  - kind: archive
+    url: https://docs.retellai.com/deprecation-notice/2026/03-31_phone_number_agent_fields
+  - kind: archive
+    url: https://docs.retellai.com/deprecation-notice/2026/06-15_legacy_list_endpoints
+  - kind: archive
+    url: https://docs.retellai.com/deprecation-notice/2026/07-20_agent_version_endpoints
+  - kind: archive
+    url: https://docs.retellai.com/deprecation-notice/2026/07-31_agent_list_endpoints
+  - kind: archive
+    url: https://docs.retellai.com/deprecation-notice/2026/08-31_update_call_ended_calls_only
+  - kind: archive
+    url: https://docs.retellai.com/deprecation-notice/2026/09-15_get_agent_versions
+  - kind: archive
+    url: https://docs.retellai.com/deprecation-notice/2026/09-30_create_web_call_v2
+  - kind: archive
+    url: https://docs.retellai.com/deprecation-notice/2026/12-15_multi_prompt_agents

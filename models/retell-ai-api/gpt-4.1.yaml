@@ -1,0 +1,20 @@
+model: GPT-4.1
+title: GPT-4.1 is redirected to a newer model
+outcome: redirected
+announced_on: 2027-01-13
+shutdown_on: 2027-01-13
+replacement: Migrate to Tell 1.
+summary: >-
+  On January 13, 2027, the Retell AI API will retire model GPT-4.1. Calls specifying model GPT-4.1
+  will not fail, but the provider will answer them from a newer model instead. The provider plans to
+  replace GPT-4.1 with Tell 1 starting on that date.
+migration_guide: Migrate your calls to Tell 1.
+text_by: writer
+quote: >-
+  GPT-4.1 will be replaced with Tell 1, and GPT-4.1 mini with GPT-5.6 Luna. Test your agents with
+  their replacement models before January 13.
+source:
+  kind: changelog
+  url: https://docs.retellai.com/deprecation-notice/overview
+published_at: 2026-12-08T23:31:51.335Z
+updated_at: 2026-12-09T00:31:00.200Z

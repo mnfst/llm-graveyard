@@ -2,17 +2,18 @@ model: imagen-4.0-generate-preview-06-06
 title: imagen-4.0-generate-preview-06-06 stops working
 outcome: fails
 shutdown_on: 2026-02-17
-replacement: Move to gemini-nano-banana-2.1, recommended by Google.
+replacement: Move to gemini-nano-banana-3, recommended by Google.
 summary: >-
-  On February 17, 2026, the model imagen-4.0-generate-preview-06-06 was retired. Requests targeting
-  model imagen-4.0-generate-preview-06-06 fail since that day.
-migration_guide: Move to gemini-nano-banana-2.1, recommended by Google.
+  The model imagen-4.0-generate-preview-06-06 was retired on February 17, 2026. Calls targeting this
+  model fail since that date. The change impacts any requests directed to model
+  imagen-4.0-generate-preview-06-06.
+migration_guide: Move to gemini-nano-banana-3, recommended by Google.
 text_by: writer
 quote: >-
   Model: imagen-4.0-generate-preview-06-06; Release date: June 24, 2025; Shutdown date: February 17,
-  2026; Recommended replacement: gemini-nano-banana-2.1
+  2026; Recommended replacement: gemini-nano-banana-3
 source:
   kind: model_deprecations
   url: https://ai.google.dev/gemini-api/docs/deprecations
 published_at: 2026-10-14T20:15:59.464Z
-updated_at: 2026-11-06T16:02:19.448Z
+updated_at: 2026-12-09T14:08:03.795Z

@@ -53,6 +53,147 @@
       "title": "Decart is deprecated",
       "updated_at": "2026-12-01T23:25:38.492Z"
     },
+    "decart/lucy-2-5/realtime": {
+      "announced_on": "2026-11-27",
+      "migration_guide": "Move to Eden Live 5B Video.",
+      "model": "decart/lucy-2-5/realtime",
+      "outcome": "fails",
+      "published_at": "2026-12-09T04:38:13.580Z",
+      "quote": "Stops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to Eden Live 5B Video.",
+      "replacement": "Move to Eden Live 5B Video.",
+      "shutdown_on": "2026-12-27",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "summary": "The model decart/lucy-2-5/realtime will be retired on December 27, 2026. Starting on that date, requests sent to this model will fail. The change affects calls made to model decart/lucy-2-5/realtime on fal.run.",
+      "text_by": "writer",
+      "title": "decart/lucy-2-5/realtime stops working",
+      "updated_at": "2026-12-09T05:30:47.908Z"
+    },
+    "decart/lucy-2-6/realtime": {
+      "announced_on": "2026-11-27",
+      "migration_guide": "Move to Eden Live 5B Video as the replacement.",
+      "model": "decart/lucy-2-6/realtime",
+      "outcome": "fails",
+      "published_at": "2026-12-09T04:38:13.580Z",
+      "quote": "Stops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to Eden Live 5B Video.",
+      "replacement": "Move to Eden Live 5B Video.",
+      "shutdown_on": "2026-12-27",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "summary": "On December 27, 2026, model decart/lucy-2-6/realtime will be retired and stop working. Any requests sent to this model on or after that date will fail.",
+      "text_by": "writer",
+      "title": "decart/lucy-2-6/realtime stops working",
+      "updated_at": "2026-12-09T05:30:47.851Z"
+    },
+    "decart/lucy-edit/dev": {
+      "announced_on": "2026-11-27",
+      "model": "decart/lucy-edit/dev",
+      "outcome": "fails",
+      "published_at": "2026-12-09T04:38:13.580Z",
+      "quote": "Stops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to another model on fal.",
+      "shutdown_on": "2026-12-27",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "title": "decart/lucy-edit/dev stops working",
+      "updated_at": "2026-12-09T04:38:13.580Z"
+    },
+    "decart/lucy-edit/fast": {
+      "announced_on": "2026-11-27",
+      "model": "decart/lucy-edit/fast",
+      "outcome": "fails",
+      "published_at": "2026-12-09T04:38:13.580Z",
+      "quote": "Stops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to another model on fal.",
+      "shutdown_on": "2026-12-27",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "title": "decart/lucy-edit/fast stops working",
+      "updated_at": "2026-12-09T04:38:13.580Z"
+    },
+    "decart/lucy-i2v": {
+      "announced_on": "2026-11-27",
+      "model": "decart/lucy-i2v",
+      "outcome": "fails",
+      "published_at": "2026-12-09T04:38:13.580Z",
+      "quote": "Stops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to another model on fal.",
+      "shutdown_on": "2026-12-27",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "title": "decart/lucy-i2v stops working",
+      "updated_at": "2026-12-09T04:38:13.580Z"
+    },
+    "decart/lucy-restyle": {
+      "announced_on": "2026-11-27",
+      "model": "decart/lucy-restyle",
+      "outcome": "fails",
+      "published_at": "2026-12-09T04:38:13.580Z",
+      "quote": "Stops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to another model on fal.",
+      "shutdown_on": "2026-12-27",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "title": "decart/lucy-restyle stops working",
+      "updated_at": "2026-12-09T04:38:13.580Z"
+    },
+    "decart/lucy2-vton/realtime": {
+      "announced_on": "2026-11-27",
+      "migration_guide": "Move to Eden Live 5B Video as the replacement.",
+      "model": "decart/lucy2-vton/realtime",
+      "outcome": "fails",
+      "published_at": "2026-12-09T04:38:13.580Z",
+      "quote": "Stops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to Eden Live 5B Video.",
+      "replacement": "Move to Eden Live 5B Video.",
+      "shutdown_on": "2026-12-27",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "summary": "On December 27, 2026, the model decart/lucy2-vton/realtime will be retired. Calls targeting this model will fail after that date. The change affects all requests sent to model decart/lucy2-vton/realtime on fal.run.",
+      "text_by": "writer",
+      "title": "decart/lucy2-vton/realtime stops working",
+      "updated_at": "2026-12-09T05:30:42.526Z"
+    },
+    "fal-ai/decart/lucy-5b/image-to-video": {
+      "announced_on": "2026-11-27",
+      "model": "fal-ai/decart/lucy-5b/image-to-video",
+      "outcome": "fails",
+      "published_at": "2026-12-09T04:38:13.580Z",
+      "quote": "Stops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to another model on fal.",
+      "shutdown_on": "2026-12-27",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "title": "fal-ai/decart/lucy-5b/image-to-video stops working",
+      "updated_at": "2026-12-09T04:38:13.580Z"
+    },
+    "fal-ai/elevenlabs/sound-effects/v2": {
+      "migration_guide": "Move to elevenlabs/sound-effects/v3.",
+      "model": "fal-ai/elevenlabs/sound-effects/v2",
+      "outcome": "fails",
+      "published_at": "2026-12-09T04:38:13.580Z",
+      "quote": "2027-02-01 | Elevenlabs Sound Effects V2 | fal-ai/elevenlabs/sound-effects/v2 | elevenlabs/sound-effects/v3",
+      "replacement": "Move to elevenlabs/sound-effects/v3.",
+      "shutdown_on": "2027-02-01",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "summary": "The model fal-ai/elevenlabs/sound-effects/v2 is scheduled for retirement on February 1, 2027. Calls targeting this model will fail after that date. Update existing integrations before the cutoff to prevent service interruptions.",
+      "text_by": "writer",
+      "title": "fal-ai/elevenlabs/sound-effects/v2 is deprecated",
+      "updated_at": "2026-12-09T05:30:48.352Z"
+    },
     "pika": {
       "migration_guide": "See each endpoint for its replacement.",
       "model": "Pika",

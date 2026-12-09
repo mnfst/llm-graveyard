@@ -1186,7 +1186,7 @@
       "updated_at": "2026-11-15T00:28:22.955Z"
     },
     "tencent/hy4-preview": {
-      "migration_guide": "OpenRouter stops serving it, so update your configuration to use another model it lists.",
+      "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
       "model": "tencent/hy4-preview",
       "outcome": "fails",
       "published_at": "2026-12-08T11:04:36.310Z",
@@ -1196,13 +1196,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 9, 2026, OpenRouter will retire model tencent/hy4-preview. Calls targeting this model will fail after that day.",
+      "summary": "On December 9, 2026, the model tencent/hy4-preview was retired. API requests targeting model tencent/hy4-preview fail since that date.",
       "text_by": "writer",
       "title": "tencent/hy4-preview stops working",
-      "updated_at": "2026-12-08T12:03:51.497Z"
+      "updated_at": "2026-12-09T00:30:51.539Z"
     },
     "tencent/hy4-preview-20260827": {
-      "migration_guide": "OpenRouter stops serving it, so you must move your calls to another model it lists.",
+      "migration_guide": "OpenRouter stopped serving this model. Switch requests to another model available on OpenRouter.",
       "model": "tencent/hy4-preview-20260827",
       "outcome": "fails",
       "published_at": "2026-12-08T11:04:36.310Z",
@@ -1212,10 +1212,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 9, 2026, the model tencent/hy4-preview-20260827 will stop working on OpenRouter. Requests sent to this model will fail after that day.",
+      "summary": "On December 9, 2026, OpenRouter retired model tencent/hy4-preview-20260827. Calls specifying this model fail since that day.",
       "text_by": "writer",
       "title": "tencent/hy4-preview-20260827 stops working",
-      "updated_at": "2026-12-08T12:03:44.879Z"
+      "updated_at": "2026-12-09T00:30:57.115Z"
     },
     "thinkingmachines/inkling-2-small-20261107": {
       "migration_guide": "OpenRouter stopped serving this model, so you must transition your requests to another model it lists.",

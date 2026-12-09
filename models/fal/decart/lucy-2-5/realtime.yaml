@@ -1,0 +1,18 @@
+model: decart/lucy-2-5/realtime
+title: decart/lucy-2-5/realtime stops working
+outcome: fails
+announced_on: 2026-11-27
+shutdown_on: 2026-12-27
+replacement: Move to Eden Live 5B Video.
+summary: >-
+  The model decart/lucy-2-5/realtime will be retired on December 27, 2026. Starting on that date,
+  requests sent to this model will fail. The change affects calls made to model
+  decart/lucy-2-5/realtime on fal.run.
+migration_guide: Move to Eden Live 5B Video.
+text_by: writer
+quote: Stops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to Eden Live 5B Video.
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-09T04:38:13.580Z
+updated_at: 2026-12-09T05:30:47.908Z

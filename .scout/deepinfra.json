@@ -948,6 +948,7 @@
       "updated_at": "2026-11-13T00:11:53.317Z"
     },
     "inworld-ai/inworld-tts-1.5-max": {
+      "migration_guide": "Move to inworld-ai/realtime-tts-2. The model inworld-ai/realtime-tts-1.5-max stops working on December 15, 2026.",
       "model": "inworld-ai/inworld-tts-1.5-max",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
@@ -957,8 +958,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
+      "summary": "DeepInfra retired the model inworld-ai/inworld-tts-1.5-max on May 5, 2026. Calls specifying this model fail since that date.",
+      "text_by": "writer",
       "title": "inworld-ai/inworld-tts-1.5-max stops working",
-      "updated_at": "2026-12-02T01:26:35.032Z"
+      "updated_at": "2026-12-09T02:30:46.200Z"
     },
     "inworld-ai/inworld-tts-1.5-mini": {
       "migration_guide": "Move to inworld-ai/realtime-tts-2. Note that inworld-ai/realtime-tts-1.5-mini, named first, stops working on December 15, 2026.",
@@ -1722,6 +1725,38 @@
       "text_by": "writer",
       "title": "moonshotai/kimi-k2.7-code stops working",
       "updated_at": "2026-11-05T06:07:40.181Z"
+    },
+    "nace-ai/drex-v1.5": {
+      "migration_guide": "Move to nace-ai/drex-max, recommended by DeepInfra.",
+      "model": "nace-ai/drex-v1.5",
+      "outcome": "fails",
+      "published_at": "2026-12-09T07:31:26.955Z",
+      "replacement": "Move to nace-ai/drex-max, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-15",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire the model nace-ai/drex-v1.5 on December 15, 2026. Calls to model nace-ai/drex-v1.5 will fail after that date. Developers using this model will need to switch before the shutdown.",
+      "text_by": "writer",
+      "title": "nace-ai/drex-v1.5 stops working",
+      "updated_at": "2026-12-09T09:06:13.496Z"
+    },
+    "nace-ai/drex-v2.0": {
+      "migration_guide": "Move to nace-ai/drex-max, which is recommended by DeepInfra.",
+      "model": "nace-ai/drex-v2.0",
+      "outcome": "fails",
+      "published_at": "2026-12-09T07:31:26.955Z",
+      "replacement": "Move to nace-ai/drex-max, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-15",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire model nace-ai/drex-v2.0 on December 15, 2026. Calls targeting this model will fail after that date. The change affects any requests using model nace-ai/drex-v2.0.",
+      "text_by": "writer",
+      "title": "nace-ai/drex-v2.0 stops working",
+      "updated_at": "2026-12-09T09:06:13.153Z"
     },
     "nousresearch/hermes-3-llama-3.1-405b": {
       "migration_guide": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, which is recommended by DeepInfra.",

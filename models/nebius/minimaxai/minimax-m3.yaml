@@ -1,0 +1,11 @@
+model: minimaxai/minimax-m3
+title: minimaxai/minimax-m3 stops working
+outcome: fails
+shutdown_on: 2026-12-23
+replacement: Move to MiniMaxAI/MiniMax-M3.1-Flash, recommended by Nebius.
+quote: "Deprecating Model: MiniMaxAI/MiniMax-M3; Recommended Replacement: MiniMaxAI/MiniMax-M3.1-Flash"
+source:
+  kind: model_index
+  url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
+published_at: 2026-12-09T18:34:59.470Z
+updated_at: 2026-12-09T18:34:59.470Z

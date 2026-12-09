@@ -4,9 +4,9 @@ outcome: fails
 shutdown_on: 2026-12-09
 replacement: Move to ministral-ministral-4b-instruct, recommended by Microsoft.
 summary: >-
-  On December 9, 2026, Azure AI Foundry will retire model ministral-3b. Calls targeting this model
-  will fail after that day. The change affects any workloads actively relying on version 1 of the
-  model.
+  On December 9, 2026, Azure AI Foundry retired model ministral-3b. Calls targeting this model fail
+  as of this date. The shutdown impacts all requests made to model ministral-3b under host
+  *.services.ai.azure.com.
 migration_guide: Move to ministral-ministral-4b-instruct, which Microsoft recommends as the replacement.
 text_by: writer
 quote: >-
@@ -16,4 +16,4 @@ source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-04T02:15:24.456Z
+updated_at: 2026-12-09T00:30:43.826Z

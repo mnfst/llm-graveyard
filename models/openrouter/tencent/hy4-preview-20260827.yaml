@@ -4,12 +4,12 @@ outcome: fails
 shutdown_on: 2026-12-09
 replacement: "OpenRouter stops serving it: move to another model it lists."
 summary: >-
-  On December 9, 2026, the model tencent/hy4-preview-20260827 will stop working on OpenRouter.
-  Requests sent to this model will fail after that day.
-migration_guide: OpenRouter stops serving it, so you must move your calls to another model it lists.
+  On December 9, 2026, OpenRouter retired model tencent/hy4-preview-20260827. Calls specifying this
+  model fail since that day.
+migration_guide: OpenRouter stopped serving this model. Switch requests to another model available on OpenRouter.
 text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-12-08T11:04:36.310Z
-updated_at: 2026-12-08T12:03:44.879Z
+updated_at: 2026-12-09T00:30:57.115Z

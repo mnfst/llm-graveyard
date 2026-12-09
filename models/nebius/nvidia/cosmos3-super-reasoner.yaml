@@ -2,15 +2,12 @@ model: nvidia/cosmos3-super-reasoner
 title: nvidia/cosmos3-super-reasoner stops working
 outcome: fails
 shutdown_on: 2026-08-31
-replacement: Move to MiniMaxAI/MiniMax-M3, recommended by Nebius.
-summary: >-
-  Nebius retired the model nvidia/cosmos3-super-reasoner on August 31, 2026. Calls to model
-  nvidia/cosmos3-super-reasoner fail since that date.
-migration_guide: Move to MiniMaxAI/MiniMax-M3, which is the replacement recommended by Nebius.
-text_by: writer
+replacement: >-
+  Move to minimaxai/minimax-m3.1-flash. minimaxai/minimax-m3, named first, stops working on
+  2026-12-23.
 quote: "Deprecating Model: nvidia/Cosmos3-Super-Reasoner; Recommended Replacement: MiniMaxAI/MiniMax-M3"
 source:
   kind: model_index
   url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
 published_at: 2026-10-26T09:36:56.483Z
-updated_at: 2026-11-05T11:45:34.870Z
+updated_at: 2026-12-09T18:34:59.470Z

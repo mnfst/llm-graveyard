@@ -2440,6 +2440,10 @@
     "to": "/models/nebius/deepseek-ai/deepseek-v4.1-flash/"
   },
   {
+    "from": "/models/nebius-2/google/gemma-3-27b-it/",
+    "to": "/models/nebius/google/gemma-3-27b-it/"
+  },
+  {
     "from": "/models/nebius-2/meta-llama/llama-3.3-70b-instruct/",
     "to": "/models/nebius/meta-llama/llama-3.3-70b-instruct/"
   },
@@ -2450,6 +2454,10 @@
   {
     "from": "/models/nebius-2/minimaxai/minimax-m2.5/",
     "to": "/models/nebius/minimaxai/minimax-m2.5/"
+  },
+  {
+    "from": "/models/nebius-2/minimaxai/minimax-m3/",
+    "to": "/models/nebius/minimaxai/minimax-m3/"
   },
   {
     "from": "/models/nebius-2/moonshotai/kimi-k2.5-fast/",
@@ -2466,6 +2474,10 @@
   {
     "from": "/models/nebius-2/moonshotai/kimi-k2.7-code/",
     "to": "/models/nebius/moonshotai/kimi-k2.7-code/"
+  },
+  {
+    "from": "/models/nebius-2/nousresearch/hermes-4-405b/",
+    "to": "/models/nebius/nousresearch/hermes-4-405b/"
   },
   {
     "from": "/models/nebius-2/nousresearch/hermes-4-70b/",
@@ -2486,6 +2498,10 @@
   {
     "from": "/models/nebius-2/nvidia/nemotron-3-super-120b-a12b/",
     "to": "/models/nebius/nvidia/nemotron-3-super-120b-a12b/"
+  },
+  {
+    "from": "/models/nebius-2/nvidia/nemotron-3-ultra-550b-a55b/",
+    "to": "/models/nebius/nvidia/nemotron-3-ultra-550b-a55b/"
   },
   {
     "from": "/models/nebius-2/nvidia/nvidia-nemotron-3-nano-30b-a3b/",
@@ -2538,6 +2554,10 @@
   {
     "from": "/models/nebius-2/zai-org/glm-5.1/",
     "to": "/models/nebius/zai-org/glm-5.1/"
+  },
+  {
+    "from": "/models/nebius-2/zai-org/glm-5.2/",
+    "to": "/models/nebius/zai-org/glm-5.2/"
   },
   {
     "from": "/models/nebius-2/zai-org/glm-5/",

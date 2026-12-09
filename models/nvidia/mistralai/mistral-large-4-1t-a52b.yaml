@@ -1,0 +1,13 @@
+model: mistralai/mistral-large-4-1t-a52b
+title: mistralai/mistral-large-4-1t-a52b stops working
+outcome: fails
+shutdown_on: 2026-12-14
+quote: >-
+  This API will be deprecated on 12/14/2026 and shut down on 12/15/2026 at 1:00 AM PST (09:00 UTC).
+  Please transition to another model to avoid any service interruptions. For more models
+  information, visit our API Reference.
+source:
+  kind: nvidia_catalog
+  url: https://api.ngc.nvidia.com/v2/endpoints/qc69jvmznzxy/mistral-large-4-1t-a52b/spec
+published_at: 2026-12-09T16:36:34.669Z
+updated_at: 2026-12-09T16:36:34.669Z

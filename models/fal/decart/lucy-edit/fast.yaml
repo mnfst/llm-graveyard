@@ -1,0 +1,11 @@
+model: decart/lucy-edit/fast
+title: decart/lucy-edit/fast stops working
+outcome: fails
+announced_on: 2026-11-27
+shutdown_on: 2026-12-27
+quote: Stops on Dec 27, 2026 at 00:00 PT (08:00 UTC). Move to another model on fal.
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-09T04:38:13.580Z
+updated_at: 2026-12-09T04:38:13.580Z
