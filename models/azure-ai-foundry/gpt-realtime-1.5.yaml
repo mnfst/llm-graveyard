@@ -2,11 +2,21 @@ model: gpt-realtime-1.5
 title: gpt-realtime-1.5 stops working
 outcome: fails
 shutdown_on: 2027-08-24
+replacement: >-
+  gpt-realtime-2.1, named first, stops working on 2027-07-31. No replacement that holds is named
+  yet.
+summary: >-
+  On August 24, 2027, model gpt-realtime-1.5 will be retired on Azure AI Foundry. Calls that use
+  model gpt-realtime-1.5 will fail after that day.
+migration_guide: >-
+  The listed replacement is gpt-realtime-2.1, but it stops working earlier on July 31, 2027. No
+  lasting replacement is named yet.
+text_by: writer
 quote: >-
   Model: gpt-realtime-1.5; Version: 2026-02-23; Lifecycle: GA; Retirement date: 2027-08-24;
-  Replacement: —
+  Replacement: gpt-realtime-2.1
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-04T01:19:54.141Z
+updated_at: 2026-12-10T08:43:06.194Z

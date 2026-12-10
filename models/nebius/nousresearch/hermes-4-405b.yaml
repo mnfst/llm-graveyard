@@ -1,11 +1,17 @@
 model: nousresearch/hermes-4-405b
 title: nousresearch/hermes-4-405b stops working
 outcome: fails
-shutdown_on: 2026-12-23
+shutdown_on: 2026-12-21
 replacement: Move to zai-org/GLM-5.3-Flash, recommended by Nebius.
+summary: >-
+  Nebius will retire model nousresearch/hermes-4-405b on December 21, 2026. This change impacts
+  requests made to model nousresearch/hermes-4-405b on api.studio.nebius.ai. Starting on that date,
+  all calls sent to this model will fail rather than return a response.
+migration_guide: Update your requests to use zai-org/GLM-5.3-Flash, which Nebius recommends as the replacement.
+text_by: writer
 quote: "Deprecating Model: NousResearch/Hermes-4-405B; Recommended Replacement: zai-org/GLM-5.3-Flash"
 source:
   kind: model_index
   url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
 published_at: 2026-12-09T18:34:59.470Z
-updated_at: 2026-12-09T18:34:59.470Z
+updated_at: 2026-12-10T19:42:17.109Z

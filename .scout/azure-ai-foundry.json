@@ -830,56 +830,72 @@
       "updated_at": "2026-11-04T01:19:54.141Z"
     },
     "gpt-4o-mini-transcribe": {
+      "migration_guide": "Move to gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5, Azure LLM Speech 5, or MAI-Transcribe-2.5 5, as recommended by Microsoft.",
       "model": "gpt-4o-mini-transcribe",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-4o-mini-transcribe; Version: 2025-03-20; Lifecycle: GA; Retirement date: 2027-01-20; Replacement: —",
+      "quote": "Model: gpt-4o-mini-transcribe; Version: 2025-03-20; Lifecycle: GA; Retirement date: 2027-01-20; Replacement: gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+      "replacement": "Move to gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5, Azure LLM Speech 5, MAI-Transcribe-2.5 5, recommended by Microsoft.",
       "shutdown_on": "2027-01-20",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
+      "summary": "On January 20, 2027, model gpt-4o-mini-transcribe will be retired on Azure AI Foundry. Calls to model gpt-4o-mini-transcribe will fail after that day.",
+      "text_by": "writer",
       "title": "gpt-4o-mini-transcribe stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
+      "updated_at": "2026-12-10T08:41:25.746Z"
     },
     "gpt-4o-mini-tts": {
+      "migration_guide": "Switch to one of the recommended replacements: Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech DragonHDOmni 7, MAI-Voice-2.1 8, or MAI-Voice-2.1-Flash 8.",
       "model": "gpt-4o-mini-tts",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-4o-mini-tts; Version: 2025-03-20; Lifecycle: Preview; Retirement date: 2027-01-20; Replacement: —",
+      "quote": "Model: gpt-4o-mini-tts; Version: 2025-03-20; Lifecycle: Preview; Retirement date: 2027-01-20; Replacement: Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
+      "replacement": "Recommended by Microsoft: Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech DragonHDOmni 7, MAI-Voice-2.1 8, MAI-Voice-2.1-Flash 8.",
       "shutdown_on": "2027-01-20",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
+      "summary": "On January 20, 2027, model gpt-4o-mini-tts will be retired. Calls targeting model gpt-4o-mini-tts with version 2025-03-20 will fail after that day.",
+      "text_by": "writer",
       "title": "gpt-4o-mini-tts stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
+      "updated_at": "2026-12-10T08:41:27.697Z"
     },
     "gpt-4o-transcribe": {
+      "migration_guide": "Move to gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5, or MAI-Transcribe-2.5 5, as recommended by Microsoft.",
       "model": "gpt-4o-transcribe",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-4o-transcribe; Version: 2025-03-20; Lifecycle: GA; Retirement date: 2027-02-26; Replacement: —",
+      "quote": "Model: gpt-4o-transcribe; Version: 2025-03-20; Lifecycle: GA; Retirement date: 2027-02-26; Replacement: gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+      "replacement": "Move to gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5, MAI-Transcribe-2.5 5, recommended by Microsoft.",
       "shutdown_on": "2027-02-26",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
+      "summary": "On February 26, 2027, model gpt-4o-transcribe will be retired on Azure AI Foundry. Calls relying on model gpt-4o-transcribe will fail after this date. Check whether your application targets this model to prevent service interruptions.",
+      "text_by": "writer",
       "title": "gpt-4o-transcribe stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
+      "updated_at": "2026-12-10T08:42:01.886Z"
     },
     "gpt-4o-transcribe-diarize": {
+      "migration_guide": "Migrate to Azure Transcribe 5, Azure LLM Speech 5, or MAI-Transcribe-2.5 5 (with diarization enabled).",
       "model": "gpt-4o-transcribe-diarize",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-4o-transcribe-diarize; Version: 2025-10-15; Lifecycle: GA; Retirement date: 2027-04-15; Replacement: —",
+      "quote": "Model: gpt-4o-transcribe-diarize; Version: 2025-10-15; Lifecycle: GA; Retirement date: 2027-04-15; Replacement: Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)",
+      "replacement": "Recommended by Microsoft: Azure Transcribe 5, Azure LLM Speech 5, MAI-Transcribe-2.5 5 (with diarization enabled).",
       "shutdown_on": "2027-04-15",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
+      "summary": "On April 15, 2027, Azure AI Foundry will retire the gpt-4o-transcribe-diarize model. Calls targeting model gpt-4o-transcribe-diarize will fail after that date.",
+      "text_by": "writer",
       "title": "gpt-4o-transcribe-diarize stops working",
-      "updated_at": "2026-11-04T01:19:54.141Z"
+      "updated_at": "2026-12-10T08:43:43.217Z"
     },
     "gpt-5": {
       "model": "gpt-5",
@@ -1278,14 +1294,15 @@
       "model": "gpt-audio",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-audio; Version: 2025-08-28; Lifecycle: GA; Retirement date: 2027-03-02; Replacement: —",
+      "quote": "Model: gpt-audio; Version: 2025-08-28; Lifecycle: GA; Retirement date: 2027-03-02; Replacement: gpt-audio-1.5",
+      "replacement": "gpt-audio-1.5, named first, stops working on 2027-08-24. No replacement that holds is named yet.",
       "shutdown_on": "2027-03-02",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
       "title": "gpt-audio stops working",
-      "updated_at": "2026-11-04T01:19:54.141Z"
+      "updated_at": "2026-12-10T07:45:15.124Z"
     },
     "gpt-audio-1.5": {
       "model": "gpt-audio-1.5",
@@ -1301,17 +1318,21 @@
       "updated_at": "2026-11-04T01:19:54.141Z"
     },
     "gpt-audio-mini": {
+      "migration_guide": "Migrate calls to gpt-audio-1.5, though that replacement stops working on August 24, 2027. No replacement that holds is named yet.",
       "model": "gpt-audio-mini",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-audio-mini; Version: 2025-10-06; Lifecycle: GA; Retirement date: 2027-04-06; Replacement: —",
+      "quote": "Model: gpt-audio-mini; Version: 2025-10-06; Lifecycle: GA; Retirement date: 2027-04-06; Replacement: gpt-audio-1.5",
+      "replacement": "gpt-audio-1.5, named first, stops working on 2027-08-24. No replacement that holds is named yet.",
       "shutdown_on": "2027-04-06",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
+      "summary": "On April 6, 2027, model gpt-audio-mini will be retired. Calls targeting model gpt-audio-mini will fail after that day. The shutdown affects version 2025-10-06 under Azure AI Foundry.",
+      "text_by": "writer",
       "title": "gpt-audio-mini stops working",
-      "updated_at": "2026-11-04T01:19:54.141Z"
+      "updated_at": "2026-12-10T08:42:21.752Z"
     },
     "gpt-chat-latest": {
       "model": "gpt-chat-latest",
@@ -1405,17 +1426,21 @@
       "updated_at": "2026-11-04T01:19:54.141Z"
     },
     "gpt-live-1": {
+      "migration_guide": "Move to gpt-live-1.1, which is recommended by Microsoft as the replacement.",
       "model": "gpt-live-1",
       "outcome": "fails",
       "published_at": "2026-11-19T12:53:03.610Z",
-      "quote": "Model: gpt-live-1; Version: 2026-09-10; Lifecycle: GA; Retirement date: 2027-09-10; Replacement: —",
+      "quote": "Model: gpt-live-1; Version: 2026-09-10; Lifecycle: GA; Retirement date: 2027-09-10; Replacement: gpt-live-1.1",
+      "replacement": "Move to gpt-live-1.1, recommended by Microsoft.",
       "shutdown_on": "2027-09-10",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
+      "summary": "On September 10, 2027, the gpt-live-1 model will be retired on Azure AI Foundry. This change affects all requests using model gpt-live-1. After that day, calls targeting this model will fail.",
+      "text_by": "writer",
       "title": "gpt-live-1 stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
+      "updated_at": "2026-12-10T08:43:21.298Z"
     },
     "gpt-live-transcribe": {
       "model": "gpt-live-transcribe",
@@ -1444,30 +1469,38 @@
       "updated_at": "2026-11-04T01:19:54.141Z"
     },
     "gpt-realtime": {
+      "migration_guide": "Migrate calls to gpt-realtime-2.1. Note that gpt-realtime-2.1 stops working on July 31, 2027, and no replacement that holds is named yet.",
       "model": "gpt-realtime",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-realtime; Version: 2025-08-28; Lifecycle: GA; Retirement date: 2027-03-02; Replacement: —",
+      "quote": "Model: gpt-realtime; Version: 2025-08-28; Lifecycle: GA; Retirement date: 2027-03-02; Replacement: gpt-realtime-2.1",
+      "replacement": "gpt-realtime-2.1, named first, stops working on 2027-07-31. No replacement that holds is named yet.",
       "shutdown_on": "2027-03-02",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
+      "summary": "On March 2, 2027, model gpt-realtime reaches its retirement date and stops working. Calls targeting model gpt-realtime will fail after that day. This retirement applies to version 2025-08-28 of the model.",
+      "text_by": "writer",
       "title": "gpt-realtime stops working",
-      "updated_at": "2026-11-04T01:19:54.141Z"
+      "updated_at": "2026-12-10T08:43:20.331Z"
     },
     "gpt-realtime-1.5": {
+      "migration_guide": "The listed replacement is gpt-realtime-2.1, but it stops working earlier on July 31, 2027. No lasting replacement is named yet.",
       "model": "gpt-realtime-1.5",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-realtime-1.5; Version: 2026-02-23; Lifecycle: GA; Retirement date: 2027-08-24; Replacement: —",
+      "quote": "Model: gpt-realtime-1.5; Version: 2026-02-23; Lifecycle: GA; Retirement date: 2027-08-24; Replacement: gpt-realtime-2.1",
+      "replacement": "gpt-realtime-2.1, named first, stops working on 2027-07-31. No replacement that holds is named yet.",
       "shutdown_on": "2027-08-24",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
+      "summary": "On August 24, 2027, model gpt-realtime-1.5 will be retired on Azure AI Foundry. Calls that use model gpt-realtime-1.5 will fail after that day.",
+      "text_by": "writer",
       "title": "gpt-realtime-1.5 stops working",
-      "updated_at": "2026-11-04T01:19:54.141Z"
+      "updated_at": "2026-12-10T08:43:06.194Z"
     },
     "gpt-realtime-2": {
       "migration_guide": "Switch to gpt-realtime-2.1. Note that gpt-realtime-2.1 stops working on July 31, 2027, and no replacement that holds is named yet.",
@@ -1513,17 +1546,21 @@
       "updated_at": "2026-11-19T12:53:03.610Z"
     },
     "gpt-realtime-mini": {
+      "migration_guide": "Migrate to gpt-realtime-2.1-mini. Note that gpt-realtime-2.1-mini stops working on July 31, 2027, and no lasting replacement has been named yet.",
       "model": "gpt-realtime-mini",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-realtime-mini; Version: 2025-10-06; Lifecycle: GA; Retirement date: 2027-04-06; Replacement: —",
+      "quote": "Model: gpt-realtime-mini; Version: 2025-10-06; Lifecycle: GA; Retirement date: 2027-04-06; Replacement: gpt-realtime-2.1-mini",
+      "replacement": "gpt-realtime-2.1-mini, named first, stops working on 2027-07-31. No replacement that holds is named yet.",
       "shutdown_on": "2027-04-06",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
+      "summary": "On April 6, 2027, Azure AI Foundry will retire model gpt-realtime-mini. Calls targeting this model will fail after that date. This retirement applies specifically to version 2025-10-06 of the model.",
+      "text_by": "writer",
       "title": "gpt-realtime-mini stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
+      "updated_at": "2026-12-10T08:43:01.721Z"
     },
     "gpt-realtime-translate": {
       "model": "gpt-realtime-translate",
@@ -2540,17 +2577,21 @@
       "updated_at": "2026-11-05T11:45:44.591Z"
     },
     "tts-hd": {
+      "migration_guide": "Recommended replacements include Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech DragonHDOmni 7, MAI-Voice-2.1 8, and MAI-Voice-2.1-Flash 8.",
       "model": "tts-hd",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: tts-hd; Version: 001; Lifecycle: GA; Retirement date: 2026-12-15; Replacement: —",
-      "shutdown_on": "2026-12-15",
+      "quote": "Model: tts-hd; Version: 001; Lifecycle: GA; Retirement date: 2027-01-20; Replacement: Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
+      "replacement": "Recommended by Microsoft: Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech DragonHDOmni 7, MAI-Voice-2.1 8, MAI-Voice-2.1-Flash 8.",
+      "shutdown_on": "2027-01-20",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
+      "summary": "On January 20, 2027, model tts-hd will be retired. Calls targeting this model will fail after that day. This retirement affects version 001 of the GA model across Azure AI Foundry deployments.",
+      "text_by": "writer",
       "title": "tts-hd stops working",
-      "updated_at": "2026-11-04T01:19:54.141Z"
+      "updated_at": "2026-12-10T08:41:25.353Z"
     }
   },
   "provider": {

@@ -1,0 +1,8 @@
+model: k3-256k
+title: k3-256k is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#kimi-code-plan-cn
+published_at: 2026-12-10T07:45:19.394Z
+updated_at: 2026-12-10T07:45:19.394Z

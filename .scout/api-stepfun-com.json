@@ -1,0 +1,28 @@
+{
+  "logo": "0b5c8a117800278c5c740a83196f483900a4a520bff875d2df8fe7a7bf4c7d2c",
+  "models": {
+    "step-tts-2": {
+      "model": "step-tts-2",
+      "outcome": "fails",
+      "published_at": "2026-12-10T18:45:40.195Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#stepfun"
+      },
+      "title": "step-tts-2 is deprecated",
+      "updated_at": "2026-12-10T18:45:40.195Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.stepfun.com",
+    "name": "api.stepfun.com",
+    "site": "https://stepfun.com",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#stepfun"
+      }
+    ]
+  }
+}

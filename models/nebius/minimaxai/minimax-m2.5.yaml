@@ -3,11 +3,20 @@ title: minimaxai/minimax-m2.5 stops working
 outcome: fails
 shutdown_on: 2026-08-31
 replacement: >-
-  Move to minimaxai/minimax-m3.1-flash. minimaxai/minimax-m3, named first, stops working on
-  2026-12-23.
+  Move to nvidia/nemotron-3.5-super-vl. minimaxai/minimax-m3, named first, stops working on
+  2026-12-21.
+summary: >-
+  Nebius retired model minimaxai/minimax-m2.5 on August 31, 2026. All requests specifying model
+  minimaxai/minimax-m2.5 fail since that day instead of being redirected to another model. Any
+  workload still sending traffic to this identifier on api.studio.nebius.ai receives errors and must
+  be updated.
+migration_guide: >-
+  Move to nvidia/nemotron-3.5-super-vl. While minimaxai/minimax-m3 was named first as the
+  replacement, it stops working on December 21, 2026.
+text_by: writer
 quote: "Deprecating Model: MiniMaxAI/MiniMax-M2.5; Recommended Replacement: MiniMaxAI/MiniMax-M3"
 source:
   kind: model_index
   url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
 published_at: 2026-10-26T09:36:56.483Z
-updated_at: 2026-12-09T18:34:59.470Z
+updated_at: 2026-12-10T19:43:05.566Z

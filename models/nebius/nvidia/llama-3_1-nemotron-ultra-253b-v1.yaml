@@ -4,7 +4,16 @@ outcome: fails
 shutdown_on: 2026-08-31
 replacement: >-
   Move to nvidia/nemotron-3.5-super-vl. nvidia/nemotron-3-super-120b-a12b, named first, stops
-  working on 2026-12-23.
+  working on 2026-12-21.
+summary: >-
+  On August 31, 2026, Nebius retired the model nvidia/llama-3_1-nemotron-ultra-253b-v1. Calls
+  targeting model nvidia/llama-3_1-nemotron-ultra-253b-v1 fail since that date rather than being
+  redirected to a newer release. Applications referencing this identifier on api.studio.nebius.ai
+  receive errors.
+migration_guide: >-
+  Move to nvidia/nemotron-3.5-super-vl. The replacement nvidia/nemotron-3-super-120b-a12b, which was
+  named first, will stop working on December 21, 2026.
+text_by: writer
 quote: >-
   Deprecating Model: nvidia/Llama-3_1-Nemotron-Ultra-253B-v1; Recommended Replacement:
   nvidia/nemotron-3-super-120b-a12b
@@ -12,4 +21,4 @@ source:
   kind: model_index
   url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
 published_at: 2026-10-26T09:36:56.483Z
-updated_at: 2026-12-09T18:34:59.470Z
+updated_at: 2026-12-10T19:42:56.267Z

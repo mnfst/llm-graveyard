@@ -22,6 +22,17 @@
       },
       "title": "hy4-preview is deprecated",
       "updated_at": "2026-11-30T20:29:08.465Z"
+    },
+    "step-5-preview": {
+      "model": "step-5-preview",
+      "outcome": "fails",
+      "published_at": "2026-12-10T03:45:16.544Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#tencent-tokenhub"
+      },
+      "title": "step-5-preview is deprecated",
+      "updated_at": "2026-12-10T03:45:16.544Z"
     }
   },
   "provider": {

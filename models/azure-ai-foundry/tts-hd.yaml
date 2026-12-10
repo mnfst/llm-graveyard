@@ -1,10 +1,23 @@
 model: tts-hd
 title: tts-hd stops working
 outcome: fails
-shutdown_on: 2026-12-15
-quote: "Model: tts-hd; Version: 001; Lifecycle: GA; Retirement date: 2026-12-15; Replacement: —"
+shutdown_on: 2027-01-20
+replacement: >-
+  Recommended by Microsoft: Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech
+  DragonHDOmni 7, MAI-Voice-2.1 8, MAI-Voice-2.1-Flash 8.
+summary: >-
+  On January 20, 2027, model tts-hd will be retired. Calls targeting this model will fail after that
+  day. This retirement affects version 001 of the GA model across Azure AI Foundry deployments.
+migration_guide: >-
+  Recommended replacements include Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech
+  DragonHDOmni 7, MAI-Voice-2.1 8, and MAI-Voice-2.1-Flash 8.
+text_by: writer
+quote: >-
+  Model: tts-hd; Version: 001; Lifecycle: GA; Retirement date: 2027-01-20; Replacement: Azure Text
+  to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 ,
+  MAI-Voice-2.1-Flash 8
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-04T01:19:54.141Z
+updated_at: 2026-12-10T08:41:25.353Z

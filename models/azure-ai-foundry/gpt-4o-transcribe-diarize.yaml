@@ -2,11 +2,22 @@ model: gpt-4o-transcribe-diarize
 title: gpt-4o-transcribe-diarize stops working
 outcome: fails
 shutdown_on: 2027-04-15
+replacement: >-
+  Recommended by Microsoft: Azure Transcribe 5, Azure LLM Speech 5, MAI-Transcribe-2.5 5 (with
+  diarization enabled).
+summary: >-
+  On April 15, 2027, Azure AI Foundry will retire the gpt-4o-transcribe-diarize model. Calls
+  targeting model gpt-4o-transcribe-diarize will fail after that date.
+migration_guide: >-
+  Migrate to Azure Transcribe 5, Azure LLM Speech 5, or MAI-Transcribe-2.5 5 (with diarization
+  enabled).
+text_by: writer
 quote: >-
   Model: gpt-4o-transcribe-diarize; Version: 2025-10-15; Lifecycle: GA; Retirement date: 2027-04-15;
-  Replacement: —
+  Replacement: Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization
+  enabled)
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-04T01:19:54.141Z
+updated_at: 2026-12-10T08:43:43.217Z
