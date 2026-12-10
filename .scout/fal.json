@@ -194,6 +194,48 @@
       "title": "fal-ai/elevenlabs/sound-effects/v2 is deprecated",
       "updated_at": "2026-12-09T05:30:48.352Z"
     },
+    "fal-ai/meshy/v6-preview/image-to-3d": {
+      "announced_on": "2026-12-09",
+      "model": "fal-ai/meshy/v6-preview/image-to-3d",
+      "outcome": "fails",
+      "published_at": "2026-12-10T04:46:08.112Z",
+      "quote": "Action required: Meshy 6 Preview is being deprecated and will be sunset on Jan 28, 2027",
+      "shutdown_on": "2027-01-28",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "title": "fal-ai/meshy/v6-preview/image-to-3d stops working",
+      "updated_at": "2026-12-10T04:46:08.112Z"
+    },
+    "fal-ai/meshy/v6-preview/multi-image-to-3d": {
+      "announced_on": "2026-12-09",
+      "model": "fal-ai/meshy/v6-preview/multi-image-to-3d",
+      "outcome": "fails",
+      "published_at": "2026-12-10T04:46:08.112Z",
+      "quote": "Action required: Meshy 6 Preview is being deprecated and will be sunset on Jan 28, 2027",
+      "shutdown_on": "2027-01-28",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "title": "fal-ai/meshy/v6-preview/multi-image-to-3d stops working",
+      "updated_at": "2026-12-10T04:46:08.112Z"
+    },
+    "fal-ai/meshy/v6-preview/text-to-3d": {
+      "announced_on": "2026-12-09",
+      "model": "fal-ai/meshy/v6-preview/text-to-3d",
+      "outcome": "fails",
+      "published_at": "2026-12-10T04:46:08.112Z",
+      "quote": "Action required: Meshy 6 Preview is being deprecated and will be sunset on Jan 28, 2027",
+      "shutdown_on": "2027-01-28",
+      "source": {
+        "kind": "changelog",
+        "url": "https://fal.ai/docs/changelog"
+      },
+      "title": "fal-ai/meshy/v6-preview/text-to-3d stops working",
+      "updated_at": "2026-12-10T04:46:08.112Z"
+    },
     "pika": {
       "migration_guide": "See each endpoint for its replacement.",
       "model": "Pika",

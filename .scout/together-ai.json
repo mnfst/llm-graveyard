@@ -761,21 +761,17 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "deepseek-ai/deepseek-v4-pro-0813": {
-      "migration_guide": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, recommended by Together AI.",
       "model": "deepseek-ai/deepseek-v4-pro-0813",
       "outcome": "fails",
       "published_at": "2026-11-26T20:51:11.992Z",
-      "quote": "Removal date: 2026-12-09; Model: deepseek-ai/DeepSeek-V4-Pro-0813; Recommended replacement: deepseek-ai/DeepSeek-V4.1-Flash-1017; Supported by on-demand dedicated endpoints: Yes",
-      "replacement": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, recommended by Together AI.",
+      "quote": "Removal date: 2026-12-09; Model: deepseek-ai/DeepSeek-V4-Pro-0813; Supported by on-demand dedicated endpoints: Yes",
       "shutdown_on": "2026-12-09",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On December 9, 2026, Together AI retired model deepseek-ai/deepseek-v4-pro-0813. Calls requesting model deepseek-ai/deepseek-v4-pro-0813 fail since that date.",
-      "text_by": "writer",
       "title": "deepseek-ai/deepseek-v4-pro-0813 stops working",
-      "updated_at": "2026-12-09T00:30:47.755Z"
+      "updated_at": "2026-12-10T07:45:23.446Z"
     },
     "deepseek-r1": {
       "migration_guide": "Update your requests to use DeepSeek-R1-0528, as recommended by Together AI.",
@@ -2743,21 +2739,17 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "openai/gpt-oss-120b": {
-      "migration_guide": "Move to zai-org/GLM-5.3-Flash, recommended by Together AI.",
       "model": "openai/gpt-oss-120b",
       "outcome": "fails",
       "published_at": "2026-11-26T20:51:11.992Z",
-      "quote": "Removal date: 2026-12-09; Model: openai/gpt-oss-120b; Recommended replacement: zai-org/GLM-5.3-Flash; Supported by on-demand dedicated endpoints: Yes",
-      "replacement": "Move to zai-org/GLM-5.3-Flash, recommended by Together AI.",
+      "quote": "Removal date: 2026-12-09; Model: openai/gpt-oss-120b; Supported by on-demand dedicated endpoints: Yes",
       "shutdown_on": "2026-12-09",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model openai/gpt-oss-120b on December 9, 2026. Calls requesting model openai/gpt-oss-120b fail since that date.",
-      "text_by": "writer",
       "title": "openai/gpt-oss-120b stops working",
-      "updated_at": "2026-12-09T00:30:54.574Z"
+      "updated_at": "2026-12-10T07:45:23.446Z"
     },
     "openai/gpt-oss-20b": {
       "migration_guide": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
@@ -4115,21 +4107,17 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "thinkingmachines/inkling": {
-      "migration_guide": "Move to thinkingmachines/Inkling-2-Small, which is recommended by Together AI as the replacement.",
       "model": "thinkingmachines/inkling",
       "outcome": "fails",
       "published_at": "2026-10-26T21:37:41.961Z",
-      "quote": "Removal date: 2026-12-09; Model: thinkingmachines/Inkling; Recommended replacement: thinkingmachines/Inkling-2-Small; Supported by on-demand dedicated endpoints: Yes",
-      "replacement": "Move to thinkingmachines/Inkling-2-Small, recommended by Together AI.",
+      "quote": "Removal date: 2026-12-09; Model: thinkingmachines/Inkling; Supported by on-demand dedicated endpoints: Yes",
       "shutdown_on": "2026-12-09",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired the model thinkingmachines/inkling on December 9, 2026. Calls specifying this model fail starting on that day. Any requests sent to thinkingmachines/inkling are no longer served.",
-      "text_by": "writer",
       "title": "thinkingmachines/inkling stops working",
-      "updated_at": "2026-12-09T00:30:42.956Z"
+      "updated_at": "2026-12-10T07:45:23.446Z"
     },
     "thinkingmachines/inkling-small": {
       "migration_guide": "Move to zai-org/GLM-5.3-Flash, which is the recommended replacement from Together AI.",

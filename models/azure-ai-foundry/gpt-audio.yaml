@@ -2,9 +2,12 @@ model: gpt-audio
 title: gpt-audio stops working
 outcome: fails
 shutdown_on: 2027-03-02
-quote: "Model: gpt-audio; Version: 2025-08-28; Lifecycle: GA; Retirement date: 2027-03-02; Replacement: —"
+replacement: gpt-audio-1.5, named first, stops working on 2027-08-24. No replacement that holds is named yet.
+quote: >-
+  Model: gpt-audio; Version: 2025-08-28; Lifecycle: GA; Retirement date: 2027-03-02; Replacement:
+  gpt-audio-1.5
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-04T01:19:54.141Z
+updated_at: 2026-12-10T07:45:15.124Z

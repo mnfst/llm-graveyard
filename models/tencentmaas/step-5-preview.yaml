@@ -1,0 +1,8 @@
+model: step-5-preview
+title: step-5-preview is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#tencent-tokenhub
+published_at: 2026-12-10T03:45:16.544Z
+updated_at: 2026-12-10T03:45:16.544Z

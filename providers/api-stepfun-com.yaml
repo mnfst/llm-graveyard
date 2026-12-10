@@ -1,0 +1,7 @@
+name: api.stepfun.com
+host: api.stepfun.com
+site: https://stepfun.com
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#stepfun

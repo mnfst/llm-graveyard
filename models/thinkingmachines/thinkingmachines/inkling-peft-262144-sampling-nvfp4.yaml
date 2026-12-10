@@ -1,0 +1,8 @@
+model: thinkingmachines/inkling:peft:262144:sampling-nvfp4
+title: thinkingmachines/inkling:peft:262144:sampling-nvfp4 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#thinkingmachines
+published_at: 2026-12-10T18:45:38.801Z
+updated_at: 2026-12-10T18:45:38.801Z

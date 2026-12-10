@@ -1,0 +1,8 @@
+model: step-tts-2
+title: step-tts-2 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#stepfun
+published_at: 2026-12-10T18:45:40.195Z
+updated_at: 2026-12-10T18:45:40.195Z

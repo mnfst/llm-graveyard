@@ -133,6 +133,17 @@
       "title": "fledge-alpha-free is deprecated",
       "updated_at": "2026-10-19T18:50:22.396Z"
     },
+    "flint-40b-free": {
+      "model": "flint-40b-free",
+      "outcome": "fails",
+      "published_at": "2026-12-10T09:42:24.857Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "flint-40b-free is deprecated",
+      "updated_at": "2026-12-10T09:42:24.857Z"
+    },
     "gemini-3-flash": {
       "model": "gemini-3-flash",
       "outcome": "fails",

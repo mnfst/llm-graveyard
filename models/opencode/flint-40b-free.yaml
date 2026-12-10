@@ -1,0 +1,8 @@
+model: flint-40b-free
+title: flint-40b-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-12-10T09:42:24.857Z
+updated_at: 2026-12-10T09:42:24.857Z

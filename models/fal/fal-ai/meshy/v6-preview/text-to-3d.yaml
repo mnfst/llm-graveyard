@@ -1,0 +1,11 @@
+model: fal-ai/meshy/v6-preview/text-to-3d
+title: fal-ai/meshy/v6-preview/text-to-3d stops working
+outcome: fails
+announced_on: 2026-12-09
+shutdown_on: 2027-01-28
+quote: "Action required: Meshy 6 Preview is being deprecated and will be sunset on Jan 28, 2027"
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-10T04:46:08.112Z
+updated_at: 2026-12-10T04:46:08.112Z

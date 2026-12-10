@@ -1,0 +1,43 @@
+{
+  "logo": "b1b734c5032296b3ed2ee027e034784ec3ccf30fd0be335ab6af227aef91465c",
+  "models": {
+    "k3": {
+      "model": "k3",
+      "outcome": "fails",
+      "published_at": "2026-12-10T07:45:19.394Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#kimi-code-plan-cn"
+      },
+      "title": "k3 is deprecated",
+      "updated_at": "2026-12-10T07:45:19.394Z"
+    },
+    "k3-256k": {
+      "model": "k3-256k",
+      "outcome": "fails",
+      "published_at": "2026-12-10T07:45:19.394Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#kimi-code-plan-cn"
+      },
+      "title": "k3-256k is deprecated",
+      "updated_at": "2026-12-10T07:45:19.394Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.kimi.com",
+    "name": "Kimi",
+    "site": "https://kimi.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://www.kimi.com/code/docs/en/"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#kimi-code-plan-cn"
+      }
+    ]
+  }
+}

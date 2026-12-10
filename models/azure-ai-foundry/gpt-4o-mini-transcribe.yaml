@@ -2,11 +2,22 @@ model: gpt-4o-mini-transcribe
 title: gpt-4o-mini-transcribe stops working
 outcome: fails
 shutdown_on: 2027-01-20
+replacement: >-
+  Move to gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5, Azure LLM Speech 5,
+  MAI-Transcribe-2.5 5, recommended by Microsoft.
+summary: >-
+  On January 20, 2027, model gpt-4o-mini-transcribe will be retired on Azure AI Foundry. Calls to
+  model gpt-4o-mini-transcribe will fail after that day.
+migration_guide: >-
+  Move to gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5, Azure LLM Speech 5, or
+  MAI-Transcribe-2.5 5, as recommended by Microsoft.
+text_by: writer
 quote: >-
   Model: gpt-4o-mini-transcribe; Version: 2025-03-20; Lifecycle: GA; Retirement date: 2027-01-20;
-  Replacement: —
+  Replacement: gpt-live-transcribe, gpt-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 ,
+  MAI-Transcribe-2.5 5
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-19T12:53:03.610Z
+updated_at: 2026-12-10T08:41:25.746Z

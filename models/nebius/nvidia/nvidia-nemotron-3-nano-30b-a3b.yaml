@@ -1,8 +1,15 @@
 model: nvidia/nvidia-nemotron-3-nano-30b-a3b
 title: nvidia/nvidia-nemotron-3-nano-30b-a3b stops working
 outcome: fails
-shutdown_on: 2026-12-23
+shutdown_on: 2026-12-21
 replacement: Move to nvidia/Nemotron-3_5-Lightning, recommended by Nebius.
+summary: >-
+  On December 21, 2026, Nebius will retire the nvidia/nvidia-nemotron-3-nano-30b-a3b model. API
+  requests specifying model nvidia/nvidia-nemotron-3-nano-30b-a3b will fail after this date. Anyone
+  sending traffic to this model must update their requests before the retirement to prevent failed
+  calls.
+migration_guide: Move to nvidia/Nemotron-3_5-Lightning, which Nebius recommends as the replacement.
+text_by: writer
 quote: >-
   Deprecating Model: nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B; Recommended Replacement:
   nvidia/Nemotron-3_5-Lightning
@@ -10,4 +17,4 @@ source:
   kind: model_index
   url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
 published_at: 2026-10-27T09:37:45.875Z
-updated_at: 2026-12-09T18:34:59.470Z
+updated_at: 2026-12-10T19:41:31.947Z

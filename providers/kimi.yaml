@@ -1,0 +1,9 @@
+name: Kimi
+host: api.kimi.com
+site: https://kimi.com
+category: inference
+sources:
+  - kind: changelog
+    url: https://www.kimi.com/code/docs/en/
+  - kind: models_dev
+    url: https://models.dev/api.json#kimi-code-plan-cn

@@ -2,11 +2,19 @@ model: gpt-audio-mini
 title: gpt-audio-mini stops working
 outcome: fails
 shutdown_on: 2027-04-06
+replacement: gpt-audio-1.5, named first, stops working on 2027-08-24. No replacement that holds is named yet.
+summary: >-
+  On April 6, 2027, model gpt-audio-mini will be retired. Calls targeting model gpt-audio-mini will
+  fail after that day. The shutdown affects version 2025-10-06 under Azure AI Foundry.
+migration_guide: >-
+  Migrate calls to gpt-audio-1.5, though that replacement stops working on August 24, 2027. No
+  replacement that holds is named yet.
+text_by: writer
 quote: >-
   Model: gpt-audio-mini; Version: 2025-10-06; Lifecycle: GA; Retirement date: 2027-04-06;
-  Replacement: —
+  Replacement: gpt-audio-1.5
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-04T01:19:54.141Z
+updated_at: 2026-12-10T08:42:21.752Z

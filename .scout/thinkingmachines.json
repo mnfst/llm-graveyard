@@ -88,6 +88,28 @@
       },
       "title": "thinkingmachines/inkling:peft:262144 is deprecated",
       "updated_at": "2026-12-02T12:27:55.074Z"
+    },
+    "thinkingmachines/inkling-peft-262144-sampling-nvfp4": {
+      "model": "thinkingmachines/inkling:peft:262144:sampling-nvfp4",
+      "outcome": "fails",
+      "published_at": "2026-12-10T18:45:38.801Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#thinkingmachines"
+      },
+      "title": "thinkingmachines/inkling:peft:262144:sampling-nvfp4 is deprecated",
+      "updated_at": "2026-12-10T18:45:38.801Z"
+    },
+    "thinkingmachines/inkling-small-peft-262144-sampling-nvfp4": {
+      "model": "thinkingmachines/inkling-small:peft:262144:sampling-nvfp4",
+      "outcome": "fails",
+      "published_at": "2026-12-10T18:45:38.801Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#thinkingmachines"
+      },
+      "title": "thinkingmachines/inkling-small:peft:262144:sampling-nvfp4 is deprecated",
+      "updated_at": "2026-12-10T18:45:38.801Z"
     }
   },
   "provider": {
