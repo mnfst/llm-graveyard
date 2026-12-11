@@ -1,0 +1,8 @@
+model: tinsel-alpha-free
+title: tinsel-alpha-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-12-11T10:42:18.789Z
+updated_at: 2026-12-11T10:42:18.789Z

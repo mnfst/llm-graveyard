@@ -1,0 +1,9 @@
+name: Hugging Face Inference Providers
+host: router.huggingface.co
+site: https://huggingface.co
+category: inference
+sources:
+  - kind: gateway_models
+    url: https://router.huggingface.co/v1/models
+  - kind: models_dev
+    url: https://models.dev/api.json#huggingface

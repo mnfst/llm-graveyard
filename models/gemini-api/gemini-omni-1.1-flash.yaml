@@ -1,23 +1,24 @@
 model: gemini-omni-1.1-flash
-title: gemini-omni-1.1-flash stops working
-outcome: fails
-shutdown_on: 2026-12-03
+title: gemini-omni-1.1-flash is redirected to a newer model
+outcome: redirected
+shutdown_on: 2026-12-10
 replacement: >-
-  Move to gemini-omni-1.2-flash (Effective December 3, 2026, the endpoint is automatically routing
-  API requests to gemini-omni-1.2-flash), recommended by Google.
+  Move to gemini-omni-1.2-flash. gemini-omni-1.1-flash, also named, stopped working on 2026-12-10.
+  Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to
+  gemini-omni-1.2-flash.), recommended by Google.
 summary: >-
-  On December 3, 2026, the provider shut down model gemini-omni-1.1-flash. Requests sent to model
-  gemini-omni-1.1-flash fail since that date.
-migration_guide: >-
-  Move to gemini-omni-1.2-flash as recommended by Google. Effective December 3, 2026, the endpoint
-  is automatically routing API requests to gemini-omni-1.2-flash.
+  On December 10, 2026, the provider retired model gemini-omni-1.1-flash. API requests sent to model
+  gemini-omni-1.1-flash are now redirected and answered by a newer model rather than failing.
+  Additionally, the model is no longer available in Google AI Studio.
+migration_guide: Update your API calls to move to gemini-omni-1.2-flash.
 text_by: writer
 quote: >-
-  Model: gemini-omni-1.1-flash; Release date: August 27, 2026; Shutdown date: December 3, 2026;
-  Recommended replacement: gemini-omni-1.2-flash (Effective December 3, 2026, the endpoint is
-  automatically routing API requests to gemini-omni-1.2-flash)
+  Model: gemini-omni-1.1-flash; Release date: August 27, 2026; Shutdown date: December 10, 2026;
+  Recommended replacement: gemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in
+  Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to
+  gemini-omni-1.2-flash.)
 source:
   kind: model_deprecations
   url: https://ai.google.dev/gemini-api/docs/deprecations
 published_at: 2026-11-06T11:03:43.191Z
-updated_at: 2026-12-03T00:18:18.437Z
+updated_at: 2026-12-11T16:12:16.149Z

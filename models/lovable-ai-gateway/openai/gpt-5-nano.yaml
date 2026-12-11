@@ -4,15 +4,13 @@ outcome: redirected
 shutdown_on: 2026-12-11
 replacement: "Lovable AI Gateway sends its calls to a replacement model: move to another model it lists."
 summary: >-
-  On December 11, 2026, the model openai/gpt-5-nano will be retired on Lovable AI Gateway. Calls
-  targeting this model will not fail, as the provider will answer them by redirecting traffic to a
-  newer model instead.
-migration_guide: >-
-  Lovable AI Gateway sends these calls to a replacement model, but you should move to another model
-  it lists.
+  On December 11, 2026, model openai/gpt-5-nano was retired on the Lovable AI Gateway. Requests sent
+  to model openai/gpt-5-nano are no longer handled by that specific version. Instead, the provider
+  answers them from a newer model, redirecting incoming calls rather than letting them fail.
+migration_guide: Lovable AI Gateway sends its calls to a replacement model, so move to another model it lists.
 text_by: writer
 source:
   kind: gateway_models
   url: https://ai.gateway.lovable.dev/v1/models
 published_at: 2026-10-14T20:15:40.770Z
-updated_at: 2026-10-22T19:24:16.046Z
+updated_at: 2026-12-11T00:41:30.876Z

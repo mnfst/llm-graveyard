@@ -4,9 +4,12 @@ outcome: fails
 shutdown_on: 2026-12-11
 replacement: "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, recommended by OpenAI."
 summary: >-
-  On December 11, 2026, OpenAI will shut down the model gpt-5-pro-2025-10-06. Requests using model
-  gpt-5-pro-2025-10-06 will fail after that date. This retirement also affects gpt-5-pro.
-migration_guide: "Move to gpt-6.2-sol (reasoning.mode: pro) in the Responses API as recommended by OpenAI."
+  The model gpt-5-pro-2025-10-06 was shut down on December 11, 2026. API calls that specify model
+  gpt-5-pro-2025-10-06 fail since that day. The deprecated model is no longer available to serve
+  traffic, and requests sent to it fail instead of being redirected.
+migration_guide: >-
+  Switch to gpt-6.2-sol (reasoning.mode: pro) in the Responses API, which is the replacement
+  recommended by OpenAI.
 text_by: writer
 quote: >-
   Shutdown date: Dec 11, 2026; Affected model: gpt-5-pro , gpt-5-pro-2025-10-06; Status: Deprecated;
@@ -16,4 +19,4 @@ source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-12-01T06:25:36.782Z
+updated_at: 2026-12-11T04:41:28.073Z

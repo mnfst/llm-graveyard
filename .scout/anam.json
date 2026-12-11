@@ -1,0 +1,39 @@
+{
+  "logo": "14668024763e9f0eea60cf9ce4f4f2d83425c8ed41a7391e6f864430b6bffb87",
+  "models": {
+    "cara-3": {
+      "announced_on": "2026-12-08",
+      "migration_guide": "Set avatarModel to cara-4.1-express on every persona that uses cara-3.",
+      "model": "cara-3",
+      "outcome": "fails",
+      "published_at": "2026-12-11T20:14:42.396Z",
+      "quote": "Anam is retiring the Cara 3 avatar model on 10 February 2027. From then, starting a session with cara-3 returns an error, so move personas to Cara-4.1 Express before then.",
+      "replacement": "Set avatarModel to cara-4.1-express on every persona that uses cara-3.",
+      "shutdown_on": "2027-02-10",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.anam.ai/changelog"
+      },
+      "summary": "Anam will retire avatar model cara-3 on February 10, 2027. Starting on that date, requests specifying model cara-3 will fail and return an error instead of starting a session. Anyone using this model will need to update their configuration before the retirement date.",
+      "text_by": "writer",
+      "title": "cara-3 model is deprecated",
+      "updated_at": "2026-12-11T21:12:10.997Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.anam.ai",
+    "name": "Anam",
+    "site": "https://anam.ai",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.anam.ai/changelog"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://docs.anam.ai/openapi.json"
+      }
+    ]
+  }
+}

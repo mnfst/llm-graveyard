@@ -1,0 +1,20 @@
+model: cara-3
+title: cara-3 model is deprecated
+outcome: fails
+announced_on: 2026-12-08
+shutdown_on: 2027-02-10
+replacement: Set avatarModel to cara-4.1-express on every persona that uses cara-3.
+summary: >-
+  Anam will retire avatar model cara-3 on February 10, 2027. Starting on that date, requests
+  specifying model cara-3 will fail and return an error instead of starting a session. Anyone using
+  this model will need to update their configuration before the retirement date.
+migration_guide: Set avatarModel to cara-4.1-express on every persona that uses cara-3.
+text_by: writer
+quote: >-
+  Anam is retiring the Cara 3 avatar model on 10 February 2027. From then, starting a session with
+  cara-3 returns an error, so move personas to Cara-4.1 Express before then.
+source:
+  kind: changelog
+  url: https://docs.anam.ai/changelog
+published_at: 2026-12-11T20:14:42.396Z
+updated_at: 2026-12-11T21:12:10.997Z

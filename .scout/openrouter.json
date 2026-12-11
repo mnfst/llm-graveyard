@@ -658,7 +658,7 @@
       "updated_at": "2026-12-08T12:04:25.481Z"
     },
     "openai/gpt-5": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter stops serving model openai/gpt-5. Update your integration to point to another model listed by OpenRouter.",
       "model": "openai/gpt-5",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -668,13 +668,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/gpt-5. Any API calls targeting model openai/gpt-5 will fail after that date.",
+      "summary": "OpenRouter retired model openai/gpt-5 on December 11, 2026. Any requests specifying model openai/gpt-5 fail since that date. This change directly impacts all API calls using model openai/gpt-5 on openrouter.ai, as the provider has stopped answering them and returns failures instead.",
       "text_by": "writer",
       "title": "openai/gpt-5 stops working",
-      "updated_at": "2026-11-12T15:12:07.285Z"
+      "updated_at": "2026-12-11T00:43:10.738Z"
     },
     "openai/gpt-5-2025-08-07": {
-      "migration_guide": "OpenRouter stops serving it, so update your requests to another model that it lists.",
+      "migration_guide": "OpenRouter has stopped serving this model. Switch requests to another model that OpenRouter currently lists.",
       "model": "openai/gpt-5-2025-08-07",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -684,13 +684,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, the model openai/gpt-5-2025-08-07 will stop working on OpenRouter. Requests specifying model openai/gpt-5-2025-08-07 will fail after this date.",
+      "summary": "OpenRouter retired model openai/gpt-5-2025-08-07 on December 11, 2026. Any requests targeting model openai/gpt-5-2025-08-07 now fail instead of redirecting to a newer alternative. Applications sending traffic to this identifier are directly affected as the endpoint no longer processes them.",
       "text_by": "writer",
       "title": "openai/gpt-5-2025-08-07 stops working",
-      "updated_at": "2026-11-12T15:12:02.859Z"
+      "updated_at": "2026-12-11T00:42:59.452Z"
     },
     "openai/gpt-5-batch": {
-      "migration_guide": "OpenRouter stops serving this model, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter stopped serving this model, so you must transition to another model available in its catalog.",
       "model": "openai/gpt-5:batch",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -700,10 +700,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/gpt-5:batch. Requests sent to this model will fail after that date.",
+      "summary": "On December 11, 2026, OpenRouter retired the model openai/gpt-5:batch. Requests using this model identifier fail since that date.",
       "text_by": "writer",
       "title": "openai/gpt-5:batch stops working",
-      "updated_at": "2026-11-12T15:12:05.146Z"
+      "updated_at": "2026-12-11T01:42:19.702Z"
     },
     "openai/gpt-5-image": {
       "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
@@ -716,10 +716,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/gpt-5-image. Requests sent to model openai/gpt-5-image will fail after this date. Applications that rely on this model must update their configurations before the shutdown.",
+      "summary": "On December 11, 2026, OpenRouter retired model openai/gpt-5-image. Requests made to model openai/gpt-5-image fail since that date, as the provider has stopped serving completions for this model identifier. Any workflow or client configured to use model openai/gpt-5-image is directly impacted.",
       "text_by": "writer",
       "title": "openai/gpt-5-image stops working",
-      "updated_at": "2026-11-12T15:12:56.316Z"
+      "updated_at": "2026-12-11T00:43:42.476Z"
     },
     "openai/gpt-5-image-mini": {
       "migration_guide": "OpenRouter stops serving it, so update your configuration to move to another model it lists.",
@@ -738,7 +738,7 @@
       "updated_at": "2026-12-01T00:25:55.196Z"
     },
     "openai/gpt-5-mini": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter stopped serving this model. Move requests to another model that OpenRouter lists.",
       "model": "openai/gpt-5-mini",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -748,13 +748,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/gpt-5-mini. After that date, requests specifying model openai/gpt-5-mini will fail.",
+      "summary": "On December 11, 2026, OpenRouter retired model openai/gpt-5-mini. Any API requests sent to openrouter.ai that specify model openai/gpt-5-mini fail since that day. The provider has stopped serving this model, meaning requests targeting this identifier are no longer fulfilled.",
       "text_by": "writer",
       "title": "openai/gpt-5-mini stops working",
-      "updated_at": "2026-11-12T15:12:39.157Z"
+      "updated_at": "2026-12-11T00:43:15.882Z"
     },
     "openai/gpt-5-mini-2025-08-07": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter has stopped serving this model, so you must update your configuration to move to another model it lists.",
       "model": "openai/gpt-5-mini-2025-08-07",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -764,13 +764,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/gpt-5-mini-2025-08-07. Calls requesting this model will fail after that date.",
+      "summary": "On December 11, 2026, OpenRouter retired model openai/gpt-5-mini-2025-08-07. Any API calls that specify model openai/gpt-5-mini-2025-08-07 fail since that day, as the provider has stopped serving it. Requests sent to this model identifier are no longer answered.",
       "text_by": "writer",
       "title": "openai/gpt-5-mini-2025-08-07 stops working",
-      "updated_at": "2026-11-12T15:13:29.005Z"
+      "updated_at": "2026-12-11T00:43:24.567Z"
     },
     "openai/gpt-5-mini-batch": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter stopped serving this model, so you must update your configuration to point to another model it lists.",
       "model": "openai/gpt-5-mini:batch",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -780,13 +780,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "Calls to model openai/gpt-5-mini:batch will fail starting on December 11, 2026. OpenRouter is retiring the model on that day and will no longer handle requests sent to it.",
+      "summary": "On December 11, 2026, OpenRouter retired the model openai/gpt-5-mini:batch. All requests specifying model openai/gpt-5-mini:batch fail since that day. The provider no longer serves this model, meaning any integrations relying on it receive errors instead of responses.",
       "text_by": "writer",
       "title": "openai/gpt-5-mini:batch stops working",
-      "updated_at": "2026-11-12T15:11:59.238Z"
+      "updated_at": "2026-12-11T04:41:35.703Z"
     },
     "openai/gpt-5-nano": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter has stopped serving this model, so move to another model it lists.",
       "model": "openai/gpt-5-nano",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -796,13 +796,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/gpt-5-nano. Requests targeting model openai/gpt-5-nano will fail after this date.",
+      "summary": "OpenRouter retired the model openai/gpt-5-nano on December 11, 2026. Requests that specify model openai/gpt-5-nano fail since that date. The provider stopped serving this model, so any calls that continue to reference model openai/gpt-5-nano fail.",
       "text_by": "writer",
       "title": "openai/gpt-5-nano stops working",
-      "updated_at": "2026-11-12T15:13:05.112Z"
+      "updated_at": "2026-12-11T01:42:32.364Z"
     },
     "openai/gpt-5-nano-2025-08-07": {
-      "migration_guide": "OpenRouter will stop serving the model, so update your requests to use another model it lists.",
+      "migration_guide": "OpenRouter stops serving it. Update your configuration to move to another model it lists.",
       "model": "openai/gpt-5-nano-2025-08-07",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -812,13 +812,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, the model openai/gpt-5-nano-2025-08-07 will be retired on OpenRouter. Requests specifying this model will fail after that date.",
+      "summary": "On December 11, 2026, OpenRouter retired model openai/gpt-5-nano-2025-08-07. Calls specifying model openai/gpt-5-nano-2025-08-07 fail since this date, as the provider has shut down access to it. Any applications that continue to invoke model openai/gpt-5-nano-2025-08-07 can no longer complete their requests.",
       "text_by": "writer",
       "title": "openai/gpt-5-nano-2025-08-07 stops working",
-      "updated_at": "2026-11-12T15:13:08.123Z"
+      "updated_at": "2026-12-11T02:41:55.992Z"
     },
     "openai/gpt-5-nano-batch": {
-      "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
+      "migration_guide": "OpenRouter stops serving this identifier. Update your requests to move to another model it lists.",
       "model": "openai/gpt-5-nano:batch",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -828,13 +828,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/gpt-5-nano:batch. Calls specifying this model will fail after that day.",
+      "summary": "On December 11, 2026, OpenRouter retired the model openai/gpt-5-nano:batch. All API calls specifying model openai/gpt-5-nano:batch fail since that day, as the host openrouter.ai no longer supports the identifier. Applications making these requests now receive errors instead of generated responses.",
       "text_by": "writer",
       "title": "openai/gpt-5-nano:batch stops working",
-      "updated_at": "2026-11-12T15:11:56.636Z"
+      "updated_at": "2026-12-11T00:42:40.060Z"
     },
     "openai/gpt-5-pro": {
-      "migration_guide": "OpenRouter stops serving it, so you must move your calls to another model it lists.",
+      "migration_guide": "OpenRouter stopped serving this model, so you must update your requests to use another model that OpenRouter lists.",
       "model": "openai/gpt-5-pro",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -844,13 +844,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/gpt-5-pro. Requests specifying model openai/gpt-5-pro will fail after that day. Ensure your integrations are updated before the retirement date.",
+      "summary": "OpenRouter retired model openai/gpt-5-pro on December 11, 2026. Any requests specifying model openai/gpt-5-pro fail since that date. The provider no longer serves this model.",
       "text_by": "writer",
       "title": "openai/gpt-5-pro stops working",
-      "updated_at": "2026-11-12T15:12:42.039Z"
+      "updated_at": "2026-12-11T00:43:25.469Z"
     },
     "openai/gpt-5-pro-2025-10-06": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "Update your calls to use another model listed by OpenRouter, as the provider has stopped serving this model.",
       "model": "openai/gpt-5-pro-2025-10-06",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -860,13 +860,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, model openai/gpt-5-pro-2025-10-06 will be retired. Calls targeting this model will fail after that date.",
+      "summary": "The model openai/gpt-5-pro-2025-10-06 was retired on December 11, 2026. API calls specifying model openai/gpt-5-pro-2025-10-06 fail since that date. OpenRouter has stopped serving requests for this model, so any calls directed to this identifier now fail rather than being redirected to another model.",
       "text_by": "writer",
       "title": "openai/gpt-5-pro-2025-10-06 stops working",
-      "updated_at": "2026-11-12T15:12:37.118Z"
+      "updated_at": "2026-12-11T02:41:46.585Z"
     },
     "openai/gpt-5-pro-batch": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter stopped serving this model, so move to another model listed by the provider.",
       "model": "openai/gpt-5-pro:batch",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -876,13 +876,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/gpt-5-pro:batch. Any calls targeting this model after that date will fail.",
+      "summary": "On December 11, 2026, OpenRouter retired model openai/gpt-5-pro:batch. Any calls made to model openai/gpt-5-pro:batch fail since that day. The provider stopped serving the model and does not redirect traffic to an updated model or version, so all calls to it fail.",
       "text_by": "writer",
       "title": "openai/gpt-5-pro:batch stops working",
-      "updated_at": "2026-11-12T15:12:02.820Z"
+      "updated_at": "2026-12-11T00:42:53.509Z"
     },
     "openai/o3": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter stopped serving this model. Update your requests to use another model listed by OpenRouter.",
       "model": "openai/o3",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -892,13 +892,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/o3. Requests calling model openai/o3 will fail after that day.",
+      "summary": "On December 11, 2026, the model openai/o3 was retired. Calls specifying model openai/o3 fail since that date. OpenRouter no longer serves requests directed to this model.",
       "text_by": "writer",
       "title": "openai/o3 stops working",
-      "updated_at": "2026-11-19T15:48:38.343Z"
+      "updated_at": "2026-12-11T01:42:13.587Z"
     },
     "openai/o3-2025-04-16": {
-      "migration_guide": "OpenRouter will stop serving this model, so you should switch to another model listed by the provider.",
+      "migration_guide": "Because OpenRouter stopped serving openai/o3-2025-04-16, move to another model it lists.",
       "model": "openai/o3-2025-04-16",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -908,13 +908,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/o3-2025-04-16. Requests sent to this model will fail after that date.",
+      "summary": "On December 11, 2026, OpenRouter retired the model openai/o3-2025-04-16. API requests configured with model openai/o3-2025-04-16 fail since that date because the provider stopped serving it. Integrations sending calls to this identifier no longer receive completions and now fail.",
       "text_by": "writer",
       "title": "openai/o3-2025-04-16 stops working",
-      "updated_at": "2026-11-12T15:13:52.823Z"
+      "updated_at": "2026-12-11T00:43:30.308Z"
     },
     "openai/o3-batch": {
-      "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
+      "migration_guide": "OpenRouter stops serving it, so you must move your requests to another model it lists.",
       "model": "openai/o3:batch",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -924,13 +924,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire the model openai/o3:batch. Calls using model openai/o3:batch will fail after that date.",
+      "summary": "OpenRouter retired the model openai/o3:batch on December 11, 2026. Requests specifying model openai/o3:batch fail since that date because the provider no longer provides access to it. Any existing integrations that invoke this identifier must be updated, as all calls to it now fail.",
       "text_by": "writer",
       "title": "openai/o3:batch stops working",
-      "updated_at": "2026-11-12T15:13:00.181Z"
+      "updated_at": "2026-12-11T00:43:48.161Z"
     },
     "openai/o3-pro": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter has stopped serving this model. To restore functionality, move to another model it lists.",
       "model": "openai/o3-pro",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -940,13 +940,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "Requests using model openai/o3-pro will stop working on December 11, 2026. After that date, calls to this model will fail. The change applies to all requests sent to openrouter.ai using this model identifier.",
+      "summary": "The model openai/o3-pro was retired from OpenRouter on December 11, 2026. API calls directed to model openai/o3-pro fail since this date, as the service no longer accepts requests for this identifier. Applications attempting to query model openai/o3-pro now receive errors instead of completions.",
       "text_by": "writer",
       "title": "openai/o3-pro stops working",
-      "updated_at": "2026-11-12T15:12:58.721Z"
+      "updated_at": "2026-12-11T00:43:42.647Z"
     },
     "openai/o3-pro-2025-06-10": {
-      "migration_guide": "OpenRouter stops serving this model, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter has stopped serving this model. To resolve failures, update your integration to choose and move to another model it lists.",
       "model": "openai/o3-pro-2025-06-10",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
@@ -956,10 +956,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter will retire model openai/o3-pro-2025-06-10. Calls requesting this model will fail after that day. Applications relying on this specific model identifier must update their requests before the shutdown date.",
+      "summary": "On December 11, 2026, OpenRouter retired openai/o3-pro-2025-06-10. All API calls specifying model openai/o3-pro-2025-06-10 fail since that date. OpenRouter has stopped serving the identifier entirely, and requests sent to it are not answered by a newer model.",
       "text_by": "writer",
       "title": "openai/o3-pro-2025-06-10 stops working",
-      "updated_at": "2026-11-12T15:13:02.767Z"
+      "updated_at": "2026-12-11T02:42:03.281Z"
     },
     "poolside/laguna-s-2.1": {
       "migration_guide": "OpenRouter stopped serving this model. To restore service, update your requests to another model that OpenRouter lists.",
