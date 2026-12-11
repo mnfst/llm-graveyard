@@ -1,6 +1,40 @@
 {
   "logo": "6517faf797a577b7aed64ec8201639b3e1ff5a5f715fd0f512341d66c4eba267",
   "models": {
+    "eleven_english_sts_v2": {
+      "migration_guide": "Switch to eleven_voice_changer_v2, which ElevenLabs recommends as the replacement model.",
+      "model": "eleven_english_sts_v2",
+      "outcome": "fails",
+      "published_at": "2026-12-11T10:42:12.244Z",
+      "quote": "Model ID: eleven_english_sts_v2; Description: Voice Changer v1 English (Speech to Speech); Languages: en; Replacement model suggestion: eleven_voice_changer_v2",
+      "replacement": "Move to eleven_voice_changer_v2, recommended by ElevenLabs.",
+      "shortfall": [],
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://elevenlabs.io/docs/models"
+      },
+      "summary": "The provider has deprecated model eleven_english_sts_v2 without announcing a specific shutdown date. Calls using model eleven_english_sts_v2 will fail once the model is retired. This change affects callers targeting the English speech-to-speech Voice Changer v1 model on the API.",
+      "text_by": "writer",
+      "title": "eleven_english_sts_v2 is deprecated",
+      "updated_at": "2026-12-11T13:12:11.258Z"
+    },
+    "eleven_multilingual_sts_v2": {
+      "migration_guide": "Move to eleven_voice_changer_v2, which is recommended by ElevenLabs as the replacement model.",
+      "model": "eleven_multilingual_sts_v2",
+      "outcome": "fails",
+      "published_at": "2026-12-11T10:42:12.244Z",
+      "quote": "Model ID: eleven_multilingual_sts_v2; Description: Voice Changer v1 Multilingual (Speech to Speech); Languages: en , ja , zh , de , hi , fr , ko , pt , it , es , id , nl , tr , fil , pl , sv , bg , ro , ar , cs , el , fi , hr , ms , sk , da , ta , uk , ru; Replacement model suggestion: eleven_voice_changer_v2",
+      "replacement": "Move to eleven_voice_changer_v2, recommended by ElevenLabs.",
+      "shortfall": [],
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://elevenlabs.io/docs/models"
+      },
+      "summary": "ElevenLabs deprecated model eleven_multilingual_sts_v2 without a shutdown date. This deprecation affects API requests specifying model eleven_multilingual_sts_v2. Following the retirement, calls sent to this model fail rather than redirecting to a newer alternative. The affected Voice Changer v1 Multilingual model provides speech to speech capabilities.",
+      "text_by": "writer",
+      "title": "eleven_multilingual_sts_v2 is deprecated",
+      "updated_at": "2026-12-11T13:12:17.391Z"
+    },
     "eleven_text_to_sound_v2": {
       "migration_guide": "Move to eleven_text_to_sound_v3, which is recommended by ElevenLabs as the replacement model.",
       "model": "eleven_text_to_sound_v2",

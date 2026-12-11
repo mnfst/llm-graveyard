@@ -22,6 +22,28 @@
       },
       "title": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b is deprecated",
       "updated_at": "2026-11-27T23:41:58.340Z"
+    },
+    "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot": {
+      "model": "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
+      "outcome": "fails",
+      "published_at": "2026-12-11T10:42:12.408Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#fireworks-ai"
+      },
+      "title": "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot is deprecated",
+      "updated_at": "2026-12-11T10:42:12.408Z"
+    },
+    "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot": {
+      "model": "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
+      "outcome": "fails",
+      "published_at": "2026-12-11T10:42:12.408Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#fireworks-ai"
+      },
+      "title": "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot is deprecated",
+      "updated_at": "2026-12-11T10:42:12.408Z"
     }
   },
   "provider": {

@@ -4,12 +4,14 @@ outcome: fails
 shutdown_on: 2026-12-11
 replacement: "OpenRouter stops serving it: move to another model it lists."
 summary: >-
-  On December 11, 2026, OpenRouter will retire model openai/gpt-5:batch. Requests sent to this model
-  will fail after that date.
-migration_guide: OpenRouter stops serving this model, so you must move to another model it lists.
+  On December 11, 2026, OpenRouter retired the model openai/gpt-5:batch. Requests using this model
+  identifier fail since that date.
+migration_guide: >-
+  OpenRouter stopped serving this model, so you must transition to another model available in its
+  catalog.
 text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-11-12T14:13:05.167Z
-updated_at: 2026-11-12T15:12:05.146Z
+updated_at: 2026-12-11T01:42:19.702Z

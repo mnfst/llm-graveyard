@@ -4,10 +4,10 @@ outcome: fails
 shutdown_on: 2026-12-11
 replacement: Move to gpt-6.1-terra, recommended by OpenAI.
 summary: >-
-  The model gpt-5-mini-2025-08-07 will be shut down on December 11, 2026. Starting on that date,
-  requests using this model will fail. The change affects calls targeting model
-  gpt-5-mini-2025-08-07.
-migration_guide: Move to gpt-6.1-terra, which is recommended by OpenAI as the replacement.
+  OpenAI shut down model gpt-5-mini-2025-08-07 on December 11, 2026. All API requests directed to
+  model gpt-5-mini-2025-08-07 fail since that day. The model reached its scheduled shutdown date
+  after being deprecated, and calls to it are not redirected to a newer model.
+migration_guide: Move to gpt-6.1-terra, which OpenAI recommends as the replacement.
 text_by: writer
 quote: >-
   Shutdown date: Dec 11, 2026; Affected model: gpt-5-mini , gpt-5-mini-2025-08-07; Status:
@@ -16,4 +16,4 @@ source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-11-13T17:12:05.396Z
+updated_at: 2026-12-11T00:41:58.813Z

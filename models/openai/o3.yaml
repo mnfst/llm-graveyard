@@ -4,9 +4,10 @@ outcome: fails
 shutdown_on: 2026-12-11
 replacement: Move to gpt-6.2-sol, recommended by OpenAI.
 summary: >-
-  On December 11, 2026, OpenAI will retire the model o3. Calls requesting model o3 will fail after
-  that day. The deprecation notice also lists o3-2025-04-16 under the shutdown schedule.
-migration_guide: Move to gpt-6.2-sol, which is the replacement recommended by OpenAI.
+  OpenAI retired model o3 on December 11, 2026. API calls specifying model o3 fail since this date.
+  The shutdown impacts requests pointing to o3 as well as o3-2025-04-16. All requests sent to these
+  discontinued models now fail rather than returning completions.
+migration_guide: Migrate your requests to gpt-6.2-sol, which OpenAI recommends as the replacement.
 text_by: writer
 quote: >-
   Shutdown date: Dec 11, 2026; Affected model: o3 , o3-2025-04-16; Status: Deprecated; Recommended
@@ -15,4 +16,4 @@ source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-19T22:50:15.565Z
-updated_at: 2026-12-01T06:25:40.256Z
+updated_at: 2026-12-11T00:42:29.983Z

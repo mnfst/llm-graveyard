@@ -920,21 +920,21 @@
       "updated_at": "2026-12-03T08:18:19.108Z"
     },
     "gemini-omni-1.1-flash": {
-      "migration_guide": "Move to gemini-omni-1.2-flash as recommended by Google. Effective December 3, 2026, the endpoint is automatically routing API requests to gemini-omni-1.2-flash.",
+      "migration_guide": "Update your API calls to move to gemini-omni-1.2-flash.",
       "model": "gemini-omni-1.1-flash",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-11-06T11:03:43.191Z",
-      "quote": "Model: gemini-omni-1.1-flash; Release date: August 27, 2026; Shutdown date: December 3, 2026; Recommended replacement: gemini-omni-1.2-flash (Effective December 3, 2026, the endpoint is automatically routing API requests to gemini-omni-1.2-flash)",
-      "replacement": "Move to gemini-omni-1.2-flash (Effective December 3, 2026, the endpoint is automatically routing API requests to gemini-omni-1.2-flash), recommended by Google.",
-      "shutdown_on": "2026-12-03",
+      "quote": "Model: gemini-omni-1.1-flash; Release date: August 27, 2026; Shutdown date: December 10, 2026; Recommended replacement: gemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.)",
+      "replacement": "Move to gemini-omni-1.2-flash. gemini-omni-1.1-flash, also named, stopped working on 2026-12-10. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.), recommended by Google.",
+      "shutdown_on": "2026-12-10",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "On December 3, 2026, the provider shut down model gemini-omni-1.1-flash. Requests sent to model gemini-omni-1.1-flash fail since that date.",
+      "summary": "On December 10, 2026, the provider retired model gemini-omni-1.1-flash. API requests sent to model gemini-omni-1.1-flash are now redirected and answered by a newer model rather than failing. Additionally, the model is no longer available in Google AI Studio.",
       "text_by": "writer",
-      "title": "gemini-omni-1.1-flash stops working",
-      "updated_at": "2026-12-03T00:18:18.437Z"
+      "title": "gemini-omni-1.1-flash is redirected to a newer model",
+      "updated_at": "2026-12-11T16:12:16.149Z"
     },
     "gemini-omni-flash-preview": {
       "migration_guide": "Move to the recommended replacement gemini-omni-1.2-flash.",

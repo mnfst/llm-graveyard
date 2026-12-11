@@ -1,0 +1,32 @@
+{
+  "logo": "0883f028e63c352bf5ad9984067e91363fb257e3a87c2fb00d367adaccc0b5d4",
+  "models": {
+    "qwen/qwen3.8-flash-next": {
+      "model": "qwen/qwen3.8-flash-next",
+      "outcome": "fails",
+      "published_at": "2026-12-11T10:42:20.856Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#huggingface"
+      },
+      "title": "qwen/qwen3.8-flash-next is deprecated",
+      "updated_at": "2026-12-11T10:42:20.856Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "router.huggingface.co",
+    "name": "Hugging Face Inference Providers",
+    "site": "https://huggingface.co",
+    "sources": [
+      {
+        "kind": "gateway_models",
+        "url": "https://router.huggingface.co/v1/models"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#huggingface"
+      }
+    ]
+  }
+}

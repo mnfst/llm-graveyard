@@ -705,6 +705,17 @@
       "title": "step-5-preview-free is deprecated",
       "updated_at": "2026-10-19T18:50:22.396Z"
     },
+    "tinsel-alpha-free": {
+      "model": "tinsel-alpha-free",
+      "outcome": "fails",
+      "published_at": "2026-12-11T10:42:18.789Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "tinsel-alpha-free is deprecated",
+      "updated_at": "2026-12-11T10:42:18.789Z"
+    },
     "trinity-large-preview-free": {
       "model": "trinity-large-preview-free",
       "outcome": "fails",

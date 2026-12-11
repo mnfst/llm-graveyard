@@ -4,13 +4,14 @@ outcome: fails
 shutdown_on: 2026-12-11
 replacement: "OpenRouter stops serving it: move to another model it lists."
 summary: >-
-  On December 11, 2026, OpenRouter will retire model openai/gpt-5-image. Requests sent to model
-  openai/gpt-5-image will fail after this date. Applications that rely on this model must update
-  their configurations before the shutdown.
+  On December 11, 2026, OpenRouter retired model openai/gpt-5-image. Requests made to model
+  openai/gpt-5-image fail since that date, as the provider has stopped serving completions for this
+  model identifier. Any workflow or client configured to use model openai/gpt-5-image is directly
+  impacted.
 migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
 text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-11-12T14:13:05.167Z
-updated_at: 2026-11-12T15:12:56.316Z
+updated_at: 2026-12-11T00:43:42.476Z

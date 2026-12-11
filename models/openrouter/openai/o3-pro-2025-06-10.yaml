@@ -4,13 +4,15 @@ outcome: fails
 shutdown_on: 2026-12-11
 replacement: "OpenRouter stops serving it: move to another model it lists."
 summary: >-
-  On December 11, 2026, OpenRouter will retire model openai/o3-pro-2025-06-10. Calls requesting this
-  model will fail after that day. Applications relying on this specific model identifier must update
-  their requests before the shutdown date.
-migration_guide: OpenRouter stops serving this model, so you must move to another model it lists.
+  On December 11, 2026, OpenRouter retired openai/o3-pro-2025-06-10. All API calls specifying model
+  openai/o3-pro-2025-06-10 fail since that date. OpenRouter has stopped serving the identifier
+  entirely, and requests sent to it are not answered by a newer model.
+migration_guide: >-
+  OpenRouter has stopped serving this model. To resolve failures, update your integration to choose
+  and move to another model it lists.
 text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-11-12T14:13:05.167Z
-updated_at: 2026-11-12T15:13:02.767Z
+updated_at: 2026-12-11T02:42:03.281Z

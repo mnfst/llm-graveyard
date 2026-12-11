@@ -1,0 +1,9 @@
+name: Anam
+host: api.anam.ai
+site: https://anam.ai
+category: inference
+sources:
+  - kind: changelog
+    url: https://docs.anam.ai/changelog
+  - kind: openapi
+    url: https://docs.anam.ai/openapi.json

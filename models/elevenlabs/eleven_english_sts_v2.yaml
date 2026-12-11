@@ -1,0 +1,19 @@
+model: eleven_english_sts_v2
+title: eleven_english_sts_v2 is deprecated
+outcome: fails
+replacement: Move to eleven_voice_changer_v2, recommended by ElevenLabs.
+summary: >-
+  The provider has deprecated model eleven_english_sts_v2 without announcing a specific shutdown
+  date. Calls using model eleven_english_sts_v2 will fail once the model is retired. This change
+  affects callers targeting the English speech-to-speech Voice Changer v1 model on the API.
+migration_guide: Switch to eleven_voice_changer_v2, which ElevenLabs recommends as the replacement model.
+text_by: writer
+quote: >-
+  Model ID: eleven_english_sts_v2; Description: Voice Changer v1 English (Speech to Speech);
+  Languages: en; Replacement model suggestion: eleven_voice_changer_v2
+source:
+  kind: model_deprecations
+  url: https://elevenlabs.io/docs/models
+shortfall: []
+published_at: 2026-12-11T10:42:12.244Z
+updated_at: 2026-12-11T13:12:11.258Z
