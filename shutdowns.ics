@@ -1,0 +1,4214 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Manifest//Model deprecations//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:AI model shutdowns
+X-WR-CALDESC:Every AI model shutdown in the open catalogue github.com/mnfst
+ /llm-graveyard
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:amazon-bedrock/2026-09-14/amazon.nova-sonic-v1:0@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Amazon Bedrock: amazon.nova-sonic-v1:0 +8 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: amazon.nova-s
+ onic-v1:0\, au.amazon.nova-sonic-v1:0\, ca.amazon.nova-sonic-v1:0\, eu.ama
+ zon.nova-sonic-v1:0\, jp.amazon.nova-sonic-v1:0\, us.amazon.nova-sonic-v1:
+ 0\, apac.amazon.nova-sonic-v1:0\, global.amazon.nova-sonic-v1:0\, us-gov.a
+ mazon.nova-sonic-v1:0\nhttps://manifest.build/models/amazon-bedrock/amazon
+ .nova-sonic-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/amazon.nova-sonic-v1-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:groq/2026-09-14/qwen/qwen3.6-27b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Groq: qwen/qwen3.6-27b shut down
+DESCRIPTION:Use instead: qwen/qwen3.8-27b\nModel ids: qwen/qwen3.6-27b\nhtt
+ ps://manifest.build/models/groq/qwen/qwen3.6-27b/
+URL:https://manifest.build/models/groq/qwen/qwen3.6-27b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-09-14/google/gemma-4-31b-it@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Together AI: google/gemma-4-31b-it\, thinkingmachines/inkling-small
+  shut down
+DESCRIPTION:Use instead: zai-org/GLM-5.3-Flash\nModel ids: google/gemma-4-3
+ 1b-it\, thinkingmachines/inkling-small\nhttps://manifest.build/models/toge
+ ther-ai/google/gemma-4-31b-it/
+URL:https://manifest.build/models/together-ai/google/gemma-4-31b-it/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-09-14/intfloat/multilingual-e5-large-instruct@model-de
+ precations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Together AI: intfloat/multilingual-e5-large-instruct shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: intfloat/mult
+ ilingual-e5-large-instruct\nhttps://manifest.build/models/together-ai/intf
+ loat/multilingual-e5-large-instruct/
+URL:https://manifest.build/models/together-ai/intfloat/multilingual-e5-larg
+ e-instruct/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-09-14/openai/gpt-oss-20b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:Together AI: openai/gpt-oss-20b shut down
+DESCRIPTION:Use instead: Qwen/Qwen3.5-9B\nModel ids: openai/gpt-oss-20b\nht
+ tps://manifest.build/models/together-ai/openai/gpt-oss-20b/
+URL:https://manifest.build/models/together-ai/openai/gpt-oss-20b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-09-15/mai-transcribe-1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:Azure AI Foundry: mai-transcribe-1 shut down
+DESCRIPTION:Use instead: MAI-Transcribe-1.5\nModel ids: mai-transcribe-1\nh
+ ttps://manifest.build/models/azure-ai-foundry/mai-transcribe-1/
+URL:https://manifest.build/models/azure-ai-foundry/mai-transcribe-1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:groq/2026-09-21/groq/compound@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:Groq: groq/compound\, groq/compound-mini shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: groq/compound
+ \, groq/compound-mini\nhttps://manifest.build/models/groq/groq/compound/
+URL:https://manifest.build/models/groq/groq/compound/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-09-24/sora-2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:OpenAI: sora-2\, sora-2-pro\, sora-2-2025-10-06 +2 more shut down
+DESCRIPTION:Use instead: No one-to-one replacement\nModel ids: sora-2\, sor
+ a-2-pro\, sora-2-2025-10-06\, sora-2-2025-12-08\, sora-2-pro-2025-10-06\nh
+ ttps://manifest.build/models/openai/sora-2/
+URL:https://manifest.build/models/openai/sora-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-09-25/nvidia/nemotron-3-diarization-preview@model-deprec
+ ations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:DeepInfra: nvidia/nemotron-3-diarization-preview shut down
+DESCRIPTION:Use instead: nvidia/Nemotron-3-Diarization\nModel ids: nvidia/n
+ emotron-3-diarization-preview\nhttps://manifest.build/models/deepinfra/nvi
+ dia/nemotron-3-diarization-preview/
+URL:https://manifest.build/models/deepinfra/nvidia/nemotron-3-diarization-p
+ review/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-09-28/babbage-002@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:OpenAI: babbage-002\, davinci-002\, gpt-3.5-turbo-1106 +1 more shut
+  down
+DESCRIPTION:Use instead: gpt-5.6-terra\nModel ids: babbage-002\, davinci-00
+ 2\, gpt-3.5-turbo-1106\, gpt-3.5-turbo-instruct\nhttps://manifest.build/mo
+ dels/openai/babbage-002/
+URL:https://manifest.build/models/openai/babbage-002/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-09-29/deepseek-ai/deepseek-v3-0324@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:DeepInfra: deepseek-ai/deepseek-v3-0324\, deepseek-ai/deepseek-v3-0
+ 324-turbo\, deepseek-ai/deepseek-prover-v2-671b shut down
+DESCRIPTION:Use instead: deepseek-ai/DeepSeek-V4.1-Flash\nModel ids: deepse
+ ek-ai/deepseek-v3-0324\, deepseek-ai/deepseek-v3-0324-turbo\, deepseek-ai/
+ deepseek-prover-v2-671b\nhttps://manifest.build/models/deepinfra/deepseek-
+ ai/deepseek-v3-0324/
+URL:https://manifest.build/models/deepinfra/deepseek-ai/deepseek-v3-0324/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-09-29/moonshotai/kimi-k2.7-code@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:DeepInfra: moonshotai/kimi-k2.7-code shut down
+DESCRIPTION:Use instead: moonshotai/Kimi-K3\nModel ids: moonshotai/kimi-k2.
+ 7-code\nhttps://manifest.build/models/deepinfra/moonshotai/kimi-k2.7-code/
+URL:https://manifest.build/models/deepinfra/moonshotai/kimi-k2.7-code/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-09-29/xiaomimimo/mimo-v2.5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:DeepInfra: xiaomimimo/mimo-v2.5 shut down
+DESCRIPTION:Use instead: XiaomiMiMo/MiMo-V2.6-Flash\nModel ids: xiaomimimo/
+ mimo-v2.5\nhttps://manifest.build/models/deepinfra/xiaomimimo/mimo-v2.5/
+URL:https://manifest.build/models/deepinfra/xiaomimimo/mimo-v2.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-09-29/xiaomimimo/mimo-v2.5-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:DeepInfra: xiaomimimo/mimo-v2.5-pro shut down
+DESCRIPTION:Use instead: XiaomiMiMo/MiMo-V2.6-Pro\nModel ids: xiaomimimo/mi
+ mo-v2.5-pro\nhttps://manifest.build/models/deepinfra/xiaomimimo/mimo-v2.5-
+ pro/
+URL:https://manifest.build/models/deepinfra/xiaomimimo/mimo-v2.5-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-09-29/deepseek/deepseek-r1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:Novita AI: deepseek/deepseek-r1\, deepseek/deepseek-v3.1\, deepseek
+ /deepseek-v3.2 +3 more shut down
+DESCRIPTION:Use instead: deepseek/deepseek-v4.1-flash\nModel ids: deepseek/
+ deepseek-r1\, deepseek/deepseek-v3.1\, deepseek/deepseek-v3.2\, deepseek/d
+ eepseek-v3.2-exp\, deepseek/deepseek-v3/community\, deepseek/deepseek-v3.1
+ -terminus\nhttps://manifest.build/models/novita-ai/deepseek/deepseek-r1/
+URL:https://manifest.build/models/novita-ai/deepseek/deepseek-r1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-09-29/deepseek/deepseek-r1-distill-llama-70b@model-depre
+ cations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260929
+DTEND;VALUE=DATE:20260930
+SUMMARY:Novita AI: deepseek/deepseek-r1-distill-llama-70b shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: deepseek/deep
+ seek-r1-distill-llama-70b\nhttps://manifest.build/models/novita-ai/deepsee
+ k/deepseek-r1-distill-llama-70b/
+URL:https://manifest.build/models/novita-ai/deepseek/deepseek-r1-distill-ll
+ ama-70b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2026-09-30/amazon.nova-reel-v1:0@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Amazon Bedrock: amazon.nova-reel-v1:0\, amazon.nova-reel-v1:1\, ama
+ zon.nova-canvas-v1:0 +24 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: amazon.nova-r
+ eel-v1:0\, amazon.nova-reel-v1:1\, amazon.nova-canvas-v1:0\, au.amazon.nov
+ a-reel-v1:0\, au.amazon.nova-reel-v1:1\, ca.amazon.nova-reel-v1:0\, ca.ama
+ zon.nova-reel-v1:1\, eu.amazon.nova-reel-v1:0\, eu.amazon.nova-reel-v1:1\,
+  jp.amazon.nova-reel-v1:0\, jp.amazon.nova-reel-v1:1\, us.amazon.nova-reel
+ -v1:0\, us.amazon.nova-reel-v1:1\, apac.amazon.nova-reel-v1:0\, apac.amazo
+ n.nova-reel-v1:1\, au.amazon.nova-canvas-v1:0\, ca.amazon.nova-canvas-v1:0
+ \, eu.amazon.nova-canvas-v1:0\, jp.amazon.nova-canvas-v1:0\, us.amazon.nov
+ a-canvas-v1:0\, apac.amazon.nova-canvas-v1:0\, global.amazon.nova-reel-v1:
+ 0\, global.amazon.nova-reel-v1:1\, us-gov.amazon.nova-reel-v1:0\, us-gov.a
+ mazon.nova-reel-v1:1\, global.amazon.nova-canvas-v1:0\, us-gov.amazon.nova
+ -canvas-v1:0\nhttps://manifest.build/models/amazon-bedrock/amazon.nova-ree
+ l-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/amazon.nova-reel-v1-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-09-30/minimaxai/minimax-m2.7-turbo@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:DeepInfra: minimaxai/minimax-m2.7-turbo shut down
+DESCRIPTION:Use instead: MiniMaxAI/MiniMax-M3\nModel ids: minimaxai/minimax
+ -m2.7-turbo\nhttps://manifest.build/models/deepinfra/minimaxai/minimax-m2.
+ 7-turbo/
+URL:https://manifest.build/models/deepinfra/minimaxai/minimax-m2.7-turbo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral/2026-09-30/labs-leanstral-1-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Mistral: labs-leanstral-1-5 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: labs-leanstra
+ l-1-5\nhttps://manifest.build/models/mistral/labs-leanstral-1-5/
+URL:https://manifest.build/models/mistral/labs-leanstral-1-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral/2026-09-30/mistral-ocr-4-0@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Mistral: mistral-ocr-4-0 shut down
+DESCRIPTION:Use instead: OCR 4.1\nModel ids: mistral-ocr-4-0\nhttps://manif
+ est.build/models/mistral/mistral-ocr-4-0/
+URL:https://manifest.build/models/mistral/mistral-ocr-4-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-01/qwen/qvq-72b-preview@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:DeepInfra: qwen/qvq-72b-preview\, google/gemma-4-e4b-it\, meta-llam
+ a/llama-3.2-90b-vision-instruct +2 more shut down
+DESCRIPTION:Use instead: google/gemma-4-31B-it-turbo\nModel ids: qwen/qvq-7
+ 2b-preview\, google/gemma-4-e4b-it\, meta-llama/llama-3.2-90b-vision-instr
+ uct\, meta-llama/llama-4-maverick-17b-128e-instruct-fp8\, meta-llama/llama
+ -4-maverick-17b-128e-instruct-turbo\nhttps://manifest.build/models/deepinf
+ ra/qwen/qvq-72b-preview/
+URL:https://manifest.build/models/deepinfra/qwen/qvq-72b-preview/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-01/qwen/qwen3.5-122b-a10b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:DeepInfra: qwen/qwen3.5-122b-a10b shut down
+DESCRIPTION:Use instead: Qwen/Qwen3.5-397B-A17B\nModel ids: qwen/qwen3.5-12
+ 2b-a10b\nhttps://manifest.build/models/deepinfra/qwen/qwen3.5-122b-a10b/
+URL:https://manifest.build/models/deepinfra/qwen/qwen3.5-122b-a10b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-01/stepfun-ai/step-3.5-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:DeepInfra: stepfun-ai/step-3.5-flash\, stepfun-ai/step-3.7-flash sh
+ ut down
+DESCRIPTION:Use instead: XiaomiMiMo/MiMo-V2.6-Flash\nModel ids: stepfun-ai/
+ step-3.5-flash\, stepfun-ai/step-3.7-flash\nhttps://manifest.build/models/
+ deepinfra/stepfun-ai/step-3.5-flash/
+URL:https://manifest.build/models/deepinfra/stepfun-ai/step-3.5-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-01/zai-org/glm-5.1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:DeepInfra: zai-org/glm-5.1 shut down
+DESCRIPTION:Use instead: zai-org/GLM-5.3\nModel ids: zai-org/glm-5.1\nhttps
+ ://manifest.build/models/deepinfra/zai-org/glm-5.1/
+URL:https://manifest.build/models/deepinfra/zai-org/glm-5.1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-10-01/gpt-5.4-cyber@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:OpenAI: gpt-5.4-cyber shut down
+DESCRIPTION:Use instead: The most capable cyber model available to you\nMod
+ el ids: gpt-5.4-cyber\nhttps://manifest.build/models/openai/gpt-5.4-cyber/
+URL:https://manifest.build/models/openai/gpt-5.4-cyber/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sambanova-cloud/2026-10-01/minimax-m2.7@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:SambaNova Cloud: minimax-m2.7 shut down
+DESCRIPTION:Use instead: minimax-m3.1-flash\nModel ids: minimax-m2.7\nhttps
+ ://manifest.build/models/sambanova-cloud/minimax-m2.7/
+URL:https://manifest.build/models/sambanova-cloud/minimax-m2.7/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:scaleway-generative-apis/2026-10-01/pixtral-12b-2409@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Scaleway Generative APIs: pixtral-12b-2409\, qwen3-coder-30b-a3b-in
+ struct shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: pixtral-12b-2
+ 409\, qwen3-coder-30b-a3b-instruct\nhttps://manifest.build/models/scaleway
+ -generative-apis/pixtral-12b-2409/
+URL:https://manifest.build/models/scaleway-generative-apis/pixtral-12b-2409
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-02/nvidia/cosmos3-nano@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:DeepInfra: nvidia/cosmos3-nano\, nvidia/cosmos3-super shut down
+DESCRIPTION:Use instead: Wan-AI/Wan3.0-Video\nModel ids: nvidia/cosmos3-nan
+ o\, nvidia/cosmos3-super\nhttps://manifest.build/models/deepinfra/nvidia/c
+ osmos3-nano/
+URL:https://manifest.build/models/deepinfra/nvidia/cosmos3-nano/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2026-10-05/antigravity-preview-05-2026@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+SUMMARY:Gemini API: antigravity-preview-05-2026 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: antigravity-p
+ review-05-2026\nhttps://manifest.build/models/gemini-api/antigravity-previ
+ ew-05-2026/
+URL:https://manifest.build/models/gemini-api/antigravity-preview-05-2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-08/black-forest-labs/flux.1-kontext-dev@model-depreca
+ tions
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:DeepInfra: black-forest-labs/flux.1-kontext-dev shut down
+DESCRIPTION:Use instead: black-forest-labs/FLUX-2-dev\nModel ids: black-for
+ est-labs/flux.1-kontext-dev\nhttps://manifest.build/models/deepinfra/black
+ -forest-labs/flux.1-kontext-dev/
+URL:https://manifest.build/models/deepinfra/black-forest-labs/flux.1-kontex
+ t-dev/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-08/deepseek-ai/janus-pro-1b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:DeepInfra: deepseek-ai/janus-pro-1b\, deepseek-ai/janus-pro-7b shut
+  down
+DESCRIPTION:Use instead: another model it lists\nModel ids: deepseek-ai/jan
+ us-pro-1b\, deepseek-ai/janus-pro-7b\nhttps://manifest.build/models/deepin
+ fra/deepseek-ai/janus-pro-1b/
+URL:https://manifest.build/models/deepinfra/deepseek-ai/janus-pro-1b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-08/nvidia/nemotron-3-nano-30b-a3b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:DeepInfra: nvidia/nemotron-3-nano-30b-a3b\, nvidia/nvidia-nemotron-
+ nano-9b-v2 shut down
+DESCRIPTION:Use instead: nvidia/NVIDIA-Nemotron-3.5-Lightning\nModel ids: n
+ vidia/nemotron-3-nano-30b-a3b\, nvidia/nvidia-nemotron-nano-9b-v2\nhttps:/
+ /manifest.build/models/deepinfra/nvidia/nemotron-3-nano-30b-a3b/
+URL:https://manifest.build/models/deepinfra/nvidia/nemotron-3-nano-30b-a3b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-08/qwen/qwen-image-edit@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:DeepInfra: qwen/qwen-image-edit shut down
+DESCRIPTION:Use instead: Qwen/Qwen-Image-Edit-Max\nModel ids: qwen/qwen-ima
+ ge-edit\nhttps://manifest.build/models/deepinfra/qwen/qwen-image-edit/
+URL:https://manifest.build/models/deepinfra/qwen/qwen-image-edit/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-09/inclusionai/ling-3.0-flash-fin@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:DeepInfra: inclusionai/ling-3.0-flash-fin shut down
+DESCRIPTION:Use instead: inclusionai/ling-3.2-flash\nModel ids: inclusionai
+ /ling-3.0-flash-fin\nhttps://manifest.build/models/deepinfra/inclusionai/l
+ ing-3.0-flash-fin/
+URL:https://manifest.build/models/deepinfra/inclusionai/ling-3.0-flash-fin/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-10-09/deepseek/deepseek-v4-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Novita AI: deepseek/deepseek-v4-flash shut down
+DESCRIPTION:Use instead: deepseek/deepseek-v4.1-flash\nModel ids: deepseek/
+ deepseek-v4-flash\nhttps://manifest.build/models/novita-ai/deepseek/deepse
+ ek-v4-flash/
+URL:https://manifest.build/models/novita-ai/deepseek/deepseek-v4-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-10-09/minimax/minimax-m2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Novita AI: minimax/minimax-m2\, minimax/minimax-m2.1\, minimax/mini
+ max-m2.5-highspeed shut down
+DESCRIPTION:Use instead: minimax/minimax-m3\nModel ids: minimax/minimax-m2\
+ , minimax/minimax-m2.1\, minimax/minimax-m2.5-highspeed\nhttps://manifest.
+ build/models/novita-ai/minimax/minimax-m2/
+URL:https://manifest.build/models/novita-ai/minimax/minimax-m2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-10-09/openai/gpt-oss-20b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Novita AI: openai/gpt-oss-20b\, sao10k/l3-8b-lunaris\, mistralai/mi
+ stral-nemo +3 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: openai/gpt-os
+ s-20b\, sao10k/l3-8b-lunaris\, mistralai/mistral-nemo\, qwen/qwen3-embeddi
+ ng-0.6b\, sao10k/l31-70b-euryale-v2.2\, baidu/ernie-4.5-vl-424b-a47b\nhttp
+ s://manifest.build/models/novita-ai/openai/gpt-oss-20b/
+URL:https://manifest.build/models/novita-ai/openai/gpt-oss-20b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-10-09/qwen/qwen3-max@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Novita AI: qwen/qwen3-max\, qwen/qwen3.5-plus\, qwen/qwen3.6-plus +
+ 10 more shut down
+DESCRIPTION:Use instead: qwen/qwen3.8-max\nModel ids: qwen/qwen3-max\, qwen
+ /qwen3.5-plus\, qwen/qwen3.6-plus\, qwen/qwen3-coder-next\, qwen/qwen3-235
+ b-a22b-fp8\, qwen/qwen-2.5-72b-instruct\, qwen/qwen3-next-80b-a3b-instruct
+ \, qwen/qwen3-vl-235b-a22b-instruct\, qwen/qwen3-vl-235b-a22b-thinking\, q
+ wen/qwen3-coder-30b-a3b-instruct\, qwen/qwen3-235b-a22b-instruct-2507\, qw
+ en/qwen3-235b-a22b-thinking-2507\, qwen/qwen3-coder-480b-a35b-instruct\nht
+ tps://manifest.build/models/novita-ai/qwen/qwen3-max/
+URL:https://manifest.build/models/novita-ai/qwen/qwen3-max/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-10-09/qwen/qwen3-omni-30b-a3b-instruct@model-deprecation
+ s
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Novita AI: qwen/qwen3-omni-30b-a3b-instruct shut down
+DESCRIPTION:Use instead: qwen/qwen3.8-flash\nModel ids: qwen/qwen3-omni-30b
+ -a3b-instruct\nhttps://manifest.build/models/novita-ai/qwen/qwen3-omni-30b
+ -a3b-instruct/
+URL:https://manifest.build/models/novita-ai/qwen/qwen3-omni-30b-a3b-instruc
+ t/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-10-09/zai-org/glm-5-turbo@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:Novita AI: zai-org/glm-5-turbo\, thudm/glm-4-32b-0414\, zai-org/glm
+ -5v-turbo +1 more shut down
+DESCRIPTION:Use instead: zai-org/glm-5.3-flash\nModel ids: zai-org/glm-5-tu
+ rbo\, thudm/glm-4-32b-0414\, zai-org/glm-5v-turbo\, deepseek/deepseek-v4-f
+ lash-vision-exp\nhttps://manifest.build/models/novita-ai/zai-org/glm-5-tur
+ bo/
+URL:https://manifest.build/models/novita-ai/zai-org/glm-5-turbo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alibaba-model-studio/2026-10-10/qwen3-30b-a3b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Alibaba Model Studio: qwen3-30b-a3b shut down
+DESCRIPTION:Use instead: qwen3.7-plus\nModel ids: qwen3-30b-a3b\nhttps://ma
+ nifest.build/models/alibaba-model-studio/qwen3-30b-a3b/
+URL:https://manifest.build/models/alibaba-model-studio/qwen3-30b-a3b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alibaba-model-studio/2026-10-10/qwen3-max-2025-09-23@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Alibaba Model Studio: qwen3-max-2025-09-23\, qwen3-max-2026-01-23 s
+ hut down
+DESCRIPTION:Use instead: qwen3.7-max\nModel ids: qwen3-max-2025-09-23\, qwe
+ n3-max-2026-01-23\nhttps://manifest.build/models/alibaba-model-studio/qwen
+ 3-max-2025-09-23/
+URL:https://manifest.build/models/alibaba-model-studio/qwen3-max-2025-09-23
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alibaba-model-studio/2026-10-10/qwen3-max-preview@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Alibaba Model Studio: qwen3-max-preview shut down
+DESCRIPTION:Use instead: qwen3-max\nModel ids: qwen3-max-preview\nhttps://m
+ anifest.build/models/alibaba-model-studio/qwen3-max-preview/
+URL:https://manifest.build/models/alibaba-model-studio/qwen3-max-preview/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:alibaba-model-studio/2026-10-10/qwen3-vl-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:Alibaba Model Studio: qwen3-vl-flash\, qwen3-vl-8b-instruct\, qwen3
+ -vl-8b-thinking +2 more shut down
+DESCRIPTION:Use instead: qwen3.6-flash\nModel ids: qwen3-vl-flash\, qwen3-v
+ l-8b-instruct\, qwen3-vl-8b-thinking\, qwen3-vl-flash-2025-10-15\, qwen3-v
+ l-flash-2026-01-22\nhttps://manifest.build/models/alibaba-model-studio/qwe
+ n3-vl-flash/
+URL:https://manifest.build/models/alibaba-model-studio/qwen3-vl-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-10/qwen/qwen3-max@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:DeepInfra: qwen/qwen3-max\, qwen/qwen3-max-thinking shut down
+DESCRIPTION:Use instead: Qwen/Qwen3.8-Max\nModel ids: qwen/qwen3-max\, qwen
+ /qwen3-max-thinking\nhttps://manifest.build/models/deepinfra/qwen/qwen3-ma
+ x/
+URL:https://manifest.build/models/deepinfra/qwen/qwen3-max/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-12/qwen/qwen3.8-2.4t-a95b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:DeepInfra: qwen/qwen3.8-2.4t-a95b shut down
+DESCRIPTION:Use instead: zai-org/GLM-5.3\nModel ids: qwen/qwen3.8-2.4t-a95b
+ \nhttps://manifest.build/models/deepinfra/qwen/qwen3.8-2.4t-a95b/
+URL:https://manifest.build/models/deepinfra/qwen/qwen3.8-2.4t-a95b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2026-10-14/anthropic.claude-sonnet-4-20250514-v1:0@model
+ -deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Amazon Bedrock: anthropic.claude-sonnet-4-20250514-v1:0 +8 more shu
+ t down
+DESCRIPTION:No replacement named by the provider.\nModel ids: anthropic.cla
+ ude-sonnet-4-20250514-v1:0\, au.anthropic.claude-sonnet-4-20250514-v1:0\, 
+ ca.anthropic.claude-sonnet-4-20250514-v1:0\, eu.anthropic.claude-sonnet-4-
+ 20250514-v1:0\, jp.anthropic.claude-sonnet-4-20250514-v1:0\, us.anthropic.
+ claude-sonnet-4-20250514-v1:0\, apac.anthropic.claude-sonnet-4-20250514-v1
+ :0\, global.anthropic.claude-sonnet-4-20250514-v1:0\, us-gov.anthropic.cla
+ ude-sonnet-4-20250514-v1:0\nhttps://manifest.build/models/amazon-bedrock/a
+ nthropic.claude-sonnet-4-20250514-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/anthropic.claude-sonnet-4-
+ 20250514-v1-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2026-10-14/gemini-1.0-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:Gemini API: gemini-1.0-pro\, gemini-1.0-flash shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gemini-1.0-pr
+ o\, gemini-1.0-flash\nhttps://manifest.build/models/gemini-api/gemini-1.0-
+ pro/
+URL:https://manifest.build/models/gemini-api/gemini-1.0-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:xai/2026-10-14/grok-2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:xAI: grok-2\, grok-beta\, grok-2-1212 +4 more shut down
+DESCRIPTION:Use instead: grok-4.3\nModel ids: grok-2\, grok-beta\, grok-2-1
+ 212\, grok-3-mini\, grok-2-latest\, grok-vision-beta\, grok-2-vision-1212\
+ nhttps://manifest.build/models/xai/grok-2/
+URL:https://manifest.build/models/xai/grok-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:xai/2026-10-14/grok-2-image-1212@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+SUMMARY:xAI: grok-2-image-1212 shut down
+DESCRIPTION:Use instead: grok-imagine-image\nModel ids: grok-2-image-1212\n
+ https://manifest.build/models/xai/grok-2-image-1212/
+URL:https://manifest.build/models/xai/grok-2-image-1212/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-10-16/cohere-command-a-plus-05-2026@model-depreca
+ tions
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Azure AI Foundry: cohere-command-a-plus-05-2026 shut down
+DESCRIPTION:Use instead: coherelabs-command-a-plus-05-2026-fp8\nModel ids: 
+ cohere-command-a-plus-05-2026\nhttps://manifest.build/models/azure-ai-foun
+ dry/cohere-command-a-plus-05-2026/
+URL:https://manifest.build/models/azure-ai-foundry/cohere-command-a-plus-05
+ -2026/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cartesia/2026-10-20/sonic-2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Cartesia: sonic-2\, sonic-turbo\, sonic-3-2025-10-27 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: sonic-2\, son
+ ic-turbo\, sonic-3-2025-10-27\nhttps://manifest.build/models/cartesia/soni
+ c-2/
+URL:https://manifest.build/models/cartesia/sonic-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-20/openai/gpt-oss-120b-turbo@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:DeepInfra: openai/gpt-oss-120b-turbo shut down
+DESCRIPTION:Use instead: openai/gpt-oss-120b\nModel ids: openai/gpt-oss-120
+ b-turbo\nhttps://manifest.build/models/deepinfra/openai/gpt-oss-120b-turbo
+ /
+URL:https://manifest.build/models/deepinfra/openai/gpt-oss-120b-turbo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lovable-ai-gateway/2026-10-20/google/gemini-2.5-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Lovable AI Gateway: google/gemini-2.5-pro\, google/gemini-2.5-flash
+ \, google/gemini-2.5-flash-lite redirected
+DESCRIPTION:Use instead: another model it lists\nModel ids: google/gemini-2
+ .5-pro\, google/gemini-2.5-flash\, google/gemini-2.5-flash-lite\nhttps://m
+ anifest.build/models/lovable-ai-gateway/google/gemini-2.5-pro/
+URL:https://manifest.build/models/lovable-ai-gateway/google/gemini-2.5-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-10-20/google/gemini-2.5-pro:batch@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:OpenRouter: google/gemini-2.5-pro:batch\, google/gemini-2.5-flash-l
+ ite\, google/gemini-2.5-flash:batch shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: google/gemini-2
+ .5-pro:batch\, google/gemini-2.5-flash-lite\, google/gemini-2.5-flash:batc
+ h\nhttps://manifest.build/models/openrouter/google/gemini-2.5-pro-batch/
+URL:https://manifest.build/models/openrouter/google/gemini-2.5-pro-batch/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-20/gemini-2.5-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Vertex AI: gemini-2.5-flash shut down
+DESCRIPTION:Use instead: gemini-3.8-flash or gemini-3.5-flash-lite\nModel i
+ ds: gemini-2.5-flash\nhttps://manifest.build/models/vertex-ai/gemini-2.5-f
+ lash/
+URL:https://manifest.build/models/vertex-ai/gemini-2.5-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-20/gemini-2.5-flash-lite@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Vertex AI: gemini-2.5-flash-lite shut down
+DESCRIPTION:Use instead: gemini-3.8-flash or gemini-3.5-flash-lite or Gemma
+  4\nModel ids: gemini-2.5-flash-lite\nhttps://manifest.build/models/vertex
+ -ai/gemini-2.5-flash-lite/
+URL:https://manifest.build/models/vertex-ai/gemini-2.5-flash-lite/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-20/gemini-2.5-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Vertex AI: gemini-2.5-pro shut down
+DESCRIPTION:Use instead: gemini-3.8-flash or gemini-3.5-flash\nModel ids: g
+ emini-2.5-pro\nhttps://manifest.build/models/vertex-ai/gemini-2.5-pro/
+URL:https://manifest.build/models/vertex-ai/gemini-2.5-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-10-21/qwen/qwen3.5-9b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:OpenRouter: qwen/qwen3.5-9b\, xiaomi/mimo-v2.5\, xiaomi/mimo-v2.5-p
+ ro +3 more shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: qwen/qwen3.5-9b
+ \, xiaomi/mimo-v2.5\, xiaomi/mimo-v2.5-pro\, qwen/qwen3.5-9b-20260310\, xi
+ aomi/mimo-v2.5-20260422\, xiaomi/mimo-v2.5-pro-20260422\nhttps://manifest.
+ build/models/openrouter/qwen/qwen3.5-9b/
+URL:https://manifest.build/models/openrouter/qwen/qwen3.5-9b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/deepseek-ocr-maas@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: deepseek-ocr-maas shut down
+DESCRIPTION:Use instead: Self-deploy DeepSeek-OCR in the model garden\nMode
+ l ids: deepseek-ocr-maas\nhttps://manifest.build/models/vertex-ai/deepseek
+ -ocr-maas/
+URL:https://manifest.build/models/vertex-ai/deepseek-ocr-maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/deepseek-r1-0528-maas@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: deepseek-r1-0528-maas shut down
+DESCRIPTION:Use instead: Self-deploy DeepSeek-R1 in the model garden\nModel
+  ids: deepseek-r1-0528-maas\nhttps://manifest.build/models/vertex-ai/deeps
+ eek-r1-0528-maas/
+URL:https://manifest.build/models/vertex-ai/deepseek-r1-0528-maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/deepseek-v3.1-maas@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: deepseek-v3.1-maas shut down
+DESCRIPTION:Use instead: Self-deploy DeepSeek-V3.1 in the model garden\nMod
+ el ids: deepseek-v3.1-maas\nhttps://manifest.build/models/vertex-ai/deepse
+ ek-v3.1-maas/
+URL:https://manifest.build/models/vertex-ai/deepseek-v3.1-maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/deepseek-v3.2-maas@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: deepseek-v3.2-maas shut down
+DESCRIPTION:Use instead: Self-deploy DeepSeek-V3.2 in the model garden\nMod
+ el ids: deepseek-v3.2-maas\nhttps://manifest.build/models/vertex-ai/deepse
+ ek-v3.2-maas/
+URL:https://manifest.build/models/vertex-ai/deepseek-v3.2-maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/glm-4.7-maas@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: glm-4.7-maas shut down
+DESCRIPTION:Use instead: Self-deploy GLM 4.7 in the model garden\nModel ids
+ : glm-4.7-maas\nhttps://manifest.build/models/vertex-ai/glm-4.7-maas/
+URL:https://manifest.build/models/vertex-ai/glm-4.7-maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/glm-5-maas@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: glm-5-maas shut down
+DESCRIPTION:Use instead: Self-deploy GLM 5 in the model garden\nModel ids: 
+ glm-5-maas\nhttps://manifest.build/models/vertex-ai/glm-5-maas/
+URL:https://manifest.build/models/vertex-ai/glm-5-maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/gpt-oss-20b-maas@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: gpt-oss-20b-maas shut down
+DESCRIPTION:Use instead: Self-deploy GPT OSS in the model garden\nModel ids
+ : gpt-oss-20b-maas\nhttps://manifest.build/models/vertex-ai/gpt-oss-20b-ma
+ as/
+URL:https://manifest.build/models/vertex-ai/gpt-oss-20b-maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/kimi-k2-thinking-maas@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: kimi-k2-thinking-maas shut down
+DESCRIPTION:Use instead: Self-deploy Kimi K2 in the model garden\nModel ids
+ : kimi-k2-thinking-maas\nhttps://manifest.build/models/vertex-ai/kimi-k2-t
+ hinking-maas/
+URL:https://manifest.build/models/vertex-ai/kimi-k2-thinking-maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/llama-3.3-70b-instruct-maas@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: llama-3.3-70b-instruct-maas shut down
+DESCRIPTION:Use instead: Self-deploy Llama 3.3 in the model garden\nModel i
+ ds: llama-3.3-70b-instruct-maas\nhttps://manifest.build/models/vertex-ai/l
+ lama-3.3-70b-instruct-maas/
+URL:https://manifest.build/models/vertex-ai/llama-3.3-70b-instruct-maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/minimax-m2-maas@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: minimax-m2-maas shut down
+DESCRIPTION:Use instead: Self-deploy MiniMax M2 in the model garden\nModel 
+ ids: minimax-m2-maas\nhttps://manifest.build/models/vertex-ai/minimax-m2-m
+ aas/
+URL:https://manifest.build/models/vertex-ai/minimax-m2-maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/multilingual-e5-small-maas@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: multilingual-e5-small-maas\, multilingual-e5-large-instr
+ uct-maas shut down
+DESCRIPTION:Use instead: Self-deploy E5 Text Embedding in the model garden\
+ nModel ids: multilingual-e5-small-maas\, multilingual-e5-large-instruct-ma
+ as\nhttps://manifest.build/models/vertex-ai/multilingual-e5-small-maas/
+URL:https://manifest.build/models/vertex-ai/multilingual-e5-small-maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/qwen3-235b-a22b-instruct-2507-maas@model-deprecati
+ ons
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: qwen3-235b-a22b-instruct-2507-maas shut down
+DESCRIPTION:Use instead: Self-deploy Qwen3 in the model garden\nModel ids: 
+ qwen3-235b-a22b-instruct-2507-maas\nhttps://manifest.build/models/vertex-a
+ i/qwen3-235b-a22b-instruct-2507-maas/
+URL:https://manifest.build/models/vertex-ai/qwen3-235b-a22b-instruct-2507-m
+ aas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/qwen3-coder-480b-a35b-instruct-maas@model-deprecat
+ ions
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: qwen3-coder-480b-a35b-instruct-maas shut down
+DESCRIPTION:Use instead: Self-deploy Qwen3 Coder in the model garden\nModel
+  ids: qwen3-coder-480b-a35b-instruct-maas\nhttps://manifest.build/models/v
+ ertex-ai/qwen3-coder-480b-a35b-instruct-maas/
+URL:https://manifest.build/models/vertex-ai/qwen3-coder-480b-a35b-instruct-
+ maas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-10-21/qwen3-next-80b-a3b-instruct-maas@model-deprecation
+ s
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+SUMMARY:Vertex AI: qwen3-next-80b-a3b-instruct-maas\, qwen3-next-80b-a3b-th
+ inking-maas shut down
+DESCRIPTION:Use instead: Self-deploy Qwen3 Next in the model garden\nModel 
+ ids: qwen3-next-80b-a3b-instruct-maas\, qwen3-next-80b-a3b-thinking-maas\n
+ https://manifest.build/models/vertex-ai/qwen3-next-80b-a3b-instruct-maas/
+URL:https://manifest.build/models/vertex-ai/qwen3-next-80b-a3b-instruct-maa
+ s/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-22/thinkingmachines/inkling@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:DeepInfra: thinkingmachines/inkling shut down
+DESCRIPTION:Use instead: thinkingmachines/Inkling-Small\nModel ids: thinkin
+ gmachines/inkling\nhttps://manifest.build/models/deepinfra/thinkingmachine
+ s/inkling/
+URL:https://manifest.build/models/deepinfra/thinkingmachines/inkling/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2026-10-22/veo-3.1-generate-preview@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Gemini API: veo-3.1-generate-preview\, gemini-omni-flash-preview\, 
+ veo-3.1-fast-generate-preview +1 more shut down
+DESCRIPTION:Use instead: gemini-omni-1.2-flash\nModel ids: veo-3.1-generate
+ -preview\, gemini-omni-flash-preview\, veo-3.1-fast-generate-preview\, veo
+ -3.1-lite-generate-preview\nhttps://manifest.build/models/gemini-api/veo-3
+ .1-generate-preview/
+URL:https://manifest.build/models/gemini-api/veo-3.1-generate-preview/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-10-22/deepseek-ai/deepseek-v4-flash-0731@model-depreca
+ tions
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:Together AI: deepseek-ai/deepseek-v4-flash-0731\, meta-llama/llama-
+ 3.3-70b-instruct-turbo shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: deepseek-ai/d
+ eepseek-v4-flash-0731\, meta-llama/llama-3.3-70b-instruct-turbo\nhttps://m
+ anifest.build/models/together-ai/deepseek-ai/deepseek-v4-flash-0731/
+URL:https://manifest.build/models/together-ai/deepseek-ai/deepseek-v4-flash
+ -0731/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-23/black-forest-labs/flux-1-redux-dev@model-deprecati
+ ons
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:DeepInfra: black-forest-labs/flux-1-redux-dev shut down
+DESCRIPTION:Use instead: black-forest-labs/FLUX-2-dev\nModel ids: black-for
+ est-labs/flux-1-redux-dev\nhttps://manifest.build/models/deepinfra/black-f
+ orest-labs/flux-1-redux-dev/
+URL:https://manifest.build/models/deepinfra/black-forest-labs/flux-1-redux-
+ dev/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-10-23/xiaomimimo/mimo-v2.5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Novita AI: xiaomimimo/mimo-v2.5 shut down
+DESCRIPTION:Use instead: xiaomimimo/mimo-v2.6-flash\nModel ids: xiaomimimo/
+ mimo-v2.5\nhttps://manifest.build/models/novita-ai/xiaomimimo/mimo-v2.5/
+URL:https://manifest.build/models/novita-ai/xiaomimimo/mimo-v2.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-10-23/xiaomimimo/mimo-v2.5-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:Novita AI: xiaomimimo/mimo-v2.5-pro shut down
+DESCRIPTION:Use instead: xiaomimimo/mimo-v2.6-pro\nModel ids: xiaomimimo/mi
+ mo-v2.5-pro\nhttps://manifest.build/models/novita-ai/xiaomimimo/mimo-v2.5-
+ pro/
+URL:https://manifest.build/models/novita-ai/xiaomimimo/mimo-v2.5-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-10-23/gpt-4.1-nano@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:OpenAI: gpt-4.1-nano\, ft-gpt-4.1-nano\, gpt-4.1-nano-2025-04-14 +1
+  more shut down
+DESCRIPTION:Use instead: gpt-5.6-luna\nModel ids: gpt-4.1-nano\, ft-gpt-4.1
+ -nano\, gpt-4.1-nano-2025-04-14\, ft-gpt-4.1-nano-2025-04-14\nhttps://mani
+ fest.build/models/openai/gpt-4.1-nano/
+URL:https://manifest.build/models/openai/gpt-4.1-nano/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-10-23/gpt-image-1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:OpenAI: gpt-image-1 shut down
+DESCRIPTION:Use instead: gpt-image-2.5-sunburst or gpt-image-2.5-flare\nMod
+ el ids: gpt-image-1\nhttps://manifest.build/models/openai/gpt-image-1/
+URL:https://manifest.build/models/openai/gpt-image-1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-10-23/o1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:OpenAI: o1\, gpt-4\, o3-mini +11 more shut down
+DESCRIPTION:Use instead: gpt-5.6-sol\nModel ids: o1\, gpt-4\, o3-mini\, ft-
+ gpt-4\, gpt-4-0613\, gpt-4-turbo\, o1-2024-12-17\, gpt-4-completions\, gpt
+ -4o-2024-05-13\, gpt-4-1106-preview\, o3-mini-2025-01-31\, gpt-4-0613-comp
+ letions\, gpt-4-turbo-2024-04-09\, gpt-4-turbo-completions\nhttps://manife
+ st.build/models/openai/o1/
+URL:https://manifest.build/models/openai/o1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-10-23/o1-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:OpenAI: o1-pro\, o1-pro-2025-03-19 shut down
+DESCRIPTION:Use instead: gpt-5.6-sol (reasoning.mode: pro)\nModel ids: o1-p
+ ro\, o1-pro-2025-03-19\nhttps://manifest.build/models/openai/o1-pro/
+URL:https://manifest.build/models/openai/o1-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-10-23/o4-mini@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:OpenAI: o4-mini\, ft-o4-mini\, gpt-3.5-turbo +7 more shut down
+DESCRIPTION:Use instead: gpt-5.6-terra\nModel ids: o4-mini\, ft-o4-mini\, g
+ pt-3.5-turbo\, ft-babbage-002\, ft-davinci-002\, ft-gpt-3.5-turbo\, gpt-3.
+ 5-turbo-0125\, o4-mini-2025-04-16\, ft-o4-mini-2025-04-16\, gpt-3.5-turbo-
+ completions\nhttps://manifest.build/models/openai/o4-mini/
+URL:https://manifest.build/models/openai/o4-mini/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sambanova-cloud/2026-10-23/minimax-m3@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:SambaNova Cloud: minimax-m3 shut down
+DESCRIPTION:Use instead: MiniMax-M3.1-Flash\nModel ids: minimax-m3\nhttps:/
+ /manifest.build/models/sambanova-cloud/minimax-m3/
+URL:https://manifest.build/models/sambanova-cloud/minimax-m3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-10-26/arcee-ai/trinity-large-thinking@model-deprecation
+ s
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:OpenRouter: arcee-ai/trinity-large-thinking shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: arcee-ai/trinit
+ y-large-thinking\nhttps://manifest.build/models/openrouter/arcee-ai/trinit
+ y-large-thinking/
+URL:https://manifest.build/models/openrouter/arcee-ai/trinity-large-thinkin
+ g/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-27/bria/fibo@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+SUMMARY:DeepInfra: bria/fibo\, bria/fibo-1.5 shut down
+DESCRIPTION:Use instead: Bria/fibo-2.0\nModel ids: bria/fibo\, bria/fibo-1.
+ 5\nhttps://manifest.build/models/deepinfra/bria/fibo/
+URL:https://manifest.build/models/deepinfra/bria/fibo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-10-28/gpt-image-1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+SUMMARY:Azure AI Foundry: gpt-image-1 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-image-1\n
+ https://manifest.build/models/azure-ai-foundry/gpt-image-1/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-image-1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-10-29/stepfun-ai/step-5-preview@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:DeepInfra: stepfun-ai/step-5-preview shut down
+DESCRIPTION:Use instead: zai-org/GLM-5.3-Flash\nModel ids: stepfun-ai/step-
+ 5-preview\nhttps://manifest.build/models/deepinfra/stepfun-ai/step-5-previ
+ ew/
+URL:https://manifest.build/models/deepinfra/stepfun-ai/step-5-preview/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fal/2026-10-29/Pika@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:Fal: Pika shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: Pika\nhttps:/
+ /manifest.build/models/fal/pika/
+URL:https://manifest.build/models/fal/pika/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-10-30/upstage/solar-pro-3@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:OpenRouter: upstage/solar-pro-3 shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: upstage/solar-p
+ ro-3\nhttps://manifest.build/models/openrouter/upstage/solar-pro-3/
+URL:https://manifest.build/models/openrouter/upstage/solar-pro-3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral/2026-10-31/zai-glm-5-2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:Mistral: zai-glm-5-2 shut down
+DESCRIPTION:Use instead: Z.ai GLM 5.3\nModel ids: zai-glm-5-2\nhttps://mani
+ fest.build/models/mistral/zai-glm-5-2/
+URL:https://manifest.build/models/mistral/zai-glm-5-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-10-31/poolside/laguna-s-2.1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:OpenRouter: poolside/laguna-s-2.1\, poolside/laguna-xs-2.1\, poolsi
+ de/laguna-s-2.1:free +3 more shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: poolside/laguna
+ -s-2.1\, poolside/laguna-xs-2.1\, poolside/laguna-s-2.1:free\, poolside/la
+ guna-xs-2.1:free\, poolside/laguna-s-2.1-20260720\, poolside/laguna-xs-2.1
+ -20260625\nhttps://manifest.build/models/openrouter/poolside/laguna-s-2.1/
+URL:https://manifest.build/models/openrouter/poolside/laguna-s-2.1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-11-02/nvidia/nemotron-4-340b-instruct@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:DeepInfra: nvidia/nemotron-4-340b-instruct\, nousresearch/hermes-3-
+ llama-3.1-70b\, nousresearch/hermes-3-llama-3.1-405b +1 more shut down
+DESCRIPTION:Use instead: deepseek-ai/DeepSeek-V4.1-Flash-1017\nModel ids: n
+ vidia/nemotron-4-340b-instruct\, nousresearch/hermes-3-llama-3.1-70b\, nou
+ sresearch/hermes-3-llama-3.1-405b\, meta-llama/meta-llama-3.1-405b-instruc
+ t\nhttps://manifest.build/models/deepinfra/nvidia/nemotron-4-340b-instruct
+ /
+URL:https://manifest.build/models/deepinfra/nvidia/nemotron-4-340b-instruct
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-02/nousresearch/hermes-3-llama-3.1-70b@model-depreca
+ tions
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:OpenRouter: nousresearch/hermes-3-llama-3.1-70b\, nousresearch/herm
+ es-3-llama-3.1-405b shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: nousresearch/he
+ rmes-3-llama-3.1-70b\, nousresearch/hermes-3-llama-3.1-405b\nhttps://manif
+ est.build/models/openrouter/nousresearch/hermes-3-llama-3.1-70b/
+URL:https://manifest.build/models/openrouter/nousresearch/hermes-3-llama-3.
+ 1-70b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-11-03/phind/phind-codellama-34b-v2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:DeepInfra: phind/phind-codellama-34b-v2\, meta-llama/llama-2-70b-ch
+ at-hf\, mattshumer/reflection-llama-3.1-70b +4 more shut down
+DESCRIPTION:Use instead: meta-llama/Llama-3.3-70B-Instruct-Turbo\nModel ids
+ : phind/phind-codellama-34b-v2\, meta-llama/llama-2-70b-chat-hf\, mattshum
+ er/reflection-llama-3.1-70b\, bigcode/starcoder2-15b-instruct-v0.1\, meta-
+ llama/meta-llama-3-70b-instruct\, meta-llama/meta-llama-3.1-70b-instruct\,
+  meta-llama/meta-llama-3.1-70b-instruct-turbo\nhttps://manifest.build/mode
+ ls/deepinfra/phind/phind-codellama-34b-v2/
+URL:https://manifest.build/models/deepinfra/phind/phind-codellama-34b-v2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-03/meta-llama/llama-3.1-70b-instruct@model-deprecati
+ ons
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:OpenRouter: meta-llama/llama-3.1-70b-instruct shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: meta-llama/llam
+ a-3.1-70b-instruct\nhttps://manifest.build/models/openrouter/meta-llama/ll
+ ama-3.1-70b-instruct/
+URL:https://manifest.build/models/openrouter/meta-llama/llama-3.1-70b-instr
+ uct/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sambanova-cloud/2026-11-03/deepseek-v3.1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:SambaNova Cloud: deepseek-v3.1\, deepseek-v3.2 shut down
+DESCRIPTION:Use instead: GLM-5.3\nModel ids: deepseek-v3.1\, deepseek-v3.2\
+ nhttps://manifest.build/models/sambanova-cloud/deepseek-v3.1/
+URL:https://manifest.build/models/sambanova-cloud/deepseek-v3.1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-04/thinkingmachines/inkling:free@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:OpenRouter: thinkingmachines/inkling:free\, thinkingmachines/inklin
+ g-20260715\, thinkingmachines/inkling-small:free +1 more shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: thinkingmachine
+ s/inkling:free\, thinkingmachines/inkling-20260715\, thinkingmachines/inkl
+ ing-small:free\, thinkingmachines/inkling-small-20260730\nhttps://manifest
+ .build/models/openrouter/thinkingmachines/inkling-free/
+URL:https://manifest.build/models/openrouter/thinkingmachines/inkling-free/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ovhcloud-ai-endpoints/2026-11-04/mistral-nemo-instruct-2407@model-depre
+ cations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:OVHcloud AI Endpoints: mistral-nemo-instruct-2407\, mistral-small-3
+ .2-24b-instruct-2506\, mistralai/mistral-nemo-instruct-2407 +1 more shut d
+ own
+DESCRIPTION:Use instead: another model it lists\nModel ids: mistral-nemo-in
+ struct-2407\, mistral-small-3.2-24b-instruct-2506\, mistralai/mistral-nemo
+ -instruct-2407\, mistralai/mistral-small-3.2-24b-instruct-2506\nhttps://ma
+ nifest.build/models/ovhcloud-ai-endpoints/mistral-nemo-instruct-2407/
+URL:https://manifest.build/models/ovhcloud-ai-endpoints/mistral-nemo-instru
+ ct-2407/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-11-04/qwen/qwen3.8-2.4t-a95b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Together AI: qwen/qwen3.8-2.4t-a95b shut down
+DESCRIPTION:Use instead: Qwen/Qwen3.7-Max\nModel ids: qwen/qwen3.8-2.4t-a95
+ b\nhttps://manifest.build/models/together-ai/qwen/qwen3.8-2.4t-a95b/
+URL:https://manifest.build/models/together-ai/qwen/qwen3.8-2.4t-a95b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-05/minimax/minimax-01@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:OpenRouter: minimax/minimax-01\, minimax/minimax-m2\, minimax/minim
+ ax-m2.1 +4 more shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: minimax/minimax
+ -01\, minimax/minimax-m2\, minimax/minimax-m2.1\, minimax/minimax-m2.7\, m
+ inimax/minimax-m2-her\, minimax/minimax-m2.7-20260318\, minimax/minimax-m2
+ -her-20260123\nhttps://manifest.build/models/openrouter/minimax/minimax-01
+ /
+URL:https://manifest.build/models/openrouter/minimax/minimax-01/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2026-11-06/gemini-embedding-2-preview@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Gemini API: gemini-embedding-2-preview redirected
+DESCRIPTION:Use instead: gemini-embedding-2\nModel ids: gemini-embedding-2-
+ preview\nhttps://manifest.build/models/gemini-api/gemini-embedding-2-previ
+ ew/
+URL:https://manifest.build/models/gemini-api/gemini-embedding-2-preview/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-11-07/minimaxai/minimax-m3@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Together AI: minimaxai/minimax-m3 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: minimaxai/min
+ imax-m3\nhttps://manifest.build/models/together-ai/minimaxai/minimax-m3/
+URL:https://manifest.build/models/together-ai/minimaxai/minimax-m3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-08/inception/mercury-2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:OpenRouter: inception/mercury-2\, inception/mercury-3\, inception/m
+ ercury-2.5 +3 more shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: inception/mercu
+ ry-2\, inception/mercury-3\, inception/mercury-2.5\, inception/mercury-2-2
+ 0260304\, inception/mercury-3-20261019\, inception/mercury-2.5-20260908\nh
+ ttps://manifest.build/models/openrouter/inception/mercury-2/
+URL:https://manifest.build/models/openrouter/inception/mercury-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nebius/2026-11-09/deepseek-ai/deepseek-v4-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Nebius: deepseek-ai/deepseek-v4-pro shut down
+DESCRIPTION:Use instead: deepseek-ai/DeepSeek-V4-Pro-0813\nModel ids: deeps
+ eek-ai/deepseek-v4-pro\nhttps://manifest.build/models/nebius/deepseek-ai/d
+ eepseek-v4-pro/
+URL:https://manifest.build/models/nebius/deepseek-ai/deepseek-v4-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nebius/2026-11-09/deepseek-ai/deepseek-v4.1-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Nebius: deepseek-ai/deepseek-v4.1-flash\, deepseek-ai/deepseek-v4-f
+ lash-0731 shut down
+DESCRIPTION:Use instead: deepseek-ai/DeepSeek-V4.1-Flash-1017\nModel ids: d
+ eepseek-ai/deepseek-v4.1-flash\, deepseek-ai/deepseek-v4-flash-0731\nhttps
+ ://manifest.build/models/nebius/deepseek-ai/deepseek-v4.1-flash/
+URL:https://manifest.build/models/nebius/deepseek-ai/deepseek-v4.1-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nebius/2026-11-09/moonshotai/kimi-k2.6@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Nebius: moonshotai/kimi-k2.6\, moonshotai/kimi-k2.7-code shut down
+DESCRIPTION:Use instead: moonshotai/Kimi-K3\nModel ids: moonshotai/kimi-k2.
+ 6\, moonshotai/kimi-k2.7-code\nhttps://manifest.build/models/nebius/moonsh
+ otai/kimi-k2.6/
+URL:https://manifest.build/models/nebius/moonshotai/kimi-k2.6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nebius/2026-11-09/openbmb/minicpm-v-4_5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Nebius: openbmb/minicpm-v-4_5 shut down
+DESCRIPTION:Use instead: nvidia/Nemotron-3.5-Super-VL\nModel ids: openbmb/m
+ inicpm-v-4_5\nhttps://manifest.build/models/nebius/openbmb/minicpm-v-4_5/
+URL:https://manifest.build/models/nebius/openbmb/minicpm-v-4_5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nebius/2026-11-09/qwen/qwen3-235b-a22b-instruct-2507@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Nebius: qwen/qwen3-235b-a22b-instruct-2507 shut down
+DESCRIPTION:Use instead: Qwen/Qwen3-30B-A3B-Instruct-2507\nModel ids: qwen/
+ qwen3-235b-a22b-instruct-2507\nhttps://manifest.build/models/nebius/qwen/q
+ wen3-235b-a22b-instruct-2507/
+URL:https://manifest.build/models/nebius/qwen/qwen3-235b-a22b-instruct-2507
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nebius/2026-11-09/qwen/qwen3.5-397b-a17b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Nebius: qwen/qwen3.5-397b-a17b shut down
+DESCRIPTION:Use instead: Qwen/Qwen3.8-27B\nModel ids: qwen/qwen3.5-397b-a17
+ b\nhttps://manifest.build/models/nebius/qwen/qwen3.5-397b-a17b/
+URL:https://manifest.build/models/nebius/qwen/qwen3.5-397b-a17b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nebius/2026-11-09/zai-org/glm-5.1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Nebius: zai-org/glm-5.1 shut down
+DESCRIPTION:Use instead: zai-org/GLM-5.3\nModel ids: zai-org/glm-5.1\nhttps
+ ://manifest.build/models/nebius/zai-org/glm-5.1/
+URL:https://manifest.build/models/nebius/zai-org/glm-5.1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-11-11/inclusionai/ling-3.1-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:DeepInfra: inclusionai/ling-3.1-flash shut down
+DESCRIPTION:Use instead: deepseek-ai/DeepSeek-V4.1-Flash-1017\nModel ids: i
+ nclusionai/ling-3.1-flash\nhttps://manifest.build/models/deepinfra/inclusi
+ onai/ling-3.1-flash/
+URL:https://manifest.build/models/deepinfra/inclusionai/ling-3.1-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-11/bytedance-seed/seed-1.6@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:OpenRouter: bytedance-seed/seed-1.6\, bytedance-seed/seed-2.0-code\
+ , bytedance-seed/seed-1.6-flash +3 more shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: bytedance-seed/
+ seed-1.6\, bytedance-seed/seed-2.0-code\, bytedance-seed/seed-1.6-flash\, 
+ bytedance-seed/seed-1.6-20250625\, bytedance-seed/seed-2.0-code-20260730\,
+  bytedance-seed/seed-1.6-flash-20250625\nhttps://manifest.build/models/ope
+ nrouter/bytedance-seed/seed-1.6/
+URL:https://manifest.build/models/openrouter/bytedance-seed/seed-1.6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2026-11-13/anthropic.claude-3-sonnet-20240229-v1:0@model
+ -deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Amazon Bedrock: anthropic.claude-3-sonnet-20240229-v1:0\, anthropic
+ .claude-3-5-sonnet-20240620-v1:0\, anthropic.claude-3-5-sonnet-20241022-v2
+ :0 +33 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: anthropic.cla
+ ude-3-sonnet-20240229-v1:0\, anthropic.claude-3-5-sonnet-20240620-v1:0\, a
+ nthropic.claude-3-5-sonnet-20241022-v2:0\, anthropic.claude-3-7-sonnet-202
+ 50219-v1:0\, au.anthropic.claude-3-sonnet-20240229-v1:0\, ca.anthropic.cla
+ ude-3-sonnet-20240229-v1:0\, eu.anthropic.claude-3-sonnet-20240229-v1:0\, 
+ jp.anthropic.claude-3-sonnet-20240229-v1:0\, us.anthropic.claude-3-sonnet-
+ 20240229-v1:0\, apac.anthropic.claude-3-sonnet-20240229-v1:0\, au.anthropi
+ c.claude-3-5-sonnet-20240620-v1:0\, au.anthropic.claude-3-5-sonnet-2024102
+ 2-v2:0\, au.anthropic.claude-3-7-sonnet-20250219-v1:0\, ca.anthropic.claud
+ e-3-5-sonnet-20240620-v1:0\, ca.anthropic.claude-3-5-sonnet-20241022-v2:0\
+ , ca.anthropic.claude-3-7-sonnet-20250219-v1:0\, eu.anthropic.claude-3-5-s
+ onnet-20240620-v1:0\, eu.anthropic.claude-3-5-sonnet-20241022-v2:0\, eu.an
+ thropic.claude-3-7-sonnet-20250219-v1:0\, jp.anthropic.claude-3-5-sonnet-2
+ 0240620-v1:0\, jp.anthropic.claude-3-5-sonnet-20241022-v2:0\, jp.anthropic
+ .claude-3-7-sonnet-20250219-v1:0\, us.anthropic.claude-3-5-sonnet-20240620
+ -v1:0\, us.anthropic.claude-3-5-sonnet-20241022-v2:0\, us.anthropic.claude
+ -3-7-sonnet-20250219-v1:0\, apac.anthropic.claude-3-5-sonnet-20240620-v1:0
+ \, apac.anthropic.claude-3-5-sonnet-20241022-v2:0\, apac.anthropic.claude-
+ 3-7-sonnet-20250219-v1:0\, global.anthropic.claude-3-sonnet-20240229-v1:0\
+ , us-gov.anthropic.claude-3-sonnet-20240229-v1:0\, global.anthropic.claude
+ -3-5-sonnet-20240620-v1:0\, global.anthropic.claude-3-5-sonnet-20241022-v2
+ :0\, global.anthropic.claude-3-7-sonnet-20250219-v1:0\, us-gov.anthropic.c
+ laude-3-5-sonnet-20240620-v1:0\, us-gov.anthropic.claude-3-5-sonnet-202410
+ 22-v2:0\, us-gov.anthropic.claude-3-7-sonnet-20250219-v1:0\nhttps://manife
+ st.build/models/amazon-bedrock/anthropic.claude-3-sonnet-20240229-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/anthropic.claude-3-sonnet-
+ 20240229-v1-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-11-13/inclusionai/ming-image-0.1-design@model-deprecatio
+ ns
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:DeepInfra: inclusionai/ming-image-0.1-design\, inclusionai/ming-ima
+ ge-0.1-design-layer shut down
+DESCRIPTION:Use instead: black-forest-labs/FLUX-2-klein-4b\nModel ids: incl
+ usionai/ming-image-0.1-design\, inclusionai/ming-image-0.1-design-layer\nh
+ ttps://manifest.build/models/deepinfra/inclusionai/ming-image-0.1-design/
+URL:https://manifest.build/models/deepinfra/inclusionai/ming-image-0.1-desi
+ gn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-13/liquid/lfm-2.5-2.6b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:OpenRouter: liquid/lfm-2.5-2.6b\, liquid/lfm-2.5-2.6b:free\, liquid
+ /lfm-2.5-2.6b-20260811 shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: liquid/lfm-2.5-
+ 2.6b\, liquid/lfm-2.5-2.6b:free\, liquid/lfm-2.5-2.6b-20260811\nhttps://ma
+ nifest.build/models/openrouter/liquid/lfm-2.5-2.6b/
+URL:https://manifest.build/models/openrouter/liquid/lfm-2.5-2.6b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-15/stepfun/step-3.5-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:OpenRouter: stepfun/step-3.5-flash\, tencent/hunyuan-a13b-instruct\
+ , qwen/qwen3-vl-30b-a3b-thinking shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: stepfun/step-3.
+ 5-flash\, tencent/hunyuan-a13b-instruct\, qwen/qwen3-vl-30b-a3b-thinking\n
+ https://manifest.build/models/openrouter/stepfun/step-3.5-flash/
+URL:https://manifest.build/models/openrouter/stepfun/step-3.5-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-11-16/audio8/audio8-tts-preview-0.6b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:DeepInfra: audio8/audio8-tts-preview-0.6b shut down
+DESCRIPTION:Use instead: hexgrad/Kokoro-82M\nModel ids: audio8/audio8-tts-p
+ review-0.6b\nhttps://manifest.build/models/deepinfra/audio8/audio8-tts-pre
+ view-0.6b/
+URL:https://manifest.build/models/deepinfra/audio8/audio8-tts-preview-0.6b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:scaleway-generative-apis/2026-11-16/glm-5.2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Scaleway Generative APIs: glm-5.2 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: glm-5.2\nhttp
+ s://manifest.build/models/scaleway-generative-apis/glm-5.2/
+URL:https://manifest.build/models/scaleway-generative-apis/glm-5.2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-11-17/codex-mini@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Azure AI Foundry: codex-mini\, gpt-chat-latest shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: codex-mini\, 
+ gpt-chat-latest\nhttps://manifest.build/models/azure-ai-foundry/codex-mini
+ /
+URL:https://manifest.build/models/azure-ai-foundry/codex-mini/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sambanova-cloud/2026-11-17/meta-llama-3.3-70b-instruct@model-deprecatio
+ ns
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:SambaNova Cloud: meta-llama-3.3-70b-instruct shut down
+DESCRIPTION:Use instead: MiniMax-M3.1-Flash\nModel ids: meta-llama-3.3-70b-
+ instruct\nhttps://manifest.build/models/sambanova-cloud/meta-llama-3.3-70b
+ -instruct/
+URL:https://manifest.build/models/sambanova-cloud/meta-llama-3.3-70b-instru
+ ct/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-11-19/o1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Azure AI Foundry: o1\, o3\, o1-pro +2 more shut down
+DESCRIPTION:Use instead: gpt-5.6-sol 4\nModel ids: o1\, o3\, o1-pro\, o3-pr
+ o\, o3-deep-research\nhttps://manifest.build/models/azure-ai-foundry/o1/
+URL:https://manifest.build/models/azure-ai-foundry/o1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-11-19/o3-mini@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Azure AI Foundry: o3-mini\, o4-mini shut down
+DESCRIPTION:Use instead: gpt-5.6-terra 4\nModel ids: o3-mini\, o4-mini\nhtt
+ ps://manifest.build/models/azure-ai-foundry/o3-mini/
+URL:https://manifest.build/models/azure-ai-foundry/o3-mini/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lovable-ai-gateway/2026-11-19/google/gemini-3.6-flash@model-deprecation
+ s
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Lovable AI Gateway: google/gemini-3.6-flash redirected
+DESCRIPTION:Use instead: another model it lists\nModel ids: google/gemini-3
+ .6-flash\nhttps://manifest.build/models/lovable-ai-gateway/google/gemini-3
+ .6-flash/
+URL:https://manifest.build/models/lovable-ai-gateway/google/gemini-3.6-flas
+ h/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-19/thinkingmachines/inkling-2-small:free@model-depre
+ cations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:OpenRouter: thinkingmachines/inkling-2-small:free\, thinkingmachine
+ s/inkling-2-small-20261107 shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: thinkingmachine
+ s/inkling-2-small:free\, thinkingmachines/inkling-2-small-20261107\nhttps:
+ //manifest.build/models/openrouter/thinkingmachines/inkling-2-small-free/
+URL:https://manifest.build/models/openrouter/thinkingmachines/inkling-2-sma
+ ll-free/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-11-19/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF
+ 16@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Together AI: nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16 shu
+ t down
+DESCRIPTION:No replacement named by the provider.\nModel ids: nvidia/NVIDIA
+ -Nemotron-3.5-Super-VL-120B-A12B-BF16\nhttps://manifest.build/models/toget
+ her-ai/nvidia/nvidia-nemotron-3.5-super-vl-120b-a12b-bf16/
+URL:https://manifest.build/models/together-ai/nvidia/nvidia-nemotron-3.5-su
+ per-vl-120b-a12b-bf16/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-20/meta-llama/llama-3.2-1b-instruct@model-deprecatio
+ ns
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:OpenRouter: meta-llama/llama-3.2-1b-instruct\, meta-llama/llama-3.2
+ -3b-instruct shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: meta-llama/llam
+ a-3.2-1b-instruct\, meta-llama/llama-3.2-3b-instruct\nhttps://manifest.bui
+ ld/models/openrouter/meta-llama/llama-3.2-1b-instruct/
+URL:https://manifest.build/models/openrouter/meta-llama/llama-3.2-1b-instru
+ ct/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-11-23/fastvideo/fastwan-qad-fp8-1.3b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:DeepInfra: fastvideo/fastwan-qad-fp8-1.3b shut down
+DESCRIPTION:Use instead: FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers\nM
+ odel ids: fastvideo/fastwan-qad-fp8-1.3b\nhttps://manifest.build/models/de
+ epinfra/fastvideo/fastwan-qad-fp8-1.3b/
+URL:https://manifest.build/models/deepinfra/fastvideo/fastwan-qad-fp8-1.3b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-11-23/google/embeddinggemma-300m@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:DeepInfra: google/embeddinggemma-300m shut down
+DESCRIPTION:Use instead: google/embeddinggemma-2\nModel ids: google/embeddi
+ nggemma-300m\nhttps://manifest.build/models/deepinfra/google/embeddinggemm
+ a-300m/
+URL:https://manifest.build/models/deepinfra/google/embeddinggemma-300m/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-11-24/mai-image-2.5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Azure AI Foundry: mai-image-2.5\, mai-image-2.5-pro\, mai-image-2.5
+ -flash shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: mai-image-2.5
+ \, mai-image-2.5-pro\, mai-image-2.5-flash\nhttps://manifest.build/models/
+ azure-ai-foundry/mai-image-2.5/
+URL:https://manifest.build/models/azure-ai-foundry/mai-image-2.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dashscope-us-aliyuncs-com/2026-11-25/qwen4-max-preview@model-deprecatio
+ ns
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:dashscope-us.aliyuncs.com: qwen4-max-preview redirected
+DESCRIPTION:No replacement named by the provider.\nModel ids: qwen4-max-pre
+ view\nhttps://manifest.build/models/dashscope-us-aliyuncs-com/qwen4-max-pr
+ eview/
+URL:https://manifest.build/models/dashscope-us-aliyuncs-com/qwen4-max-previ
+ ew/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-25/unbiased/pareto-26.9@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:OpenRouter: unbiased/pareto-26.9\, unbiased/pareto-26.10\, ~unbiase
+ d/pareto-latest +4 more shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: unbiased/pareto
+ -26.9\, unbiased/pareto-26.10\, ~unbiased/pareto-latest\, unbiased/pareto-
+ 26.10-preview\, unbiased/pareto-26.9-20260917\, unbiased/pareto-26.10-2026
+ 1015\, unbiased/pareto-26.10-preview-20260929\nhttps://manifest.build/mode
+ ls/openrouter/unbiased/pareto-26.9/
+URL:https://manifest.build/models/openrouter/unbiased/pareto-26.9/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2026-11-26/ai21.jamba-1-5-mini-v1:0@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Amazon Bedrock: ai21.jamba-1-5-mini-v1:0\, ai21.jamba-1-5-large-v1:
+ 0 +16 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: ai21.jamba-1-
+ 5-mini-v1:0\, ai21.jamba-1-5-large-v1:0\, au.ai21.jamba-1-5-mini-v1:0\, ca
+ .ai21.jamba-1-5-mini-v1:0\, eu.ai21.jamba-1-5-mini-v1:0\, jp.ai21.jamba-1-
+ 5-mini-v1:0\, us.ai21.jamba-1-5-mini-v1:0\, au.ai21.jamba-1-5-large-v1:0\,
+  ca.ai21.jamba-1-5-large-v1:0\, eu.ai21.jamba-1-5-large-v1:0\, jp.ai21.jam
+ ba-1-5-large-v1:0\, us.ai21.jamba-1-5-large-v1:0\, apac.ai21.jamba-1-5-min
+ i-v1:0\, apac.ai21.jamba-1-5-large-v1:0\, global.ai21.jamba-1-5-mini-v1:0\
+ , us-gov.ai21.jamba-1-5-mini-v1:0\, global.ai21.jamba-1-5-large-v1:0\, us-
+ gov.ai21.jamba-1-5-large-v1:0\nhttps://manifest.build/models/amazon-bedroc
+ k/ai21.jamba-1-5-mini-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/ai21.jamba-1-5-mini-v1-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-11-26/openai/gpt-oss-120b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Novita AI: openai/gpt-oss-120b\, google/gemma-3-27b-it\, google/gem
+ ma-4-31b-it +10 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: openai/gpt-os
+ s-120b\, google/gemma-3-27b-it\, google/gemma-4-31b-it\, baai/bge-reranker
+ -v2-m3\, deepseek/deepseek-ocr-2\, minimaxai/minimax-m1-80k\, sao10k/l3-8b
+ -stheno-v3.2\, google/gemma-4-26b-a4b-it\, nvidia/nemotron-3-nano-30b-a3b\
+ , meta-llama/llama-3.1-8b-instruct\, qwen/qwen3-omni-30b-a3b-thinking\, me
+ ta-llama/llama-3.3-70b-instruct\, zai-org/autoglm-phone-9b-multilingual\nh
+ ttps://manifest.build/models/novita-ai/openai/gpt-oss-120b/
+URL:https://manifest.build/models/novita-ai/openai/gpt-oss-120b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-11-27/tencent/hy3@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:DeepInfra: tencent/hy3\, tencent/hy4-preview shut down
+DESCRIPTION:Use instead: tencent/Hy4\nModel ids: tencent/hy3\, tencent/hy4-
+ preview\nhttps://manifest.build/models/deepinfra/tencent/hy3/
+URL:https://manifest.build/models/deepinfra/tencent/hy3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2026-11-30/twelvelabs.marengo-embed-2-7-v1:0@model-depre
+ cations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Amazon Bedrock: twelvelabs.marengo-embed-2-7-v1:0 +8 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: twelvelabs.ma
+ rengo-embed-2-7-v1:0\, au.twelvelabs.marengo-embed-2-7-v1:0\, ca.twelvelab
+ s.marengo-embed-2-7-v1:0\, eu.twelvelabs.marengo-embed-2-7-v1:0\, jp.twelv
+ elabs.marengo-embed-2-7-v1:0\, us.twelvelabs.marengo-embed-2-7-v1:0\, apac
+ .twelvelabs.marengo-embed-2-7-v1:0\, global.twelvelabs.marengo-embed-2-7-v
+ 1:0\, us-gov.twelvelabs.marengo-embed-2-7-v1:0\nhttps://manifest.build/mod
+ els/amazon-bedrock/twelvelabs.marengo-embed-2-7-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/twelvelabs.marengo-embed-2
+ -7-v1-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anthropic/2026-11-30/claude-sonnet-4-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Anthropic: claude-sonnet-4-5\, claude-sonnet-4-5-0\, claude-sonnet-
+ 4-5-latest +1 more shut down
+DESCRIPTION:Use instead: claude-sonnet-5-5\nModel ids: claude-sonnet-4-5\, 
+ claude-sonnet-4-5-0\, claude-sonnet-4-5-latest\, claude-sonnet-4-5-2025092
+ 9\nhttps://manifest.build/models/anthropic/claude-sonnet-4-5/
+URL:https://manifest.build/models/anthropic/claude-sonnet-4-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-11-30/claude-sonnet-4-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Azure AI Foundry: claude-sonnet-4-5 shut down
+DESCRIPTION:Use instead: claude-sonnet-5-5\nModel ids: claude-sonnet-4-5\nh
+ ttps://manifest.build/models/azure-ai-foundry/claude-sonnet-4-5/
+URL:https://manifest.build/models/azure-ai-foundry/claude-sonnet-4-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-11-30/nvidia/nemotron-content-safety-3.5@model-deprecati
+ ons
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:DeepInfra: nvidia/nemotron-content-safety-3.5 shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: nvidia/nemotron
+ -content-safety-3.5\nhttps://manifest.build/models/deepinfra/nvidia/nemotr
+ on-content-safety-3.5/
+URL:https://manifest.build/models/deepinfra/nvidia/nemotron-content-safety-
+ 3.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fal/2026-11-30/Boreal@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Fal: Boreal\, creatify/boreal shut down
+DESCRIPTION:Use instead: MiniMax\nModel ids: Boreal\, creatify/boreal\nhttp
+ s://manifest.build/models/fal/boreal/
+URL:https://manifest.build/models/fal/boreal/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-11-30/nvidia/nemotron-3.5-content-safety@model-deprecat
+ ions
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:OpenRouter: nvidia/nemotron-3.5-content-safety\, nvidia/nemotron-3.
+ 5-content-safety-20260604 shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: nvidia/nemotron
+ -3.5-content-safety\, nvidia/nemotron-3.5-content-safety-20260604\nhttps:/
+ /manifest.build/models/openrouter/nvidia/nemotron-3.5-content-safety/
+URL:https://manifest.build/models/openrouter/nvidia/nemotron-3.5-content-sa
+ fety/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-11-30/claude-sonnet-4-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Vertex AI: claude-sonnet-4-5 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: claude-sonnet
+ -4-5\nhttps://manifest.build/models/vertex-ai/claude-sonnet-4-5/
+URL:https://manifest.build/models/vertex-ai/claude-sonnet-4-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-12-01/gryphe/mythomax-l2-13b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:DeepInfra: gryphe/mythomax-l2-13b\, gryphe/mythomax-l2-13b-turbo\, 
+ austism/chronos-hermes-13b-v2 +2 more shut down
+DESCRIPTION:Use instead: meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo\nModel
+  ids: gryphe/mythomax-l2-13b\, gryphe/mythomax-l2-13b-turbo\, austism/chro
+ nos-hermes-13b-v2\, sao10k/l3-8b-lunaris-v1-turbo\, koboldai/llama2-13b-ti
+ efighter\nhttps://manifest.build/models/deepinfra/gryphe/mythomax-l2-13b/
+URL:https://manifest.build/models/deepinfra/gryphe/mythomax-l2-13b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-12-01/sao10k/l3-8b-lunaris-v1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:DeepInfra: sao10k/l3-8b-lunaris-v1\, sao10k/l3-70b-euryale-v2.1\, s
+ ao10k/l3.1-70b-euryale-v2.2 +1 more shut down
+DESCRIPTION:Use instead: meta-llama/Llama-3.3-70B-Instruct-Turbo\nModel ids
+ : sao10k/l3-8b-lunaris-v1\, sao10k/l3-70b-euryale-v2.1\, sao10k/l3.1-70b-e
+ uryale-v2.2\, sao10k/l3.3-70b-euryale-v2.3\nhttps://manifest.build/models/
+ deepinfra/sao10k/l3-8b-lunaris-v1/
+URL:https://manifest.build/models/deepinfra/sao10k/l3-8b-lunaris-v1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-12-01/xpuct/deliberate@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:DeepInfra: xpuct/deliberate\, stabilityai/sd3.5\, stabilityai/sdxl-
+ turbo +4 more shut down
+DESCRIPTION:Use instead: black-forest-labs/FLUX-1-schnell\nModel ids: xpuct
+ /deliberate\, stabilityai/sd3.5\, stabilityai/sdxl-turbo\, stabilityai/sd3
+ .5-medium\, compvis/stable-diffusion-v1-4\, runwayml/stable-diffusion-v1-5
+ \, stabilityai/stable-diffusion-2-1\nhttps://manifest.build/models/deepinf
+ ra/xpuct/deliberate/
+URL:https://manifest.build/models/deepinfra/xpuct/deliberate/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2026-12-01/gemini-2.5-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Gemini API: gemini-2.5-flash shut down
+DESCRIPTION:Use instead: gemini-3.5-flash-lite\nModel ids: gemini-2.5-flash
+ \nhttps://manifest.build/models/gemini-api/gemini-2.5-flash/
+URL:https://manifest.build/models/gemini-api/gemini-2.5-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2026-12-01/gemini-2.5-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Gemini API: gemini-2.5-pro shut down
+DESCRIPTION:Use instead: gemini-3.8-flash\nModel ids: gemini-2.5-pro\nhttps
+ ://manifest.build/models/gemini-api/gemini-2.5-pro/
+URL:https://manifest.build/models/gemini-api/gemini-2.5-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lovable-ai-gateway/2026-12-01/openai/gpt-image-1-mini@model-deprecation
+ s
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Lovable AI Gateway: openai/gpt-image-1-mini shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: openai/gpt-imag
+ e-1-mini\nhttps://manifest.build/models/lovable-ai-gateway/openai/gpt-imag
+ e-1-mini/
+URL:https://manifest.build/models/lovable-ai-gateway/openai/gpt-image-1-min
+ i/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-12-01/gpt-image-1.5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:OpenAI: gpt-image-1.5\, gpt-image-1-mini\, chatgpt-image-latest +1 
+ more shut down
+DESCRIPTION:Use instead: gpt-image-2.6-sunburst or gpt-image-2.6-flare\nMod
+ el ids: gpt-image-1.5\, gpt-image-1-mini\, chatgpt-image-latest\, gpt-imag
+ e-1.5-2025-12-16\nhttps://manifest.build/models/openai/gpt-image-1.5/
+URL:https://manifest.build/models/openai/gpt-image-1.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-12-01/sao10k/l3-lunaris-8b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:OpenRouter: sao10k/l3-lunaris-8b\, google/gemini-2.5-pro\, google/g
+ emini-2.5-flash +2 more shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: sao10k/l3-lunar
+ is-8b\, google/gemini-2.5-pro\, google/gemini-2.5-flash\, openai/gpt-5-ima
+ ge-mini\, sao10k/l3.1-euryale-70b\nhttps://manifest.build/models/openroute
+ r/sao10k/l3-lunaris-8b/
+URL:https://manifest.build/models/openrouter/sao10k/l3-lunaris-8b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-12-01/canopylabs/orpheus-3b-0.1-ft@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Together AI: canopylabs/orpheus-3b-0.1-ft shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: canopylabs/or
+ pheus-3b-0.1-ft\nhttps://manifest.build/models/together-ai/canopylabs/orph
+ eus-3b-0.1-ft/
+URL:https://manifest.build/models/together-ai/canopylabs/orpheus-3b-0.1-ft/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lovable-ai-gateway/2026-12-02/anthropic/claude-haiku-4-5@model-deprecat
+ ions
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Lovable AI Gateway: anthropic/claude-haiku-4-5 shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: anthropic/claud
+ e-haiku-4-5\nhttps://manifest.build/models/lovable-ai-gateway/anthropic/cl
+ aude-haiku-4-5/
+URL:https://manifest.build/models/lovable-ai-gateway/anthropic/claude-haiku
+ -4-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-12-03/ibm-granite/granite-4.2-3b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:DeepInfra: ibm-granite/granite-4.2-3b\, ibm-granite/granite-4.2-8b\
+ , ibm-granite/granite-4.2-30b shut down
+DESCRIPTION:Use instead: Qwen/Qwen3.5-9B\nModel ids: ibm-granite/granite-4.
+ 2-3b\, ibm-granite/granite-4.2-8b\, ibm-granite/granite-4.2-30b\nhttps://m
+ anifest.build/models/deepinfra/ibm-granite/granite-4.2-3b/
+URL:https://manifest.build/models/deepinfra/ibm-granite/granite-4.2-3b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-12-03/upstage/solar-mini4@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:OpenRouter: upstage/solar-mini4\, upstage/solar-mini4-20260922 shut
+  down
+DESCRIPTION:Use instead: another model it lists\nModel ids: upstage/solar-m
+ ini4\, upstage/solar-mini4-20260922\nhttps://manifest.build/models/openrou
+ ter/upstage/solar-mini4/
+URL:https://manifest.build/models/openrouter/upstage/solar-mini4/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-12-04/mai-transcribe-2-streaming@model-deprecatio
+ ns
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Azure AI Foundry: mai-transcribe-2-streaming shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: mai-transcrib
+ e-2-streaming\nhttps://manifest.build/models/azure-ai-foundry/mai-transcri
+ be-2-streaming/
+URL:https://manifest.build/models/azure-ai-foundry/mai-transcribe-2-streami
+ ng/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-12-06/tencent/hy4-preview@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Novita AI: tencent/hy4-preview shut down
+DESCRIPTION:Use instead: tencent/hy4\nModel ids: tencent/hy4-preview\nhttps
+ ://manifest.build/models/novita-ai/tencent/hy4-preview/
+URL:https://manifest.build/models/novita-ai/tencent/hy4-preview/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-12-08/stealth/tinsel-alpha@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:OpenRouter: stealth/tinsel-alpha shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: stealth/tinsel-
+ alpha\nhttps://manifest.build/models/openrouter/stealth/tinsel-alpha/
+URL:https://manifest.build/models/openrouter/stealth/tinsel-alpha/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-12-09/ministral-3b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Azure AI Foundry: ministral-3b shut down
+DESCRIPTION:Use instead: ministral-ministral-4b-instruct\nModel ids: minist
+ ral-3b\nhttps://manifest.build/models/azure-ai-foundry/ministral-3b/
+URL:https://manifest.build/models/azure-ai-foundry/ministral-3b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-12-09/mistral-medium-2505@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Azure AI Foundry: mistral-medium-2505 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: mistral-mediu
+ m-2505\nhttps://manifest.build/models/azure-ai-foundry/mistral-medium-2505
+ /
+URL:https://manifest.build/models/azure-ai-foundry/mistral-medium-2505/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-12-09/tencent/hy4-preview@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:OpenRouter: tencent/hy4-preview\, tencent/hy4-preview-20260827 shut
+  down
+DESCRIPTION:Use instead: another model it lists\nModel ids: tencent/hy4-pre
+ view\, tencent/hy4-preview-20260827\nhttps://manifest.build/models/openrou
+ ter/tencent/hy4-preview/
+URL:https://manifest.build/models/openrouter/tencent/hy4-preview/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-12-09/openai/gpt-oss-120b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Together AI: openai/gpt-oss-120b\, thinkingmachines/inkling\, toget
+ her/tev1-4b-experimental +1 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: openai/gpt-os
+ s-120b\, thinkingmachines/inkling\, together/tev1-4b-experimental\, deepse
+ ek-ai/deepseek-v4-pro-0813\nhttps://manifest.build/models/together-ai/open
+ ai/gpt-oss-120b/
+URL:https://manifest.build/models/together-ai/openai/gpt-oss-120b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2026-12-10/gemini-omni-1.1-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Gemini API: gemini-omni-1.1-flash redirected
+DESCRIPTION:Use instead: gemini-omni-1.2-flash\nModel ids: gemini-omni-1.1-
+ flash\nhttps://manifest.build/models/gemini-api/gemini-omni-1.1-flash/
+URL:https://manifest.build/models/gemini-api/gemini-omni-1.1-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:assemblyai-api/2026-12-11/gpt-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:AssemblyAI API: gpt-5\, gpt-5-mini\, gpt-5-nano shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5\, gpt-5
+ -mini\, gpt-5-nano\nhttps://manifest.build/models/assemblyai-api/gpt-5/
+URL:https://manifest.build/models/assemblyai-api/gpt-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:databricks-rest-api/2026-12-11/GPT-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Databricks REST API: GPT-5 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: GPT-5\nhttps:
+ //manifest.build/models/databricks-rest-api/gpt-5/
+URL:https://manifest.build/models/databricks-rest-api/gpt-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lovable-ai-gateway/2026-12-11/openai/gpt-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Lovable AI Gateway: openai/gpt-5\, openai/gpt-5-mini\, openai/gpt-5
+ -nano redirected
+DESCRIPTION:Use instead: another model it lists\nModel ids: openai/gpt-5\, 
+ openai/gpt-5-mini\, openai/gpt-5-nano\nhttps://manifest.build/models/lovab
+ le-ai-gateway/openai/gpt-5/
+URL:https://manifest.build/models/lovable-ai-gateway/openai/gpt-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-12-11/gpt-5-mini@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:OpenAI: gpt-5-mini\, gpt-5-mini-2025-08-07 shut down
+DESCRIPTION:Use instead: gpt-6.1-terra\nModel ids: gpt-5-mini\, gpt-5-mini-
+ 2025-08-07\nhttps://manifest.build/models/openai/gpt-5-mini/
+URL:https://manifest.build/models/openai/gpt-5-mini/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-12-11/gpt-5-nano@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:OpenAI: gpt-5-nano\, gpt-5-nano-2025-08-07 shut down
+DESCRIPTION:Use instead: gpt-6-luna\nModel ids: gpt-5-nano\, gpt-5-nano-202
+ 5-08-07\nhttps://manifest.build/models/openai/gpt-5-nano/
+URL:https://manifest.build/models/openai/gpt-5-nano/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-12-11/o3@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:OpenAI: o3\, gpt-5\, o3-2025-04-16 +1 more shut down
+DESCRIPTION:Use instead: gpt-6.2-sol\nModel ids: o3\, gpt-5\, o3-2025-04-16
+ \, gpt-5-2025-08-07\nhttps://manifest.build/models/openai/o3/
+URL:https://manifest.build/models/openai/o3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2026-12-11/o3-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:OpenAI: o3-pro\, gpt-5-pro\, o3-pro-2025-06-10 +1 more shut down
+DESCRIPTION:Use instead: gpt-6.2-sol (reasoning.mode: pro) in the Responses
+  API\nModel ids: o3-pro\, gpt-5-pro\, o3-pro-2025-06-10\, gpt-5-pro-2025-1
+ 0-06\nhttps://manifest.build/models/openai/o3-pro/
+URL:https://manifest.build/models/openai/o3-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-12-11/openai/o3@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:OpenRouter: openai/o3\, openai/gpt-5\, openai/o3-pro +15 more shut 
+ down
+DESCRIPTION:Use instead: another model it lists\nModel ids: openai/o3\, ope
+ nai/gpt-5\, openai/o3-pro\, openai/o3:batch\, openai/gpt-5-pro\, openai/gp
+ t-5-mini\, openai/gpt-5-nano\, openai/gpt-5:batch\, openai/gpt-5-image\, o
+ penai/o3-2025-04-16\, openai/gpt-5-pro:batch\, openai/gpt-5-2025-08-07\, o
+ penai/gpt-5-mini:batch\, openai/gpt-5-nano:batch\, openai/o3-pro-2025-06-1
+ 0\, openai/gpt-5-pro-2025-10-06\, openai/gpt-5-mini-2025-08-07\, openai/gp
+ t-5-nano-2025-08-07\nhttps://manifest.build/models/openrouter/openai/o3/
+URL:https://manifest.build/models/openrouter/openai/o3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nvidia/2026-12-13/nvidia/cosmos-reason2-8b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:NVIDIA: nvidia/cosmos-reason2-8b shut down
+DESCRIPTION:Use instead: cosmos3-nano\nModel ids: nvidia/cosmos-reason2-8b\
+ nhttps://manifest.build/models/nvidia/nvidia/cosmos-reason2-8b/
+URL:https://manifest.build/models/nvidia/nvidia/cosmos-reason2-8b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2026-12-13/gemini-live-2.5-flash-native-audio@model-deprecati
+ ons
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Vertex AI: gemini-live-2.5-flash-native-audio shut down
+DESCRIPTION:Use instead: gemini-3.8-live\nModel ids: gemini-live-2.5-flash-
+ native-audio\nhttps://manifest.build/models/vertex-ai/gemini-live-2.5-flas
+ h-native-audio/
+URL:https://manifest.build/models/vertex-ai/gemini-live-2.5-flash-native-au
+ dio/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-12-14/wan-ai/wan2.6-i2v@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:DeepInfra: wan-ai/wan2.6-i2v\, wan-ai/wan2.6-t2v\, wan-ai/wan2.7-r2
+ v shut down
+DESCRIPTION:Use instead: Wan-AI/Wan3.0-Video\nModel ids: wan-ai/wan2.6-i2v\
+ , wan-ai/wan2.6-t2v\, wan-ai/wan2.7-r2v\nhttps://manifest.build/models/dee
+ pinfra/wan-ai/wan2.6-i2v/
+URL:https://manifest.build/models/deepinfra/wan-ai/wan2.6-i2v/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-12-14/wan-ai/wan2.6-t2i@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:DeepInfra: wan-ai/wan2.6-t2i\, wan-ai/wan2.6-image-edit shut down
+DESCRIPTION:Use instead: Qwen/Qwen-Image-3.0-Pro\nModel ids: wan-ai/wan2.6-
+ t2i\, wan-ai/wan2.6-image-edit\nhttps://manifest.build/models/deepinfra/wa
+ n-ai/wan2.6-t2i/
+URL:https://manifest.build/models/deepinfra/wan-ai/wan2.6-t2i/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nvidia/2026-12-14/mistralai/mistral-large-4-1t-a52b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:NVIDIA: mistralai/mistral-large-4-1t-a52b shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: mistralai/mis
+ tral-large-4-1t-a52b\nhttps://manifest.build/models/nvidia/mistralai/mistr
+ al-large-4-1t-a52b/
+URL:https://manifest.build/models/nvidia/mistralai/mistral-large-4-1t-a52b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2026-12-15/deepseek-v4-pro-0813@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Azure AI Foundry: deepseek-v4-pro-0813 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: deepseek-v4-p
+ ro-0813\nhttps://manifest.build/models/azure-ai-foundry/deepseek-v4-pro-08
+ 13/
+URL:https://manifest.build/models/azure-ai-foundry/deepseek-v4-pro-0813/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-12-15/inclusionai/ling-3.0-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:DeepInfra: inclusionai/ling-3.0-flash\, inclusionai/ling-3.0-flash-
+ vl shut down
+DESCRIPTION:Use instead: inclusionAI/Ling-3.2-flash\nModel ids: inclusionai
+ /ling-3.0-flash\, inclusionai/ling-3.0-flash-vl\nhttps://manifest.build/mo
+ dels/deepinfra/inclusionai/ling-3.0-flash/
+URL:https://manifest.build/models/deepinfra/inclusionai/ling-3.0-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-12-15/inworld-ai/realtime-tts-1.5-max@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:DeepInfra: inworld-ai/realtime-tts-1.5-max\, inworld-ai/realtime-tt
+ s-1.5-mini shut down
+DESCRIPTION:Use instead: inworld-ai/realtime-tts-2\nModel ids: inworld-ai/r
+ ealtime-tts-1.5-max\, inworld-ai/realtime-tts-1.5-mini\nhttps://manifest.b
+ uild/models/deepinfra/inworld-ai/realtime-tts-1.5-max/
+URL:https://manifest.build/models/deepinfra/inworld-ai/realtime-tts-1.5-max
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-12-15/nace-ai/drex-v1.5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:DeepInfra: nace-ai/drex-v1.5\, nace-ai/drex-v2.0 shut down
+DESCRIPTION:Use instead: nace-ai/drex-max\nModel ids: nace-ai/drex-v1.5\, n
+ ace-ai/drex-v2.0\nhttps://manifest.build/models/deepinfra/nace-ai/drex-v1.
+ 5/
+URL:https://manifest.build/models/deepinfra/nace-ai/drex-v1.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2026-12-15/gemini-4-argon@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Gemini API: gemini-4-argon redirected
+DESCRIPTION:Use instead: gemini-4-carbon\nModel ids: gemini-4-argon\nhttps:
+ //manifest.build/models/gemini-api/gemini-4-argon/
+URL:https://manifest.build/models/gemini-api/gemini-4-argon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2026-12-15/lyria-realtime-exp@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Gemini API: lyria-realtime-exp shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: lyria-realtim
+ e-exp\nhttps://manifest.build/models/gemini-api/lyria-realtime-exp/
+URL:https://manifest.build/models/gemini-api/lyria-realtime-exp/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-12-15/inclusionai/ling-3.0-flash-vl@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:OpenRouter: inclusionai/ling-3.0-flash-vl\, inclusionai/ling-3.0-fl
+ ash-vl-20260910 shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: inclusionai/lin
+ g-3.0-flash-vl\, inclusionai/ling-3.0-flash-vl-20260910\nhttps://manifest.
+ build/models/openrouter/inclusionai/ling-3.0-flash-vl/
+URL:https://manifest.build/models/openrouter/inclusionai/ling-3.0-flash-vl/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-12-16/bosonai/higgsaudiov2.5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:DeepInfra: bosonai/higgsaudiov2.5 shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: bosonai/higgsau
+ diov2.5\nhttps://manifest.build/models/deepinfra/bosonai/higgsaudiov2.5/
+URL:https://manifest.build/models/deepinfra/bosonai/higgsaudiov2.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2026-12-18/gemini-2.5-pro-preview-tts@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Gemini API: gemini-2.5-pro-preview-tts\, gemini-2.5-flash-preview-t
+ ts\, gemini-3.1-flash-tts-preview shut down
+DESCRIPTION:Use instead: gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts\
+ nModel ids: gemini-2.5-pro-preview-tts\, gemini-2.5-flash-preview-tts\, ge
+ mini-3.1-flash-tts-preview\nhttps://manifest.build/models/gemini-api/gemin
+ i-2.5-pro-preview-tts/
+URL:https://manifest.build/models/gemini-api/gemini-2.5-pro-preview-tts/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-12-18/deepseek-r1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Together AI: deepseek-r1 redirected
+DESCRIPTION:Use instead: DeepSeek-R1-0528\nModel ids: deepseek-r1\nhttps://
+ manifest.build/models/together-ai/deepseek-r1/
+URL:https://manifest.build/models/together-ai/deepseek-r1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-12-18/deepseek-v3@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Together AI: deepseek-v3\, deepseek-v3-0324 redirected
+DESCRIPTION:Use instead: DeepSeek-V3.1\nModel ids: deepseek-v3\, deepseek-v
+ 3-0324\nhttps://manifest.build/models/together-ai/deepseek-v3/
+URL:https://manifest.build/models/together-ai/deepseek-v3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-12-18/kimi-k2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Together AI: kimi-k2 redirected
+DESCRIPTION:Use instead: Kimi-K2-0905\nModel ids: kimi-k2\nhttps://manifest
+ .build/models/together-ai/kimi-k2/
+URL:https://manifest.build/models/together-ai/kimi-k2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-12-18/mistralai/mistral-7b-instruct-v0.3@model-depreca
+ tions
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Together AI: mistralai/mistral-7b-instruct-v0.3 redirected
+DESCRIPTION:Use instead: mistralai/Ministral-3-14B-Instruct-2512\nModel ids
+ : mistralai/mistral-7b-instruct-v0.3\nhttps://manifest.build/models/togeth
+ er-ai/mistralai/mistral-7b-instruct-v0.3/
+URL:https://manifest.build/models/together-ai/mistralai/mistral-7b-instruct
+ -v0.3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:together-ai/2026-12-18/reflection/beam-1.0-501b-a23b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Together AI: reflection/beam-1.0-501b-a23b shut down
+DESCRIPTION:Use instead: thinkingmachines/Inkling-2-Small\nModel ids: refle
+ ction/beam-1.0-501b-a23b\nhttps://manifest.build/models/together-ai/reflec
+ tion/beam-1.0-501b-a23b/
+URL:https://manifest.build/models/together-ai/reflection/beam-1.0-501b-a23b
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nebius/2026-12-21/google/gemma-3-27b-it@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Nebius: google/gemma-3-27b-it\, nousresearch/hermes-4-405b shut dow
+ n
+DESCRIPTION:Use instead: zai-org/GLM-5.3-Flash\nModel ids: google/gemma-3-2
+ 7b-it\, nousresearch/hermes-4-405b\nhttps://manifest.build/models/nebius/g
+ oogle/gemma-3-27b-it/
+URL:https://manifest.build/models/nebius/google/gemma-3-27b-it/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nebius/2026-12-21/minimaxai/minimax-m3@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Nebius: minimaxai/minimax-m3\, nvidia/nemotron-3-super-120b-a12b\, 
+ nvidia/nemotron-3-ultra-550b-a55b shut down
+DESCRIPTION:Use instead: nvidia/Nemotron-3.5-Super-VL\nModel ids: minimaxai
+ /minimax-m3\, nvidia/nemotron-3-super-120b-a12b\, nvidia/nemotron-3-ultra-
+ 550b-a55b\nhttps://manifest.build/models/nebius/minimaxai/minimax-m3/
+URL:https://manifest.build/models/nebius/minimaxai/minimax-m3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nebius/2026-12-21/nvidia/nvidia-nemotron-3-nano-30b-a3b@model-deprecati
+ ons
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Nebius: nvidia/nvidia-nemotron-3-nano-30b-a3b shut down
+DESCRIPTION:Use instead: nvidia/Nemotron-3_5-Lightning\nModel ids: nvidia/n
+ vidia-nemotron-3-nano-30b-a3b\nhttps://manifest.build/models/nebius/nvidia
+ /nvidia-nemotron-3-nano-30b-a3b/
+URL:https://manifest.build/models/nebius/nvidia/nvidia-nemotron-3-nano-30b-
+ a3b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nebius/2026-12-21/zai-org/glm-5.2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Nebius: zai-org/glm-5.2 shut down
+DESCRIPTION:Use instead: zai-org/GLM-5.4\nModel ids: zai-org/glm-5.2\nhttps
+ ://manifest.build/models/nebius/zai-org/glm-5.2/
+URL:https://manifest.build/models/nebius/zai-org/glm-5.2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-12-22/inclusionai/ling-3.0-flash-vl@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Novita AI: inclusionai/ling-3.0-flash-vl shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: inclusionai/l
+ ing-3.0-flash-vl\nhttps://manifest.build/models/novita-ai/inclusionai/ling
+ -3.0-flash-vl/
+URL:https://manifest.build/models/novita-ai/inclusionai/ling-3.0-flash-vl/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fal/2026-12-27/Decart@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Fal: Decart shut down
+DESCRIPTION:Use instead: another\nModel ids: Decart\nhttps://manifest.build
+ /models/fal/decart/
+URL:https://manifest.build/models/fal/decart/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fal/2026-12-27/decart/lucy-2-5/realtime@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Fal: decart/lucy-2-5/realtime\, decart/lucy-2-6/realtime\, decart/l
+ ucy2-vton/realtime shut down
+DESCRIPTION:Use instead: Eden\nModel ids: decart/lucy-2-5/realtime\, decart
+ /lucy-2-6/realtime\, decart/lucy2-vton/realtime\nhttps://manifest.build/mo
+ dels/fal/decart/lucy-2-5/realtime/
+URL:https://manifest.build/models/fal/decart/lucy-2-5/realtime/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fal/2026-12-27/decart/lucy-i2v@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Fal: decart/lucy-i2v\, decart/lucy-restyle\, decart/lucy-edit/dev +
+ 2 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: decart/lucy-i
+ 2v\, decart/lucy-restyle\, decart/lucy-edit/dev\, decart/lucy-edit/fast\, 
+ fal-ai/decart/lucy-5b/image-to-video\nhttps://manifest.build/models/fal/de
+ cart/lucy-i2v/
+URL:https://manifest.build/models/fal/decart/lucy-i2v/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:deepinfra/2026-12-31/microsoft/phi-4@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:DeepInfra: microsoft/phi-4 shut down
+DESCRIPTION:Use instead: google/gemma-4-26B-A4B-it\nModel ids: microsoft/ph
+ i-4\nhttps://manifest.build/models/deepinfra/microsoft/phi-4/
+URL:https://manifest.build/models/deepinfra/microsoft/phi-4/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:novita-ai/2026-12-31/moonshotai/kimi-k2.5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Novita AI: moonshotai/kimi-k2.5\, moonshotai/kimi-k2.6\, moonshotai
+ /kimi-k2-0905 +3 more shut down
+DESCRIPTION:Use instead: moonshotai/kimi-k3.1-pro\nModel ids: moonshotai/ki
+ mi-k2.5\, moonshotai/kimi-k2.6\, moonshotai/kimi-k2-0905\, moonshotai/kimi
+ -k2.7-code\, moonshotai/kimi-k2-instruct\, moonshotai/kimi-k2-thinking\nht
+ tps://manifest.build/models/novita-ai/moonshotai/kimi-k2.5/
+URL:https://manifest.build/models/novita-ai/moonshotai/kimi-k2.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2026-12-31/z-ai/glm-4.5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:OpenRouter: z-ai/glm-4.5\, z-ai/glm-4.5v\, microsoft/phi-4 +2 more 
+ shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: z-ai/glm-4.5\, 
+ z-ai/glm-4.5v\, microsoft/phi-4\, mistralai/codestral-2508\, mistralai/cod
+ estral-2508:batch\nhttps://manifest.build/models/openrouter/z-ai/glm-4.5/
+URL:https://manifest.build/models/openrouter/z-ai/glm-4.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fal/2027-01-04/Vace@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Fal: Vace shut down
+DESCRIPTION:Use instead: another\nModel ids: Vace\nhttps://manifest.build/m
+ odels/fal/vace/
+URL:https://manifest.build/models/fal/vace/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fal/2027-01-04/Wan@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Fal: Wan shut down
+DESCRIPTION:Use instead: H3\nModel ids: Wan\nhttps://manifest.build/models/
+ fal/wan/
+URL:https://manifest.build/models/fal/wan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-01-05/flux-1.1-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Azure AI Foundry: flux-1.1-pro\, flux.1-kontext-pro shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: flux-1.1-pro\
+ , flux.1-kontext-pro\nhttps://manifest.build/models/azure-ai-foundry/flux-
+ 1.1-pro/
+URL:https://manifest.build/models/azure-ai-foundry/flux-1.1-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lovable-ai-gateway/2027-01-06/openai/gpt-4o-mini-tts@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Lovable AI Gateway: openai/gpt-4o-mini-tts shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: openai/gpt-4o-m
+ ini-tts\nhttps://manifest.build/models/lovable-ai-gateway/openai/gpt-4o-mi
+ ni-tts/
+URL:https://manifest.build/models/lovable-ai-gateway/openai/gpt-4o-mini-tts
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-01-06/tts-1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:OpenAI: tts-1\, tts-1-hd\, gpt-4o-mini-tts +2 more shut down
+DESCRIPTION:Use instead: gpt-realtime-2.1-mini\nModel ids: tts-1\, tts-1-hd
+ \, gpt-4o-mini-tts\, gpt-4o-mini-tts-2025-03-20\, gpt-4o-mini-tts-2025-12-
+ 15\nhttps://manifest.build/models/openai/tts-1/
+URL:https://manifest.build/models/openai/tts-1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2027-01-08/anthropic.claude-opus-4-1-20250805-v1:0@model
+ -deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Amazon Bedrock: anthropic.claude-opus-4-1-20250805-v1:0 +8 more shu
+ t down
+DESCRIPTION:No replacement named by the provider.\nModel ids: anthropic.cla
+ ude-opus-4-1-20250805-v1:0\, au.anthropic.claude-opus-4-1-20250805-v1:0\, 
+ ca.anthropic.claude-opus-4-1-20250805-v1:0\, eu.anthropic.claude-opus-4-1-
+ 20250805-v1:0\, jp.anthropic.claude-opus-4-1-20250805-v1:0\, us.anthropic.
+ claude-opus-4-1-20250805-v1:0\, apac.anthropic.claude-opus-4-1-20250805-v1
+ :0\, global.anthropic.claude-opus-4-1-20250805-v1:0\, us-gov.anthropic.cla
+ ude-opus-4-1-20250805-v1:0\nhttps://manifest.build/models/amazon-bedrock/a
+ nthropic.claude-opus-4-1-20250805-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/anthropic.claude-opus-4-1-
+ 20250805-v1-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openrouter/2027-01-13/openai/gpt-4o-2024-05-13@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:OpenRouter: openai/gpt-4o-2024-05-13 shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: openai/gpt-4o-2
+ 024-05-13\nhttps://manifest.build/models/openrouter/openai/gpt-4o-2024-05-
+ 13/
+URL:https://manifest.build/models/openrouter/openai/gpt-4o-2024-05-13/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:retell-ai-api/2027-01-13/GPT-4.1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Retell AI API: GPT-4.1 redirected
+DESCRIPTION:No replacement named by the provider.\nModel ids: GPT-4.1\nhttp
+ s://manifest.build/models/retell-ai-api/gpt-4.1/
+URL:https://manifest.build/models/retell-ai-api/gpt-4.1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:assemblyai-api/2027-01-14/gpt-4.1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:AssemblyAI API: gpt-4.1 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-4.1\nhttp
+ s://manifest.build/models/assemblyai-api/gpt-4.1/
+URL:https://manifest.build/models/assemblyai-api/gpt-4.1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-01-14/gpt-4o@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Azure AI Foundry: gpt-4o shut down
+DESCRIPTION:Use instead: 2025-11-13\nModel ids: gpt-4o\nhttps://manifest.bu
+ ild/models/azure-ai-foundry/gpt-4o/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-4o/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-01-14/gpt-4o@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:OpenAI: gpt-4o\, gpt-4.1\, gpt-4o-mini +6 more shut down
+DESCRIPTION:Use instead: gpt-6-luna\nModel ids: gpt-4o\, gpt-4.1\, gpt-4o-m
+ ini\, gpt-4.1-mini\, gpt-4o-2024-08-06\, gpt-4o-2024-11-20\, gpt-4.1-2025-
+ 04-14\, gpt-4o-mini-2024-07-18\, gpt-4.1-mini-2025-04-14\nhttps://manifest
+ .build/models/openai/gpt-4o/
+URL:https://manifest.build/models/openai/gpt-4o/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-01-15/cohere-parse-v5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Azure AI Foundry: cohere-parse-v5\, claude-opus-5-5-fast shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: cohere-parse-
+ v5\, claude-opus-5-5-fast\nhttps://manifest.build/models/azure-ai-foundry/
+ cohere-parse-v5/
+URL:https://manifest.build/models/azure-ai-foundry/cohere-parse-v5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-01-17/phi-4@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Azure AI Foundry: phi-4\, phi-4-reasoning\, phi-4-mini-instruct +2 
+ more shut down
+DESCRIPTION:Use instead: microsoft--phi-4 (Foundry Managed Compute)\nModel 
+ ids: phi-4\, phi-4-reasoning\, phi-4-mini-instruct\, phi-4-mini-reasoning\
+ , phi-4-multimodal-instruct\nhttps://manifest.build/models/azure-ai-foundr
+ y/phi-4/
+URL:https://manifest.build/models/azure-ai-foundry/phi-4/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-01-20/gpt-4o-mini-transcribe@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Azure AI Foundry: gpt-4o-mini-transcribe shut down
+DESCRIPTION:Use instead: gpt-live-transcribe\nModel ids: gpt-4o-mini-transc
+ ribe\nhttps://manifest.build/models/azure-ai-foundry/gpt-4o-mini-transcrib
+ e/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-4o-mini-transcribe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-01-20/tts-hd@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Azure AI Foundry: tts-hd\, flux.2-pro\, flux.2-flex +2 more shut do
+ wn
+DESCRIPTION:No replacement named by the provider.\nModel ids: tts-hd\, flux
+ .2-pro\, flux.2-flex\, gpt-realtime-2\, gpt-4o-mini-tts\nhttps://manifest.
+ build/models/azure-ai-foundry/tts-hd/
+URL:https://manifest.build/models/azure-ai-foundry/tts-hd/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-01-20/gpt-4o-mini-transcribe-2025-03-20@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:OpenAI: gpt-4o-mini-transcribe-2025-03-20 shut down
+DESCRIPTION:Use instead: gpt-live-transcribe\nModel ids: gpt-4o-mini-transc
+ ribe-2025-03-20\nhttps://manifest.build/models/openai/gpt-4o-mini-transcri
+ be-2025-03-20/
+URL:https://manifest.build/models/openai/gpt-4o-mini-transcribe-2025-03-20/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-01-20/gpt-audio@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:OpenAI: gpt-audio\, gpt-4o-audio\, gpt-audio-mini +3 more shut down
+DESCRIPTION:Use instead: gpt-audio-1.5\nModel ids: gpt-audio\, gpt-4o-audio
+ \, gpt-audio-mini\, gpt-4o-mini-audio\, gpt-audio-2025-08-28\, gpt-audio-m
+ ini-2025-12-15\nhttps://manifest.build/models/openai/gpt-audio/
+URL:https://manifest.build/models/openai/gpt-audio/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-01-20/gpt-realtime@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:OpenAI: gpt-realtime\, gpt-4o-realtime\, gpt-realtime-2025-08-28 sh
+ ut down
+DESCRIPTION:Use instead: gpt-realtime-2.1\nModel ids: gpt-realtime\, gpt-4o
+ -realtime\, gpt-realtime-2025-08-28\nhttps://manifest.build/models/openai/
+ gpt-realtime/
+URL:https://manifest.build/models/openai/gpt-realtime/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-01-20/gpt-realtime-mini@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:OpenAI: gpt-realtime-mini\, gpt-4o-mini-realtime\, gpt-realtime-min
+ i-2025-12-15 shut down
+DESCRIPTION:Use instead: gpt-realtime-2.1-mini\nModel ids: gpt-realtime-min
+ i\, gpt-4o-mini-realtime\, gpt-realtime-mini-2025-12-15\nhttps://manifest.
+ build/models/openai/gpt-realtime-mini/
+URL:https://manifest.build/models/openai/gpt-realtime-mini/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ovhcloud-ai-endpoints/2027-01-21/bge-multilingual-gemma2@model-deprecat
+ ions
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:OVHcloud AI Endpoints: bge-multilingual-gemma2\, baai/bge-multiling
+ ual-gemma2 shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: bge-multilingua
+ l-gemma2\, baai/bge-multilingual-gemma2\nhttps://manifest.build/models/ovh
+ cloud-ai-endpoints/bge-multilingual-gemma2/
+URL:https://manifest.build/models/ovhcloud-ai-endpoints/bge-multilingual-ge
+ mma2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anthropic/2027-01-22/claude-opus-4-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Anthropic: claude-opus-4-5\, claude-opus-4-5-0\, claude-opus-4-5-la
+ test +1 more shut down
+DESCRIPTION:Use instead: claude-opus-5-5\nModel ids: claude-opus-4-5\, clau
+ de-opus-4-5-0\, claude-opus-4-5-latest\, claude-opus-4-5-20251101\nhttps:/
+ /manifest.build/models/anthropic/claude-opus-4-5/
+URL:https://manifest.build/models/anthropic/claude-opus-4-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:assemblyai-api/2027-01-22/claude-opus-4-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:AssemblyAI API: claude-opus-4-5 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: claude-opus-4
+ -5\nhttps://manifest.build/models/assemblyai-api/claude-opus-4-5/
+URL:https://manifest.build/models/assemblyai-api/claude-opus-4-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2027-01-22/claude-opus-4-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Vertex AI: claude-opus-4-5 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: claude-opus-4
+ -5\nhttps://manifest.build/models/vertex-ai/claude-opus-4-5/
+URL:https://manifest.build/models/vertex-ai/claude-opus-4-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-01-26/kimi-k2.5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Azure AI Foundry: kimi-k2.5 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: kimi-k2.5\nht
+ tps://manifest.build/models/azure-ai-foundry/kimi-k2.5/
+URL:https://manifest.build/models/azure-ai-foundry/kimi-k2.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-01-27/model-router@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Azure AI Foundry: model-router shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: model-router\
+ nhttps://manifest.build/models/azure-ai-foundry/model-router/
+URL:https://manifest.build/models/azure-ai-foundry/model-router/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fal/2027-01-28/fal-ai/meshy/v6-preview/text-to-3d@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Fal: fal-ai/meshy/v6-preview/text-to-3d\, fal-ai/meshy/v6-preview/i
+ mage-to-3d\, fal-ai/meshy/v6-preview/multi-image-to-3d shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: fal-ai/meshy/
+ v6-preview/text-to-3d\, fal-ai/meshy/v6-preview/image-to-3d\, fal-ai/meshy
+ /v6-preview/multi-image-to-3d\nhttps://manifest.build/models/fal/fal-ai/me
+ shy/v6-preview/text-to-3d/
+URL:https://manifest.build/models/fal/fal-ai/meshy/v6-preview/text-to-3d/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lovable-ai-gateway/2027-01-28/google/gemini-3.7-flash@model-deprecation
+ s
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Lovable AI Gateway: google/gemini-3.7-flash redirected
+DESCRIPTION:Use instead: another model it lists\nModel ids: google/gemini-3
+ .7-flash\nhttps://manifest.build/models/lovable-ai-gateway/google/gemini-3
+ .7-flash/
+URL:https://manifest.build/models/lovable-ai-gateway/google/gemini-3.7-flas
+ h/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2027-01-28/gemini-3.6-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Vertex AI: gemini-3.6-flash\, gemini-3.7-flash shut down
+DESCRIPTION:Use instead: gemini-4-hydrogen\nModel ids: gemini-3.6-flash\, g
+ emini-3.7-flash\nhttps://manifest.build/models/vertex-ai/gemini-3.6-flash/
+URL:https://manifest.build/models/vertex-ai/gemini-3.6-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elevenlabs/2027-01-31/music_v1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:ElevenLabs: music_v1 shut down
+DESCRIPTION:Use instead: music_v2_5\nModel ids: music_v1\nhttps://manifest.
+ build/models/elevenlabs/music_v1/
+URL:https://manifest.build/models/elevenlabs/music_v1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fal/2027-02-01/fal-ai/elevenlabs/sound-effects/v2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Fal: fal-ai/elevenlabs/sound-effects/v2 shut down
+DESCRIPTION:Use instead: elevenlabs/sound-effects/v3\nModel ids: fal-ai/ele
+ venlabs/sound-effects/v2\nhttps://manifest.build/models/fal/fal-ai/elevenl
+ abs/sound-effects/v2/
+URL:https://manifest.build/models/fal/fal-ai/elevenlabs/sound-effects/v2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-02-01/gpt-5.5-cyber-preview@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:OpenAI: gpt-5.5-cyber-preview shut down
+DESCRIPTION:Use instead: The most capable cyber model available to you\nMod
+ el ids: gpt-5.5-cyber-preview\nhttps://manifest.build/models/openai/gpt-5.
+ 5-cyber-preview/
+URL:https://manifest.build/models/openai/gpt-5.5-cyber-preview/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-02/claude-opus-4-6@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Azure AI Foundry: claude-opus-4-6 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: claude-opus-4
+ -6\nhttps://manifest.build/models/azure-ai-foundry/claude-opus-4-6/
+URL:https://manifest.build/models/azure-ai-foundry/claude-opus-4-6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-03/grok-4@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Azure AI Foundry: grok-4\, grok-code-fast-1\, llama-3.3-70b-instruc
+ t +2 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: grok-4\, grok
+ -code-fast-1\, llama-3.3-70b-instruct\, llama-4-scout-17b-16e-instruct\, l
+ lama-4-maverick-17b-128e-instruct-fp8\nhttps://manifest.build/models/azure
+ -ai-foundry/grok-4/
+URL:https://manifest.build/models/azure-ai-foundry/grok-4/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-04/microsoft-decision-1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Azure AI Foundry: microsoft-decision-1 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: microsoft-dec
+ ision-1\nhttps://manifest.build/models/azure-ai-foundry/microsoft-decision
+ -1/
+URL:https://manifest.build/models/azure-ai-foundry/microsoft-decision-1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-09/gpt-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Azure AI Foundry: gpt-5\, gpt-5-nano shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5\, gpt-5
+ -nano\nhttps://manifest.build/models/azure-ai-foundry/gpt-5/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:anam/2027-02-10/cara-3@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Anam: cara-3 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: cara-3\nhttps
+ ://manifest.build/models/anam/cara-3/
+URL:https://manifest.build/models/anam/cara-3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-10/claude-sonnet-4-6@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Azure AI Foundry: claude-sonnet-4-6 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: claude-sonnet
+ -4-6\nhttps://manifest.build/models/azure-ai-foundry/claude-sonnet-4-6/
+URL:https://manifest.build/models/azure-ai-foundry/claude-sonnet-4-6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-02-10/gpt-image-2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:OpenAI: gpt-image-2\, gpt-image-2-2026-04-21 shut down
+DESCRIPTION:Use instead: gpt-image-2.6-sunburst or gpt-image-2.6-flare\nMod
+ el ids: gpt-image-2\, gpt-image-2-2026-04-21\nhttps://manifest.build/model
+ s/openai/gpt-image-2/
+URL:https://manifest.build/models/openai/gpt-image-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ovhcloud-ai-endpoints/2027-02-10/qwen3.6-27b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:OVHcloud AI Endpoints: qwen3.6-27b\, qwen/qwen3.6-27b\, qwen2.5-vl-
+ 72b-instruct +5 more shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: qwen3.6-27b\, q
+ wen/qwen3.6-27b\, qwen2.5-vl-72b-instruct\, meta-llama-3_3-70b-instruct\, 
+ qwen/qwen2.5-vl-72b-instruct\, stable-diffusion-xl-base-v10\, meta-llama/l
+ lama-3.3-70b-instruct\, stabilityai/stable-diffusion-xl-base-1.0\nhttps://
+ manifest.build/models/ovhcloud-ai-endpoints/qwen3.6-27b/
+URL:https://manifest.build/models/ovhcloud-ai-endpoints/qwen3.6-27b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-15/codestral-2501@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Azure AI Foundry: codestral-2501 shut down
+DESCRIPTION:Use instead: mistral-large-4-latest\nModel ids: codestral-2501\
+ nhttps://manifest.build/models/azure-ai-foundry/codestral-2501/
+URL:https://manifest.build/models/azure-ai-foundry/codestral-2501/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-15/cohere-command-a@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Azure AI Foundry: cohere-command-a shut down
+DESCRIPTION:Use instead: coherelabs-command-a-plus-05-2026-fp8\nModel ids: 
+ cohere-command-a\nhttps://manifest.build/models/azure-ai-foundry/cohere-co
+ mmand-a/
+URL:https://manifest.build/models/azure-ai-foundry/cohere-command-a/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-15/cohere-embed-v3-english@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Azure AI Foundry: cohere-embed-v3-english\, cohere-embed-v3-multili
+ ngual shut down
+DESCRIPTION:Use instead: Cohere-embed-v5-fast\, Cohere-embed-v5-pro\nModel 
+ ids: cohere-embed-v3-english\, cohere-embed-v3-multilingual\nhttps://manif
+ est.build/models/azure-ai-foundry/cohere-embed-v3-english/
+URL:https://manifest.build/models/azure-ai-foundry/cohere-embed-v3-english/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-15/mistral-document-ai-2512@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Azure AI Foundry: mistral-document-ai-2512 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: mistral-docum
+ ent-ai-2512\nhttps://manifest.build/models/azure-ai-foundry/mistral-docume
+ nt-ai-2512/
+URL:https://manifest.build/models/azure-ai-foundry/mistral-document-ai-2512
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-15/mistral-small-2503@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Azure AI Foundry: mistral-small-2503 shut down
+DESCRIPTION:Use instead: mistralai-mistral-small-4-119b-2603\nModel ids: mi
+ stral-small-2503\nhttps://manifest.build/models/azure-ai-foundry/mistral-s
+ mall-2503/
+URL:https://manifest.build/models/azure-ai-foundry/mistral-small-2503/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-22/claude-haiku-4-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Azure AI Foundry: claude-haiku-4-5 shut down
+DESCRIPTION:Use instead: claude-haiku-5-5\nModel ids: claude-haiku-4-5\nhtt
+ ps://manifest.build/models/azure-ai-foundry/claude-haiku-4-5/
+URL:https://manifest.build/models/azure-ai-foundry/claude-haiku-4-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-22/claude-opus-4-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Azure AI Foundry: claude-opus-4-5 shut down
+DESCRIPTION:Use instead: claude-opus-5-5\nModel ids: claude-opus-4-5\nhttps
+ ://manifest.build/models/azure-ai-foundry/claude-opus-4-5/
+URL:https://manifest.build/models/azure-ai-foundry/claude-opus-4-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-02-26/gpt-4o-transcribe@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Azure AI Foundry: gpt-4o-transcribe shut down
+DESCRIPTION:Use instead: gpt-transcribe\, gpt-live-transcribe\, Azure LLM S
+ peech 5\, MAI-Transcribe-2.5 5\nModel ids: gpt-4o-transcribe\nhttps://mani
+ fest.build/models/azure-ai-foundry/gpt-4o-transcribe/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-4o-transcribe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lovable-ai-gateway/2027-02-26/openai/gpt-4o-transcribe@model-deprecatio
+ ns
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Lovable AI Gateway: openai/gpt-4o-transcribe\, openai/gpt-4o-mini-t
+ ranscribe shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: openai/gpt-4o-t
+ ranscribe\, openai/gpt-4o-mini-transcribe\nhttps://manifest.build/models/l
+ ovable-ai-gateway/openai/gpt-4o-transcribe/
+URL:https://manifest.build/models/lovable-ai-gateway/openai/gpt-4o-transcri
+ be/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-02-26/whisper-1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:OpenAI: whisper-1\, gpt-4o-transcribe\, gpt-4o-mini-transcribe +2 m
+ ore shut down
+DESCRIPTION:Use instead: gpt-live-transcribe or gpt-transcribe\nModel ids: 
+ whisper-1\, gpt-4o-transcribe\, gpt-4o-mini-transcribe\, gpt-4o-transcribe
+ -diarize\, gpt-4o-mini-transcribe-2025-12-15\nhttps://manifest.build/model
+ s/openai/whisper-1/
+URL:https://manifest.build/models/openai/whisper-1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:elevenlabs/2027-03-01/eleven_text_to_sound_v2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ElevenLabs: eleven_text_to_sound_v2 shut down
+DESCRIPTION:Use instead: eleven_text_to_sound_v3\nModel ids: eleven_text_to
+ _sound_v2\nhttps://manifest.build/models/elevenlabs/eleven_text_to_sound_v
+ 2/
+URL:https://manifest.build/models/elevenlabs/eleven_text_to_sound_v2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-03-02/gpt-audio@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Azure AI Foundry: gpt-audio\, gpt-realtime\, mai-thinking-1 shut do
+ wn
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-audio\, g
+ pt-realtime\, mai-thinking-1\nhttps://manifest.build/models/azure-ai-found
+ ry/gpt-audio/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-audio/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-03-06/deepseek-v4.1-flash@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Azure AI Foundry: deepseek-v4.1-flash\, deepseek-v4-flash-0731\, de
+ epseek-v4.1-flash-1017 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: deepseek-v4.1
+ -flash\, deepseek-v4-flash-0731\, deepseek-v4.1-flash-1017\nhttps://manife
+ st.build/models/azure-ai-foundry/deepseek-v4.1-flash/
+URL:https://manifest.build/models/azure-ai-foundry/deepseek-v4.1-flash/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2027-03-09/writer.palmyra-x4-v1:0@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Amazon Bedrock: writer.palmyra-x4-v1:0 +8 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: writer.palmyr
+ a-x4-v1:0\, au.writer.palmyra-x4-v1:0\, ca.writer.palmyra-x4-v1:0\, eu.wri
+ ter.palmyra-x4-v1:0\, jp.writer.palmyra-x4-v1:0\, us.writer.palmyra-x4-v1:
+ 0\, apac.writer.palmyra-x4-v1:0\, global.writer.palmyra-x4-v1:0\, us-gov.w
+ riter.palmyra-x4-v1:0\nhttps://manifest.build/models/amazon-bedrock/writer
+ .palmyra-x4-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/writer.palmyra-x4-v1-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2027-03-15/gemini-2.5-flash-image@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Gemini API: gemini-2.5-flash-image shut down
+DESCRIPTION:Use instead: gemini-3.1-flash-lite-image\nModel ids: gemini-2.5
+ -flash-image\nhttps://manifest.build/models/gemini-api/gemini-2.5-flash-im
+ age/
+URL:https://manifest.build/models/gemini-api/gemini-2.5-flash-image/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lovable-ai-gateway/2027-03-15/google/gemini-2.5-flash-image@model-depre
+ cations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Lovable AI Gateway: google/gemini-2.5-flash-image shut down
+DESCRIPTION:Use instead: another model it lists\nModel ids: google/gemini-2
+ .5-flash-image\nhttps://manifest.build/models/lovable-ai-gateway/google/ge
+ mini-2.5-flash-image/
+URL:https://manifest.build/models/lovable-ai-gateway/google/gemini-2.5-flas
+ h-image/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2027-03-15/gemini-2.5-flash-image@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Vertex AI: gemini-2.5-flash-image shut down
+DESCRIPTION:Use instead: gemini-3.1-flash-lite-image\nModel ids: gemini-2.5
+ -flash-image\nhttps://manifest.build/models/vertex-ai/gemini-2.5-flash-ima
+ ge/
+URL:https://manifest.build/models/vertex-ai/gemini-2.5-flash-image/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-03-17/gpt-5-codex@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Azure AI Foundry: gpt-5-codex shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5-codex\n
+ https://manifest.build/models/azure-ai-foundry/gpt-5-codex/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5-codex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2027-03-21/writer.palmyra-x5-v1:0@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Amazon Bedrock: writer.palmyra-x5-v1:0 +8 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: writer.palmyr
+ a-x5-v1:0\, au.writer.palmyra-x5-v1:0\, ca.writer.palmyra-x5-v1:0\, eu.wri
+ ter.palmyra-x5-v1:0\, jp.writer.palmyra-x5-v1:0\, us.writer.palmyra-x5-v1:
+ 0\, apac.writer.palmyra-x5-v1:0\, global.writer.palmyra-x5-v1:0\, us-gov.w
+ riter.palmyra-x5-v1:0\nhttps://manifest.build/models/amazon-bedrock/writer
+ .palmyra-x5-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/writer.palmyra-x5-v1-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2027-03-22/twelvelabs.pegasus-1-2-v1:0@model-deprecation
+ s
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Amazon Bedrock: twelvelabs.pegasus-1-2-v1:0\, twelvelabs.marengo-em
+ bed-3-0-v1:0 +16 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: twelvelabs.pe
+ gasus-1-2-v1:0\, au.twelvelabs.pegasus-1-2-v1:0\, ca.twelvelabs.pegasus-1-
+ 2-v1:0\, eu.twelvelabs.pegasus-1-2-v1:0\, jp.twelvelabs.pegasus-1-2-v1:0\,
+  us.twelvelabs.pegasus-1-2-v1:0\, apac.twelvelabs.pegasus-1-2-v1:0\, twelv
+ elabs.marengo-embed-3-0-v1:0\, global.twelvelabs.pegasus-1-2-v1:0\, us-gov
+ .twelvelabs.pegasus-1-2-v1:0\, au.twelvelabs.marengo-embed-3-0-v1:0\, ca.t
+ welvelabs.marengo-embed-3-0-v1:0\, eu.twelvelabs.marengo-embed-3-0-v1:0\, 
+ jp.twelvelabs.marengo-embed-3-0-v1:0\, us.twelvelabs.marengo-embed-3-0-v1:
+ 0\, apac.twelvelabs.marengo-embed-3-0-v1:0\, global.twelvelabs.marengo-emb
+ ed-3-0-v1:0\, us-gov.twelvelabs.marengo-embed-3-0-v1:0\nhttps://manifest.b
+ uild/models/amazon-bedrock/twelvelabs.pegasus-1-2-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/twelvelabs.pegasus-1-2-v1-
+ 0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2027-03-30/zai.glm-4.7@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Amazon Bedrock: zai.glm-4.7\, deepseek.v3.1\, deepseek.r1-v1:0 +267
+  more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: zai.glm-4.7\,
+  deepseek.v3.1\, au.zai.glm-4.7\, ca.zai.glm-4.7\, eu.zai.glm-4.7\, jp.zai
+ .glm-4.7\, us.zai.glm-4.7\, apac.zai.glm-4.7\, au.deepseek.v3.1\, ca.deeps
+ eek.v3.1\, deepseek.r1-v1:0\, deepseek.v3-v1:0\, eu.deepseek.v3.1\, jp.dee
+ pseek.v3.1\, us.deepseek.v3.1\, zai.glm-4.7-flash\, apac.deepseek.v3.1\, g
+ lobal.zai.glm-4.7\, minimax.minimax-m2\, us-gov.zai.glm-4.7\, au.deepseek.
+ r1-v1:0\, au.deepseek.v3-v1:0\, ca.deepseek.r1-v1:0\, ca.deepseek.v3-v1:0\
+ , eu.deepseek.r1-v1:0\, eu.deepseek.v3-v1:0\, jp.deepseek.r1-v1:0\, jp.dee
+ pseek.v3-v1:0\, us.deepseek.r1-v1:0\, us.deepseek.v3-v1:0\, au.zai.glm-4.7
+ -flash\, ca.zai.glm-4.7-flash\, eu.zai.glm-4.7-flash\, global.deepseek.v3.
+ 1\, google.gemma-3-4b-it\, jp.zai.glm-4.7-flash\, minimax.minimax-m2.1\, u
+ s-gov.deepseek.v3.1\, us.zai.glm-4.7-flash\, apac.deepseek.r1-v1:0\, apac.
+ deepseek.v3-v1:0\, au.minimax.minimax-m2\, ca.minimax.minimax-m2\, eu.mini
+ max.minimax-m2\, google.gemma-3-12b-it\, google.gemma-3-27b-it\, jp.minima
+ x.minimax-m2\, us.minimax.minimax-m2\, apac.zai.glm-4.7-flash\, apac.minim
+ ax.minimax-m2\, au.google.gemma-3-4b-it\, au.minimax.minimax-m2.1\, ca.goo
+ gle.gemma-3-4b-it\, ca.minimax.minimax-m2.1\, eu.google.gemma-3-4b-it\, eu
+ .minimax.minimax-m2.1\, global.deepseek.r1-v1:0\, global.deepseek.v3-v1:0\
+ , jp.google.gemma-3-4b-it\, jp.minimax.minimax-m2.1\, mistral.devstral-2-1
+ 23b\, us-gov.deepseek.r1-v1:0\, us-gov.deepseek.v3-v1:0\, us.google.gemma-
+ 3-4b-it\, us.minimax.minimax-m2.1\, au.google.gemma-3-12b-it\, au.google.g
+ emma-3-27b-it\, ca.google.gemma-3-12b-it\, ca.google.gemma-3-27b-it\, eu.g
+ oogle.gemma-3-12b-it\, eu.google.gemma-3-27b-it\, global.zai.glm-4.7-flash
+ \, jp.google.gemma-3-12b-it\, jp.google.gemma-3-27b-it\, us-gov.zai.glm-4.
+ 7-flash\, us.google.gemma-3-12b-it\, us.google.gemma-3-27b-it\, apac.googl
+ e.gemma-3-4b-it\, apac.minimax.minimax-m2.1\, global.minimax.minimax-m2\, 
+ moonshot.kimi-k2-thinking\, us-gov.minimax.minimax-m2\, apac.google.gemma-
+ 3-12b-it\, apac.google.gemma-3-27b-it\, au.mistral.devstral-2-123b\, ca.mi
+ stral.devstral-2-123b\, eu.mistral.devstral-2-123b\, jp.mistral.devstral-2
+ -123b\, nvidia.nemotron-nano-9b-v2\, us.mistral.devstral-2-123b\, global.g
+ oogle.gemma-3-4b-it\, global.minimax.minimax-m2.1\, moonshotai.kimi-k2-thi
+ nking\, nvidia.nemotron-nano-12b-v2\, us-gov.google.gemma-3-4b-it\, us-gov
+ .minimax.minimax-m2.1\, apac.mistral.devstral-2-123b\, au.moonshot.kimi-k2
+ -thinking\, ca.moonshot.kimi-k2-thinking\, eu.moonshot.kimi-k2-thinking\, 
+ global.google.gemma-3-12b-it\, global.google.gemma-3-27b-it\, jp.moonshot.
+ kimi-k2-thinking\, meta.llama3-8b-instruct-v1:0\, mistral.voxtral-mini-3b-
+ 2507\, us-gov.google.gemma-3-12b-it\, us-gov.google.gemma-3-27b-it\, us.mo
+ onshot.kimi-k2-thinking\, au.nvidia.nemotron-nano-9b-v2\, ca.nvidia.nemotr
+ on-nano-9b-v2\, eu.nvidia.nemotron-nano-9b-v2\, jp.nvidia.nemotron-nano-9b
+ -v2\, meta.llama3-70b-instruct-v1:0\, qwen.qwen3-coder-30b-a3b-v1:0\, us.n
+ vidia.nemotron-nano-9b-v2\, apac.moonshot.kimi-k2-thinking\, au.moonshotai
+ .kimi-k2-thinking\, au.nvidia.nemotron-nano-12b-v2\, ca.moonshotai.kimi-k2
+ -thinking\, ca.nvidia.nemotron-nano-12b-v2\, eu.moonshotai.kimi-k2-thinkin
+ g\, eu.nvidia.nemotron-nano-12b-v2\, global.mistral.devstral-2-123b\, jp.m
+ oonshotai.kimi-k2-thinking\, jp.nvidia.nemotron-nano-12b-v2\, meta.llama3-
+ 1-8b-instruct-v1:0\, mistral.voxtral-small-24b-2507\, us-gov.mistral.devst
+ ral-2-123b\, us.moonshotai.kimi-k2-thinking\, us.nvidia.nemotron-nano-12b-
+ v2\, apac.nvidia.nemotron-nano-9b-v2\, au.meta.llama3-8b-instruct-v1:0\, a
+ u.mistral.voxtral-mini-3b-2507\, ca.meta.llama3-8b-instruct-v1:0\, ca.mist
+ ral.voxtral-mini-3b-2507\, eu.meta.llama3-8b-instruct-v1:0\, eu.mistral.vo
+ xtral-mini-3b-2507\, jp.meta.llama3-8b-instruct-v1:0\, jp.mistral.voxtral-
+ mini-3b-2507\, meta.llama3-1-70b-instruct-v1:0\, meta.llama3-3-70b-instruc
+ t-v1:0\, qwen.qwen3-coder-480b-a35b-v1:0\, us.meta.llama3-8b-instruct-v1:0
+ \, us.mistral.voxtral-mini-3b-2507\, apac.moonshotai.kimi-k2-thinking\, ap
+ ac.nvidia.nemotron-nano-12b-v2\, au.meta.llama3-70b-instruct-v1:0\, au.qwe
+ n.qwen3-coder-30b-a3b-v1:0\, ca.meta.llama3-70b-instruct-v1:0\, ca.qwen.qw
+ en3-coder-30b-a3b-v1:0\, eu.meta.llama3-70b-instruct-v1:0\, eu.qwen.qwen3-
+ coder-30b-a3b-v1:0\, global.moonshot.kimi-k2-thinking\, jp.meta.llama3-70b
+ -instruct-v1:0\, jp.qwen.qwen3-coder-30b-a3b-v1:0\, mistral.mistral-7b-ins
+ truct-v0:2\, us-gov.moonshot.kimi-k2-thinking\, us.meta.llama3-70b-instruc
+ t-v1:0\, us.qwen.qwen3-coder-30b-a3b-v1:0\, apac.meta.llama3-8b-instruct-v
+ 1:0\, apac.mistral.voxtral-mini-3b-2507\, au.meta.llama3-1-8b-instruct-v1:
+ 0\, au.mistral.voxtral-small-24b-2507\, ca.meta.llama3-1-8b-instruct-v1:0\
+ , ca.mistral.voxtral-small-24b-2507\, eu.meta.llama3-1-8b-instruct-v1:0\, 
+ eu.mistral.voxtral-small-24b-2507\, global.nvidia.nemotron-nano-9b-v2\, jp
+ .meta.llama3-1-8b-instruct-v1:0\, jp.mistral.voxtral-small-24b-2507\, qwen
+ .qwen3-coder-30b-a3b-instruct\, us-gov.nvidia.nemotron-nano-9b-v2\, us.met
+ a.llama3-1-8b-instruct-v1:0\, us.mistral.voxtral-small-24b-2507\, apac.met
+ a.llama3-70b-instruct-v1:0\, apac.qwen.qwen3-coder-30b-a3b-v1:0\, au.meta.
+ llama3-1-70b-instruct-v1:0\, au.meta.llama3-3-70b-instruct-v1:0\, au.qwen.
+ qwen3-coder-480b-a35b-v1:0\, ca.meta.llama3-1-70b-instruct-v1:0\, ca.meta.
+ llama3-3-70b-instruct-v1:0\, ca.qwen.qwen3-coder-480b-a35b-v1:0\, eu.meta.
+ llama3-1-70b-instruct-v1:0\, eu.meta.llama3-3-70b-instruct-v1:0\, eu.qwen.
+ qwen3-coder-480b-a35b-v1:0\, global.moonshotai.kimi-k2-thinking\, global.n
+ vidia.nemotron-nano-12b-v2\, jp.meta.llama3-1-70b-instruct-v1:0\, jp.meta.
+ llama3-3-70b-instruct-v1:0\, jp.qwen.qwen3-coder-480b-a35b-v1:0\, mistral.
+ mixtral-8x7b-instruct-v0:1\, us-gov.moonshotai.kimi-k2-thinking\, us-gov.n
+ vidia.nemotron-nano-12b-v2\, us.meta.llama3-1-70b-instruct-v1:0\, us.meta.
+ llama3-3-70b-instruct-v1:0\, us.qwen.qwen3-coder-480b-a35b-v1:0\, apac.met
+ a.llama3-1-8b-instruct-v1:0\, apac.mistral.voxtral-small-24b-2507\, au.mis
+ tral.mistral-7b-instruct-v0:2\, ca.mistral.mistral-7b-instruct-v0:2\, eu.m
+ istral.mistral-7b-instruct-v0:2\, global.meta.llama3-8b-instruct-v1:0\, gl
+ obal.mistral.voxtral-mini-3b-2507\, jp.mistral.mistral-7b-instruct-v0:2\, 
+ meta.llama4-scout-17b-instruct-v1:0\, qwen.qwen3-coder-480b-a35b-instruct\
+ , us-gov.meta.llama3-8b-instruct-v1:0\, us-gov.mistral.voxtral-mini-3b-250
+ 7\, us.mistral.mistral-7b-instruct-v0:2\, apac.meta.llama3-1-70b-instruct-
+ v1:0\, apac.meta.llama3-3-70b-instruct-v1:0\, apac.qwen.qwen3-coder-480b-a
+ 35b-v1:0\, au.qwen.qwen3-coder-30b-a3b-instruct\, ca.qwen.qwen3-coder-30b-
+ a3b-instruct\, eu.qwen.qwen3-coder-30b-a3b-instruct\, global.meta.llama3-7
+ 0b-instruct-v1:0\, global.qwen.qwen3-coder-30b-a3b-v1:0\, jp.qwen.qwen3-co
+ der-30b-a3b-instruct\, us-gov.meta.llama3-70b-instruct-v1:0\, us-gov.qwen.
+ qwen3-coder-30b-a3b-v1:0\, us.qwen.qwen3-coder-30b-a3b-instruct\, apac.mis
+ tral.mistral-7b-instruct-v0:2\, au.mistral.mixtral-8x7b-instruct-v0:1\, ca
+ .mistral.mixtral-8x7b-instruct-v0:1\, eu.mistral.mixtral-8x7b-instruct-v0:
+ 1\, global.meta.llama3-1-8b-instruct-v1:0\, global.mistral.voxtral-small-2
+ 4b-2507\, jp.mistral.mixtral-8x7b-instruct-v0:1\, us-gov.meta.llama3-1-8b-
+ instruct-v1:0\, us-gov.mistral.voxtral-small-24b-2507\, us.mistral.mixtral
+ -8x7b-instruct-v0:1\, apac.qwen.qwen3-coder-30b-a3b-instruct\, au.meta.lla
+ ma4-scout-17b-instruct-v1:0\, au.qwen.qwen3-coder-480b-a35b-instruct\, ca.
+ meta.llama4-scout-17b-instruct-v1:0\, ca.qwen.qwen3-coder-480b-a35b-instru
+ ct\, eu.meta.llama4-scout-17b-instruct-v1:0\, eu.qwen.qwen3-coder-480b-a35
+ b-instruct\, global.meta.llama3-1-70b-instruct-v1:0\, global.meta.llama3-3
+ -70b-instruct-v1:0\, global.qwen.qwen3-coder-480b-a35b-v1:0\, jp.meta.llam
+ a4-scout-17b-instruct-v1:0\, jp.qwen.qwen3-coder-480b-a35b-instruct\, meta
+ .llama4-maverick-17b-instruct-v1:0\, us-gov.meta.llama3-1-70b-instruct-v1:
+ 0\, us-gov.meta.llama3-3-70b-instruct-v1:0\, us-gov.qwen.qwen3-coder-480b-
+ a35b-v1:0\, us.meta.llama4-scout-17b-instruct-v1:0\, us.qwen.qwen3-coder-4
+ 80b-a35b-instruct\, apac.mistral.mixtral-8x7b-instruct-v0:1\, global.mistr
+ al.mistral-7b-instruct-v0:2\, us-gov.mistral.mistral-7b-instruct-v0:2\, ap
+ ac.meta.llama4-scout-17b-instruct-v1:0\, apac.qwen.qwen3-coder-480b-a35b-i
+ nstruct\, global.qwen.qwen3-coder-30b-a3b-instruct\, us-gov.qwen.qwen3-cod
+ er-30b-a3b-instruct\, au.meta.llama4-maverick-17b-instruct-v1:0\, ca.meta.
+ llama4-maverick-17b-instruct-v1:0\, eu.meta.llama4-maverick-17b-instruct-v
+ 1:0\, global.mistral.mixtral-8x7b-instruct-v0:1\, jp.meta.llama4-maverick-
+ 17b-instruct-v1:0\, us-gov.mistral.mixtral-8x7b-instruct-v0:1\, us.meta.ll
+ ama4-maverick-17b-instruct-v1:0\, global.meta.llama4-scout-17b-instruct-v1
+ :0\, global.qwen.qwen3-coder-480b-a35b-instruct\, us-gov.meta.llama4-scout
+ -17b-instruct-v1:0\, us-gov.qwen.qwen3-coder-480b-a35b-instruct\, apac.met
+ a.llama4-maverick-17b-instruct-v1:0\, global.meta.llama4-maverick-17b-inst
+ ruct-v1:0\, us-gov.meta.llama4-maverick-17b-instruct-v1:0\nhttps://manifes
+ t.build/models/amazon-bedrock/zai.glm-4.7/
+URL:https://manifest.build/models/amazon-bedrock/zai.glm-4.7/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2027-03-31/gemini-2.5-flash-native-audio-preview-12-2025@mod
+ el-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Gemini API: gemini-2.5-flash-native-audio-preview-12-2025 shut down
+DESCRIPTION:Use instead: gemini-4-live\nModel ids: gemini-2.5-flash-native-
+ audio-preview-12-2025\nhttps://manifest.build/models/gemini-api/gemini-2.5
+ -flash-native-audio-preview-12-2025/
+URL:https://manifest.build/models/gemini-api/gemini-2.5-flash-native-audio-
+ preview-12-2025/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lovable-ai-gateway/2027-04-01/openai/gpt-5.4-nano@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Lovable AI Gateway: openai/gpt-5.4-nano redirected
+DESCRIPTION:Use instead: another model it lists\nModel ids: openai/gpt-5.4-
+ nano\nhttps://manifest.build/models/lovable-ai-gateway/openai/gpt-5.4-nano
+ /
+URL:https://manifest.build/models/lovable-ai-gateway/openai/gpt-5.4-nano/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-04-01/gpt-5.1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:OpenAI: gpt-5.1\, gpt-5.3-codex\, gpt-5.1-2025-11-13 shut down
+DESCRIPTION:Use instead: gpt-6.2-sol\nModel ids: gpt-5.1\, gpt-5.3-codex\, 
+ gpt-5.1-2025-11-13\nhttps://manifest.build/models/openai/gpt-5.1/
+URL:https://manifest.build/models/openai/gpt-5.1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-04-01/gpt-5.4-nano@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:OpenAI: gpt-5.4-nano\, gpt-5.4-nano-2026-03-17 shut down
+DESCRIPTION:Use instead: gpt-6-luna\nModel ids: gpt-5.4-nano\, gpt-5.4-nano
+ -2026-03-17\nhttps://manifest.build/models/openai/gpt-5.4-nano/
+URL:https://manifest.build/models/openai/gpt-5.4-nano/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:vertex-ai/2027-04-01/text-embedding-004@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Vertex AI: text-embedding-004\, text-embedding-005\, text-multiling
+ ual-embedding-002 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: text-embeddin
+ g-004\, text-embedding-005\, text-multilingual-embedding-002\nhttps://mani
+ fest.build/models/vertex-ai/text-embedding-004/
+URL:https://manifest.build/models/vertex-ai/text-embedding-004/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-04-02/claude-mythos-preview@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Azure AI Foundry: claude-mythos-preview shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: claude-mythos
+ -preview\nhttps://manifest.build/models/azure-ai-foundry/claude-mythos-pre
+ view/
+URL:https://manifest.build/models/azure-ai-foundry/claude-mythos-preview/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-04-06/gpt-audio-mini@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Azure AI Foundry: gpt-audio-mini\, claude-opus-4-7\, gpt-realtime-m
+ ini +2 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-audio-min
+ i\, claude-opus-4-7\, gpt-realtime-mini\, grok-4-20-reasoning\, grok-4-20-
+ non-reasoning\nhttps://manifest.build/models/azure-ai-foundry/gpt-audio-mi
+ ni/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-audio-mini/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-04-07/gpt-5-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Azure AI Foundry: gpt-5-pro\, gpt-image-1-mini shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5-pro\, g
+ pt-image-1-mini\nhttps://manifest.build/models/azure-ai-foundry/gpt-5-pro/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2027-04-08/anthropic.claude-sonnet-4-5-20250929-v1:0@mod
+ el-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Amazon Bedrock: anthropic.claude-sonnet-4-5-20250929-v1:0 +8 more s
+ hut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: anthropic.cla
+ ude-sonnet-4-5-20250929-v1:0\, au.anthropic.claude-sonnet-4-5-20250929-v1:
+ 0\, ca.anthropic.claude-sonnet-4-5-20250929-v1:0\, eu.anthropic.claude-son
+ net-4-5-20250929-v1:0\, jp.anthropic.claude-sonnet-4-5-20250929-v1:0\, us.
+ anthropic.claude-sonnet-4-5-20250929-v1:0\, apac.anthropic.claude-sonnet-4
+ -5-20250929-v1:0\, global.anthropic.claude-sonnet-4-5-20250929-v1:0\, us-g
+ ov.anthropic.claude-sonnet-4-5-20250929-v1:0\nhttps://manifest.build/model
+ s/amazon-bedrock/anthropic.claude-sonnet-4-5-20250929-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/anthropic.claude-sonnet-4-
+ 5-20250929-v1-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-04-14/gpt-4.1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Azure AI Foundry: gpt-4.1\, gpt-4o-mini\, gpt-4.1-mini +1 more shut
+  down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-4.1\, gpt
+ -4o-mini\, gpt-4.1-mini\, gpt-4.1-nano\nhttps://manifest.build/models/azur
+ e-ai-foundry/gpt-4.1/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-4.1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-04-15/gpt-4o-transcribe-diarize@model-deprecation
+ s
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Azure AI Foundry: gpt-4o-transcribe-diarize shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-4o-transc
+ ribe-diarize\nhttps://manifest.build/models/azure-ai-foundry/gpt-4o-transc
+ ribe-diarize/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-4o-transcribe-diariz
+ e/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-04-16/kimi-k2.6@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Azure AI Foundry: kimi-k2.6\, kimi-k2.7-code shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: kimi-k2.6\, k
+ imi-k2.7-code\nhttps://manifest.build/models/azure-ai-foundry/kimi-k2.6/
+URL:https://manifest.build/models/azure-ai-foundry/kimi-k2.6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral/2027-04-30/mistral-large-2512@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Mistral: mistral-large-2512\, mistral-medium-3-5 shut down
+DESCRIPTION:Use instead: Mistral Large 4\nModel ids: mistral-large-2512\, m
+ istral-medium-3-5\nhttps://manifest.build/models/mistral/mistral-large-251
+ 2/
+URL:https://manifest.build/models/mistral/mistral-large-2512/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral/2027-04-30/voxtral-mini-2602@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Mistral: voxtral-mini-2602 shut down
+DESCRIPTION:Use instead: Voxtral Mini Transcribe 3\nModel ids: voxtral-mini
+ -2602\nhttps://manifest.build/models/mistral/voxtral-mini-2602/
+URL:https://manifest.build/models/mistral/voxtral-mini-2602/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral/2027-04-30/voxtral-mini-transcribe-realtime-2602@model-deprecat
+ ions
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Mistral: voxtral-mini-transcribe-realtime-2602 shut down
+DESCRIPTION:Use instead: Voxtral Mini Transcribe Realtime 3\nModel ids: vox
+ tral-mini-transcribe-realtime-2602\nhttps://manifest.build/models/mistral/
+ voxtral-mini-transcribe-realtime-2602/
+URL:https://manifest.build/models/mistral/voxtral-mini-transcribe-realtime-
+ 2602/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mistral/2027-04-30/voxtral-mini-tts-2603@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Mistral: voxtral-mini-tts-2603 shut down
+DESCRIPTION:Use instead: Voxtral TTS 3\nModel ids: voxtral-mini-tts-2603\nh
+ ttps://manifest.build/models/mistral/voxtral-mini-tts-2603/
+URL:https://manifest.build/models/mistral/voxtral-mini-tts-2603/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-05-01/mai-image-2.6@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Azure AI Foundry: mai-image-2.6\, mai-image-2.6-flash shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: mai-image-2.6
+ \, mai-image-2.6-flash\nhttps://manifest.build/models/azure-ai-foundry/mai
+ -image-2.6/
+URL:https://manifest.build/models/azure-ai-foundry/mai-image-2.6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2027-05-07/gemini-3.1-flash-lite@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Gemini API: gemini-3.1-flash-lite shut down
+DESCRIPTION:Use instead: gemini-3.5-flash-lite\nModel ids: gemini-3.1-flash
+ -lite\nhttps://manifest.build/models/gemini-api/gemini-3.1-flash-lite/
+URL:https://manifest.build/models/gemini-api/gemini-3.1-flash-lite/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-05-12/grok-4.3@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Azure AI Foundry: grok-4.3 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: grok-4.3\nhtt
+ ps://manifest.build/models/azure-ai-foundry/grok-4.3/
+URL:https://manifest.build/models/azure-ai-foundry/grok-4.3/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-05-15/gpt-5.1-codex@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Azure AI Foundry: gpt-5.1-codex\, gpt-5.1-codex-mini shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5.1-codex
+ \, gpt-5.1-codex-mini\nhttps://manifest.build/models/azure-ai-foundry/gpt-
+ 5.1-codex/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5.1-codex/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-05-18/gpt-5.1-codex-max@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Azure AI Foundry: gpt-5.1-codex-max shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5.1-codex
+ -max\nhttps://manifest.build/models/azure-ai-foundry/gpt-5.1-codex-max/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5.1-codex-max/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-05-19/grok-4-1-fast-reasoning@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Azure AI Foundry: grok-4-1-fast-reasoning\, grok-4-1-fast-non-reaso
+ ning shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: grok-4-1-fast
+ -reasoning\, grok-4-1-fast-non-reasoning\nhttps://manifest.build/models/az
+ ure-ai-foundry/grok-4-1-fast-reasoning/
+URL:https://manifest.build/models/azure-ai-foundry/grok-4-1-fast-reasoning/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:amazon-bedrock/2027-05-23/anthropic.claude-opus-4-5-20251101-v1:0@model
+ -deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Amazon Bedrock: anthropic.claude-opus-4-5-20251101-v1:0 +8 more shu
+ t down
+DESCRIPTION:No replacement named by the provider.\nModel ids: anthropic.cla
+ ude-opus-4-5-20251101-v1:0\, au.anthropic.claude-opus-4-5-20251101-v1:0\, 
+ ca.anthropic.claude-opus-4-5-20251101-v1:0\, eu.anthropic.claude-opus-4-5-
+ 20251101-v1:0\, jp.anthropic.claude-opus-4-5-20251101-v1:0\, us.anthropic.
+ claude-opus-4-5-20251101-v1:0\, apac.anthropic.claude-opus-4-5-20251101-v1
+ :0\, global.anthropic.claude-opus-4-5-20251101-v1:0\, us-gov.anthropic.cla
+ ude-opus-4-5-20251101-v1:0\nhttps://manifest.build/models/amazon-bedrock/a
+ nthropic.claude-opus-4-5-20251101-v1-0/
+URL:https://manifest.build/models/amazon-bedrock/anthropic.claude-opus-4-5-
+ 20251101-v1-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-06-01/embed-v-4-0@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Azure AI Foundry: embed-v-4-0 shut down
+DESCRIPTION:Use instead: Coher-embed-v5-fast\, Cohere-embed-v5-pro\nModel i
+ ds: embed-v-4-0\nhttps://manifest.build/models/azure-ai-foundry/embed-v-4-
+ 0/
+URL:https://manifest.build/models/azure-ai-foundry/embed-v-4-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-06-01/gpt-live-1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:OpenAI: gpt-live-1 shut down
+DESCRIPTION:Use instead: gpt-live-1.1\nModel ids: gpt-live-1\nhttps://manif
+ est.build/models/openai/gpt-live-1/
+URL:https://manifest.build/models/openai/gpt-live-1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:openai/2027-06-01/gpt-realtime-2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:OpenAI: gpt-realtime-2 shut down
+DESCRIPTION:Use instead: gpt-realtime-2.1\nModel ids: gpt-realtime-2\nhttps
+ ://manifest.build/models/openai/gpt-realtime-2/
+URL:https://manifest.build/models/openai/gpt-realtime-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-06-08/gpt-5.2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Azure AI Foundry: gpt-5.2 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5.2\nhttp
+ s://manifest.build/models/azure-ai-foundry/gpt-5.2/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5.2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-06-16/gpt-image-1.5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Azure AI Foundry: gpt-image-1.5 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-image-1.5
+ \nhttps://manifest.build/models/azure-ai-foundry/gpt-image-1.5/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-image-1.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-06-30/claude-sonnet-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Azure AI Foundry: claude-sonnet-5 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: claude-sonnet
+ -5\nhttps://manifest.build/models/azure-ai-foundry/claude-sonnet-5/
+URL:https://manifest.build/models/azure-ai-foundry/claude-sonnet-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-07-08/claude-opus-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Azure AI Foundry: claude-opus-5 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: claude-opus-5
+ \nhttps://manifest.build/models/azure-ai-foundry/claude-opus-5/
+URL:https://manifest.build/models/azure-ai-foundry/claude-opus-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-07-13/gpt-5.1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Azure AI Foundry: gpt-5.1\, gpt-5-mini\, gpt-5.2-codex shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5.1\, gpt
+ -5-mini\, gpt-5.2-codex\nhttps://manifest.build/models/azure-ai-foundry/gp
+ t-5.1/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5.1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-07-31/gpt-realtime-2.1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Azure AI Foundry: gpt-realtime-2.1\, gpt-realtime-2.1-mini shut dow
+ n
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-realtime-
+ 2.1\, gpt-realtime-2.1-mini\nhttps://manifest.build/models/azure-ai-foundr
+ y/gpt-realtime-2.1/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-realtime-2.1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-08-10/cohere-embed-v5-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Azure AI Foundry: cohere-embed-v5-pro\, cohere-embed-v5-fast\, cohe
+ re-rerank-v5-pro +1 more shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: cohere-embed-
+ v5-pro\, cohere-embed-v5-fast\, cohere-rerank-v5-pro\, cohere-rerank-v5-fa
+ st\nhttps://manifest.build/models/azure-ai-foundry/cohere-embed-v5-pro/
+URL:https://manifest.build/models/azure-ai-foundry/cohere-embed-v5-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-08-24/grok-4.6@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:Azure AI Foundry: grok-4.6\, gpt-5.3-codex\, gpt-audio-1.5 +1 more 
+ shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: grok-4.6\, gp
+ t-5.3-codex\, gpt-audio-1.5\, gpt-realtime-1.5\nhttps://manifest.build/mod
+ els/azure-ai-foundry/grok-4.6/
+URL:https://manifest.build/models/azure-ai-foundry/grok-4.6/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-09-01/claude-opus-4-8@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Azure AI Foundry: claude-opus-4-8 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: claude-opus-4
+ -8\nhttps://manifest.build/models/azure-ai-foundry/claude-opus-4-8/
+URL:https://manifest.build/models/azure-ai-foundry/claude-opus-4-8/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-09-02/gpt-5.4@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Azure AI Foundry: gpt-5.4 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5.4\nhttp
+ s://manifest.build/models/azure-ai-foundry/gpt-5.4/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5.4/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-09-07/gpt-5.4-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Azure AI Foundry: gpt-5.4-pro shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5.4-pro\n
+ https://manifest.build/models/azure-ai-foundry/gpt-5.4-pro/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5.4-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-09-09/gpt-image-2.5-flare@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Azure AI Foundry: gpt-image-2.5-flare\, gpt-image-2.5-sunburst shut
+  down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-image-2.5
+ -flare\, gpt-image-2.5-sunburst\nhttps://manifest.build/models/azure-ai-fo
+ undry/gpt-image-2.5-flare/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-image-2.5-flare/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-09-10/gpt-live-1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Azure AI Foundry: gpt-live-1 shut down
+DESCRIPTION:Use instead: gpt-live-1.1\nModel ids: gpt-live-1\nhttps://manif
+ est.build/models/azure-ai-foundry/gpt-live-1/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-live-1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-09-14/cohere-rerank-v4.0-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Azure AI Foundry: cohere-rerank-v4.0-pro\, cohere-rerank-v4.0-fast 
+ shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: cohere-rerank
+ -v4.0-pro\, cohere-rerank-v4.0-fast\nhttps://manifest.build/models/azure-a
+ i-foundry/cohere-rerank-v4.0-pro/
+URL:https://manifest.build/models/azure-ai-foundry/cohere-rerank-v4.0-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-09-15/gpt-oss-120b@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Azure AI Foundry: gpt-oss-120b shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-oss-120b\
+ nhttps://manifest.build/models/azure-ai-foundry/gpt-oss-120b/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-oss-120b/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-09-21/gpt-5.4-mini@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Azure AI Foundry: gpt-5.4-mini\, gpt-5.4-nano shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5.4-mini\
+ , gpt-5.4-nano\nhttps://manifest.build/models/azure-ai-foundry/gpt-5.4-min
+ i/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5.4-mini/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-10-01/mistral-ocr-4-0@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Azure AI Foundry: mistral-ocr-4-0\, mistral-medium-3-5 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: mistral-ocr-4
+ -0\, mistral-medium-3-5\nhttps://manifest.build/models/azure-ai-foundry/mi
+ stral-ocr-4-0/
+URL:https://manifest.build/models/azure-ai-foundry/mistral-ocr-4-0/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-openai/2027-10-01/gpt-4o@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Azure OpenAI: gpt-4o\, gpt-4o-mini shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-4o\, gpt-
+ 4o-mini\nhttps://manifest.build/models/azure-openai/gpt-4o/
+URL:https://manifest.build/models/azure-openai/gpt-4o/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-10-05/grok-4.7@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Azure AI Foundry: grok-4.7 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: grok-4.7\nhtt
+ ps://manifest.build/models/azure-ai-foundry/grok-4.7/
+URL:https://manifest.build/models/azure-ai-foundry/grok-4.7/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-openai/2027-10-14/gpt-4.1@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Azure OpenAI: gpt-4.1\, gpt-4.1-mini shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-4.1\, gpt
+ -4.1-mini\nhttps://manifest.build/models/azure-openai/gpt-4.1/
+URL:https://manifest.build/models/azure-openai/gpt-4.1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-openai/2027-10-16/o4-mini@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Azure OpenAI: o4-mini shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: o4-mini\nhttp
+ s://manifest.build/models/azure-openai/o4-mini/
+URL:https://manifest.build/models/azure-openai/o4-mini/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-10-21/gpt-image-2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Azure AI Foundry: gpt-image-2 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-image-2\n
+ https://manifest.build/models/azure-ai-foundry/gpt-image-2/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-image-2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-10-26/gpt-5.5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Azure AI Foundry: gpt-5.5\, gpt-6.1-terra shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5.5\, gpt
+ -6.1-terra\nhttps://manifest.build/models/azure-ai-foundry/gpt-5.5/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5.5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-11-01/deepseek-v3.2-speciale@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Azure AI Foundry: deepseek-v3.2-speciale shut down
+DESCRIPTION:Use instead: DeepSeek-V4-Pro\nModel ids: deepseek-v3.2-speciale
+ \nhttps://manifest.build/models/azure-ai-foundry/deepseek-v3.2-speciale/
+URL:https://manifest.build/models/azure-ai-foundry/deepseek-v3.2-speciale/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-11-02/deepseek-v3.2@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Azure AI Foundry: deepseek-v3.2 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: deepseek-v3.2
+ \nhttps://manifest.build/models/azure-ai-foundry/deepseek-v3.2/
+URL:https://manifest.build/models/azure-ai-foundry/deepseek-v3.2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-11-04/kimi-k3.1-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Azure AI Foundry: kimi-k3.1-pro shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: kimi-k3.1-pro
+ \nhttps://manifest.build/models/azure-ai-foundry/kimi-k3.1-pro/
+URL:https://manifest.build/models/azure-ai-foundry/kimi-k3.1-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-11-09/gpt-realtime-whisper@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Azure AI Foundry: gpt-realtime-whisper\, gpt-realtime-translate shu
+ t down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-realtime-
+ whisper\, gpt-realtime-translate\nhttps://manifest.build/models/azure-ai-f
+ oundry/gpt-realtime-whisper/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-realtime-whisper/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2027-12-07/claude-fable-5@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:Azure AI Foundry: claude-fable-5\, claude-fable-5-1\, claude-mythos
+ -5-1 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: claude-fable-
+ 5\, claude-fable-5-1\, claude-mythos-5-1\nhttps://manifest.build/models/az
+ ure-ai-foundry/claude-fable-5/
+URL:https://manifest.build/models/azure-ai-foundry/claude-fable-5/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2028-01-11/gpt-5.6-sol@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:Azure AI Foundry: gpt-5.6-sol\, gpt-6-astra\, gpt-5.6-luna +1 more 
+ shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-5.6-sol\,
+  gpt-6-astra\, gpt-5.6-luna\, gpt-5.6-terra\nhttps://manifest.build/models
+ /azure-ai-foundry/gpt-5.6-sol/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-5.6-sol/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2028-02-01/gpt-transcribe@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20280201
+DTEND;VALUE=DATE:20280202
+SUMMARY:Azure AI Foundry: gpt-transcribe\, gpt-live-transcribe shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-transcrib
+ e\, gpt-live-transcribe\nhttps://manifest.build/models/azure-ai-foundry/gp
+ t-transcribe/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-transcribe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2028-02-09/text-embedding-3-large@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:Azure AI Foundry: text-embedding-3-large\, text-embedding-3-small\,
+  text-embedding-ada-002 shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: text-embeddin
+ g-3-large\, text-embedding-3-small\, text-embedding-ada-002\nhttps://manif
+ est.build/models/azure-ai-foundry/text-embedding-3-large/
+URL:https://manifest.build/models/azure-ai-foundry/text-embedding-3-large/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2028-02-22/deepseek-v4-pro@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20280222
+DTEND;VALUE=DATE:20280223
+SUMMARY:Azure AI Foundry: deepseek-v4-pro\, deepseek-v4-flash shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: deepseek-v4-p
+ ro\, deepseek-v4-flash\nhttps://manifest.build/models/azure-ai-foundry/dee
+ pseek-v4-pro/
+URL:https://manifest.build/models/azure-ai-foundry/deepseek-v4-pro/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-ai-foundry/2028-03-11/gpt-6-sol@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20280311
+DTEND;VALUE=DATE:20280312
+SUMMARY:Azure AI Foundry: gpt-6-sol\, gpt-6-luna\, gpt-6.1-sol shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-6-sol\, g
+ pt-6-luna\, gpt-6.1-sol\nhttps://manifest.build/models/azure-ai-foundry/gp
+ t-6-sol/
+URL:https://manifest.build/models/azure-ai-foundry/gpt-6-sol/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:azure-openai/2028-04-13/gpt-4.1-nano@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+SUMMARY:Azure OpenAI: gpt-4.1-nano shut down
+DESCRIPTION:No replacement named by the provider.\nModel ids: gpt-4.1-nano\
+ nhttps://manifest.build/models/azure-openai/gpt-4.1-nano/
+URL:https://manifest.build/models/azure-openai/gpt-4.1-nano/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gemini-api/2028-05-14/gemini-embedding-001@model-deprecations
+DTSTAMP:20261211T215933Z
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+SUMMARY:Gemini API: gemini-embedding-001 shut down
+DESCRIPTION:Use instead: gemini-embedding-2\nModel ids: gemini-embedding-00
+ 1\nhttps://manifest.build/models/gemini-api/gemini-embedding-001/
+URL:https://manifest.build/models/gemini-api/gemini-embedding-001/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
