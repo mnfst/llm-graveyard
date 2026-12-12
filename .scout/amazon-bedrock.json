@@ -911,6 +911,230 @@
       "title": "apac.qwen.qwen3-coder-480b-a35b-v1:0 stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
     },
+    "apac.stability.sd3-5-large-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.sd3-5-large-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Diffusion 3.5 Large; Model ID: stability.sd3-5-large-v1:0; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.sd3-5-large-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-conservative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-conservative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Conservative Upscale; Model ID: stability.stable-conservative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-conservative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-creative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-creative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Creative Upscale; Model ID: stability.stable-creative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-creative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-fast-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-fast-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Fast Upscale; Model ID: stability.stable-fast-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-fast-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-image-control-sketch-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-image-control-sketch-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Sketch; Model ID: stability.stable-image-control-sketch-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-image-control-sketch-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-image-control-structure-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-image-control-structure-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Structure; Model ID: stability.stable-image-control-structure-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-image-control-structure-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-image-core-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-image-core-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Core 1.0; Model ID: stability.stable-image-core-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-image-core-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-image-erase-object-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-image-erase-object-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Erase Object; Model ID: stability.stable-image-erase-object-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-image-erase-object-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-image-inpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-image-inpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Inpaint; Model ID: stability.stable-image-inpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-image-inpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-image-remove-background-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-image-remove-background-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Remove Background; Model ID: stability.stable-image-remove-background-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-image-remove-background-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-image-search-recolor-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-image-search-recolor-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Recolor; Model ID: stability.stable-image-search-recolor-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-image-search-recolor-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-image-search-replace-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-image-search-replace-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Replace; Model ID: stability.stable-image-search-replace-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-image-search-replace-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-image-style-guide-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-image-style-guide-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Guide; Model ID: stability.stable-image-style-guide-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-image-style-guide-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-image-ultra-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-image-ultra-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Ultra 1.0; Model ID: stability.stable-image-ultra-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-image-ultra-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-outpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-outpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Outpaint; Model ID: stability.stable-outpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-outpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "apac.stability.stable-style-transfer-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "apac.stability.stable-style-transfer-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Transfer; Model ID: stability.stable-style-transfer-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "apac.stability.stable-style-transfer-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
     "apac.twelvelabs.marengo-embed-2-7-v1-0": {
       "announced_on": "2026-05-29",
       "model": "apac.twelvelabs.marengo-embed-2-7-v1:0",
@@ -1709,6 +1933,230 @@
       "title": "au.qwen.qwen3-coder-480b-a35b-v1:0 stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
     },
+    "au.stability.sd3-5-large-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.sd3-5-large-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Diffusion 3.5 Large; Model ID: stability.sd3-5-large-v1:0; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.sd3-5-large-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-conservative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-conservative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Conservative Upscale; Model ID: stability.stable-conservative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-conservative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-creative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-creative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Creative Upscale; Model ID: stability.stable-creative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-creative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-fast-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-fast-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Fast Upscale; Model ID: stability.stable-fast-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-fast-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-image-control-sketch-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-image-control-sketch-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Sketch; Model ID: stability.stable-image-control-sketch-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-image-control-sketch-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-image-control-structure-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-image-control-structure-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Structure; Model ID: stability.stable-image-control-structure-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-image-control-structure-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-image-core-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-image-core-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Core 1.0; Model ID: stability.stable-image-core-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-image-core-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-image-erase-object-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-image-erase-object-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Erase Object; Model ID: stability.stable-image-erase-object-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-image-erase-object-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-image-inpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-image-inpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Inpaint; Model ID: stability.stable-image-inpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-image-inpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-image-remove-background-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-image-remove-background-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Remove Background; Model ID: stability.stable-image-remove-background-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-image-remove-background-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-image-search-recolor-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-image-search-recolor-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Recolor; Model ID: stability.stable-image-search-recolor-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-image-search-recolor-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-image-search-replace-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-image-search-replace-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Replace; Model ID: stability.stable-image-search-replace-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-image-search-replace-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-image-style-guide-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-image-style-guide-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Guide; Model ID: stability.stable-image-style-guide-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-image-style-guide-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-image-ultra-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-image-ultra-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Ultra 1.0; Model ID: stability.stable-image-ultra-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-image-ultra-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-outpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-outpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Outpaint; Model ID: stability.stable-outpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-outpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "au.stability.stable-style-transfer-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "au.stability.stable-style-transfer-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Transfer; Model ID: stability.stable-style-transfer-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "au.stability.stable-style-transfer-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
     "au.twelvelabs.marengo-embed-2-7-v1-0": {
       "announced_on": "2026-05-29",
       "model": "au.twelvelabs.marengo-embed-2-7-v1:0",
@@ -2506,6 +2954,230 @@
       },
       "title": "ca.qwen.qwen3-coder-480b-a35b-v1:0 stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
+    },
+    "ca.stability.sd3-5-large-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.sd3-5-large-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Diffusion 3.5 Large; Model ID: stability.sd3-5-large-v1:0; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.sd3-5-large-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-conservative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-conservative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Conservative Upscale; Model ID: stability.stable-conservative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-conservative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-creative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-creative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Creative Upscale; Model ID: stability.stable-creative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-creative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-fast-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-fast-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Fast Upscale; Model ID: stability.stable-fast-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-fast-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-image-control-sketch-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-image-control-sketch-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Sketch; Model ID: stability.stable-image-control-sketch-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-image-control-sketch-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-image-control-structure-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-image-control-structure-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Structure; Model ID: stability.stable-image-control-structure-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-image-control-structure-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-image-core-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-image-core-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Core 1.0; Model ID: stability.stable-image-core-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-image-core-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-image-erase-object-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-image-erase-object-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Erase Object; Model ID: stability.stable-image-erase-object-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-image-erase-object-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-image-inpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-image-inpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Inpaint; Model ID: stability.stable-image-inpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-image-inpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-image-remove-background-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-image-remove-background-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Remove Background; Model ID: stability.stable-image-remove-background-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-image-remove-background-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-image-search-recolor-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-image-search-recolor-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Recolor; Model ID: stability.stable-image-search-recolor-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-image-search-recolor-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-image-search-replace-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-image-search-replace-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Replace; Model ID: stability.stable-image-search-replace-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-image-search-replace-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-image-style-guide-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-image-style-guide-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Guide; Model ID: stability.stable-image-style-guide-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-image-style-guide-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-image-ultra-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-image-ultra-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Ultra 1.0; Model ID: stability.stable-image-ultra-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-image-ultra-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-outpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-outpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Outpaint; Model ID: stability.stable-outpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-outpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "ca.stability.stable-style-transfer-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "ca.stability.stable-style-transfer-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Transfer; Model ID: stability.stable-style-transfer-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "ca.stability.stable-style-transfer-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
     },
     "ca.twelvelabs.marengo-embed-2-7-v1-0": {
       "announced_on": "2026-05-29",
@@ -3375,6 +4047,230 @@
       "title": "eu.qwen.qwen3-coder-480b-a35b-v1:0 stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
     },
+    "eu.stability.sd3-5-large-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.sd3-5-large-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Diffusion 3.5 Large; Model ID: stability.sd3-5-large-v1:0; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.sd3-5-large-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-conservative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-conservative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Conservative Upscale; Model ID: stability.stable-conservative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-conservative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-creative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-creative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Creative Upscale; Model ID: stability.stable-creative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-creative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-fast-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-fast-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Fast Upscale; Model ID: stability.stable-fast-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-fast-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-image-control-sketch-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-image-control-sketch-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Sketch; Model ID: stability.stable-image-control-sketch-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-image-control-sketch-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-image-control-structure-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-image-control-structure-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Structure; Model ID: stability.stable-image-control-structure-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-image-control-structure-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-image-core-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-image-core-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Core 1.0; Model ID: stability.stable-image-core-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-image-core-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-image-erase-object-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-image-erase-object-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Erase Object; Model ID: stability.stable-image-erase-object-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-image-erase-object-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-image-inpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-image-inpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Inpaint; Model ID: stability.stable-image-inpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-image-inpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-image-remove-background-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-image-remove-background-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Remove Background; Model ID: stability.stable-image-remove-background-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-image-remove-background-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-image-search-recolor-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-image-search-recolor-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Recolor; Model ID: stability.stable-image-search-recolor-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-image-search-recolor-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-image-search-replace-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-image-search-replace-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Replace; Model ID: stability.stable-image-search-replace-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-image-search-replace-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-image-style-guide-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-image-style-guide-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Guide; Model ID: stability.stable-image-style-guide-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-image-style-guide-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-image-ultra-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-image-ultra-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Ultra 1.0; Model ID: stability.stable-image-ultra-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-image-ultra-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-outpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-outpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Outpaint; Model ID: stability.stable-outpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-outpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "eu.stability.stable-style-transfer-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "eu.stability.stable-style-transfer-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Transfer; Model ID: stability.stable-style-transfer-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "eu.stability.stable-style-transfer-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
     "eu.twelvelabs.marengo-embed-2-7-v1-0": {
       "announced_on": "2026-05-29",
       "model": "eu.twelvelabs.marengo-embed-2-7-v1:0",
@@ -4172,6 +5068,230 @@
       },
       "title": "global.qwen.qwen3-coder-480b-a35b-v1:0 stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
+    },
+    "global.stability.sd3-5-large-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.sd3-5-large-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Diffusion 3.5 Large; Model ID: stability.sd3-5-large-v1:0; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.sd3-5-large-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-conservative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-conservative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Conservative Upscale; Model ID: stability.stable-conservative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-conservative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-creative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-creative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Creative Upscale; Model ID: stability.stable-creative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-creative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-fast-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-fast-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Fast Upscale; Model ID: stability.stable-fast-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-fast-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-image-control-sketch-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-image-control-sketch-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Sketch; Model ID: stability.stable-image-control-sketch-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-image-control-sketch-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-image-control-structure-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-image-control-structure-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Structure; Model ID: stability.stable-image-control-structure-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-image-control-structure-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-image-core-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-image-core-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Core 1.0; Model ID: stability.stable-image-core-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-image-core-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-image-erase-object-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-image-erase-object-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Erase Object; Model ID: stability.stable-image-erase-object-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-image-erase-object-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-image-inpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-image-inpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Inpaint; Model ID: stability.stable-image-inpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-image-inpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-image-remove-background-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-image-remove-background-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Remove Background; Model ID: stability.stable-image-remove-background-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-image-remove-background-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-image-search-recolor-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-image-search-recolor-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Recolor; Model ID: stability.stable-image-search-recolor-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-image-search-recolor-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-image-search-replace-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-image-search-replace-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Replace; Model ID: stability.stable-image-search-replace-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-image-search-replace-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-image-style-guide-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-image-style-guide-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Guide; Model ID: stability.stable-image-style-guide-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-image-style-guide-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-image-ultra-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-image-ultra-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Ultra 1.0; Model ID: stability.stable-image-ultra-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-image-ultra-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-outpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-outpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Outpaint; Model ID: stability.stable-outpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-outpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "global.stability.stable-style-transfer-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "global.stability.stable-style-transfer-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Transfer; Model ID: stability.stable-style-transfer-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "global.stability.stable-style-transfer-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
     },
     "global.twelvelabs.marengo-embed-2-7-v1-0": {
       "announced_on": "2026-05-29",
@@ -5013,6 +6133,230 @@
       "title": "jp.qwen.qwen3-coder-480b-a35b-v1:0 stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
     },
+    "jp.stability.sd3-5-large-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.sd3-5-large-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Diffusion 3.5 Large; Model ID: stability.sd3-5-large-v1:0; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.sd3-5-large-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-conservative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-conservative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Conservative Upscale; Model ID: stability.stable-conservative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-conservative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-creative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-creative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Creative Upscale; Model ID: stability.stable-creative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-creative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-fast-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-fast-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Fast Upscale; Model ID: stability.stable-fast-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-fast-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-image-control-sketch-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-image-control-sketch-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Sketch; Model ID: stability.stable-image-control-sketch-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-image-control-sketch-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-image-control-structure-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-image-control-structure-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Structure; Model ID: stability.stable-image-control-structure-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-image-control-structure-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-image-core-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-image-core-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Core 1.0; Model ID: stability.stable-image-core-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-image-core-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-image-erase-object-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-image-erase-object-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Erase Object; Model ID: stability.stable-image-erase-object-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-image-erase-object-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-image-inpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-image-inpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Inpaint; Model ID: stability.stable-image-inpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-image-inpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-image-remove-background-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-image-remove-background-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Remove Background; Model ID: stability.stable-image-remove-background-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-image-remove-background-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-image-search-recolor-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-image-search-recolor-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Recolor; Model ID: stability.stable-image-search-recolor-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-image-search-recolor-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-image-search-replace-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-image-search-replace-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Replace; Model ID: stability.stable-image-search-replace-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-image-search-replace-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-image-style-guide-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-image-style-guide-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Guide; Model ID: stability.stable-image-style-guide-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-image-style-guide-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-image-ultra-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-image-ultra-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Ultra 1.0; Model ID: stability.stable-image-ultra-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-image-ultra-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-outpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-outpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Outpaint; Model ID: stability.stable-outpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-outpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "jp.stability.stable-style-transfer-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "jp.stability.stable-style-transfer-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Transfer; Model ID: stability.stable-style-transfer-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "jp.stability.stable-style-transfer-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
     "jp.twelvelabs.marengo-embed-2-7-v1-0": {
       "announced_on": "2026-05-29",
       "model": "jp.twelvelabs.marengo-embed-2-7-v1:0",
@@ -5488,6 +6832,230 @@
       },
       "title": "qwen.qwen3-coder-480b-a35b-v1:0 stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
+    },
+    "stability.sd3-5-large-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.sd3-5-large-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Diffusion 3.5 Large; Model ID: stability.sd3-5-large-v1:0; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.sd3-5-large-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-conservative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-conservative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Conservative Upscale; Model ID: stability.stable-conservative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-conservative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-creative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-creative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Creative Upscale; Model ID: stability.stable-creative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-creative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-fast-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-fast-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Fast Upscale; Model ID: stability.stable-fast-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-fast-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-image-control-sketch-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-image-control-sketch-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Sketch; Model ID: stability.stable-image-control-sketch-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-image-control-sketch-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-image-control-structure-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-image-control-structure-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Structure; Model ID: stability.stable-image-control-structure-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-image-control-structure-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-image-core-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-image-core-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Core 1.0; Model ID: stability.stable-image-core-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-image-core-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-image-erase-object-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-image-erase-object-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Erase Object; Model ID: stability.stable-image-erase-object-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-image-erase-object-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-image-inpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-image-inpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Inpaint; Model ID: stability.stable-image-inpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-image-inpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-image-remove-background-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-image-remove-background-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Remove Background; Model ID: stability.stable-image-remove-background-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-image-remove-background-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-image-search-recolor-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-image-search-recolor-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Recolor; Model ID: stability.stable-image-search-recolor-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-image-search-recolor-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-image-search-replace-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-image-search-replace-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Replace; Model ID: stability.stable-image-search-replace-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-image-search-replace-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-image-style-guide-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-image-style-guide-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Guide; Model ID: stability.stable-image-style-guide-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-image-style-guide-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-image-ultra-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-image-ultra-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Ultra 1.0; Model ID: stability.stable-image-ultra-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-image-ultra-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-outpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-outpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Outpaint; Model ID: stability.stable-outpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-outpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "stability.stable-style-transfer-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "stability.stable-style-transfer-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Transfer; Model ID: stability.stable-style-transfer-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "stability.stable-style-transfer-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
     },
     "twelvelabs.marengo-embed-2-7-v1-0": {
       "announced_on": "2026-05-29",
@@ -6230,6 +7798,230 @@
       },
       "title": "us-gov.qwen.qwen3-coder-480b-a35b-v1:0 stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
+    },
+    "us-gov.stability.sd3-5-large-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.sd3-5-large-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Diffusion 3.5 Large; Model ID: stability.sd3-5-large-v1:0; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.sd3-5-large-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-conservative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-conservative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Conservative Upscale; Model ID: stability.stable-conservative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-conservative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-creative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-creative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Creative Upscale; Model ID: stability.stable-creative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-creative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-fast-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-fast-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Fast Upscale; Model ID: stability.stable-fast-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-fast-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-image-control-sketch-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-control-sketch-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Sketch; Model ID: stability.stable-image-control-sketch-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-control-sketch-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-image-control-structure-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-control-structure-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Structure; Model ID: stability.stable-image-control-structure-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-control-structure-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-image-core-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-core-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Core 1.0; Model ID: stability.stable-image-core-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-core-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-image-erase-object-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-erase-object-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Erase Object; Model ID: stability.stable-image-erase-object-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-erase-object-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-image-inpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-inpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Inpaint; Model ID: stability.stable-image-inpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-inpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-image-remove-background-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-remove-background-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Remove Background; Model ID: stability.stable-image-remove-background-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-remove-background-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-image-search-recolor-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-search-recolor-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Recolor; Model ID: stability.stable-image-search-recolor-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-search-recolor-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-image-search-replace-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-search-replace-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Replace; Model ID: stability.stable-image-search-replace-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-search-replace-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-image-style-guide-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-style-guide-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Guide; Model ID: stability.stable-image-style-guide-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-style-guide-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-image-ultra-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-ultra-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Ultra 1.0; Model ID: stability.stable-image-ultra-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-ultra-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-outpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-outpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Outpaint; Model ID: stability.stable-outpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-outpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us-gov.stability.stable-style-transfer-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-style-transfer-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Transfer; Model ID: stability.stable-style-transfer-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-style-transfer-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
     },
     "us-gov.twelvelabs.marengo-embed-2-7-v1-0": {
       "announced_on": "2026-05-29",
@@ -7028,6 +8820,230 @@
       },
       "title": "us.qwen.qwen3-coder-480b-a35b-v1:0 stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
+    },
+    "us.stability.sd3-5-large-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.sd3-5-large-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Diffusion 3.5 Large; Model ID: stability.sd3-5-large-v1:0; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.sd3-5-large-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-conservative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-conservative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Conservative Upscale; Model ID: stability.stable-conservative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-conservative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-creative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-creative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Creative Upscale; Model ID: stability.stable-creative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-creative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-fast-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-fast-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Fast Upscale; Model ID: stability.stable-fast-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-fast-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-image-control-sketch-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-image-control-sketch-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Sketch; Model ID: stability.stable-image-control-sketch-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-image-control-sketch-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-image-control-structure-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-image-control-structure-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Structure; Model ID: stability.stable-image-control-structure-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-image-control-structure-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-image-core-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-image-core-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Core 1.0; Model ID: stability.stable-image-core-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-image-core-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-image-erase-object-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-image-erase-object-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Erase Object; Model ID: stability.stable-image-erase-object-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-image-erase-object-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-image-inpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-image-inpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Inpaint; Model ID: stability.stable-image-inpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-image-inpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-image-remove-background-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-image-remove-background-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Remove Background; Model ID: stability.stable-image-remove-background-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-image-remove-background-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-image-search-recolor-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-image-search-recolor-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Recolor; Model ID: stability.stable-image-search-recolor-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-image-search-recolor-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-image-search-replace-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-image-search-replace-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Replace; Model ID: stability.stable-image-search-replace-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-image-search-replace-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-image-style-guide-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-image-style-guide-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Guide; Model ID: stability.stable-image-style-guide-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-image-style-guide-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-image-ultra-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-image-ultra-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Ultra 1.0; Model ID: stability.stable-image-ultra-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-image-ultra-v1:1 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-outpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-outpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Outpaint; Model ID: stability.stable-outpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-outpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
+    },
+    "us.stability.stable-style-transfer-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us.stability.stable-style-transfer-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T10:12:37.002Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Transfer; Model ID: stability.stable-style-transfer-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us.stability.stable-style-transfer-v1:0 stops working",
+      "updated_at": "2026-12-12T10:12:37.002Z"
     },
     "us.twelvelabs.marengo-embed-2-7-v1-0": {
       "announced_on": "2026-05-29",

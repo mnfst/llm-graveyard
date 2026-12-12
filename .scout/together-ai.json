@@ -738,40 +738,40 @@
       "model": "deepseek-ai/deepseek-v4-flash-0731",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2026-10-22; Model: deepseek-ai/DeepSeek-V4-Flash-0731; Supported by on-demand dedicated endpoints: Yes",
+      "quote": "Removal date: 2026-10-22; Model: deepseek-ai/DeepSeek-V4-Flash-0731; Supported by on-demand dedicated endpoints: No",
       "shutdown_on": "2026-10-22",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
       "title": "deepseek-ai/deepseek-v4-flash-0731 stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "updated_at": "2026-12-12T09:15:33.941Z"
     },
     "deepseek-ai/deepseek-v4-pro": {
       "model": "deepseek-ai/deepseek-v4-pro",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2026-08-27; Model: deepseek-ai/DeepSeek-V4-Pro; Supported by on-demand dedicated endpoints: Yes",
+      "quote": "Removal date: 2026-08-27; Model: deepseek-ai/DeepSeek-V4-Pro; Supported by on-demand dedicated endpoints: No",
       "shutdown_on": "2026-08-27",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
       "title": "deepseek-ai/deepseek-v4-pro stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "updated_at": "2026-12-12T09:15:33.941Z"
     },
     "deepseek-ai/deepseek-v4-pro-0813": {
       "model": "deepseek-ai/deepseek-v4-pro-0813",
       "outcome": "fails",
       "published_at": "2026-11-26T20:51:11.992Z",
-      "quote": "Removal date: 2026-12-09; Model: deepseek-ai/DeepSeek-V4-Pro-0813; Supported by on-demand dedicated endpoints: Yes",
+      "quote": "Removal date: 2026-12-09; Model: deepseek-ai/DeepSeek-V4-Pro-0813; Supported by on-demand dedicated endpoints: No",
       "shutdown_on": "2026-12-09",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
       "title": "deepseek-ai/deepseek-v4-pro-0813 stops working",
-      "updated_at": "2026-12-10T07:45:23.446Z"
+      "updated_at": "2026-12-12T09:15:33.941Z"
     },
     "deepseek-r1": {
       "migration_guide": "Update your requests to use DeepSeek-R1-0528, as recommended by Together AI.",
@@ -2512,14 +2512,14 @@
       "model": "moonshotai/kimi-k2.7-code",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2026-08-27; Model: moonshotai/Kimi-K2.7-Code; Supported by on-demand dedicated endpoints: Yes",
+      "quote": "Removal date: 2026-08-27; Model: moonshotai/Kimi-K2.7-Code; Supported by on-demand dedicated endpoints: No",
       "shutdown_on": "2026-08-27",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
       "title": "moonshotai/kimi-k2.7-code stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "updated_at": "2026-12-12T09:15:33.941Z"
     },
     "nexusflow/nexusraven-v2-13b": {
       "model": "nexusflow/nexusraven-v2-13b",

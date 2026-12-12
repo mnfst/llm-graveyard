@@ -1,0 +1,14 @@
+model: stability.stable-image-control-sketch-v1:0
+title: stability.stable-image-control-sketch-v1:0 stops working
+outcome: fails
+announced_on: 2026-11-09
+shutdown_on: 2027-05-09
+quote: >-
+  Model provider: Stability AI; Model name: Stable Image Control Sketch; Model ID:
+  stability.stable-image-control-sketch-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date:
+  November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced
+source:
+  kind: model_deprecations
+  url: https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html
+published_at: 2026-12-12T10:12:37.002Z
+updated_at: 2026-12-12T10:12:37.002Z

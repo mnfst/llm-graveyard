@@ -1,0 +1,19 @@
+model: inclusionai/lingsante-3.1-air-vl
+title: inclusionai/lingsante-3.1-air-vl stops working
+outcome: fails
+shutdown_on: 2027-01-10
+replacement: "DeepInfra stops serving it: move to another model it lists."
+summary: >-
+  DeepInfra will retire the model inclusionai/lingsante-3.1-air-vl on January 10, 2027. Starting on
+  that date, any API requests directed to model inclusionai/lingsante-3.1-air-vl will fail.
+  Developers using this model must update their integrations before the retirement date to avoid
+  service disruptions.
+migration_guide: >-
+  DeepInfra will stop serving inclusionai/lingsante-3.1-air-vl. Move your requests to another model
+  listed by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-12T09:15:13.586Z
+updated_at: 2026-12-12T10:12:27.192Z

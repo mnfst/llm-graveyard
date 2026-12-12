@@ -2,14 +2,12 @@ model: o1-preview
 title: o1-preview stops working
 outcome: fails
 shutdown_on: 2025-07-28
-replacement: Move to gpt-6.2-sol. o3, named first, stops working on 2026-12-11.
+replacement: Move to gpt-6.2-sol. o3, named first, stopped working on 2026-12-11.
 summary: >-
-  Calls to model o1-preview fail since July 28, 2025. OpenAI retired this model on that date, and
-  any requests sent to it now return an error. This shutdown affects all integrations relying on the
-  o1-preview identifier.
-migration_guide: >-
-  Move to gpt-6.2-sol. While o3 was listed as the initial replacement, it stops working on December
-  11, 2026.
+  OpenAI retired model o1-preview on July 28, 2025. All API calls specifying model o1-preview fail
+  since that date, as the provider discontinued the model rather than redirecting requests to a
+  newer alternative. Applications that still call model o1-preview receive errors.
+migration_guide: Move to gpt-6.2-sol. The initially listed replacement, o3, stopped working on December 11, 2026.
 text_by: writer
 quote: >-
   Shutdown date: Jul 28, 2025; Affected model or feature: o1-preview; Listed replacement: o3; Notice
@@ -18,4 +16,4 @@ source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-12-01T06:25:48.463Z
+updated_at: 2026-12-12T17:12:24.172Z
