@@ -1,0 +1,8 @@
+model: kimi-k2.7-code-highspeed
+title: kimi-k2.7-code-highspeed is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#tencent-tokenhub
+published_at: 2026-12-12T05:15:37.043Z
+updated_at: 2026-12-12T05:15:37.043Z

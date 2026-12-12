@@ -683,6 +683,17 @@
       "title": "ring-2.6-1t-free is deprecated",
       "updated_at": "2026-10-19T18:50:22.396Z"
     },
+    "seaglass-alpha-free": {
+      "model": "seaglass-alpha-free",
+      "outcome": "fails",
+      "published_at": "2026-12-12T11:12:47.734Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "seaglass-alpha-free is deprecated",
+      "updated_at": "2026-12-12T11:12:47.734Z"
+    },
     "space-bunny-free": {
       "model": "space-bunny-free",
       "outcome": "fails",

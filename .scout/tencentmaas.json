@@ -23,6 +23,39 @@
       "title": "hy4-preview is deprecated",
       "updated_at": "2026-11-30T20:29:08.465Z"
     },
+    "kimi-k2.6": {
+      "model": "kimi-k2.6",
+      "outcome": "fails",
+      "published_at": "2026-12-12T05:15:37.043Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#tencent-tokenhub"
+      },
+      "title": "kimi-k2.6 is deprecated",
+      "updated_at": "2026-12-12T05:15:37.043Z"
+    },
+    "kimi-k2.7-code": {
+      "model": "kimi-k2.7-code",
+      "outcome": "fails",
+      "published_at": "2026-12-12T05:15:37.043Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#tencent-tokenhub"
+      },
+      "title": "kimi-k2.7-code is deprecated",
+      "updated_at": "2026-12-12T05:15:37.043Z"
+    },
+    "kimi-k2.7-code-highspeed": {
+      "model": "kimi-k2.7-code-highspeed",
+      "outcome": "fails",
+      "published_at": "2026-12-12T05:15:37.043Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#tencent-tokenhub"
+      },
+      "title": "kimi-k2.7-code-highspeed is deprecated",
+      "updated_at": "2026-12-12T05:15:37.043Z"
+    },
     "step-5-preview": {
       "model": "step-5-preview",
       "outcome": "fails",

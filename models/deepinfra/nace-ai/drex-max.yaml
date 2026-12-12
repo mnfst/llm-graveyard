@@ -1,0 +1,17 @@
+model: nace-ai/drex-max
+title: nace-ai/drex-max stops working
+outcome: fails
+shutdown_on: 2026-12-19
+replacement: Move to nace-ai/drex-max-v2, recommended by DeepInfra.
+summary: >-
+  On December 19, 2026, DeepInfra will retire model nace-ai/drex-max. All requests directed to model
+  nace-ai/drex-max will fail after that day. Workloads depending on model nace-ai/drex-max must
+  transition before December 19, 2026, because the provider will no longer serve responses for this
+  model.
+migration_guide: Move to nace-ai/drex-max-v2, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-12T09:15:13.586Z
+updated_at: 2026-12-12T11:12:16.105Z

@@ -1,0 +1,8 @@
+model: seaglass-alpha-free
+title: seaglass-alpha-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-12-12T11:12:47.734Z
+updated_at: 2026-12-12T11:12:47.734Z

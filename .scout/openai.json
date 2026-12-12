@@ -650,21 +650,21 @@
       "updated_at": "2026-11-13T19:12:28.570Z"
     },
     "gpt-4-0125-preview": {
-      "migration_guide": "Move to gpt-5, or to gpt-4.1 for latency-sensitive tasks that do not require reasoning. Note that gpt-5 stops working on December 11, 2026, and gpt-4.1 stops working on January 14, 2027.",
+      "migration_guide": "Switch to gpt-4.1 for latency-sensitive tasks that do not require reasoning before it stops working on January 14, 2027. The alternative replacement gpt-5 is no longer available, having stopped working on December 11, 2026.",
       "model": "gpt-4-0125-preview",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
       "quote": "Shutdown date: Mar 26, 2026; Affected model or feature: gpt-4-0125-preview (including gpt-4-turbo-preview and gpt-4-turbo-preview-completions , which point to this snapshot); Listed replacement: gpt-5 , or gpt-4.1 for latency-sensitive tasks that don’t require reasoning; Notice date: Sep 26, 2025",
-      "replacement": "Move to latency-sensitive. gpt-5, also named, stops working on 2026-12-11. gpt-4.1, also named, stops working on 2027-01-14.",
+      "replacement": "Move to latency-sensitive. gpt-5, also named, stopped working on 2026-12-11. gpt-4.1, also named, stops working on 2027-01-14.",
       "shutdown_on": "2026-03-26",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "Calls to model gpt-4-0125-preview fail since March 26, 2026. This retirement also includes gpt-4-turbo-preview and gpt-4-turbo-preview-completions, which point to this snapshot. Requests using these identifiers are no longer served.",
+      "summary": "On March 26, 2026, the model gpt-4-0125-preview was shut down and retired from the API. Calls specifying model gpt-4-0125-preview, as well as aliases pointing to this snapshot such as gpt-4-turbo-preview and gpt-4-turbo-preview-completions, fail since that date. Requests using these identifiers no longer succeed.",
       "text_by": "writer",
       "title": "gpt-4-0125-preview stops working",
-      "updated_at": "2026-11-13T21:11:51.844Z"
+      "updated_at": "2026-12-12T16:12:27.988Z"
     },
     "gpt-4-0314": {
       "migration_guide": "Move to gpt-6-luna. The listed replacement gpt-4o stops working on January 14, 2027.",
@@ -871,38 +871,35 @@
       "updated_at": "2026-11-20T19:48:38.256Z"
     },
     "gpt-4-turbo-preview": {
-      "migration_guide": "Move to latency-sensitive. Listed replacements include gpt-5, which stops working on 2026-12-11, and gpt-4.1, which stops working on 2027-01-14.",
+      "migration_guide": "Migrate to gpt-4.1, which stops working on January 14, 2027, for latency-sensitive workloads. The other listed replacement, gpt-5, stopped working on December 11, 2026.",
       "model": "gpt-4-turbo-preview",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
       "quote": "Shutdown date: Mar 26, 2026; Affected model or feature: gpt-4-0125-preview (including gpt-4-turbo-preview and gpt-4-turbo-preview-completions , which point to this snapshot); Listed replacement: gpt-5 , or gpt-4.1 for latency-sensitive tasks that don’t require reasoning; Notice date: Sep 26, 2025",
-      "replacement": "Move to latency-sensitive. gpt-5, also named, stops working on 2026-12-11. gpt-4.1, also named, stops working on 2027-01-14.",
+      "replacement": "Move to latency-sensitive. gpt-5, also named, stopped working on 2026-12-11. gpt-4.1, also named, stops working on 2027-01-14.",
       "shutdown_on": "2026-03-26",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On March 26, 2026, the model gpt-4-turbo-preview was retired. Calls specifying model gpt-4-turbo-preview fail since that date.",
+      "summary": "OpenAI retired model gpt-4-turbo-preview on March 26, 2026. Calls to model gpt-4-turbo-preview fail since that date. The shutdown applies to gpt-4-0125-preview, including gpt-4-turbo-preview and gpt-4-turbo-preview-completions, which pointed to this snapshot. The provider no longer processes requests made using this model identifier.",
       "text_by": "writer",
       "title": "gpt-4-turbo-preview stops working",
-      "updated_at": "2026-11-13T21:11:50.235Z"
+      "updated_at": "2026-12-12T16:12:14.401Z"
     },
     "gpt-4-turbo-preview-completions": {
-      "migration_guide": "Move to latency-sensitive. Listed replacements are gpt-5, which stops working on December 11, 2026, or gpt-4.1, which stops working on January 14, 2027.",
       "model": "gpt-4-turbo-preview-completions",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
       "quote": "Shutdown date: Mar 26, 2026; Affected model or feature: gpt-4-0125-preview (including gpt-4-turbo-preview and gpt-4-turbo-preview-completions , which point to this snapshot); Listed replacement: gpt-5 , or gpt-4.1 for latency-sensitive tasks that don’t require reasoning; Notice date: Sep 26, 2025",
-      "replacement": "Move to latency-sensitive. gpt-5, also named, stops working on 2026-12-11. gpt-4.1, also named, stops working on 2027-01-14.",
+      "replacement": "Move to latency-sensitive. gpt-5, also named, stopped working on 2026-12-11. gpt-4.1, also named, stops working on 2027-01-14.",
       "shutdown_on": "2026-03-26",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On March 26, 2026, the model gpt-4-turbo-preview-completions was retired. Calls specifying model gpt-4-turbo-preview-completions fail since that day. This shutdown affects requests pointing to the gpt-4-0125-preview snapshot.",
-      "text_by": "writer",
       "title": "gpt-4-turbo-preview-completions stops working",
-      "updated_at": "2026-11-13T21:11:50.563Z"
+      "updated_at": "2026-12-12T15:13:02.749Z"
     },
     "gpt-4-vision-preview": {
       "migration_guide": "Move to gpt-6-luna. Note that gpt-4o, named first as a listed replacement, stops working on January 14, 2027.",
@@ -2344,21 +2341,21 @@
       "updated_at": "2026-11-27T22:41:24.921Z"
     },
     "o1-preview": {
-      "migration_guide": "Move to gpt-6.2-sol. While o3 was listed as the initial replacement, it stops working on December 11, 2026.",
+      "migration_guide": "Move to gpt-6.2-sol. The initially listed replacement, o3, stopped working on December 11, 2026.",
       "model": "o1-preview",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
       "quote": "Shutdown date: Jul 28, 2025; Affected model or feature: o1-preview; Listed replacement: o3; Notice date: Apr 28, 2025",
-      "replacement": "Move to gpt-6.2-sol. o3, named first, stops working on 2026-12-11.",
+      "replacement": "Move to gpt-6.2-sol. o3, named first, stopped working on 2026-12-11.",
       "shutdown_on": "2025-07-28",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "Calls to model o1-preview fail since July 28, 2025. OpenAI retired this model on that date, and any requests sent to it now return an error. This shutdown affects all integrations relying on the o1-preview identifier.",
+      "summary": "OpenAI retired model o1-preview on July 28, 2025. All API calls specifying model o1-preview fail since that date, as the provider discontinued the model rather than redirecting requests to a newer alternative. Applications that still call model o1-preview receive errors.",
       "text_by": "writer",
       "title": "o1-preview stops working",
-      "updated_at": "2026-12-01T06:25:48.463Z"
+      "updated_at": "2026-12-12T17:12:24.172Z"
     },
     "o1-pro": {
       "migration_guide": "Move to gpt-5.6-sol (reasoning.mode: pro), which is recommended by OpenAI.",

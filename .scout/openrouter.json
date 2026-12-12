@@ -321,6 +321,38 @@
       "title": "inclusionai/ling-3.0-flash-vl-20260910 stops working",
       "updated_at": "2026-12-08T12:04:00.594Z"
     },
+    "inclusionai/lingsante-3.1-air-vl": {
+      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "model": "inclusionai/lingsante-3.1-air-vl",
+      "outcome": "fails",
+      "published_at": "2026-12-12T13:13:36.249Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-10",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 10, 2027, OpenRouter will retire the inclusionai/lingsante-3.1-air-vl model. Calls targeting model inclusionai/lingsante-3.1-air-vl will fail after that day. Any applications sending requests to this model identifier will need to be updated before the cutoff.",
+      "text_by": "writer",
+      "title": "inclusionai/lingsante-3.1-air-vl stops working",
+      "updated_at": "2026-12-12T14:12:09.586Z"
+    },
+    "inclusionai/lingsante-3.1-air-vl-20261126": {
+      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "model": "inclusionai/lingsante-3.1-air-vl-20261126",
+      "outcome": "fails",
+      "published_at": "2026-12-12T13:13:36.249Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-10",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 10, 2027, OpenRouter will retire the model inclusionai/lingsante-3.1-air-vl-20261126. Any API requests targeting model inclusionai/lingsante-3.1-air-vl-20261126 will fail after that date. Workflows using this model must adjust their integration before the retirement day.",
+      "text_by": "writer",
+      "title": "inclusionai/lingsante-3.1-air-vl-20261126 stops working",
+      "updated_at": "2026-12-12T14:12:11.258Z"
+    },
     "liquid/lfm-2.5-2.6b": {
       "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
       "model": "liquid/lfm-2.5-2.6b",

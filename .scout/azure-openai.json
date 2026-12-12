@@ -23,17 +23,6 @@
       "title": "claude-opus-4-5 is deprecated",
       "updated_at": "2026-12-08T09:04:43.081Z"
     },
-    "claude-sonnet-4-5": {
-      "model": "claude-sonnet-4-5",
-      "outcome": "fails",
-      "published_at": "2026-11-25T22:49:13.730Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#azure"
-      },
-      "title": "claude-sonnet-4-5 is deprecated",
-      "updated_at": "2026-11-25T22:49:13.730Z"
-    },
     "codestral-2501": {
       "model": "codestral-2501",
       "outcome": "fails",
@@ -208,28 +197,6 @@
       },
       "title": "gpt-4o-mini stops working",
       "updated_at": "2026-11-04T05:15:38.033Z"
-    },
-    "ministral-3b": {
-      "model": "ministral-3b",
-      "outcome": "fails",
-      "published_at": "2026-11-25T22:49:13.730Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#azure"
-      },
-      "title": "ministral-3b is deprecated",
-      "updated_at": "2026-11-25T22:49:13.730Z"
-    },
-    "mistral-medium-2505": {
-      "model": "mistral-medium-2505",
-      "outcome": "fails",
-      "published_at": "2026-11-25T22:49:13.730Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#azure"
-      },
-      "title": "mistral-medium-2505 is deprecated",
-      "updated_at": "2026-11-25T22:49:13.730Z"
     },
     "mistral-small-2503": {
       "model": "mistral-small-2503",

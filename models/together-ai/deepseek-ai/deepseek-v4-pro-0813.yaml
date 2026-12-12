@@ -4,9 +4,9 @@ outcome: fails
 shutdown_on: 2026-12-09
 quote: >-
   Removal date: 2026-12-09; Model: deepseek-ai/DeepSeek-V4-Pro-0813; Supported by on-demand
-  dedicated endpoints: Yes
+  dedicated endpoints: No
 source:
   kind: model_deprecations
   url: https://docs.together.ai/docs/deprecations
 published_at: 2026-11-26T20:51:11.992Z
-updated_at: 2026-12-10T07:45:23.446Z
+updated_at: 2026-12-12T09:15:33.941Z

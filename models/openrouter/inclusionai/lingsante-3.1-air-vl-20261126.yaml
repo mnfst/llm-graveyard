@@ -1,0 +1,16 @@
+model: inclusionai/lingsante-3.1-air-vl-20261126
+title: inclusionai/lingsante-3.1-air-vl-20261126 stops working
+outcome: fails
+shutdown_on: 2027-01-10
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On January 10, 2027, OpenRouter will retire the model inclusionai/lingsante-3.1-air-vl-20261126.
+  Any API requests targeting model inclusionai/lingsante-3.1-air-vl-20261126 will fail after that
+  date. Workflows using this model must adjust their integration before the retirement day.
+migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-12T13:13:36.249Z
+updated_at: 2026-12-12T14:12:11.258Z
