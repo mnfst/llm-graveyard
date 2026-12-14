@@ -1,0 +1,8 @@
+model: muse-spark-1.2-contributor
+title: muse-spark-1.2-contributor is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#meta
+published_at: 2026-12-14T21:15:29.898Z
+updated_at: 2026-12-14T21:15:29.898Z

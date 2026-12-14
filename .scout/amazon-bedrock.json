@@ -6665,6 +6665,39 @@
       "title": "mistral.devstral-2-123b stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
     },
+    "mistral.ministral-3-14b-instruct": {
+      "model": "mistral.ministral-3-14b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-12-14T12:12:32.556Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#amazon-bedrock"
+      },
+      "title": "mistral.ministral-3-14b-instruct is deprecated",
+      "updated_at": "2026-12-14T12:12:32.556Z"
+    },
+    "mistral.ministral-3-3b-instruct": {
+      "model": "mistral.ministral-3-3b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-12-14T12:12:32.556Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#amazon-bedrock"
+      },
+      "title": "mistral.ministral-3-3b-instruct is deprecated",
+      "updated_at": "2026-12-14T12:12:32.556Z"
+    },
+    "mistral.ministral-3-8b-instruct": {
+      "model": "mistral.ministral-3-8b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-12-14T12:12:32.556Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#amazon-bedrock"
+      },
+      "title": "mistral.ministral-3-8b-instruct is deprecated",
+      "updated_at": "2026-12-14T12:12:32.556Z"
+    },
     "mistral.mistral-7b-instruct-v0-2": {
       "announced_on": "2026-09-30",
       "model": "mistral.mistral-7b-instruct-v0:2",
@@ -6748,6 +6781,17 @@
       },
       "title": "moonshotai.kimi-k2-thinking stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
+    },
+    "moonshotai.kimi-k2.5": {
+      "model": "moonshotai.kimi-k2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-14T12:12:32.556Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#amazon-bedrock"
+      },
+      "title": "moonshotai.kimi-k2.5 is deprecated",
+      "updated_at": "2026-12-14T12:12:32.556Z"
     },
     "nvidia.nemotron-nano-12b-v2": {
       "announced_on": "2026-09-30",
@@ -9198,6 +9242,17 @@
       },
       "title": "zai.glm-4.7-flash stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
+    },
+    "zai.glm-5": {
+      "model": "zai.glm-5",
+      "outcome": "fails",
+      "published_at": "2026-12-14T12:12:32.556Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#amazon-bedrock"
+      },
+      "title": "zai.glm-5 is deprecated",
+      "updated_at": "2026-12-14T12:12:32.556Z"
     }
   },
   "provider": {

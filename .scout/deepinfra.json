@@ -834,17 +834,6 @@
       "title": "ibm-granite/granite-4.2-8b stops working",
       "updated_at": "2026-12-03T00:18:36.825Z"
     },
-    "ibm-granite/granite-4.2-8b-2": {
-      "model": "ibm-granite/granite-4.2-8b",
-      "outcome": "fails",
-      "published_at": "2026-11-26T22:51:03.818Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#deepinfra"
-      },
-      "title": "ibm-granite/granite-4.2-8b is deprecated",
-      "updated_at": "2026-11-26T22:51:03.818Z"
-    },
     "inclusionai/ling-3.0-flash": {
       "migration_guide": "Move to inclusionAI/Ling-3.2-flash, which is recommended by DeepInfra.",
       "model": "inclusionai/ling-3.0-flash",
@@ -2876,17 +2865,6 @@
       "title": "sao10k/l3-8b-lunaris-v1-turbo stops working",
       "updated_at": "2026-12-01T01:25:33.909Z"
     },
-    "sao10k/l3-8b-lunaris-v1-turbo-2": {
-      "model": "sao10k/l3-8b-lunaris-v1-turbo",
-      "outcome": "fails",
-      "published_at": "2026-12-01T02:26:23.357Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#deepinfra"
-      },
-      "title": "sao10k/l3-8b-lunaris-v1-turbo is deprecated",
-      "updated_at": "2026-12-01T02:26:23.357Z"
-    },
     "sao10k/l3.1-70b-euryale-v2.2": {
       "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which is recommended by DeepInfra.",
       "model": "sao10k/l3.1-70b-euryale-v2.2",
@@ -2902,17 +2880,6 @@
       "text_by": "writer",
       "title": "sao10k/l3.1-70b-euryale-v2.2 stops working",
       "updated_at": "2026-12-01T01:25:33.686Z"
-    },
-    "sao10k/l3.1-70b-euryale-v2.2-2": {
-      "model": "sao10k/l3.1-70b-euryale-v2.2",
-      "outcome": "fails",
-      "published_at": "2026-12-01T02:26:23.357Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#deepinfra"
-      },
-      "title": "sao10k/l3.1-70b-euryale-v2.2 is deprecated",
-      "updated_at": "2026-12-01T02:26:23.357Z"
     },
     "sao10k/l3.3-70b-euryale-v2.3": {
       "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which is recommended by DeepInfra.",
@@ -3133,13 +3100,13 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire model wan-ai/wan2.6-i2v on December 14, 2026. Calls to this model will fail after that day. The change affects any requests targeting the wan-ai/wan2.6-i2v model ID.",
+      "summary": "DeepInfra retired model wan-ai/wan2.6-i2v on December 14, 2026. All calls sent to model wan-ai/wan2.6-i2v fail since that day. Any application that relies on model wan-ai/wan2.6-i2v via api.deepinfra.com must update its configuration, as unmigrated requests now fail.",
       "text_by": "writer",
       "title": "wan-ai/wan2.6-i2v stops working",
-      "updated_at": "2026-12-08T08:03:42.682Z"
+      "updated_at": "2026-12-14T00:12:16.295Z"
     },
     "wan-ai/wan2.6-image-edit": {
-      "migration_guide": "Move to Qwen/Qwen-Image-3.0-Pro, recommended by DeepInfra.",
+      "migration_guide": "Move to Qwen/Qwen-Image-3.0-Pro, which is recommended by DeepInfra.",
       "model": "wan-ai/wan2.6-image-edit",
       "outcome": "fails",
       "published_at": "2026-12-08T07:04:32.162Z",
@@ -3149,13 +3116,13 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire the model wan-ai/wan2.6-image-edit on December 14, 2026. After that date, calls to model wan-ai/wan2.6-image-edit will fail. Update your requests before the shutdown to prevent service interruptions.",
+      "summary": "DeepInfra retired the model wan-ai/wan2.6-image-edit on December 14, 2026. Calls targeting model wan-ai/wan2.6-image-edit fail since that date.",
       "text_by": "writer",
       "title": "wan-ai/wan2.6-image-edit stops working",
-      "updated_at": "2026-12-08T08:03:43.964Z"
+      "updated_at": "2026-12-14T04:12:07.606Z"
     },
     "wan-ai/wan2.6-t2i": {
-      "migration_guide": "DeepInfra recommends moving to Qwen/Qwen-Image-3.0-Pro.",
+      "migration_guide": "Move to Qwen/Qwen-Image-3.0-Pro, recommended by DeepInfra.",
       "model": "wan-ai/wan2.6-t2i",
       "outcome": "fails",
       "published_at": "2026-12-08T07:04:32.162Z",
@@ -3165,10 +3132,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will shut down model wan-ai/wan2.6-t2i on December 14, 2026. Any requests sent to this model after that day will fail.",
+      "summary": "The model wan-ai/wan2.6-t2i was retired on December 14, 2026. API calls specifying model wan-ai/wan2.6-t2i fail since that day instead of returning responses. Developers making requests to wan-ai/wan2.6-t2i must update their integrations because calls to this identifier no longer succeed.",
       "text_by": "writer",
       "title": "wan-ai/wan2.6-t2i stops working",
-      "updated_at": "2026-12-08T08:03:44.409Z"
+      "updated_at": "2026-12-14T01:12:25.049Z"
     },
     "wan-ai/wan2.6-t2v": {
       "migration_guide": "Move to Wan-AI/Wan3.0-Video, which is recommended by DeepInfra.",
@@ -3181,10 +3148,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire the model wan-ai/wan2.6-t2v on December 14, 2026. After this date, all requests sent to model wan-ai/wan2.6-t2v will fail.",
+      "summary": "DeepInfra retired model wan-ai/wan2.6-t2v on December 14, 2026. Requests targeting this model fail as of this date. Applications relying on this identifier can no longer generate outputs through the endpoint.",
       "text_by": "writer",
       "title": "wan-ai/wan2.6-t2v stops working",
-      "updated_at": "2026-12-08T08:03:42.280Z"
+      "updated_at": "2026-12-14T02:12:07.752Z"
     },
     "wan-ai/wan2.7-r2v": {
       "migration_guide": "Move to Wan-AI/Wan3.0-Video, which is recommended by DeepInfra.",
@@ -3197,10 +3164,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire model wan-ai/wan2.7-r2v on December 14, 2026. Requests targeting this model will fail after that date. Update any workflows relying on this model before the shutdown takes effect.",
+      "summary": "DeepInfra retired model wan-ai/wan2.7-r2v on December 14, 2026. API calls sent to model wan-ai/wan2.7-r2v fail since that date, as the provider no longer serves inference requests for it. Applications currently configured with this model identifier receive errors instead of successful responses.",
       "text_by": "writer",
       "title": "wan-ai/wan2.7-r2v stops working",
-      "updated_at": "2026-12-08T08:03:42.421Z"
+      "updated_at": "2026-12-14T03:12:14.604Z"
     },
     "xiaomimimo/mimo-v2.5": {
       "migration_guide": "Move to XiaomiMiMo/MiMo-V2.6-Flash, which is recommended by DeepInfra.",

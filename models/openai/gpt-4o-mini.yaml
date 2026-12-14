@@ -4,15 +4,16 @@ outcome: fails
 shutdown_on: 2027-01-14
 replacement: Move to gpt-6-luna, recommended by OpenAI.
 summary: >-
-  On January 14, 2027, OpenAI will shut down the gpt-4o-mini model. Requests targeting model
-  gpt-4o-mini will fail after that date.
-migration_guide: Move to gpt-6-luna, which is recommended by OpenAI.
+  OpenAI will retire model gpt-4o-mini on January 14, 2027. All API calls using model gpt-4o-mini
+  will fail after this date. The model is currently deprecated and will reach its scheduled shutdown
+  on that day, after which requests will no longer be served.
+migration_guide: Move to gpt-6-luna, which is the replacement recommended by OpenAI.
 text_by: writer
 quote: >-
-  Shutdown date: Jan 14, 2027; Affected model: GPT-4o mini ( gpt-4o-mini-2024-07-18 ); Status:
+  Shutdown date: Jan 14, 2027; Affected model: gpt-4o-mini , gpt-4o-mini-2024-07-18; Status:
   Deprecated; Recommended replacement: gpt-6-luna; Notice date: Oct 14, 2026
 source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-19T22:50:15.565Z
-updated_at: 2026-11-13T17:13:01.250Z
+updated_at: 2026-12-13T17:13:10.651Z

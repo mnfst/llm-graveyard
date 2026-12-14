@@ -799,7 +799,7 @@
       "updated_at": "2026-11-21T19:48:44.704Z"
     },
     "gemini-live-2.5-flash-native-audio": {
-      "migration_guide": "Move to gemini-3.8-live, recommended by Google.",
+      "migration_guide": "Switch requests to the replacement model gemini-3.8-live, as recommended by Google.",
       "model": "gemini-live-2.5-flash-native-audio",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:17.968Z",
@@ -810,10 +810,10 @@
         "kind": "model_deprecations",
         "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
       },
-      "summary": "On December 13, 2026, the model gemini-live-2.5-flash-native-audio will be retired. Calls targeting this model after that day will fail. Vertex AI will no longer serve requests sent to this model identifier.",
+      "summary": "On December 13, 2026, Vertex AI retired model gemini-live-2.5-flash-native-audio. Any API requests targeting model gemini-live-2.5-flash-native-audio fail since that date instead of being redirected to a newer version. Calls that continue to use this retired model identifier receive a failure from the provider.",
       "text_by": "writer",
       "title": "gemini-live-2.5-flash-native-audio stops working",
-      "updated_at": "2026-11-04T06:15:13.522Z"
+      "updated_at": "2026-12-13T00:12:21.858Z"
     },
     "glm-4.7-maas": {
       "announced_on": "2026-07-21",
