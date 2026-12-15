@@ -1,0 +1,40 @@
+{
+  "logo": "06e67faad36d2394010cb1dbec425b929ee4a790da398f96130042bee7f743e9",
+  "models": {
+    "muse-spark-1.2-contributor": {
+      "model": "muse-spark-1.2-contributor",
+      "outcome": "fails",
+      "published_at": "2026-12-14T21:15:29.898Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#meta"
+      },
+      "title": "muse-spark-1.2-contributor is deprecated",
+      "updated_at": "2026-12-14T21:15:29.898Z"
+    },
+    "muse-spark-1.3-contributor": {
+      "model": "muse-spark-1.3-contributor",
+      "outcome": "fails",
+      "published_at": "2026-12-14T21:15:29.898Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#meta"
+      },
+      "title": "muse-spark-1.3-contributor is deprecated",
+      "updated_at": "2026-12-14T21:15:29.898Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://dev.meta.ai/docs/overview",
+    "host": "api.meta.ai",
+    "name": "api.meta.ai",
+    "site": "https://meta.ai",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#meta"
+      }
+    ]
+  }
+}

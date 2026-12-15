@@ -1,0 +1,24 @@
+{
+  "logo": "b0bf120ba552e1b1199da5e5a35b1dbf716b48e08551322648a11d9da8d70cc8",
+  "models": {},
+  "provider": {
+    "category": "productivity",
+    "host": "dust.tt",
+    "name": "Dust API",
+    "site": "https://dust.tt",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.dust.tt/docs/changelog"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://raw.githubusercontent.com/dust-tt/dust/main/front-api/public/swagger.json"
+      },
+      {
+        "kind": "archive",
+        "url": "https://docs.dust.tt/docs/developer-platform/legacy-dust-apps/what-is-a-dust-app"
+      }
+    ]
+  }
+}

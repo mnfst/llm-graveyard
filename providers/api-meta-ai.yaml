@@ -1,0 +1,8 @@
+name: api.meta.ai
+host: api.meta.ai
+site: https://meta.ai
+category: inference
+changelog_url: https://dev.meta.ai/docs/overview
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#meta

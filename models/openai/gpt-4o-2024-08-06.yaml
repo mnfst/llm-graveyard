@@ -4,15 +4,16 @@ outcome: fails
 shutdown_on: 2027-01-14
 replacement: Move to gpt-6-luna, recommended by OpenAI.
 summary: >-
-  On January 14, 2027, the gpt-4o-2024-08-06 model will be retired. Calls made to model
-  gpt-4o-2024-08-06 after this date will fail.
-migration_guide: Move to gpt-6-luna, which is recommended by OpenAI.
+  OpenAI will retire model gpt-4o-2024-08-06 on January 14, 2027. Starting on that date, any API
+  requests directed to model gpt-4o-2024-08-06 will fail. Integrations using this model must be
+  updated before the cutoff to ensure calls continue to succeed.
+migration_guide: Move to gpt-6-luna, as recommended by OpenAI.
 text_by: writer
 quote: >-
-  Shutdown date: Jan 14, 2027; Affected model: GPT-4o ( gpt-4o-2024-08-06 , gpt-4o-2024-11-20 );
+  Shutdown date: Jan 14, 2027; Affected model: gpt-4o , gpt-4o-2024-08-06 , gpt-4o-2024-11-20;
   Status: Deprecated; Recommended replacement: gpt-6-luna; Notice date: Oct 14, 2026
 source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-19T22:50:15.565Z
-updated_at: 2026-11-13T17:12:57.891Z
+updated_at: 2026-12-13T18:12:15.779Z

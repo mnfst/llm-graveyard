@@ -1,0 +1,8 @@
+model: mistral.ministral-3-8b-instruct
+title: mistral.ministral-3-8b-instruct is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#amazon-bedrock
+published_at: 2026-12-14T12:12:32.556Z
+updated_at: 2026-12-14T12:12:32.556Z

@@ -1,0 +1,16 @@
+model: z-ai/glm-4.7-20251222
+title: z-ai/glm-4.7-20251222 stops working
+outcome: fails
+shutdown_on: 2026-12-31
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  OpenRouter will retire model z-ai/glm-4.7-20251222 on December 31, 2026. All calls using model
+  z-ai/glm-4.7-20251222 will fail after that day. The provider will stop serving the model entirely,
+  so any future requests sent to this identifier will result in failures.
+migration_guide: OpenRouter stops serving this model, so move your requests to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-14T15:12:47.600Z
+updated_at: 2026-12-14T17:12:31.304Z

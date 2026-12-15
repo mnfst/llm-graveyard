@@ -1,0 +1,11 @@
+name: Dust API
+host: dust.tt
+site: https://dust.tt
+category: productivity
+sources:
+  - kind: changelog
+    url: https://docs.dust.tt/docs/changelog
+  - kind: openapi
+    url: https://raw.githubusercontent.com/dust-tt/dust/main/front-api/public/swagger.json
+  - kind: archive
+    url: https://docs.dust.tt/docs/developer-platform/legacy-dust-apps/what-is-a-dust-app

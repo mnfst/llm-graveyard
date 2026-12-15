@@ -2004,6 +2004,18 @@
     "to": "/models/amazon-bedrock/mistral.devstral-2-123b/"
   },
   {
+    "from": "/models/amazon-bedrock-2/mistral.ministral-3-14b-instruct/",
+    "to": "/models/amazon-bedrock/mistral.ministral-3-14b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/mistral.ministral-3-3b-instruct/",
+    "to": "/models/amazon-bedrock/mistral.ministral-3-3b-instruct/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/mistral.ministral-3-8b-instruct/",
+    "to": "/models/amazon-bedrock/mistral.ministral-3-8b-instruct/"
+  },
+  {
     "from": "/models/amazon-bedrock-2/mistral.mistral-7b-instruct-v0-2/",
     "to": "/models/amazon-bedrock/mistral.mistral-7b-instruct-v0-2/"
   },
@@ -2026,6 +2038,10 @@
   {
     "from": "/models/amazon-bedrock-2/moonshotai.kimi-k2-thinking/",
     "to": "/models/amazon-bedrock/moonshotai.kimi-k2-thinking/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/moonshotai.kimi-k2.5/",
+    "to": "/models/amazon-bedrock/moonshotai.kimi-k2.5/"
   },
   {
     "from": "/models/amazon-bedrock-2/nvidia.nemotron-nano-12b-v2/",
@@ -2726,6 +2742,10 @@
   {
     "from": "/models/amazon-bedrock-2/zai.glm-4.7/",
     "to": "/models/amazon-bedrock/zai.glm-4.7/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/zai.glm-5/",
+    "to": "/models/amazon-bedrock/zai.glm-5/"
   },
   {
     "from": "/models/azure-openai-5/claude-haiku-4-5/",

@@ -4,12 +4,14 @@ outcome: fails
 shutdown_on: 2026-12-14
 replacement: Move to Qwen/Qwen-Image-3.0-Pro, recommended by DeepInfra.
 summary: >-
-  DeepInfra will shut down model wan-ai/wan2.6-t2i on December 14, 2026. Any requests sent to this
-  model after that day will fail.
-migration_guide: DeepInfra recommends moving to Qwen/Qwen-Image-3.0-Pro.
+  The model wan-ai/wan2.6-t2i was retired on December 14, 2026. API calls specifying model
+  wan-ai/wan2.6-t2i fail since that day instead of returning responses. Developers making requests
+  to wan-ai/wan2.6-t2i must update their integrations because calls to this identifier no longer
+  succeed.
+migration_guide: Move to Qwen/Qwen-Image-3.0-Pro, recommended by DeepInfra.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-12-08T07:04:32.162Z
-updated_at: 2026-12-08T08:03:44.409Z
+updated_at: 2026-12-14T01:12:25.049Z
