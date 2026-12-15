@@ -17,7 +17,7 @@
 | 🟠 **Jan 14, 2027** · in 30 days | [OpenAI](https://manifest.build/models/openai/) | [`gpt-4o`](https://manifest.build/models/openai/gpt-4o/), [`gpt-4.1`](https://manifest.build/models/openai/gpt-4.1/), [`gpt-4o-mini`](https://manifest.build/models/openai/gpt-4o-mini/), [+6 more](https://manifest.build/models/openai/) | ❌ fails | `gpt-6-luna` |
 
 <details>
-<summary><b>On gateways and inference platforms: 60 more models</b></summary>
+<summary><b>On gateways and inference platforms: 62 more models</b></summary>
 
 | When | Provider | Model | After that | Use instead |
 | :-- | :-- | :-- | :-- | :-- |
@@ -44,7 +44,7 @@
 | 🟠 **Dec 27** · in 12 days | [Fal](https://manifest.build/models/fal/) | [`decart/lucy-i2v`](https://manifest.build/models/fal/decart/lucy-i2v/), [`decart/lucy-restyle`](https://manifest.build/models/fal/decart/lucy-restyle/), [`decart/lucy-edit/dev`](https://manifest.build/models/fal/decart/lucy-edit/dev/), [+2 more](https://manifest.build/models/fal/) | ❌ fails | — |
 | 🟠 **Dec 31** · in 16 days | [DeepInfra](https://manifest.build/models/deepinfra/) | [`microsoft/phi-4`](https://manifest.build/models/deepinfra/microsoft/phi-4/) | ❌ fails | `google/gemma-4-26B-A4B-it` |
 | 🟠 **Dec 31** · in 16 days | [Novita AI](https://manifest.build/models/novita-ai/) | [`moonshotai/kimi-k2.5`](https://manifest.build/models/novita-ai/moonshotai/kimi-k2.5/), [`moonshotai/kimi-k2.6`](https://manifest.build/models/novita-ai/moonshotai/kimi-k2.6/), [`moonshotai/kimi-k2-0905`](https://manifest.build/models/novita-ai/moonshotai/kimi-k2-0905/), [+3 more](https://manifest.build/models/novita-ai/) | ❌ fails | `moonshotai/kimi-k3.1-pro` |
-| 🟠 **Dec 31** · in 16 days | [OpenRouter](https://manifest.build/models/openrouter/) | [`z-ai/glm-4.5`](https://manifest.build/models/openrouter/z-ai/glm-4.5/), [`z-ai/glm-4.5v`](https://manifest.build/models/openrouter/z-ai/glm-4.5v/), [`microsoft/phi-4`](https://manifest.build/models/openrouter/microsoft/phi-4/), [+2 more](https://manifest.build/models/openrouter/) | ❌ fails | another model it lists |
+| 🟠 **Dec 31** · in 16 days | [OpenRouter](https://manifest.build/models/openrouter/) | [`z-ai/glm-4.5`](https://manifest.build/models/openrouter/z-ai/glm-4.5/), [`z-ai/glm-4.7`](https://manifest.build/models/openrouter/z-ai/glm-4.7/), [`z-ai/glm-4.5v`](https://manifest.build/models/openrouter/z-ai/glm-4.5v/), [+4 more](https://manifest.build/models/openrouter/) | ❌ fails | another model it lists |
 | 🟠 **Jan 4, 2027** · in 20 days | [Fal](https://manifest.build/models/fal/) | [`Vace`](https://manifest.build/models/fal/vace/) | ❌ fails | another |
 | 🟠 **Jan 4, 2027** · in 20 days | [Fal](https://manifest.build/models/fal/) | [`Wan`](https://manifest.build/models/fal/wan/) | ❌ fails | `H3` |
 | 🟠 **Jan 5, 2027** · in 21 days | [Azure AI Foundry](https://manifest.build/models/azure-ai-foundry/) | [`flux-1.1-pro`](https://manifest.build/models/azure-ai-foundry/flux-1.1-pro/), [`flux.1-kontext-pro`](https://manifest.build/models/azure-ai-foundry/flux.1-kontext-pro/) | ❌ fails | — |
@@ -69,7 +69,7 @@ curl https://manifest.build/models/catalog.json                        # every m
 ```json
 {
   "version": 1,
-  "generated_at": "2026-12-12T20:46:09.178Z",
+  "generated_at": "2026-12-14T22:43:48.382Z",
   "provider": "gemini-api",
   "model": "lyria-realtime-exp",
   "outcome": "fails",
@@ -190,8 +190,8 @@ https://raw.githubusercontent.com/mnfst/llm-graveyard/dist/shutdowns.ics
 | :-- | --: | --: | :-- | :-- |
 | [OpenAI](https://manifest.build/models/openai/) | 14 | 42 | Jan 6, 2027 | OpenAI gives at least 6 months' notice before it shuts down a generally available model. |
 | [DeepInfra](https://manifest.build/models/deepinfra/) | 12 | 12 | Dec 15 | — |
+| [OpenRouter](https://manifest.build/models/openrouter/) | 12 | 12 | Dec 15 | — |
 | [Fal](https://manifest.build/models/fal/) | 11 | 15 | Dec 27 | — |
-| [OpenRouter](https://manifest.build/models/openrouter/) | 10 | 10 | Dec 15 | — |
 | [Amazon Bedrock](https://manifest.build/models/amazon-bedrock/) | 9 | 477 | Jan 8, 2027 | Amazon Bedrock gives 6 months' or 45 days' notice before a model reaches end of life. |
 | [Nebius](https://manifest.build/models/nebius/) | 7 | 7 | Dec 21 | — |
 | [Novita AI](https://manifest.build/models/novita-ai/) | 7 | 7 | Dec 22 | — |
