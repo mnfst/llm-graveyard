@@ -67,17 +67,6 @@
       "title": "cohere-embed-v3-multilingual is deprecated",
       "updated_at": "2026-11-25T22:49:13.730Z"
     },
-    "deepseek-v4.1-flash": {
-      "model": "deepseek-v4.1-flash",
-      "outcome": "fails",
-      "published_at": "2026-11-25T22:49:13.730Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#azure"
-      },
-      "title": "deepseek-v4.1-flash is deprecated",
-      "updated_at": "2026-11-25T22:49:13.730Z"
-    },
     "gpt-3.5-turbo-0125": {
       "model": "gpt-3.5-turbo-0125",
       "outcome": "fails",

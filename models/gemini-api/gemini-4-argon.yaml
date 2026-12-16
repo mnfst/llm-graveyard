@@ -7,11 +7,12 @@ replacement: >-
   December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider
   gemini-4-neon for faster responses.), recommended by Google.
 summary: >-
-  On December 15, 2026, the model gemini-4-argon will be retired. Calls targeting model
-  gemini-4-argon will not fail, but the provider will automatically redirect them to gemini-4-carbon
-  instead.
+  The model gemini-4-argon was retired on December 15, 2026. Calls specifying model gemini-4-argon
+  do not fail; instead, the provider automatically routes requests to a newer model, answering them
+  from gemini-4-carbon. This redirection took effect on December 15, 2026, when the model reached
+  its scheduled shutdown date.
 migration_guide: >-
-  Update requests to target the recommended replacement gemini-4-carbon. You can also consider
+  Update calls to use gemini-4-carbon as the replacement model. Alternatively, consider
   gemini-4-neon for faster responses.
 text_by: writer
 quote: >-
@@ -23,4 +24,4 @@ source:
   kind: model_deprecations
   url: https://ai.google.dev/gemini-api/docs/deprecations
 published_at: 2026-12-03T07:20:57.813Z
-updated_at: 2026-12-03T08:18:18.601Z
+updated_at: 2026-12-15T00:00:57.891Z

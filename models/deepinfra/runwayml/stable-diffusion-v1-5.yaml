@@ -2,14 +2,20 @@ model: runwayml/stable-diffusion-v1-5
 title: runwayml/stable-diffusion-v1-5 stops working
 outcome: fails
 shutdown_on: 2026-12-01
-replacement: Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.
+replacement: >-
+  Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops
+  working on 2027-01-31.
 summary: >-
-  DeepInfra retired model runwayml/stable-diffusion-v1-5 on December 1, 2026. Any requests targeting
-  this model fail since that day.
-migration_guide: Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.
+  DeepInfra shut down model runwayml/stable-diffusion-v1-5 on December 1, 2026. Any calls that
+  target model runwayml/stable-diffusion-v1-5 fail since that date rather than being redirected to
+  an alternative. Applications making requests to this model identifier can no longer generate
+  outputs through api.deepinfra.com.
+migration_guide: >-
+  Switch to black-forest-labs/flux-2-klein-9b. The alternative black-forest-labs/flux-1-schnell was
+  named first, but it stops working on January 31, 2027.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-19T18:49:40.115Z
-updated_at: 2026-12-02T02:25:39.665Z
+updated_at: 2026-12-15T13:55:25.397Z

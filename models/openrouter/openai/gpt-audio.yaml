@@ -1,0 +1,18 @@
+model: openai/gpt-audio
+title: openai/gpt-audio stops working
+outcome: fails
+shutdown_on: 2027-01-20
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On January 20, 2027, OpenRouter will retire model openai/gpt-audio. Following this date, all API
+  requests that call model openai/gpt-audio will fail. Any applications configured to use model
+  openai/gpt-audio must be updated prior to the retirement to prevent traffic from failing.
+migration_guide: >-
+  OpenRouter will stop serving model openai/gpt-audio. Update your application to move to another
+  model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-15T15:56:15.984Z
+updated_at: 2026-12-15T17:55:10.655Z

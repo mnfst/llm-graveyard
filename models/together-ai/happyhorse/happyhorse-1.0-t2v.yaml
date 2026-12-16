@@ -1,0 +1,12 @@
+model: happyhorse/happyhorse-1.0-t2v
+title: happyhorse/happyhorse-1.0-t2v stops working
+outcome: fails
+shutdown_on: 2026-12-18
+quote: >-
+  Removal date: 2026-12-18; Model: HappyHorse/HappyHorse-1.0-T2V; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-12-15T12:03:20.165Z
+updated_at: 2026-12-15T12:03:20.165Z

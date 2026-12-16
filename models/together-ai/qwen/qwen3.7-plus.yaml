@@ -1,0 +1,10 @@
+model: qwen/qwen3.7-plus
+title: qwen/qwen3.7-plus stops working
+outcome: fails
+shutdown_on: 2026-12-18
+quote: "Removal date: 2026-12-18; Model: Qwen/Qwen3.7-Plus; Supported by on-demand dedicated endpoints: No"
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-12-15T12:03:20.165Z
+updated_at: 2026-12-15T12:03:20.165Z

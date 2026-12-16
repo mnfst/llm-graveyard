@@ -1,0 +1,8 @@
+model: deepseek-ai/deepseek-v3.1
+title: deepseek-ai/deepseek-v3.1 is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#wandb
+published_at: 2026-12-15T08:05:09.046Z
+updated_at: 2026-12-15T08:05:09.046Z

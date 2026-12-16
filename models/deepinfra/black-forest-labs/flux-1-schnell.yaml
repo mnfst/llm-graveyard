@@ -1,0 +1,17 @@
+model: black-forest-labs/flux-1-schnell
+title: black-forest-labs/flux-1-schnell stops working
+outcome: fails
+shutdown_on: 2027-01-31
+replacement: Move to black-forest-labs/FLUX-2-klein-9b, recommended by DeepInfra.
+summary: >-
+  On January 31, 2027, DeepInfra will retire model black-forest-labs/flux-1-schnell. Following this
+  retirement, all requests made to model black-forest-labs/flux-1-schnell will fail. Services that
+  depend on this model must be updated before January 31, 2027 to prevent their requests from
+  failing.
+migration_guide: Move to black-forest-labs/FLUX-2-klein-9b, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-15T12:03:03.435Z
+updated_at: 2026-12-15T13:55:20.224Z

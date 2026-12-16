@@ -2772,10 +2772,6 @@
     "to": "/models/azure-openai/cohere-embed-v3-multilingual/"
   },
   {
-    "from": "/models/azure-openai-5/deepseek-v4.1-flash/",
-    "to": "/models/azure-openai/deepseek-v4.1-flash/"
-  },
-  {
     "from": "/models/azure-openai-5/gpt-3.5-turbo-0125/",
     "to": "/models/azure-openai/gpt-3.5-turbo-0125/"
   },
@@ -3152,6 +3148,30 @@
     "to": "/models/together-ai/alibaba-nlp/gte-modernbert-base/"
   },
   {
+    "from": "/models/together-ai-2/alibaba/happyhorse-1.0-i2v/",
+    "to": "/models/together-ai/alibaba/happyhorse-1.0-i2v/"
+  },
+  {
+    "from": "/models/together-ai-2/alibaba/happyhorse-1.0-r2v/",
+    "to": "/models/together-ai/alibaba/happyhorse-1.0-r2v/"
+  },
+  {
+    "from": "/models/together-ai-2/alibaba/happyhorse-1.0-t2v/",
+    "to": "/models/together-ai/alibaba/happyhorse-1.0-t2v/"
+  },
+  {
+    "from": "/models/together-ai-2/alibaba/happyhorse-1.1-i2v/",
+    "to": "/models/together-ai/alibaba/happyhorse-1.1-i2v/"
+  },
+  {
+    "from": "/models/together-ai-2/alibaba/happyhorse-1.1-r2v/",
+    "to": "/models/together-ai/alibaba/happyhorse-1.1-r2v/"
+  },
+  {
+    "from": "/models/together-ai-2/alibaba/happyhorse-1.1-t2v/",
+    "to": "/models/together-ai/alibaba/happyhorse-1.1-t2v/"
+  },
+  {
     "from": "/models/together-ai-2/allenai-olmo-7b-twin-2t/",
     "to": "/models/together-ai/allenai-olmo-7b-twin-2t/"
   },
@@ -3208,6 +3228,10 @@
     "to": "/models/together-ai/bert-base-uncased/"
   },
   {
+    "from": "/models/together-ai-2/black-forest-labs/flux-3/",
+    "to": "/models/together-ai/black-forest-labs/flux-3/"
+  },
+  {
     "from": "/models/together-ai-2/black-forest-labs/flux.1-canny/",
     "to": "/models/together-ai/black-forest-labs/flux.1-canny/"
   },
@@ -3228,6 +3252,14 @@
     "to": "/models/together-ai/black-forest-labs/flux.1-kontext-dev/"
   },
   {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1-kontext-max/",
+    "to": "/models/together-ai/black-forest-labs/flux.1-kontext-max/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1-kontext-pro/",
+    "to": "/models/together-ai/black-forest-labs/flux.1-kontext-pro/"
+  },
+  {
     "from": "/models/together-ai-2/black-forest-labs/flux.1-krea-dev/",
     "to": "/models/together-ai/black-forest-labs/flux.1-krea-dev/"
   },
@@ -3244,8 +3276,60 @@
     "to": "/models/together-ai/black-forest-labs/flux.1-schnell/"
   },
   {
+    "from": "/models/together-ai-2/black-forest-labs/flux.1.1-pro/",
+    "to": "/models/together-ai/black-forest-labs/flux.1.1-pro/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.2-dev/",
+    "to": "/models/together-ai/black-forest-labs/flux.2-dev/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.2-flex/",
+    "to": "/models/together-ai/black-forest-labs/flux.2-flex/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.2-max/",
+    "to": "/models/together-ai/black-forest-labs/flux.2-max/"
+  },
+  {
+    "from": "/models/together-ai-2/black-forest-labs/flux.2-pro/",
+    "to": "/models/together-ai/black-forest-labs/flux.2-pro/"
+  },
+  {
+    "from": "/models/together-ai-2/bytedance-seed/seedream-3.0/",
+    "to": "/models/together-ai/bytedance-seed/seedream-3.0/"
+  },
+  {
+    "from": "/models/together-ai-2/bytedance-seed/seedream-4.0/",
+    "to": "/models/together-ai/bytedance-seed/seedream-4.0/"
+  },
+  {
+    "from": "/models/together-ai-2/bytedance/seedance-1.0-lite/",
+    "to": "/models/together-ai/bytedance/seedance-1.0-lite/"
+  },
+  {
+    "from": "/models/together-ai-2/bytedance/seedance-1.0-pro/",
+    "to": "/models/together-ai/bytedance/seedance-1.0-pro/"
+  },
+  {
+    "from": "/models/together-ai-2/bytedance/seedance-2.0/",
+    "to": "/models/together-ai/bytedance/seedance-2.0/"
+  },
+  {
+    "from": "/models/together-ai-2/bytedance/seedance-2.5/",
+    "to": "/models/together-ai/bytedance/seedance-2.5/"
+  },
+  {
+    "from": "/models/together-ai-2/bytedance/seedream-5.0-lite/",
+    "to": "/models/together-ai/bytedance/seedream-5.0-lite/"
+  },
+  {
     "from": "/models/together-ai-2/canopylabs/orpheus-3b-0.1-ft/",
     "to": "/models/together-ai/canopylabs/orpheus-3b-0.1-ft/"
+  },
+  {
+    "from": "/models/together-ai-2/cartesia/sonic-3/",
+    "to": "/models/together-ai/cartesia/sonic-3/"
   },
   {
     "from": "/models/together-ai-2/codellama/codellama-13b-instruct-hf/",
@@ -3396,6 +3480,22 @@
     "to": "/models/together-ai/google-gemma-2b-it/"
   },
   {
+    "from": "/models/together-ai-2/google/flash-image-2.5/",
+    "to": "/models/together-ai/google/flash-image-2.5/"
+  },
+  {
+    "from": "/models/together-ai-2/google/flash-image-3.1-lite/",
+    "to": "/models/together-ai/google/flash-image-3.1-lite/"
+  },
+  {
+    "from": "/models/together-ai-2/google/flash-image-3.1/",
+    "to": "/models/together-ai/google/flash-image-3.1/"
+  },
+  {
+    "from": "/models/together-ai-2/google/gemini-3-pro-image/",
+    "to": "/models/together-ai/google/gemini-3-pro-image/"
+  },
+  {
     "from": "/models/together-ai-2/google/gemma-2-27b-it/",
     "to": "/models/together-ai/google/gemma-2-27b-it/"
   },
@@ -3472,6 +3572,14 @@
     "to": "/models/together-ai/google/gemma-7b/"
   },
   {
+    "from": "/models/together-ai-2/google/veo-3.1-lite/",
+    "to": "/models/together-ai/google/veo-3.1-lite/"
+  },
+  {
+    "from": "/models/together-ai-2/google/veo-3.1/",
+    "to": "/models/together-ai/google/veo-3.1/"
+  },
+  {
     "from": "/models/together-ai-2/gryphe-mythomax-l2-13b-lite/",
     "to": "/models/together-ai/gryphe-mythomax-l2-13b-lite/"
   },
@@ -3480,8 +3588,20 @@
     "to": "/models/together-ai/gryphe-mythomax-l2-13b/"
   },
   {
+    "from": "/models/together-ai-2/happyhorse/happyhorse-1.0-t2v/",
+    "to": "/models/together-ai/happyhorse/happyhorse-1.0-t2v/"
+  },
+  {
     "from": "/models/together-ai-2/hazyresearch/m2-bert-2k-retrieval-encoder-v1/",
     "to": "/models/together-ai/hazyresearch/m2-bert-2k-retrieval-encoder-v1/"
+  },
+  {
+    "from": "/models/together-ai-2/ideogram/ideogram-3.0/",
+    "to": "/models/together-ai/ideogram/ideogram-3.0/"
+  },
+  {
+    "from": "/models/together-ai-2/ideogram/ideogram-4.0/",
+    "to": "/models/together-ai/ideogram/ideogram-4.0/"
   },
   {
     "from": "/models/together-ai-2/intfloat/multilingual-e5-large-instruct/",
@@ -3760,6 +3880,18 @@
     "to": "/models/together-ai/microsoft/phi-2/"
   },
   {
+    "from": "/models/together-ai-2/minimax/hailuo-02/",
+    "to": "/models/together-ai/minimax/hailuo-02/"
+  },
+  {
+    "from": "/models/together-ai-2/minimax/video-01-director/",
+    "to": "/models/together-ai/minimax/video-01-director/"
+  },
+  {
+    "from": "/models/together-ai-2/minimaxai/minimax-h3/",
+    "to": "/models/together-ai/minimaxai/minimax-h3/"
+  },
+  {
     "from": "/models/together-ai-2/minimaxai/minimax-m3/",
     "to": "/models/together-ai/minimaxai/minimax-m3/"
   },
@@ -3912,6 +4044,14 @@
     "to": "/models/together-ai/open-orca/mistral-7b-openorca/"
   },
   {
+    "from": "/models/together-ai-2/openai/gpt-image-1.5/",
+    "to": "/models/together-ai/openai/gpt-image-1.5/"
+  },
+  {
+    "from": "/models/together-ai-2/openai/gpt-image-2/",
+    "to": "/models/together-ai/openai/gpt-image-2/"
+  },
+  {
     "from": "/models/together-ai-2/openai/gpt-oss-120b/",
     "to": "/models/together-ai/openai/gpt-oss-120b/"
   },
@@ -3936,12 +4076,40 @@
     "to": "/models/together-ai/phind/phind-codellama-34b-v2/"
   },
   {
+    "from": "/models/together-ai-2/pixverse/pixverse-v5.6/",
+    "to": "/models/together-ai/pixverse/pixverse-v5.6/"
+  },
+  {
+    "from": "/models/together-ai-2/pixverse/pixverse-v5/",
+    "to": "/models/together-ai/pixverse/pixverse-v5/"
+  },
+  {
+    "from": "/models/together-ai-2/pixverse/pixverse-v6/",
+    "to": "/models/together-ai/pixverse/pixverse-v6/"
+  },
+  {
     "from": "/models/together-ai-2/prompthero/openjourney/",
     "to": "/models/together-ai/prompthero/openjourney/"
   },
   {
+    "from": "/models/together-ai-2/prunaai/p-image-ideogram/",
+    "to": "/models/together-ai/prunaai/p-image-ideogram/"
+  },
+  {
     "from": "/models/together-ai-2/qwen-qwen2-5-14b-instruct-lora/",
     "to": "/models/together-ai/qwen-qwen2-5-14b-instruct-lora/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen-image-2.0-pro/",
+    "to": "/models/together-ai/qwen/qwen-image-2.0-pro/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen-image-2.0/",
+    "to": "/models/together-ai/qwen/qwen-image-2.0/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen-image/",
+    "to": "/models/together-ai/qwen/qwen-image/"
   },
   {
     "from": "/models/together-ai-2/qwen/qwen1.5-0.5b-chat/",
@@ -4216,8 +4384,28 @@
     "to": "/models/together-ai/qwen/qwen3.5-397b-a17b/"
   },
   {
+    "from": "/models/together-ai-2/qwen/qwen3.6-plus/",
+    "to": "/models/together-ai/qwen/qwen3.6-plus/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3.7-max/",
+    "to": "/models/together-ai/qwen/qwen3.7-max/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3.7-plus/",
+    "to": "/models/together-ai/qwen/qwen3.7-plus/"
+  },
+  {
     "from": "/models/together-ai-2/qwen/qwen3.8-2.4t-a95b/",
     "to": "/models/together-ai/qwen/qwen3.8-2.4t-a95b/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen3.8-flash/",
+    "to": "/models/together-ai/qwen/qwen3.8-flash/"
+  },
+  {
+    "from": "/models/together-ai-2/qwen/qwen4-max/",
+    "to": "/models/together-ai/qwen/qwen4-max/"
   },
   {
     "from": "/models/together-ai-2/qwen/qwq-32b-preview/",
@@ -4230,6 +4418,14 @@
   {
     "from": "/models/together-ai-2/reflection/beam-1.0-501b-a23b/",
     "to": "/models/together-ai/reflection/beam-1.0-501b-a23b/"
+  },
+  {
+    "from": "/models/together-ai-2/rundiffusion/juggernaut-lightning-flux/",
+    "to": "/models/together-ai/rundiffusion/juggernaut-lightning-flux/"
+  },
+  {
+    "from": "/models/together-ai-2/rundiffusion/juggernaut-pro-flux/",
+    "to": "/models/together-ai/rundiffusion/juggernaut-pro-flux/"
   },
   {
     "from": "/models/together-ai-2/runwayml/stable-diffusion-v1-5/",
@@ -4386,6 +4582,38 @@
   {
     "from": "/models/together-ai-2/upstage-solar-10-7b-instruct-v1/",
     "to": "/models/together-ai/upstage-solar-10-7b-instruct-v1/"
+  },
+  {
+    "from": "/models/together-ai-2/vidu/vidu-q1/",
+    "to": "/models/together-ai/vidu/vidu-q1/"
+  },
+  {
+    "from": "/models/together-ai-2/vidu/vidu-q3-turbo/",
+    "to": "/models/together-ai/vidu/vidu-q3-turbo/"
+  },
+  {
+    "from": "/models/together-ai-2/vidu/vidu-q3/",
+    "to": "/models/together-ai/vidu/vidu-q3/"
+  },
+  {
+    "from": "/models/together-ai-2/wan-ai/wan2.6-image/",
+    "to": "/models/together-ai/wan-ai/wan2.6-image/"
+  },
+  {
+    "from": "/models/together-ai-2/wan-ai/wan2.7-i2v/",
+    "to": "/models/together-ai/wan-ai/wan2.7-i2v/"
+  },
+  {
+    "from": "/models/together-ai-2/wan-ai/wan2.7-r2v/",
+    "to": "/models/together-ai/wan-ai/wan2.7-r2v/"
+  },
+  {
+    "from": "/models/together-ai-2/wan-ai/wan2.7-t2v/",
+    "to": "/models/together-ai/wan-ai/wan2.7-t2v/"
+  },
+  {
+    "from": "/models/together-ai-2/wan-ai/wan2.7-videoedit/",
+    "to": "/models/together-ai/wan-ai/wan2.7-videoedit/"
   },
   {
     "from": "/models/together-ai-2/wavymulder/analog-diffusion/",

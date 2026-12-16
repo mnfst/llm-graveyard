@@ -1,0 +1,17 @@
+model: google/gemini-2.5-flash-image
+title: google/gemini-2.5-flash-image stops working
+outcome: fails
+shutdown_on: 2027-03-15
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  Starting March 15, 2027, OpenRouter will stop serving model google/gemini-2.5-flash-image. Any API
+  calls specifying model google/gemini-2.5-flash-image will fail after this date rather than being
+  redirected to a newer version. Integrations targeting this identifier must transition prior to the
+  shutdown.
+migration_guide: OpenRouter stops serving this model, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-15T15:56:15.984Z
+updated_at: 2026-12-15T16:56:51.580Z

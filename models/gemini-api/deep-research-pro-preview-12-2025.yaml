@@ -1,0 +1,24 @@
+model: deep-research-pro-preview-12-2025
+title: Deep Research Agent stops working
+outcome: fails
+announced_on: 2026-10-08
+shutdown_on: 2026-10-23
+replacement: >-
+  Migrate your requests to one of the newer Deep Research agent versions:
+  deep-research-preview-04-2026 or deep-research-max-preview-04-2026.
+summary: >-
+  The model deep-research-pro-preview-12-2025 was shut down on October 23, 2026, following an
+  announcement on October 8, 2026. Any calls to host generativelanguage.googleapis.com specifying
+  this model fail since that date. The agent is no longer available to process requests.
+migration_guide: >-
+  Migrate your requests to one of the newer Deep Research agent versions:
+  deep-research-preview-04-2026 or deep-research-max-preview-04-2026.
+text_by: writer
+quote: >-
+  The deep-research-pro-preview-12-2025 agent is deprecated and will be shut down on October 23,
+  2026.
+source:
+  kind: changelog
+  url: https://ai.google.dev/gemini-api/docs/changelog
+published_at: 2026-12-15T09:16:01.327Z
+updated_at: 2026-12-15T10:00:51.993Z

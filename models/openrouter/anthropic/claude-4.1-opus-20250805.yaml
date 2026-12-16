@@ -1,0 +1,16 @@
+model: anthropic/claude-4.1-opus-20250805
+title: anthropic/claude-4.1-opus-20250805 stops working
+outcome: fails
+shutdown_on: 2026-12-28
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On December 28, 2026, OpenRouter will retire model anthropic/claude-4.1-opus-20250805. Following
+  this cutoff, all requests sent to model anthropic/claude-4.1-opus-20250805 will fail. Applications
+  relying on this model identifier must transition before that day to avoid interruptions.
+migration_guide: OpenRouter stops serving this model, so move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-15T15:56:15.984Z
+updated_at: 2026-12-15T16:55:20.476Z

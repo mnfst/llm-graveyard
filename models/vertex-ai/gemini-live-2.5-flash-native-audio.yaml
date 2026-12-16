@@ -1,20 +1,20 @@
 model: gemini-live-2.5-flash-native-audio
 title: gemini-live-2.5-flash-native-audio stops working
 outcome: fails
-shutdown_on: 2026-12-13
+shutdown_on: 2027-03-31
 replacement: Move to gemini-3.8-live, recommended by Google.
 summary: >-
-  On December 13, 2026, Vertex AI retired model gemini-live-2.5-flash-native-audio. Any API requests
-  targeting model gemini-live-2.5-flash-native-audio fail since that date instead of being
-  redirected to a newer version. Calls that continue to use this retired model identifier receive a
-  failure from the provider.
-migration_guide: Switch requests to the replacement model gemini-3.8-live, as recommended by Google.
+  On March 31, 2027, Vertex AI will shut down model gemini-live-2.5-flash-native-audio. This
+  retirement affects all requests made to model gemini-live-2.5-flash-native-audio on
+  aiplatform.googleapis.com. After that date, calls to this model will fail rather than being
+  redirected.
+migration_guide: Move to gemini-3.8-live, which is recommended by Google as the replacement model.
 text_by: writer
 quote: >-
   Model ID: gemini-live-2.5-flash-native-audio; Release date: December 12, 2025; Retirement date:
-  December 13, 2026; Replacement model ID: gemini-3.8-live
+  March 31, 2027; Replacement model ID: gemini-3.8-live
 source:
   kind: model_deprecations
   url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
 published_at: 2026-10-19T18:50:17.968Z
-updated_at: 2026-12-13T00:12:21.858Z
+updated_at: 2026-12-16T15:55:06.846Z

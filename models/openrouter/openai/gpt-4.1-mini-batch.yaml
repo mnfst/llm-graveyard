@@ -1,0 +1,16 @@
+model: openai/gpt-4.1-mini:batch
+title: openai/gpt-4.1-mini:batch stops working
+outcome: fails
+shutdown_on: 2027-01-14
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On January 14, 2027, OpenRouter will retire model openai/gpt-4.1-mini:batch. Calls requesting this
+  model will fail after that day. Any integration targeting this specific batch model ID will be
+  affected once the retirement takes effect.
+migration_guide: OpenRouter stops serving it, so you must switch requests to another model that OpenRouter lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-15T15:56:15.984Z
+updated_at: 2026-12-15T16:55:55.487Z

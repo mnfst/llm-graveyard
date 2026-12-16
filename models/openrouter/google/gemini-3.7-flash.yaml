@@ -1,0 +1,16 @@
+model: google/gemini-3.7-flash
+title: google/gemini-3.7-flash stops working
+outcome: fails
+shutdown_on: 2027-01-28
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On January 28, 2027, OpenRouter will retire model google/gemini-3.7-flash. Any calls specifying
+  model google/gemini-3.7-flash will fail after that day because the provider will stop serving it.
+  Requests sent to this model will no longer be handled once the retirement takes effect.
+migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-15T15:56:15.984Z
+updated_at: 2026-12-15T16:56:31.062Z

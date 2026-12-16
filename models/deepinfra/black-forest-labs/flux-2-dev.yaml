@@ -1,0 +1,17 @@
+model: black-forest-labs/flux-2-dev
+title: black-forest-labs/flux-2-dev stops working
+outcome: fails
+shutdown_on: 2027-01-31
+replacement: Move to black-forest-labs/FLUX-2-klein-9b, recommended by DeepInfra.
+summary: >-
+  DeepInfra will retire model black-forest-labs/flux-2-dev on January 31, 2027. Any API requests
+  made to model black-forest-labs/flux-2-dev will fail after this date. Applications relying on this
+  specific model must update their integration before the retirement deadline to avoid failed
+  requests.
+migration_guide: Move to black-forest-labs/FLUX-2-klein-9b, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-15T12:03:03.435Z
+updated_at: 2026-12-15T13:55:12.843Z

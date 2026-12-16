@@ -30,6 +30,19 @@
       "text_by": "writer",
       "title": "nvidia/cosmos-reason2-8b stops working",
       "updated_at": "2026-12-13T00:12:21.288Z"
+    },
+    "nvidia/nemotron-3.5-content-safety": {
+      "model": "nvidia/nemotron-3.5-content-safety",
+      "outcome": "fails",
+      "published_at": "2026-12-15T20:57:13.361Z",
+      "quote": "This API will be deprecated on 12/15/2026. It will no longer be supported after 12/16/2026. Please transition to another model to avoid any service interruptions. For more models information, visit our API Reference.",
+      "shutdown_on": "2026-12-15",
+      "source": {
+        "kind": "nvidia_catalog",
+        "url": "https://api.ngc.nvidia.com/v2/endpoints/qc69jvmznzxy/nemotron-3.5-content-safety/spec"
+      },
+      "title": "nvidia/nemotron-3.5-content-safety stops working",
+      "updated_at": "2026-12-15T20:57:13.361Z"
     }
   },
   "provider": {

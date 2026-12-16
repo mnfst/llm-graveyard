@@ -193,40 +193,104 @@
       "title": "bigcode/starcoder2-15b-instruct-v0.1 stops working",
       "updated_at": "2026-11-04T22:07:33.900Z"
     },
+    "black-forest-labs/flux-1-dev": {
+      "migration_guide": "Move to black-forest-labs/FLUX-2-klein-9b, which is recommended by DeepInfra.",
+      "model": "black-forest-labs/flux-1-dev",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:03.435Z",
+      "replacement": "Move to black-forest-labs/FLUX-2-klein-9b, recommended by DeepInfra.",
+      "shutdown_on": "2027-01-31",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "On January 31, 2027, DeepInfra will retire the model black-forest-labs/flux-1-dev. Starting on that date, any API calls targeting model black-forest-labs/flux-1-dev will fail instead of returning responses. Developers relying on this model must adjust their application configurations before the scheduled retirement date.",
+      "text_by": "writer",
+      "title": "black-forest-labs/flux-1-dev stops working",
+      "updated_at": "2026-12-15T14:55:05.554Z"
+    },
     "black-forest-labs/flux-1-redux-dev": {
-      "migration_guide": "Move to black-forest-labs/FLUX-2-dev, which is recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/flux-2-klein-9b. Note that black-forest-labs/flux-2-dev, named first, stops working on January 31, 2027.",
       "model": "black-forest-labs/flux-1-redux-dev",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to black-forest-labs/FLUX-2-dev, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-2-dev, named first, stops working on 2027-01-31.",
       "shutdown_on": "2026-10-23",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model black-forest-labs/flux-1-redux-dev on October 23, 2026. Calls to this model fail since that date. Requests targeting this identifier are no longer served.",
+      "summary": "On October 23, 2026, the model black-forest-labs/flux-1-redux-dev was retired on DeepInfra. Calls specifying model black-forest-labs/flux-1-redux-dev fail since that date, as the endpoint no longer processes requests for this identifier. Any workflows still addressing this model receive errors instead of generated outputs.",
       "text_by": "writer",
       "title": "black-forest-labs/flux-1-redux-dev stops working",
-      "updated_at": "2026-11-05T00:07:53.362Z"
+      "updated_at": "2026-12-15T13:56:22.338Z"
+    },
+    "black-forest-labs/flux-1-schnell": {
+      "migration_guide": "Move to black-forest-labs/FLUX-2-klein-9b, which is recommended by DeepInfra.",
+      "model": "black-forest-labs/flux-1-schnell",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:03.435Z",
+      "replacement": "Move to black-forest-labs/FLUX-2-klein-9b, recommended by DeepInfra.",
+      "shutdown_on": "2027-01-31",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "On January 31, 2027, DeepInfra will retire model black-forest-labs/flux-1-schnell. Following this retirement, all requests made to model black-forest-labs/flux-1-schnell will fail. Services that depend on this model must be updated before January 31, 2027 to prevent their requests from failing.",
+      "text_by": "writer",
+      "title": "black-forest-labs/flux-1-schnell stops working",
+      "updated_at": "2026-12-15T13:55:20.224Z"
+    },
+    "black-forest-labs/flux-2-dev": {
+      "migration_guide": "Move to black-forest-labs/FLUX-2-klein-9b, which is recommended by DeepInfra.",
+      "model": "black-forest-labs/flux-2-dev",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:03.435Z",
+      "replacement": "Move to black-forest-labs/FLUX-2-klein-9b, recommended by DeepInfra.",
+      "shutdown_on": "2027-01-31",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire model black-forest-labs/flux-2-dev on January 31, 2027. Any API requests made to model black-forest-labs/flux-2-dev will fail after this date. Applications relying on this specific model must update their integration before the retirement deadline to avoid failed requests.",
+      "text_by": "writer",
+      "title": "black-forest-labs/flux-2-dev stops working",
+      "updated_at": "2026-12-15T13:55:12.843Z"
+    },
+    "black-forest-labs/flux-2-klein-4b": {
+      "migration_guide": "Move to black-forest-labs/FLUX-2-klein-9b, recommended by DeepInfra.",
+      "model": "black-forest-labs/flux-2-klein-4b",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:03.435Z",
+      "replacement": "Move to black-forest-labs/FLUX-2-klein-9b, recommended by DeepInfra.",
+      "shutdown_on": "2027-01-31",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra is shutting down model black-forest-labs/flux-2-klein-4b on January 31, 2027. Calls targeting model black-forest-labs/flux-2-klein-4b will fail after this date. Teams currently making requests to this model must update their integrations in advance, as calls will no longer be processed once the retirement takes effect.",
+      "text_by": "writer",
+      "title": "black-forest-labs/flux-2-klein-4b stops working",
+      "updated_at": "2026-12-15T13:55:07.239Z"
     },
     "black-forest-labs/flux.1-kontext-dev": {
-      "migration_guide": "Move to black-forest-labs/FLUX-2-dev, which is recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/flux-2-klein-9b. The black-forest-labs/flux-2-dev model, which was named first, stops working on January 31, 2027.",
       "model": "black-forest-labs/flux.1-kontext-dev",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to black-forest-labs/FLUX-2-dev, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-2-dev, named first, stops working on 2027-01-31.",
       "shutdown_on": "2026-10-08",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model black-forest-labs/flux.1-kontext-dev on October 8, 2026. Calls specifying this model fail since that date.",
+      "summary": "DeepInfra retired model black-forest-labs/flux.1-kontext-dev on October 8, 2026. Any API requests targeting model black-forest-labs/flux.1-kontext-dev fail since that date. Calls to this model are not redirected to an alternative release, so applications attempting to use it receive errors.",
       "text_by": "writer",
       "title": "black-forest-labs/flux.1-kontext-dev stops working",
-      "updated_at": "2026-11-05T04:07:52.787Z"
+      "updated_at": "2026-12-15T14:55:23.983Z"
     },
     "bosonai/higgsaudiov2.5": {
-      "migration_guide": "DeepInfra stops serving the model, so you must switch to another model it lists.",
+      "migration_guide": "DeepInfra stops serving it, so you must move your requests to another model it lists.",
       "model": "bosonai/higgsaudiov2.5",
       "outcome": "fails",
       "published_at": "2026-12-03T02:18:57.266Z",
@@ -236,10 +300,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire the model bosonai/higgsaudiov2.5 on December 16, 2026. Requests calling model bosonai/higgsaudiov2.5 will fail after that date.",
+      "summary": "DeepInfra retired bosonai/higgsaudiov2.5 on December 16, 2026. Requests targeting model bosonai/higgsaudiov2.5 fail since that date. The provider no longer serves this model.",
       "text_by": "writer",
       "title": "bosonai/higgsaudiov2.5 stops working",
-      "updated_at": "2026-12-03T03:18:18.863Z"
+      "updated_at": "2026-12-16T03:55:01.105Z"
     },
     "bria/fibo": {
       "migration_guide": "Move to Bria/fibo-2.0, recommended by DeepInfra.",
@@ -322,20 +386,20 @@
       "updated_at": "2026-10-25T04:32:50.939Z"
     },
     "compvis/stable-diffusion-v1-4": {
-      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/flux-2-klein-9b. Note that black-forest-labs/flux-1-schnell, named first, stops working on January 31, 2027.",
       "model": "compvis/stable-diffusion-v1-4",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops working on 2027-01-31.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model compvis/stable-diffusion-v1-4 on December 1, 2026. Calls requesting this model fail since that day.",
+      "summary": "On December 1, 2026, DeepInfra retired model compvis/stable-diffusion-v1-4. Requests sent to model compvis/stable-diffusion-v1-4 fail since that date.",
       "text_by": "writer",
       "title": "compvis/stable-diffusion-v1-4 stops working",
-      "updated_at": "2026-12-02T02:25:52.880Z"
+      "updated_at": "2026-12-15T16:56:55.084Z"
     },
     "deepinfra/airoboros-70b": {
       "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, recommended by DeepInfra.",
@@ -835,7 +899,7 @@
       "updated_at": "2026-12-03T00:18:36.825Z"
     },
     "inclusionai/ling-3.0-flash": {
-      "migration_guide": "Move to inclusionAI/Ling-3.2-flash, which is recommended by DeepInfra.",
+      "migration_guide": "Update your requests to use inclusionAI/Ling-3.2-flash instead, which is recommended by DeepInfra.",
       "model": "inclusionai/ling-3.0-flash",
       "outcome": "fails",
       "published_at": "2026-12-08T07:04:32.162Z",
@@ -845,10 +909,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire the model inclusionai/ling-3.0-flash on December 15, 2026. Calls specifying model inclusionai/ling-3.0-flash will fail after that day. The shutdown affects all requests directed to this model on api.deepinfra.com.",
+      "summary": "DeepInfra retired model inclusionai/ling-3.0-flash on December 15, 2026. Any API requests specifying model inclusionai/ling-3.0-flash fail since that date. The endpoint no longer serves completions for this model identifier.",
       "text_by": "writer",
       "title": "inclusionai/ling-3.0-flash stops working",
-      "updated_at": "2026-12-08T08:04:11.272Z"
+      "updated_at": "2026-12-15T01:00:47.924Z"
     },
     "inclusionai/ling-3.0-flash-2": {
       "model": "inclusionai/ling-3.0-flash",
@@ -862,23 +926,23 @@
       "updated_at": "2026-12-08T09:04:34.592Z"
     },
     "inclusionai/ling-3.0-flash-fin": {
-      "migration_guide": "Move to inclusionai/ling-3.2-flash. Note that inclusionai/ling-3.0-flash-vl stops working on December 15, 2026.",
+      "migration_guide": "Move to inclusionAI/Ling-3.2-flash, recommended by DeepInfra.",
       "model": "inclusionai/ling-3.0-flash-fin",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to inclusionai/ling-3.2-flash. inclusionai/ling-3.0-flash-vl, named first, stops working on 2026-12-15.",
+      "replacement": "Move to inclusionAI/Ling-3.2-flash, recommended by DeepInfra.",
       "shutdown_on": "2026-10-09",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model inclusionai/ling-3.0-flash-fin on October 9, 2026. Calls targeting this model fail since that day.",
+      "summary": "The model inclusionai/ling-3.0-flash-fin was retired on October 9, 2026. Calls specifying model inclusionai/ling-3.0-flash-fin fail since that day, as the provider stopped serving requests for it. Any integrations or workloads relying on this model identifier can no longer execute successfully.",
       "text_by": "writer",
       "title": "inclusionai/ling-3.0-flash-fin stops working",
-      "updated_at": "2026-12-08T08:04:28.434Z"
+      "updated_at": "2026-12-15T14:55:14.482Z"
     },
     "inclusionai/ling-3.0-flash-vl": {
-      "migration_guide": "DeepInfra recommends switching to inclusionAI/Ling-3.2-flash as a replacement.",
+      "migration_guide": "Move to inclusionAI/Ling-3.2-flash, which is recommended by DeepInfra.",
       "model": "inclusionai/ling-3.0-flash-vl",
       "outcome": "fails",
       "published_at": "2026-12-08T07:04:32.162Z",
@@ -888,10 +952,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire the model inclusionai/ling-3.0-flash-vl on December 15, 2026. Calls specifying this model will fail after that date.",
+      "summary": "DeepInfra retired model inclusionai/ling-3.0-flash-vl on December 15, 2026. Calls specifying model inclusionai/ling-3.0-flash-vl fail since that date rather than being redirected to a newer version. Applications sending requests to this identifier must update their model selection to restore functionality.",
       "text_by": "writer",
       "title": "inclusionai/ling-3.0-flash-vl stops working",
-      "updated_at": "2026-12-08T08:03:56.836Z"
+      "updated_at": "2026-12-15T03:00:51.054Z"
     },
     "inclusionai/ling-3.0-flash-vl-2": {
       "model": "inclusionai/ling-3.0-flash-vl",
@@ -948,71 +1012,71 @@
       "updated_at": "2026-12-12T11:12:41.383Z"
     },
     "inclusionai/ming-image-0.1-design": {
-      "migration_guide": "Move to black-forest-labs/FLUX-2-klein-4b, which DeepInfra recommends as the replacement.",
+      "migration_guide": "Move to black-forest-labs/flux-2-klein-9b. The model black-forest-labs/flux-2-klein-4b, named first, stops working on January 31, 2027.",
       "model": "inclusionai/ming-image-0.1-design",
       "outcome": "fails",
       "published_at": "2026-11-07T05:34:17.684Z",
-      "replacement": "Move to black-forest-labs/FLUX-2-klein-4b, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-2-klein-4b, named first, stops working on 2027-01-31.",
       "shutdown_on": "2026-11-13",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model inclusionai/ming-image-0.1-design on November 13, 2026. Requests calling model inclusionai/ming-image-0.1-design fail since that date.",
+      "summary": "On November 13, 2026, DeepInfra retired model inclusionai/ming-image-0.1-design. All API requests specifying model inclusionai/ming-image-0.1-design fail since that date. Existing workloads that call this model identifier no longer receive successful responses and must be updated.",
       "text_by": "writer",
       "title": "inclusionai/ming-image-0.1-design stops working",
-      "updated_at": "2026-11-13T00:11:53.279Z"
+      "updated_at": "2026-12-15T15:55:06.592Z"
     },
     "inclusionai/ming-image-0.1-design-layer": {
-      "migration_guide": "Move to black-forest-labs/FLUX-2-klein-4b, which DeepInfra recommends as the replacement.",
+      "migration_guide": "Move to black-forest-labs/flux-2-klein-9b. Note that black-forest-labs/flux-2-klein-4b, named first, stops working on January 31, 2027.",
       "model": "inclusionai/ming-image-0.1-design-layer",
       "outcome": "fails",
       "published_at": "2026-11-07T05:34:17.684Z",
-      "replacement": "Move to black-forest-labs/FLUX-2-klein-4b, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-2-klein-4b, named first, stops working on 2027-01-31.",
       "shutdown_on": "2026-11-13",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired model inclusionai/ming-image-0.1-design-layer on November 13, 2026. Calls to this model fail as of that date. Requests referencing model inclusionai/ming-image-0.1-design-layer are no longer served.",
+      "summary": "DeepInfra retired the model inclusionai/ming-image-0.1-design-layer on November 13, 2026. All calls specifying model inclusionai/ming-image-0.1-design-layer fail since that day, as the model is no longer served. Applications sending traffic to this model must update their configuration to avoid disruptions.",
       "text_by": "writer",
       "title": "inclusionai/ming-image-0.1-design-layer stops working",
-      "updated_at": "2026-11-13T00:11:53.317Z"
+      "updated_at": "2026-12-15T13:55:56.678Z"
     },
     "inworld-ai/inworld-tts-1.5-max": {
-      "migration_guide": "Move to inworld-ai/realtime-tts-2. The model inworld-ai/realtime-tts-1.5-max stops working on December 15, 2026.",
+      "migration_guide": "Move to inworld-ai/realtime-tts-2. The model inworld-ai/realtime-tts-1.5-max, named first, stopped working on December 15, 2026.",
       "model": "inworld-ai/inworld-tts-1.5-max",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to inworld-ai/realtime-tts-2. inworld-ai/realtime-tts-1.5-max, named first, stops working on 2026-12-15.",
+      "replacement": "Move to inworld-ai/realtime-tts-2. inworld-ai/realtime-tts-1.5-max, named first, stopped working on 2026-12-15.",
       "shutdown_on": "2026-05-05",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model inworld-ai/inworld-tts-1.5-max on May 5, 2026. Calls specifying this model fail since that date.",
+      "summary": "On May 5, 2026, DeepInfra retired model inworld-ai/inworld-tts-1.5-max. All API calls specifying model inworld-ai/inworld-tts-1.5-max fail since that day instead of being redirected to another model. This retirement affects any client calling this model on api.deepinfra.com.",
       "text_by": "writer",
       "title": "inworld-ai/inworld-tts-1.5-max stops working",
-      "updated_at": "2026-12-09T02:30:46.200Z"
+      "updated_at": "2026-12-16T13:55:08.595Z"
     },
     "inworld-ai/inworld-tts-1.5-mini": {
-      "migration_guide": "Move to inworld-ai/realtime-tts-2. Note that inworld-ai/realtime-tts-1.5-mini, named first, stops working on December 15, 2026.",
+      "migration_guide": "Move to inworld-ai/realtime-tts-2. The model inworld-ai/realtime-tts-1.5-mini, named first, stopped working on December 15, 2026.",
       "model": "inworld-ai/inworld-tts-1.5-mini",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to inworld-ai/realtime-tts-2. inworld-ai/realtime-tts-1.5-mini, named first, stops working on 2026-12-15.",
+      "replacement": "Move to inworld-ai/realtime-tts-2. inworld-ai/realtime-tts-1.5-mini, named first, stopped working on 2026-12-15.",
       "shutdown_on": "2026-05-05",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model inworld-ai/inworld-tts-1.5-mini on May 5, 2026. Calls specifying this model fail since that date. Requests targeting this identifier are no longer served.",
+      "summary": "DeepInfra permanently retired model inworld-ai/inworld-tts-1.5-mini on May 5, 2026. Calls directed to model inworld-ai/inworld-tts-1.5-mini fail since that date. The provider no longer serves requests for this identifier, meaning any integration still calling model inworld-ai/inworld-tts-1.5-mini fails to receive a valid response.",
       "text_by": "writer",
       "title": "inworld-ai/inworld-tts-1.5-mini stops working",
-      "updated_at": "2026-12-02T02:25:54.876Z"
+      "updated_at": "2026-12-16T13:55:07.862Z"
     },
     "inworld-ai/realtime-tts-1.5-max": {
-      "migration_guide": "Move to inworld-ai/realtime-tts-2, as recommended by DeepInfra.",
+      "migration_guide": "Move to inworld-ai/realtime-tts-2, which is recommended by DeepInfra.",
       "model": "inworld-ai/realtime-tts-1.5-max",
       "outcome": "fails",
       "published_at": "2026-12-02T01:26:35.032Z",
@@ -1022,13 +1086,13 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire the model inworld-ai/realtime-tts-1.5-max on December 15, 2026. Calls specifying this model will fail after that date.",
+      "summary": "DeepInfra retired model inworld-ai/realtime-tts-1.5-max on December 15, 2026. Calls to model inworld-ai/realtime-tts-1.5-max fail since that date. Applications making requests to this model on api.deepinfra.com are no longer served and receive errors instead.",
       "text_by": "writer",
       "title": "inworld-ai/realtime-tts-1.5-max stops working",
-      "updated_at": "2026-12-02T02:25:39.514Z"
+      "updated_at": "2026-12-15T02:00:53.004Z"
     },
     "inworld-ai/realtime-tts-1.5-mini": {
-      "migration_guide": "Move to inworld-ai/realtime-tts-2, recommended by DeepInfra.",
+      "migration_guide": "Switch to inworld-ai/realtime-tts-2, which is recommended by DeepInfra.",
       "model": "inworld-ai/realtime-tts-1.5-mini",
       "outcome": "fails",
       "published_at": "2026-12-02T01:26:35.032Z",
@@ -1038,10 +1102,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra is retiring the model inworld-ai/realtime-tts-1.5-mini on December 15, 2026. Calls specifying model inworld-ai/realtime-tts-1.5-mini will fail after this date. Update your integrations before the cutoff to prevent service disruptions.",
+      "summary": "DeepInfra retired model inworld-ai/realtime-tts-1.5-mini on December 15, 2026. API calls that use model inworld-ai/realtime-tts-1.5-mini fail since that day. Any requests sent to this model are no longer answered by the provider and result in failed calls.",
       "text_by": "writer",
       "title": "inworld-ai/realtime-tts-1.5-mini stops working",
-      "updated_at": "2026-12-02T02:25:38.696Z"
+      "updated_at": "2026-12-15T00:00:52.945Z"
     },
     "koboldai/llama2-13b-tiefighter": {
       "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo, which is recommended by DeepInfra.",
@@ -1791,7 +1855,7 @@
       "updated_at": "2026-12-12T10:12:09.322Z"
     },
     "nace-ai/drex-v1.5": {
-      "migration_guide": "Switch your requests to nace-ai/drex-max-v2. Note that nace-ai/drex-max stops working on December 19, 2026.",
+      "migration_guide": "Update your integration to use nace-ai/drex-max-v2. Although nace-ai/drex-max was named first, it stops working on December 19, 2026.",
       "model": "nace-ai/drex-v1.5",
       "outcome": "fails",
       "published_at": "2026-12-09T07:31:26.955Z",
@@ -1801,13 +1865,13 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire model nace-ai/drex-v1.5 on December 15, 2026. Requests calling model nace-ai/drex-v1.5 will fail after that date.",
+      "summary": "DeepInfra shut down model nace-ai/drex-v1.5 on December 15, 2026. This retirement affects all requests made to model nace-ai/drex-v1.5 across the API. Calls targeting this model fail since that date, as the service no longer accepts or processes queries using this model identifier.",
       "text_by": "writer",
       "title": "nace-ai/drex-v1.5 stops working",
-      "updated_at": "2026-12-12T11:12:08.354Z"
+      "updated_at": "2026-12-15T01:01:30.463Z"
     },
     "nace-ai/drex-v2.0": {
-      "migration_guide": "Move to nace-ai/drex-max-v2. Note that nace-ai/drex-max, which was named first, also stops working on December 19, 2026.",
+      "migration_guide": "Move to nace-ai/drex-max-v2. Note that nace-ai/drex-max, named first, stops working on December 19, 2026.",
       "model": "nace-ai/drex-v2.0",
       "outcome": "fails",
       "published_at": "2026-12-09T07:31:26.955Z",
@@ -1817,10 +1881,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire model nace-ai/drex-v2.0 on December 15, 2026. After this date, requests sent to model nace-ai/drex-v2.0 will fail. Anyone relying on this model must update their integration before the shutdown date to avoid service disruption.",
+      "summary": "DeepInfra retired the model nace-ai/drex-v2.0 on December 15, 2026. Calls targeting model nace-ai/drex-v2.0 fail as of that date. Requests sent using this model identifier no longer receive responses.",
       "text_by": "writer",
       "title": "nace-ai/drex-v2.0 stops working",
-      "updated_at": "2026-12-12T10:12:08.011Z"
+      "updated_at": "2026-12-15T02:00:57.052Z"
     },
     "nousresearch/hermes-3-llama-3.1-405b": {
       "migration_guide": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, which is recommended by DeepInfra.",
@@ -2770,52 +2834,52 @@
       "updated_at": "2026-11-06T15:02:07.475Z"
     },
     "run-diffusion/juggernaut-flux": {
-      "migration_guide": "DeepInfra recommends moving to black-forest-labs/FLUX-1-dev.",
+      "migration_guide": "Move to black-forest-labs/flux-2-klein-9b. Note that black-forest-labs/flux-1-dev, which was named first, stops working on January 31, 2027.",
       "model": "run-diffusion/juggernaut-flux",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to black-forest-labs/FLUX-1-dev, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-dev, named first, stops working on 2027-01-31.",
       "shutdown_on": "2025-06-30",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model run-diffusion/juggernaut-flux on June 30, 2025. Any requests sent to model run-diffusion/juggernaut-flux fail since that date.",
+      "summary": "On June 30, 2025, DeepInfra retired model run-diffusion/juggernaut-flux. Calls targeting model run-diffusion/juggernaut-flux fail since that date rather than being redirected to another model. Any integrations that still send requests to this model identifier fail and require an update to a supported model.",
       "text_by": "writer",
       "title": "run-diffusion/juggernaut-flux stops working",
-      "updated_at": "2026-11-07T01:33:59.818Z"
+      "updated_at": "2026-12-15T14:55:26.099Z"
     },
     "run-diffusion/juggernaut-lightning-flux": {
-      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/flux-2-klein-9b. The alternative black-forest-labs/flux-1-schnell, named first, will stop working on January 31, 2027.",
       "model": "run-diffusion/juggernaut-lightning-flux",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops working on 2027-01-31.",
       "shutdown_on": "2025-06-30",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model run-diffusion/juggernaut-lightning-flux on June 30, 2025. Any calls requesting model run-diffusion/juggernaut-lightning-flux fail since that date. The endpoint no longer serves requests made to this model.",
+      "summary": "On June 30, 2025, DeepInfra retired model run-diffusion/juggernaut-lightning-flux. All requests to model run-diffusion/juggernaut-lightning-flux fail since that date, as the provider discontinued support for it. Calls relying on this identifier no longer return results and fail directly.",
       "text_by": "writer",
       "title": "run-diffusion/juggernaut-lightning-flux stops working",
-      "updated_at": "2026-11-07T01:33:56.367Z"
+      "updated_at": "2026-12-15T14:55:21.732Z"
     },
     "runwayml/stable-diffusion-v1-5": {
-      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.",
+      "migration_guide": "Switch to black-forest-labs/flux-2-klein-9b. The alternative black-forest-labs/flux-1-schnell was named first, but it stops working on January 31, 2027.",
       "model": "runwayml/stable-diffusion-v1-5",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops working on 2027-01-31.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired model runwayml/stable-diffusion-v1-5 on December 1, 2026. Any requests targeting this model fail since that day.",
+      "summary": "DeepInfra shut down model runwayml/stable-diffusion-v1-5 on December 1, 2026. Any calls that target model runwayml/stable-diffusion-v1-5 fail since that date rather than being redirected to an alternative. Applications making requests to this model identifier can no longer generate outputs through api.deepinfra.com.",
       "text_by": "writer",
       "title": "runwayml/stable-diffusion-v1-5 stops working",
-      "updated_at": "2026-12-02T02:25:39.665Z"
+      "updated_at": "2026-12-15T13:55:25.397Z"
     },
     "sao10k/l3-70b-euryale-v2.1": {
       "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Turbo, which is recommended by DeepInfra.",
@@ -2898,68 +2962,68 @@
       "updated_at": "2026-12-02T02:25:53.586Z"
     },
     "stabilityai/sd3.5": {
-      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "migration_guide": "Switch to black-forest-labs/flux-2-klein-9b. Note that black-forest-labs/flux-1-schnell, which was named first, will stop working on January 31, 2027.",
       "model": "stabilityai/sd3.5",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops working on 2027-01-31.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired model stabilityai/sd3.5 on December 1, 2026. Any requests targeting model stabilityai/sd3.5 fail since that date.",
+      "summary": "On December 1, 2026, model stabilityai/sd3.5 was retired on DeepInfra. This change directly affects all API requests directed to model stabilityai/sd3.5 on api.deepinfra.com. Calls using this model fail since that day, as the provider has shut down the model without automatic redirection.",
       "text_by": "writer",
       "title": "stabilityai/sd3.5 stops working",
-      "updated_at": "2026-12-02T02:25:51.269Z"
+      "updated_at": "2026-12-15T13:55:33.865Z"
     },
     "stabilityai/sd3.5-medium": {
-      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "migration_guide": "Update your requests to use black-forest-labs/flux-2-klein-9b. The alternative model black-forest-labs/flux-1-schnell was named first, but it stops working on January 31, 2027.",
       "model": "stabilityai/sd3.5-medium",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops working on 2027-01-31.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the stabilityai/sd3.5-medium model on December 1, 2026. Calls to model stabilityai/sd3.5-medium fail since that date.",
+      "summary": "DeepInfra retired the stabilityai/sd3.5-medium model on December 1, 2026. Calls requesting model stabilityai/sd3.5-medium fail since that date.",
       "text_by": "writer",
       "title": "stabilityai/sd3.5-medium stops working",
-      "updated_at": "2026-12-02T02:25:47.750Z"
+      "updated_at": "2026-12-15T13:55:28.088Z"
     },
     "stabilityai/sdxl-turbo": {
-      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/flux-2-klein-9b. The model black-forest-labs/flux-1-schnell, named first, will stop working on January 31, 2027.",
       "model": "stabilityai/sdxl-turbo",
       "outcome": "fails",
       "published_at": "2026-12-01T00:26:14.983Z",
-      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops working on 2027-01-31.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the stabilityai/sdxl-turbo model on December 1, 2026. Requests to model stabilityai/sdxl-turbo fail since that date.",
+      "summary": "On December 1, 2026, model stabilityai/sdxl-turbo was retired. Any requests specifying model stabilityai/sdxl-turbo fail since that day. Developers maintaining integrations that send calls to model stabilityai/sdxl-turbo must switch to a supported model to resolve these failures.",
       "text_by": "writer",
       "title": "stabilityai/sdxl-turbo stops working",
-      "updated_at": "2026-12-01T01:25:33.975Z"
+      "updated_at": "2026-12-15T13:55:44.410Z"
     },
     "stabilityai/stable-diffusion-2-1": {
-      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/flux-2-klein-9b. Note that black-forest-labs/flux-1-schnell, named first, stops working on January 31, 2027.",
       "model": "stabilityai/stable-diffusion-2-1",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops working on 2027-01-31.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired model stabilityai/stable-diffusion-2-1 on December 1, 2026. Calls targeting this model fail since that date.",
+      "summary": "On December 1, 2026, DeepInfra completed the retirement of model stabilityai/stable-diffusion-2-1. All API calls specifying model stabilityai/stable-diffusion-2-1 fail since that day, as the provider no longer serves requests for this identifier. Applications directing traffic to api.deepinfra.com with this model must be updated accordingly.",
       "text_by": "writer",
       "title": "stabilityai/stable-diffusion-2-1 stops working",
-      "updated_at": "2026-12-02T02:25:49.721Z"
+      "updated_at": "2026-12-15T13:56:11.425Z"
     },
     "stepfun-ai/step-3.5-flash": {
       "migration_guide": "Move to XiaomiMiMo/MiMo-V2.6-Flash, which is recommended by DeepInfra.",
@@ -3202,20 +3266,20 @@
       "updated_at": "2026-11-05T06:07:43.121Z"
     },
     "xpuct/deliberate": {
-      "migration_guide": "Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.",
+      "migration_guide": "Move to black-forest-labs/flux-2-klein-9b. The model black-forest-labs/flux-1-schnell, named first, stops working on January 31, 2027.",
       "model": "xpuct/deliberate",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.",
+      "replacement": "Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops working on 2027-01-31.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired model xpuct/deliberate on December 1, 2026. Calls to model xpuct/deliberate fail since that day. Requests are no longer served under this identifier.",
+      "summary": "DeepInfra retired model xpuct/deliberate on December 1, 2026. All API requests sent to model xpuct/deliberate fail since that day, as the provider no longer supports or answers calls for this model. Any systems currently relying on model xpuct/deliberate must be updated to avoid continued request failures.",
       "text_by": "writer",
       "title": "xpuct/deliberate stops working",
-      "updated_at": "2026-12-02T02:25:44.073Z"
+      "updated_at": "2026-12-15T13:55:28.489Z"
     },
     "zai-org/glm-4.5": {
       "migration_guide": "Move to zai-org/GLM-4.6, which is recommended by DeepInfra.",

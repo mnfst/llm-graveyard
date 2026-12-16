@@ -1,0 +1,17 @@
+model: google/gemini-2.5-pro-preview-06-05
+title: google/gemini-2.5-pro-preview-06-05 stops working
+outcome: fails
+shutdown_on: 2026-12-28
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On December 28, 2026, OpenRouter will retire model google/gemini-2.5-pro-preview-06-05. Requests
+  targeting model google/gemini-2.5-pro-preview-06-05 will fail after that date.
+migration_guide: >-
+  OpenRouter will stop serving this model. Update your integration by moving to another model listed
+  by OpenRouter.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-15T15:56:15.984Z
+updated_at: 2026-12-15T16:55:10.852Z

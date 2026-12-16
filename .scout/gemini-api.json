@@ -19,6 +19,24 @@
       "title": "Antigravity Agent 05-2026 stops working",
       "updated_at": "2026-11-11T06:12:02.686Z"
     },
+    "deep-research-pro-preview-12-2025": {
+      "announced_on": "2026-10-08",
+      "migration_guide": "Migrate your requests to one of the newer Deep Research agent versions: deep-research-preview-04-2026 or deep-research-max-preview-04-2026.",
+      "model": "deep-research-pro-preview-12-2025",
+      "outcome": "fails",
+      "published_at": "2026-12-15T09:16:01.327Z",
+      "quote": "The deep-research-pro-preview-12-2025 agent is deprecated and will be shut down on October 23, 2026.",
+      "replacement": "Migrate your requests to one of the newer Deep Research agent versions: deep-research-preview-04-2026 or deep-research-max-preview-04-2026.",
+      "shutdown_on": "2026-10-23",
+      "source": {
+        "kind": "changelog",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog"
+      },
+      "summary": "The model deep-research-pro-preview-12-2025 was shut down on October 23, 2026, following an announcement on October 8, 2026. Any calls to host generativelanguage.googleapis.com specifying this model fail since that date. The agent is no longer available to process requests.",
+      "text_by": "writer",
+      "title": "Deep Research Agent stops working",
+      "updated_at": "2026-12-15T10:00:51.993Z"
+    },
     "embedding-001": {
       "migration_guide": "Move to the recommended replacement gemini-embedding-2. Embeddings from another model are not comparable with this one, so all vectors your code stores must be computed again with the new model.",
       "model": "embedding-001",
@@ -393,6 +411,62 @@
       "title": "gemini-2.0-flash-preview-image-generation stops working",
       "updated_at": "2026-12-09T14:08:05.382Z"
     },
+    "gemini-2.0-flash-thinking-exp": {
+      "announced_on": "2025-11-04",
+      "model": "gemini-2.0-flash-thinking-exp",
+      "outcome": "fails",
+      "published_at": "2026-12-15T09:16:01.327Z",
+      "quote": "- `gemini-2.0-flash-thinking-exp`",
+      "shutdown_on": "2025-12-02",
+      "source": {
+        "kind": "changelog",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog"
+      },
+      "title": "gemini-2.0-flash-thinking-exp stops working",
+      "updated_at": "2026-12-15T09:16:01.327Z"
+    },
+    "gemini-2.0-flash-thinking-exp-01-21": {
+      "announced_on": "2025-11-04",
+      "model": "gemini-2.0-flash-thinking-exp-01-21",
+      "outcome": "fails",
+      "published_at": "2026-12-15T09:16:01.327Z",
+      "quote": "- `gemini-2.0-flash-thinking-exp-01-21`",
+      "shutdown_on": "2025-12-02",
+      "source": {
+        "kind": "changelog",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog"
+      },
+      "title": "gemini-2.0-flash-thinking-exp-01-21 stops working",
+      "updated_at": "2026-12-15T09:16:01.327Z"
+    },
+    "gemini-2.0-flash-thinking-exp-1219": {
+      "announced_on": "2025-11-04",
+      "model": "gemini-2.0-flash-thinking-exp-1219",
+      "outcome": "fails",
+      "published_at": "2026-12-15T09:16:01.327Z",
+      "quote": "- `gemini-2.0-flash-thinking-exp-1219`",
+      "shutdown_on": "2025-12-02",
+      "source": {
+        "kind": "changelog",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog"
+      },
+      "title": "gemini-2.0-flash-thinking-exp-1219 stops working",
+      "updated_at": "2026-12-15T09:16:01.327Z"
+    },
+    "gemini-2.0-pro-exp": {
+      "announced_on": "2025-11-04",
+      "model": "gemini-2.0-pro-exp",
+      "outcome": "fails",
+      "published_at": "2026-12-15T09:16:01.327Z",
+      "quote": "- `gemini-2.0-pro-exp`",
+      "shutdown_on": "2025-12-09",
+      "source": {
+        "kind": "changelog",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog"
+      },
+      "title": "gemini-2.0-pro-exp stops working",
+      "updated_at": "2026-12-15T09:16:01.327Z"
+    },
     "gemini-2.5-computer-use-preview-10-2025": {
       "migration_guide": "Move to the recommended replacement gemini-3.8-flash.",
       "model": "gemini-2.5-computer-use-preview-10-2025",
@@ -426,6 +500,24 @@
       "text_by": "writer",
       "title": "gemini-2.5-flash stops working",
       "updated_at": "2026-12-02T07:25:42.552Z"
+    },
+    "gemini-2.5-flash-exp-native-audio-thinking-dialog": {
+      "announced_on": "2025-10-20",
+      "migration_guide": "You can use gemini-2.5-flash-native-audio-preview-09-2025 instead.",
+      "model": "gemini-2.5-flash-exp-native-audio-thinking-dialog",
+      "outcome": "fails",
+      "published_at": "2026-12-16T10:02:22.392Z",
+      "quote": "The following Gemini Live API models are now shut down: - `gemini-2.5-flash-preview-native-audio-dialog` - `gemini-2.5-flash-exp-native-audio-thinking-dialog`",
+      "replacement": "You can use gemini-2.5-flash-native-audio-preview-09-2025 instead.",
+      "shutdown_on": "2025-10-20",
+      "source": {
+        "kind": "changelog",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog"
+      },
+      "summary": "On October 20, 2025, model gemini-2.5-flash-exp-native-audio-thinking-dialog was shut down. All calls targeting model gemini-2.5-flash-exp-native-audio-thinking-dialog fail since that date because the model is retired. Applications that rely on this model identifier no longer receive responses and must point to a supported alternative.",
+      "text_by": "writer",
+      "title": "Gemini Live API models stop working",
+      "updated_at": "2026-12-16T11:55:10.217Z"
     },
     "gemini-2.5-flash-image": {
       "migration_guide": "Move to the recommended replacement gemini-3.1-flash-lite-image.",
@@ -813,8 +905,44 @@
       "title": "gemini-3.1-flash-tts-preview stops working",
       "updated_at": "2026-11-14T17:29:19.113Z"
     },
+    "gemini-3.5-flash": {
+      "announced_on": "2026-10-08",
+      "migration_guide": "Update your model string to gemini-3.6-flash.",
+      "model": "gemini-3.5-flash",
+      "outcome": "redirected",
+      "published_at": "2026-10-18T07:00:14.655Z",
+      "quote": "API requests to gemini-3.5-flash are automatically routed to gemini-3.6-flash.",
+      "replacement": "Update your model string to gemini-3.6-flash",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog"
+      },
+      "summary": "The provider deprecated model gemini-3.5-flash without a shutdown date, having announced the update on October 8, 2026. Calls targeting model gemini-3.5-flash do not fail; instead, the provider answers them from a newer model by automatically routing requests to gemini-3.6-flash.",
+      "text_by": "writer",
+      "title": "gemini-3.5-flash is redirected to a newer model",
+      "updated_at": "2026-12-15T12:01:08.616Z"
+    },
+    "gemini-3.7-flash": {
+      "announced_on": "2026-10-08",
+      "migration_guide": "Update your model string to gemini-3.8-flash.",
+      "model": "gemini-3.7-flash",
+      "outcome": "redirected",
+      "published_at": "2026-10-18T07:00:14.655Z",
+      "quote": "API requests to gemini-3.7-flash are automatically routed to gemini-3.8-flash.",
+      "replacement": "Update your model string to gemini-3.8-flash",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://ai.google.dev/gemini-api/docs/changelog"
+      },
+      "summary": "The provider deprecated model gemini-3.7-flash without a shutdown date. Calls made to model gemini-3.7-flash are redirected, with the provider answering them from the newer gemini-3.8-flash model instead. These requests continue to succeed, as traffic is automatically routed to the newer version rather than failing.",
+      "text_by": "writer",
+      "title": "gemini-3.7-flash is redirected to a newer model",
+      "updated_at": "2026-12-15T10:01:10.336Z"
+    },
     "gemini-4-argon": {
-      "migration_guide": "Update requests to target the recommended replacement gemini-4-carbon. You can also consider gemini-4-neon for faster responses.",
+      "migration_guide": "Update calls to use gemini-4-carbon as the replacement model. Alternatively, consider gemini-4-neon for faster responses.",
       "model": "gemini-4-argon",
       "outcome": "redirected",
       "published_at": "2026-12-03T07:20:57.813Z",
@@ -825,10 +953,10 @@
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "On December 15, 2026, the model gemini-4-argon will be retired. Calls targeting model gemini-4-argon will not fail, but the provider will automatically redirect them to gemini-4-carbon instead.",
+      "summary": "The model gemini-4-argon was retired on December 15, 2026. Calls specifying model gemini-4-argon do not fail; instead, the provider automatically routes requests to a newer model, answering them from gemini-4-carbon. This redirection took effect on December 15, 2026, when the model reached its scheduled shutdown date.",
       "text_by": "writer",
       "title": "gemini-4-argon is redirected to a newer model",
-      "updated_at": "2026-12-03T08:18:18.601Z"
+      "updated_at": "2026-12-15T00:00:57.891Z"
     },
     "gemini-embedding-001": {
       "migration_guide": "Move to the recommended replacement gemini-embedding-2. The embedding spaces of gemini-embedding-001 and gemini-embedding-2 are incompatible, so you must re-embed all existing data. The task_type parameter is not supported, so put the task directly in the prompt.",
@@ -1119,10 +1247,10 @@
         "kind": "changelog",
         "url": "https://ai.google.dev/gemini-api/docs/changelog"
       },
-      "summary": "The model lyria-realtime-exp will shut down on December 15, 2026. After that date, calls to this model will fail because requests do not automatically reroute. Live Music sessions will fail with WebSocket close errors, and REST calls will return HTTP 4xx errors.",
+      "summary": "On December 15, 2026, model lyria-realtime-exp was shut down and removed from the Gemini API and Google AI Studio. Requests targeting this model fail since that date because calls are not automatically rerouted. Live Music sessions fail with WebSocket close errors, while REST requests to lyria-realtime-exp return HTTP 4xx errors.",
       "text_by": "writer",
       "title": "lyria-realtime-exp is deprecated",
-      "updated_at": "2026-12-09T05:30:44.269Z"
+      "updated_at": "2026-12-15T00:01:16.170Z"
     },
     "text-embedding-004": {
       "migration_guide": "Switch to the recommended replacement gemini-embedding-2. Moving requires more than updating an identifier: because the embedding spaces are incompatible, you must re-embed all existing data, and because task_type is not supported, you must put the task in the prompt.",
