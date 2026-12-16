@@ -12,3 +12,4 @@ coverage/
 .gstack/
 .source-fetch/
 .wrangler/
+.vercel/
