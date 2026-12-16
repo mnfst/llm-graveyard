@@ -101,5 +101,9 @@ npm run scout:import -- --snapshot <file or URL>     # the scout's data (maintai
 npm run worker:dev                                   # the old domain's redirects, locally
 ```
 
+modeldeprecations.dev only redirects (`src/redirects/respond.ts`). The Cloudflare Worker (`src/worker/`,
+`wrangler.jsonc`) serves it today; the Vercel project `modeldeprecations-dev` runs the same answer as Routing
+Middleware (`middleware.ts`, `vercel.json`), ready for the day the domain's DNS points to Vercel.
+
 Files stay under 300 lines and functions under 50. Tests live in `tests/` and run against temporary catalogues, plus
 one suite over this repository's own data.

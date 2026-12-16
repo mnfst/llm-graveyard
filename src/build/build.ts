@@ -1,7 +1,7 @@
 // npm run build [-- --root dir] [--out dir]
 // Checks the catalogue and writes what others read: dist/snapshot.json (the
 // websites), dist/catalog.json (programs), dist/schema.json (editors),
-// dist/redirects.json (the old domain's Worker) and dist/shutdowns.ics
+// dist/redirects.json (the old domain's redirects) and dist/shutdowns.ics
 // (calendars).
 import { join, resolve } from "node:path";
 import { zodToJsonSchema } from "zod-to-json-schema";
