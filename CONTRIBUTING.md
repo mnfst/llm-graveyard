@@ -84,6 +84,10 @@ The build puts these on the `dist` branch: `catalog.json` (one line per model, s
 of the YAML files) and `shutdowns.ics` (the calendar). In `catalog.json`, `outcome` is `fails` or `redirected`,
 `shutdown_on` is `null` for a deprecation announced without a day, and fields are only ever added to version 1.
 
+After pushing `dist`, the Publish workflow calls each deploy hook in the `SITE_DEPLOY_HOOKS` secret (one URL per
+line) so manifest.build rebuilds. The site is a Cloudflare Worker: its hook lives under manifest-website → Settings →
+Builds → Deploy Hooks. A missing hook or a failed call turns the run red.
+
 The top of the README is written by `npm run readme`, every morning, by a workflow. Edit `src/readme/`, not the
 README's tables.
 
