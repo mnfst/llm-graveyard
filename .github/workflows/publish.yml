@@ -52,7 +52,17 @@ jobs:
         env:
           HOOKS: ${{ secrets.SITE_DEPLOY_HOOKS }}
         run: |
-          # SITE_DEPLOY_HOOKS: one deploy hook URL per line (Vercel, Cloudflare); none set, none called
-          printf '%s\n' "$HOOKS" | while IFS= read -r hook; do
-            [ -n "$hook" ] && curl --fail --silent --show-error -X POST "$hook" > /dev/null && echo "called a deploy hook"
-          done || true
+          # SITE_DEPLOY_HOOKS: one deploy hook URL per line (manifest.build is a
+          # Cloudflare Worker: manifest-website → Settings → Builds → Deploy Hooks).
+          # No hook or a failed call turns the run red: dist is already pushed,
+          # but the site has not rebuilt.
+          if [ -z "${HOOKS//[[:space:]]/}" ]; then
+            echo "::error::SITE_DEPLOY_HOOKS is empty: the websites will not rebuild"
+            exit 1
+          fi
+          while IFS= read -r hook; do
+            hook="${hook//[[:space:]]/}"
+            [ -n "$hook" ] || continue
+            curl --fail --silent --show-error -X POST "$hook" > /dev/null
+            echo "called a deploy hook"
+          done <<< "$HOOKS"
