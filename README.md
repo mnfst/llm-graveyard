@@ -15,7 +15,7 @@
 | 🟠 **Jan 14, 2027** · in 28 days | [OpenAI](https://manifest.build/models/openai/) | [`gpt-4o`](https://manifest.build/models/openai/gpt-4o/), [`gpt-4.1`](https://manifest.build/models/openai/gpt-4.1/), [`gpt-4o-mini`](https://manifest.build/models/openai/gpt-4o-mini/), [+6 more](https://manifest.build/models/openai/) | ❌ fails | `gpt-6-luna` |
 
 <details>
-<summary><b>On gateways and inference platforms: 124 more models</b></summary>
+<summary><b>On gateways and inference platforms: 125 more models</b></summary>
 
 | When | Provider | Model | After that | Use instead |
 | :-- | :-- | :-- | :-- | :-- |
@@ -36,6 +36,7 @@
 | 🟠 **Dec 27** · in 10 days | [Fal](https://manifest.build/models/fal/) | [`decart/lucy-2-5/realtime`](https://manifest.build/models/fal/decart/lucy-2-5/realtime/), [`decart/lucy-2-6/realtime`](https://manifest.build/models/fal/decart/lucy-2-6/realtime/), [`decart/lucy2-vton/realtime`](https://manifest.build/models/fal/decart/lucy2-vton/realtime/) | ❌ fails | Eden |
 | 🟠 **Dec 27** · in 10 days | [Fal](https://manifest.build/models/fal/) | [`decart/lucy-i2v`](https://manifest.build/models/fal/decart/lucy-i2v/), [`decart/lucy-restyle`](https://manifest.build/models/fal/decart/lucy-restyle/), [`decart/lucy-edit/dev`](https://manifest.build/models/fal/decart/lucy-edit/dev/), [+2 more](https://manifest.build/models/fal/) | ❌ fails | — |
 | 🟠 **Dec 28** · in 11 days | [OpenRouter](https://manifest.build/models/openrouter/) | [`google/gemini-2.5-pro-preview`](https://manifest.build/models/openrouter/google/gemini-2.5-pro-preview/), [`anthropic/claude-opus-4.1:batch`](https://manifest.build/models/openrouter/anthropic/claude-opus-4.1-batch/), [`google/gemini-3-pro-image-preview`](https://manifest.build/models/openrouter/google/gemini-3-pro-image-preview/), [+7 more](https://manifest.build/models/openrouter/) | ❌ fails | another model it lists |
+| 🟠 **Dec 30** · in 13 days | [Retell AI API](https://manifest.build/models/retell-ai-api/) | [`s1`](https://manifest.build/models/retell-ai-api/s1/) | 🔀 redirected | — |
 | 🟠 **Dec 31** · in 14 days | [DeepInfra](https://manifest.build/models/deepinfra/) | [`microsoft/phi-4`](https://manifest.build/models/deepinfra/microsoft/phi-4/) | ❌ fails | `google/gemma-4-26B-A4B-it` |
 | 🟠 **Dec 31** · in 14 days | [Novita AI](https://manifest.build/models/novita-ai/) | [`moonshotai/kimi-k2.5`](https://manifest.build/models/novita-ai/moonshotai/kimi-k2.5/), [`moonshotai/kimi-k2.6`](https://manifest.build/models/novita-ai/moonshotai/kimi-k2.6/), [`moonshotai/kimi-k2-0905`](https://manifest.build/models/novita-ai/moonshotai/kimi-k2-0905/), [+3 more](https://manifest.build/models/novita-ai/) | ❌ fails | `moonshotai/kimi-k3.1-pro` |
 | 🟠 **Dec 31** · in 14 days | [OpenRouter](https://manifest.build/models/openrouter/) | [`z-ai/glm-4.5`](https://manifest.build/models/openrouter/z-ai/glm-4.5/), [`z-ai/glm-4.5v`](https://manifest.build/models/openrouter/z-ai/glm-4.5v/), [`microsoft/phi-4`](https://manifest.build/models/openrouter/microsoft/phi-4/), [+2 more](https://manifest.build/models/openrouter/) | ❌ fails | another model it lists |
@@ -66,7 +67,7 @@ curl https://manifest.build/models/catalog.json                                #
 ```json
 {
   "version": 1,
-  "generated_at": "2026-12-16T15:59:45.048Z",
+  "generated_at": "2026-12-17T11:42:42.789Z",
   "provider": "gemini-api",
   "model": "gemini-2.5-pro-preview-tts",
   "outcome": "fails",
@@ -197,9 +198,9 @@ https://raw.githubusercontent.com/mnfst/llm-graveyard/dist/shutdowns.ics
 | [Azure AI Foundry](https://manifest.build/models/azure-ai-foundry/) | 5 | 124 | Jan 5, 2027 | — |
 | [DeepInfra](https://manifest.build/models/deepinfra/) | 5 | 9 | Dec 19 | — |
 | [Gemini API](https://manifest.build/models/gemini-api/) | 3 | 7 | Dec 18 | Google lists each Gemini model's earliest shutdown day and gives the exact day ahead. |
+| [Retell AI API](https://manifest.build/models/retell-ai-api/) | 2 | 2 | Dec 30 | — |
 | [Lovable AI Gateway](https://manifest.build/models/lovable-ai-gateway/) | 1 | 6 | Jan 6, 2027 | — |
 | [AssemblyAI API](https://manifest.build/models/assemblyai-api/) | 1 | 2 | Jan 14, 2027 | — |
-| [Retell AI API](https://manifest.build/models/retell-ai-api/) | 1 | 1 | Jan 13, 2027 | — |
 | [OVHcloud AI Endpoints](https://manifest.build/models/ovhcloud-ai-endpoints/) | — | 10 | Jan 21, 2027 | — |
 | [Vertex AI](https://manifest.build/models/vertex-ai/) | — | 8 | Jan 22, 2027 | Google posts Vertex AI retirement dates at least 45 days ahead, never moving them earlier. |
 | [Azure OpenAI](https://manifest.build/models/azure-openai/) | — | 6 | Oct 1, 2027 | Azure sets a model's retirement date at launch and notifies at least 60 days before. |
@@ -207,6 +208,7 @@ https://raw.githubusercontent.com/mnfst/llm-graveyard/dist/shutdowns.ics
 | [Anthropic](https://manifest.build/models/anthropic/) | — | 4 | Jan 22, 2027 | Anthropic gives at least 60 days' notice before retiring a publicly released model. |
 | [ElevenLabs](https://manifest.build/models/elevenlabs/) | — | 2 | Jan 31, 2027 | — |
 | [Anam](https://manifest.build/models/anam/) | — | 1 | Feb 10, 2027 | — |
+| [Cohere (api.cohere.com)](https://manifest.build/models/cohere-2/) | — | 1 | Feb 15, 2027 | — |
 
 <!-- prettier-ignore-end -->
 <!-- board:end -->
