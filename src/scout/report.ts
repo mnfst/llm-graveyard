@@ -1,5 +1,6 @@
 // What an import did, in words: the pull request's description, and the
 // counts the workflow reads to decide whether a person must look first.
+import { DIRS } from "../data/files.js";
 import type { Conflict } from "./merge.js";
 import type { ImportResult } from "./apply.js";
 
@@ -41,7 +42,7 @@ const show = (v: unknown) => (v === undefined ? "(nothing)" : `\`${JSON.stringif
 function conflictLines(provider: string, slug: string, conflicts: Conflict[]): string[] {
   return conflicts.map(
     (c) =>
-      `- \`models/${provider}/${slug}.yaml\`, \`${c.field}\`: the file says ${show(c.ours)}, the scout now says ${show(c.theirs)} (it said ${show(c.base)}). The file's value was kept.`,
+      `- \`${DIRS.models}/${provider}/${slug}.yaml\`, \`${c.field}\`: the file says ${show(c.ours)}, the scout now says ${show(c.theirs)} (it said ${show(c.base)}). The file's value was kept.`,
   );
 }
 

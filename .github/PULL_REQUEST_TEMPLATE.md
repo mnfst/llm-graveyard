@@ -9,7 +9,7 @@
 - [ ] Every date I added or changed is stated at the URL in `source`
 - [ ] I set `updated_at` to now on every file whose facts I changed
 - [ ] `quote` is the provider's own words
-- [ ] I did not edit anything under `.scout/`
+- [ ] I did not edit anything under `data/.scout/`
 - [ ] `npm run validate` passes
 
 ## Source

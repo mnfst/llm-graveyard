@@ -8,7 +8,11 @@ const before = "model: gpt-4\nshutdown_on: 2027-01-06\nupdated_at: 2026-10-10T10
 describe("staleStamp", () => {
   it("asks for a new updated_at when a fact changes", () => {
     expect(
-      staleStamp("models/openai/gpt-4.yaml", before, before.replace("2027-01-06", "2027-02-01")),
+      staleStamp(
+        "data/models/openai/gpt-4.yaml",
+        before,
+        before.replace("2027-01-06", "2027-02-01"),
+      ),
     ).toContain("set updated_at to now");
   });
 

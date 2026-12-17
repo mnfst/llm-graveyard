@@ -1,11 +1,11 @@
 // npm run guard:data -- <base ref>
 // What a pull request by a person must respect, checked against the branch it
-// targets: `.scout/` is the scout's memory and is never edited by hand, and a
+// targets: `data/.scout/` is the scout's memory and is never edited by hand, and a
 // model's file whose facts change moves its `updated_at` forward, so sites
 // know the page changed. The scout's own import skips this (SCOUT_IMPORT=1).
 import { execFileSync } from "node:child_process";
 import yaml from "js-yaml";
-import { META_FILE, same } from "./files.js";
+import { DIRS, META_FILE, same } from "./files.js";
 
 const git = (args: string[]) =>
   execFileSync("git", args, { encoding: "utf8", maxBuffer: 256 * 1024 * 1024 });
@@ -55,9 +55,10 @@ export function guard(
   // a base without the scout's memory predates it: this change is the one that brings it
   const hasMemory = exists(() => read(base, META_FILE));
   for (const { status, path } of changedFiles(base)) {
-    if (path.startsWith(".scout/")) {
-      if (hasMemory) problems.push(`${path}: .scout/ is the scout's memory, never edited by hand`);
-    } else if (status === "M" && /^models\/.+\.yaml$/.test(path)) {
+    if (path.startsWith(`${DIRS.scout}/`)) {
+      if (hasMemory)
+        problems.push(`${path}: ${DIRS.scout}/ is the scout's memory, never edited by hand`);
+    } else if (status === "M" && path.startsWith(`${DIRS.models}/`) && path.endsWith(".yaml")) {
       const problem = staleStamp(path, read(base, path), read("HEAD", path));
       if (problem) problems.push(problem);
     }

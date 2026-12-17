@@ -17,7 +17,7 @@ function model(provider: string, id: string, over: Partial<ModelEntry> = {}): Lo
   return {
     provider,
     slug,
-    file: `models/${provider}/${slug}.yaml`,
+    file: `data/models/${provider}/${slug}.yaml`,
     entry: {
       model: id,
       title: `${id} stops working`,
@@ -42,7 +42,7 @@ function provider(slug: string, name: string, policy: string | null = null) {
     errors: [],
   };
   const intro = policy ? { checked: TODAY, summary: policy, sources: [], body: "" } : null;
-  return [slug, { slug, file: `providers/${slug}.yaml`, entry, intro, logo: null }] as const;
+  return [slug, { slug, file: `data/providers/${slug}.yaml`, entry, intro, logo: null }] as const;
 }
 
 function catalogOf(models: LoadedModel[]): Catalog {

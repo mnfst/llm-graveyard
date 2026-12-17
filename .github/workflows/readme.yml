@@ -10,10 +10,10 @@ on:
   push:
     branches: [main]
     paths:
-      - "models/**"
-      - "providers/**"
-      - "intros/**"
-      - "catalog.config.yaml"
+      - "data/models/**"
+      - "data/providers/**"
+      - "data/intros/**"
+      - "data/catalog.config.yaml"
       - "src/readme/**"
   workflow_dispatch:
 

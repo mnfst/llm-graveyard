@@ -1,4 +1,4 @@
-import { mkdtempSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import type { ScoutApi, ScoutChange, ScoutSnapshot } from "../src/scout/snapshot.js";
@@ -6,9 +6,10 @@ import type { ScoutApi, ScoutChange, ScoutSnapshot } from "../src/scout/snapshot
 /** An empty catalogue in a temporary directory. */
 export function emptyRepo(exclude: string[] = []): string {
   const root = mkdtempSync(join(tmpdir(), "catalogue-"));
+  mkdirSync(join(root, "data"));
   const excluded = exclude.length ? `\n${exclude.map((p) => `  - ${p}`).join("\n")}` : " []";
   writeFileSync(
-    join(root, "catalog.config.yaml"),
+    join(root, "data/catalog.config.yaml"),
     `site_url: https://manifest.build\nimminent_days: 30\nexclude_providers:${excluded}\n`,
   );
   return root;

@@ -16,7 +16,7 @@ beforeAll(async () => {
   site = JSON.parse(readFileSync("dist/redirects.json", "utf8")).site;
   worker = (await import("../src/worker/index.js")).default;
   middleware = (await import("../middleware.js")).default;
-  legacy = Object.keys(JSON.parse(readFileSync("redirects/legacy-map.json", "utf8")));
+  legacy = Object.keys(JSON.parse(readFileSync("data/redirects/legacy-map.json", "utf8")));
 });
 
 const location = async (path: string) => {

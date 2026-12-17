@@ -1,4 +1,4 @@
-// A provider's deprecation policy in plain words (intros/<slug>.md): the
+// A provider's deprecation policy in plain words (data/intros/<slug>.md): the
 // front matter names the pages the words come from (`sources`), the day they
 // were read (`checked`) and the policy in one sentence (`summary`).
 import yaml from "js-yaml";

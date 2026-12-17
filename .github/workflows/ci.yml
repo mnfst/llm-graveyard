@@ -27,7 +27,7 @@ jobs:
       - run: npm test
       - run: npm run build
 
-      # A person's pull request: facts that change move updated_at, and .scout/ stays the scout's.
+      # A person's pull request: facts that change move updated_at, and data/.scout/ stays the scout's.
       - name: Guard the data
         if: github.event_name == 'pull_request' && github.head_ref != 'automation/scout-import'
         run: npm run guard:data -- "origin/${{ github.base_ref }}"

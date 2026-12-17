@@ -7,14 +7,14 @@ on:
   push:
     branches: [main]
     paths:
-      - "models/**"
-      - "providers/**"
-      - "intros/**"
-      - "logos/**"
-      - ".scout/_moved.json"
-      - ".scout/_meta.json"
-      - "catalog.config.yaml"
-      - "redirects/**"
+      - "data/models/**"
+      - "data/providers/**"
+      - "data/intros/**"
+      - "data/logos/**"
+      - "data/.scout/_moved.json"
+      - "data/.scout/_meta.json"
+      - "data/catalog.config.yaml"
+      - "data/redirects/**"
       - "src/**"
   workflow_dispatch:
 

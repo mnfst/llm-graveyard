@@ -5,7 +5,7 @@
 // (calendars).
 import { join, resolve } from "node:path";
 import { zodToJsonSchema } from "zod-to-json-schema";
-import { META_FILE, MOVED_FILE, readJson, write } from "../data/files.js";
+import { LEGACY_FILE, META_FILE, MOVED_FILE, readJson, write } from "../data/files.js";
 import { type Catalog, CatalogError, loadCatalog } from "../data/load.js";
 import { ModelEntry, ProviderEntry } from "../schema/model.js";
 import { calendarOf } from "./calendar.js";
@@ -26,7 +26,7 @@ export function schemas() {
 
 /** The old domain's paths, each settled on a page of today's catalogue. */
 function redirectsOf(root: string, catalog: Catalog, moves: Move[]) {
-  const legacy = readJson<Record<string, string>>(join(root, "redirects/legacy-map.json"), {});
+  const legacy = readJson<Record<string, string>>(join(root, LEGACY_FILE), {});
   const pages = new Set(catalog.models.map((m) => pagePath(m.provider, m.slug)));
   const providers = new Set(catalog.models.map((m) => m.provider));
   const site = (catalog.config.redirect_site_url ?? catalog.config.site_url).replace(/\/$/, "");

@@ -4,7 +4,7 @@ Corrections are welcome: a wrong date here is worse than no date. Most contribut
 
 ## Fix a date or a replacement
 
-1. Open the model's file: `models/<provider>/<slug>.yaml`. Each page on manifest.build links its file ("Edit on GitHub").
+1. Open the model's file: `data/models/<provider>/<slug>.yaml`. Each page on manifest.build links its file ("Edit on GitHub").
 2. Change the field. The rules:
    - Never guess a date. `shutdown_on` and `announced_on` are days the provider states at the URL in `source`.
    - If the provider's page moved, update `source.url`.
@@ -18,7 +18,7 @@ its page again, the scout's pull request reports the disagreement for someone to
 
 ## Add a model the catalogue lacks
 
-Create `models/<provider>/<slug>.yaml`. The slug is the model's id in lower case, as it appears in the URL of its
+Create `data/models/<provider>/<slug>.yaml`. The slug is the model's id in lower case, as it appears in the URL of its
 page. The smallest valid file:
 
 ```yaml
@@ -38,7 +38,7 @@ facts for them. A page is offered to search engines only once it has a date, a r
 
 `outcome` is `fails` when calls stop working on the day, `redirected` when the provider routes them to another model.
 
-If the provider is new, also add `providers/<slug>.yaml` (`name`, `host`, `site`, and the deprecation page under
+If the provider is new, also add `data/providers/<slug>.yaml` (`name`, `host`, `site`, and the deprecation page under
 `sources`).
 
 ## Remove an entry that is wrong
@@ -47,8 +47,8 @@ Delete its file and say why in the pull request. The scout will not bring it bac
 
 ## What not to touch
 
-- `.scout/` is the scout's memory. CI refuses hand edits there.
-- `redirects/legacy-map.json` is a frozen list of old URLs.
+- `data/.scout/` is the scout's memory. CI refuses hand edits there.
+- `data/redirects/legacy-map.json` is a frozen list of old URLs.
 
 ## How the data gets here
 
@@ -56,7 +56,7 @@ Delete its file and say why in the pull request. The scout will not bring it bac
   pull request here with what changed. It merges by itself once its checks pass.
 - **People.** Anyone can correct a date, add a replacement or add a model the scout missed.
 
-The scout remembers what it last said about each field (`.scout/`). A field someone has changed since is left alone;
+The scout remembers what it last said about each field (`data/.scout/`). A field someone has changed since is left alone;
 when the scout later disagrees with it, the pull request says so instead of changing the file.
 
 When the scout stops listing a model, an untouched file whose shutdown day has passed stays (it is history); an
@@ -65,17 +65,17 @@ models (at least 3) is refused as a broken read.
 
 ## Layout
 
-| Path                            | What it holds                                                                  |
-| ------------------------------- | ------------------------------------------------------------------------------ |
-| `models/<provider>/<slug>.yaml` | One model's retirement. Its page is `manifest.build/models/<provider>/<slug>/` |
-| `providers/<slug>.yaml`         | A provider: name, host, sources, the error its API returns for a retired model |
-| `intros/<slug>.md`              | A provider's deprecation policy in plain words                                 |
-| `logos/<slug>.png`              | A provider's logo                                                              |
-| `catalog.config.yaml`           | Settings: the site's address, what "imminent" means, providers featured or out |
-| `.scout/`                       | What the scout last said. Never edited by hand                                 |
-| `redirects/legacy-map.json`     | The URLs of modeldeprecations.dev, the first address, all redirected for good  |
+| Path                                 | What it holds                                                                  |
+| ------------------------------------ | ------------------------------------------------------------------------------ |
+| `data/models/<provider>/<slug>.yaml` | One model's retirement. Its page is `manifest.build/models/<provider>/<slug>/` |
+| `data/providers/<slug>.yaml`         | A provider: name, host, sources, the error its API returns for a retired model |
+| `data/intros/<slug>.md`              | A provider's deprecation policy in plain words                                 |
+| `data/logos/<slug>.png`              | A provider's logo                                                              |
+| `data/catalog.config.yaml`           | Settings: the site's address, what "imminent" means, providers featured or out |
+| `data/.scout/`                       | What the scout last said. Never edited by hand                                 |
+| `data/redirects/legacy-map.json`     | The URLs of modeldeprecations.dev, the first address, all redirected for good  |
 
-Every field of a model's file is described in [`src/schema/model.ts`](src/schema/model.ts).
+Every field of a model's file is described in [`src/schema/model.ts`](../src/schema/model.ts).
 
 ## The published files
 
