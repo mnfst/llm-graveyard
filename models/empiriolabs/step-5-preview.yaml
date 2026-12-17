@@ -1,0 +1,8 @@
+model: step-5-preview
+title: step-5-preview is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#empiriolabs
+published_at: 2026-12-16T08:59:24.363Z
+updated_at: 2026-12-16T08:59:24.363Z

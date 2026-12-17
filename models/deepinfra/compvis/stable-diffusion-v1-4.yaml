@@ -2,14 +2,18 @@ model: compvis/stable-diffusion-v1-4
 title: compvis/stable-diffusion-v1-4 stops working
 outcome: fails
 shutdown_on: 2026-12-01
-replacement: Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.
+replacement: >-
+  Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops
+  working on 2027-01-31.
 summary: >-
-  DeepInfra retired the model compvis/stable-diffusion-v1-4 on December 1, 2026. Calls requesting
-  this model fail since that day.
-migration_guide: Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.
+  On December 1, 2026, DeepInfra retired model compvis/stable-diffusion-v1-4. Requests sent to model
+  compvis/stable-diffusion-v1-4 fail since that date.
+migration_guide: >-
+  Move to black-forest-labs/flux-2-klein-9b. Note that black-forest-labs/flux-1-schnell, named
+  first, stops working on January 31, 2027.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-19T18:49:40.115Z
-updated_at: 2026-12-02T02:25:52.880Z
+updated_at: 2026-12-15T16:56:55.084Z

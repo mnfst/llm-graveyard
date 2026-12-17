@@ -1,0 +1,16 @@
+model: google/gemini-3.7-flash:batch
+title: google/gemini-3.7-flash:batch stops working
+outcome: fails
+shutdown_on: 2027-01-28
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On January 28, 2027, OpenRouter will retire model google/gemini-3.7-flash:batch. Any calls sent to
+  model google/gemini-3.7-flash:batch will fail after this day. Developers using this model must
+  update their applications before January 28, 2027, to prevent automated requests from failing.
+migration_guide: OpenRouter stops serving this model, so you must move to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-15T15:56:15.984Z
+updated_at: 2026-12-15T16:56:42.774Z

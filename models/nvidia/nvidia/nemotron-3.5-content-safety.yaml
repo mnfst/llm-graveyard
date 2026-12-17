@@ -1,0 +1,13 @@
+model: nvidia/nemotron-3.5-content-safety
+title: nvidia/nemotron-3.5-content-safety stops working
+outcome: fails
+shutdown_on: 2026-12-15
+quote: >-
+  This API will be deprecated on 12/15/2026. It will no longer be supported after 12/16/2026. Please
+  transition to another model to avoid any service interruptions. For more models information, visit
+  our API Reference.
+source:
+  kind: nvidia_catalog
+  url: https://api.ngc.nvidia.com/v2/endpoints/qc69jvmznzxy/nemotron-3.5-content-safety/spec
+published_at: 2026-12-15T20:57:13.361Z
+updated_at: 2026-12-15T20:57:13.361Z

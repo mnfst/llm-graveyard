@@ -4,16 +4,16 @@ outcome: fails
 shutdown_on: 2026-12-11
 replacement: Move to gpt-6-luna, recommended by OpenAI.
 summary: >-
-  The model gpt-5-nano-2025-08-07 was retired on December 11, 2026. Any API requests targeting model
-  gpt-5-nano-2025-08-07 fail starting on this date rather than being served by a newer version.
-  Systems that still send calls to this model identifier no longer receive successful responses.
-migration_guide: Move to gpt-6-luna, which is the replacement recommended by OpenAI.
+  On December 11, 2026, OpenAI reached the shutdown date for model gpt-5-nano-2025-08-07. All API
+  calls specifying model gpt-5-nano-2025-08-07 fail since that day. Applications that continue to
+  target this retired model identifier no longer receive answers from api.openai.com.
+migration_guide: Update requests to use gpt-6-luna, which is the replacement recommended by OpenAI.
 text_by: writer
 quote: >-
-  Shutdown date: Dec 11, 2026; Affected model: gpt-5-nano , gpt-5-nano-2025-08-07; Status:
-  Deprecated; Recommended replacement: gpt-6-luna; Notice date: Jun 11, 2026
+  Shutdown date: Dec 11, 2026; Affected model or feature: gpt-5-nano , gpt-5-nano-2025-08-07; Listed
+  replacement: gpt-6-luna; Notice date: Jun 11, 2026
 source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-12-11T00:42:05.691Z
+updated_at: 2026-12-15T19:55:08.586Z

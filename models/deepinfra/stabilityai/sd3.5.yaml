@@ -2,14 +2,20 @@ model: stabilityai/sd3.5
 title: stabilityai/sd3.5 stops working
 outcome: fails
 shutdown_on: 2026-12-01
-replacement: Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.
+replacement: >-
+  Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops
+  working on 2027-01-31.
 summary: >-
-  DeepInfra retired model stabilityai/sd3.5 on December 1, 2026. Any requests targeting model
-  stabilityai/sd3.5 fail since that date.
-migration_guide: Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.
+  On December 1, 2026, model stabilityai/sd3.5 was retired on DeepInfra. This change directly
+  affects all API requests directed to model stabilityai/sd3.5 on api.deepinfra.com. Calls using
+  this model fail since that day, as the provider has shut down the model without automatic
+  redirection.
+migration_guide: >-
+  Switch to black-forest-labs/flux-2-klein-9b. Note that black-forest-labs/flux-1-schnell, which was
+  named first, will stop working on January 31, 2027.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-19T18:49:40.115Z
-updated_at: 2026-12-02T02:25:51.269Z
+updated_at: 2026-12-15T13:55:33.865Z

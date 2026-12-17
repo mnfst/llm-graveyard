@@ -1,0 +1,7 @@
+name: api.inference.wandb.ai
+host: api.inference.wandb.ai
+site: https://wandb.ai
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#wandb

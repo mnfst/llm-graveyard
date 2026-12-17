@@ -4,14 +4,15 @@ outcome: fails
 shutdown_on: 2026-12-15
 replacement: Move to nace-ai/drex-max-v2. nace-ai/drex-max, named first, stops working on 2026-12-19.
 summary: >-
-  DeepInfra will retire model nace-ai/drex-v1.5 on December 15, 2026. Requests calling model
-  nace-ai/drex-v1.5 will fail after that date.
+  DeepInfra shut down model nace-ai/drex-v1.5 on December 15, 2026. This retirement affects all
+  requests made to model nace-ai/drex-v1.5 across the API. Calls targeting this model fail since
+  that date, as the service no longer accepts or processes queries using this model identifier.
 migration_guide: >-
-  Switch your requests to nace-ai/drex-max-v2. Note that nace-ai/drex-max stops working on December
-  19, 2026.
+  Update your integration to use nace-ai/drex-max-v2. Although nace-ai/drex-max was named first, it
+  stops working on December 19, 2026.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-12-09T07:31:26.955Z
-updated_at: 2026-12-12T11:12:08.354Z
+updated_at: 2026-12-15T01:01:30.463Z

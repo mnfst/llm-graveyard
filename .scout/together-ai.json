@@ -14,6 +14,84 @@
       "title": "alibaba-nlp/gte-modernbert-base stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "alibaba/happyhorse-1.0-i2v": {
+      "model": "alibaba/happyhorse-1.0-i2v",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: alibaba/happyhorse-1.0-i2v; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "alibaba/happyhorse-1.0-i2v stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "alibaba/happyhorse-1.0-r2v": {
+      "model": "alibaba/happyhorse-1.0-r2v",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: alibaba/happyhorse-1.0-r2v; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "alibaba/happyhorse-1.0-r2v stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "alibaba/happyhorse-1.0-t2v": {
+      "model": "alibaba/happyhorse-1.0-t2v",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: alibaba/happyhorse-1.0-t2v; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "alibaba/happyhorse-1.0-t2v stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "alibaba/happyhorse-1.1-i2v": {
+      "model": "alibaba/happyhorse-1.1-i2v",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: alibaba/happyhorse-1.1-i2v; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "alibaba/happyhorse-1.1-i2v stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "alibaba/happyhorse-1.1-r2v": {
+      "model": "alibaba/happyhorse-1.1-r2v",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: alibaba/happyhorse-1.1-r2v; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "alibaba/happyhorse-1.1-r2v stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "alibaba/happyhorse-1.1-t2v": {
+      "model": "alibaba/happyhorse-1.1-t2v",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: alibaba/happyhorse-1.1-t2v; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "alibaba/happyhorse-1.1-t2v stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "allenai-olmo-7b-twin-2t": {
       "model": "allenai-olmo-7b-twin-2t",
       "outcome": "fails",
@@ -196,6 +274,19 @@
       "title": "bert-base-uncased stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "black-forest-labs/flux-3": {
+      "model": "black-forest-labs/flux-3",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: black-forest-labs/FLUX-3; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "black-forest-labs/flux-3 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "black-forest-labs/flux.1-canny": {
       "model": "black-forest-labs/flux.1-canny",
       "outcome": "fails",
@@ -261,6 +352,32 @@
       "title": "black-forest-labs/flux.1-kontext-dev stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "black-forest-labs/flux.1-kontext-max": {
+      "model": "black-forest-labs/flux.1-kontext-max",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: black-forest-labs/FLUX.1-kontext-max; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "black-forest-labs/flux.1-kontext-max stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "black-forest-labs/flux.1-kontext-pro": {
+      "model": "black-forest-labs/flux.1-kontext-pro",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: black-forest-labs/FLUX.1-kontext-pro; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "black-forest-labs/flux.1-kontext-pro stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "black-forest-labs/flux.1-krea-dev": {
       "model": "black-forest-labs/flux.1-krea-dev",
       "outcome": "fails",
@@ -313,6 +430,162 @@
       "title": "black-forest-labs/flux.1-schnell-free stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "black-forest-labs/flux.1.1-pro": {
+      "model": "black-forest-labs/flux.1.1-pro",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: black-forest-labs/FLUX.1.1-pro; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "black-forest-labs/flux.1.1-pro stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "black-forest-labs/flux.2-dev": {
+      "model": "black-forest-labs/flux.2-dev",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: black-forest-labs/FLUX.2-dev; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "black-forest-labs/flux.2-dev stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "black-forest-labs/flux.2-flex": {
+      "model": "black-forest-labs/flux.2-flex",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: black-forest-labs/FLUX.2-flex; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "black-forest-labs/flux.2-flex stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "black-forest-labs/flux.2-max": {
+      "model": "black-forest-labs/flux.2-max",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: black-forest-labs/FLUX.2-max; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "black-forest-labs/flux.2-max stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "black-forest-labs/flux.2-pro": {
+      "model": "black-forest-labs/flux.2-pro",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: black-forest-labs/FLUX.2-pro; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "black-forest-labs/flux.2-pro stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "bytedance-seed/seedream-3.0": {
+      "model": "bytedance-seed/seedream-3.0",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: ByteDance-Seed/Seedream-3.0; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "bytedance-seed/seedream-3.0 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "bytedance-seed/seedream-4.0": {
+      "model": "bytedance-seed/seedream-4.0",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: ByteDance-Seed/Seedream-4.0; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "bytedance-seed/seedream-4.0 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "bytedance/seedance-1.0-lite": {
+      "model": "bytedance/seedance-1.0-lite",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: ByteDance/Seedance-1.0-lite; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "bytedance/seedance-1.0-lite stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "bytedance/seedance-1.0-pro": {
+      "model": "bytedance/seedance-1.0-pro",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: ByteDance/Seedance-1.0-pro; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "bytedance/seedance-1.0-pro stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "bytedance/seedance-2.0": {
+      "model": "bytedance/seedance-2.0",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: ByteDance/Seedance-2.0; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "bytedance/seedance-2.0 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "bytedance/seedance-2.5": {
+      "model": "bytedance/seedance-2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: ByteDance/Seedance-2.5; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "bytedance/seedance-2.5 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "bytedance/seedream-5.0-lite": {
+      "model": "bytedance/seedream-5.0-lite",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: ByteDance/Seedream-5.0-lite; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "bytedance/seedream-5.0-lite stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "canopylabs/orpheus-3b-0.1-ft": {
       "model": "canopylabs/orpheus-3b-0.1-ft",
       "outcome": "fails",
@@ -325,6 +598,19 @@
       },
       "title": "canopylabs/orpheus-3b-0.1-ft stops working",
       "updated_at": "2026-12-03T02:19:09.477Z"
+    },
+    "cartesia/sonic-3": {
+      "model": "cartesia/sonic-3",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: cartesia/sonic-3; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "cartesia/sonic-3 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
     },
     "codellama/codellama-13b-instruct-hf": {
       "model": "codellama/codellama-13b-instruct-hf",
@@ -863,6 +1149,58 @@
       "title": "google-gemma-2b-it stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "google/flash-image-2.5": {
+      "model": "google/flash-image-2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: google/flash-image-2.5; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "google/flash-image-2.5 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "google/flash-image-3.1": {
+      "model": "google/flash-image-3.1",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: google/flash-image-3.1; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "google/flash-image-3.1 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "google/flash-image-3.1-lite": {
+      "model": "google/flash-image-3.1-lite",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: google/flash-image-3.1-lite; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "google/flash-image-3.1-lite stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "google/gemini-3-pro-image": {
+      "model": "google/gemini-3-pro-image",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: google/gemini-3-pro-image; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "google/gemini-3-pro-image stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "google/gemma-2-27b-it": {
       "model": "google/gemma-2-27b-it",
       "outcome": "fails",
@@ -1166,6 +1504,32 @@
       "title": "google/gemma-7b-it stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "google/veo-3.1": {
+      "model": "google/veo-3.1",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: google/veo-3.1; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "google/veo-3.1 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "google/veo-3.1-lite": {
+      "model": "google/veo-3.1-lite",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: google/veo-3.1-lite; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "google/veo-3.1-lite stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "gryphe-mythomax-l2-13b": {
       "model": "gryphe-mythomax-l2-13b",
       "outcome": "fails",
@@ -1192,6 +1556,19 @@
       "title": "gryphe-mythomax-l2-13b-lite stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "happyhorse/happyhorse-1.0-t2v": {
+      "model": "happyhorse/happyhorse-1.0-t2v",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: HappyHorse/HappyHorse-1.0-T2V; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "happyhorse/happyhorse-1.0-t2v stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "hazyresearch/m2-bert-2k-retrieval-encoder-v1": {
       "model": "hazyresearch/m2-bert-2k-retrieval-encoder-v1",
       "outcome": "fails",
@@ -1204,6 +1581,32 @@
       },
       "title": "hazyresearch/m2-bert-2k-retrieval-encoder-v1 stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
+    },
+    "ideogram/ideogram-3.0": {
+      "model": "ideogram/ideogram-3.0",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: ideogram/ideogram-3.0; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "ideogram/ideogram-3.0 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "ideogram/ideogram-4.0": {
+      "model": "ideogram/ideogram-4.0",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: ideogram/ideogram-4.0; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "ideogram/ideogram-4.0 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
     },
     "intfloat/multilingual-e5-large-instruct": {
       "model": "intfloat/multilingual-e5-large-instruct",
@@ -2186,6 +2589,45 @@
       "title": "microsoft/phi-2 stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "minimax/hailuo-02": {
+      "model": "minimax/hailuo-02",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: minimax/hailuo-02; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "minimax/hailuo-02 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "minimax/video-01-director": {
+      "model": "minimax/video-01-director",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: minimax/video-01-director; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "minimax/video-01-director stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "minimaxai/minimax-h3": {
+      "model": "minimaxai/minimax-h3",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: MiniMaxAI/MiniMax-H3; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "minimaxai/minimax-h3 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "minimaxai/minimax-m3": {
       "model": "minimaxai/minimax-m3",
       "outcome": "fails",
@@ -2738,6 +3180,32 @@
       "title": "open-orca/mistral-7b-openorca stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "openai/gpt-image-1.5": {
+      "model": "openai/gpt-image-1.5",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: openai/gpt-image-1.5; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "openai/gpt-image-1.5 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "openai/gpt-image-2": {
+      "model": "openai/gpt-image-2",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: openai/gpt-image-2; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "openai/gpt-image-2 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "openai/gpt-oss-120b": {
       "model": "openai/gpt-oss-120b",
       "outcome": "fails",
@@ -2820,6 +3288,45 @@
       "title": "phind/phind-codellama-34b-v2 stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "pixverse/pixverse-v5": {
+      "model": "pixverse/pixverse-v5",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: pixverse/pixverse-v5; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "pixverse/pixverse-v5 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "pixverse/pixverse-v5.6": {
+      "model": "pixverse/pixverse-v5.6",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: pixverse/pixverse-v5.6; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "pixverse/pixverse-v5.6 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "pixverse/pixverse-v6": {
+      "model": "pixverse/pixverse-v6",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: pixverse/pixverse-v6; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "pixverse/pixverse-v6 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "prompthero/openjourney": {
       "model": "prompthero/openjourney",
       "outcome": "fails",
@@ -2833,6 +3340,19 @@
       "title": "prompthero/openjourney stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "prunaai/p-image-ideogram": {
+      "model": "prunaai/p-image-ideogram",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: prunaai/p-image-ideogram; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "prunaai/p-image-ideogram stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "qwen-qwen2-5-14b-instruct-lora": {
       "model": "qwen-qwen2-5-14b-instruct-lora",
       "outcome": "fails",
@@ -2845,6 +3365,45 @@
       },
       "title": "qwen-qwen2-5-14b-instruct-lora stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
+    },
+    "qwen/qwen-image": {
+      "model": "qwen/qwen-image",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Qwen/Qwen-Image; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "qwen/qwen-image stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "qwen/qwen-image-2.0": {
+      "model": "qwen/qwen-image-2.0",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Qwen/Qwen-Image-2.0; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "qwen/qwen-image-2.0 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "qwen/qwen-image-2.0-pro": {
+      "model": "qwen/qwen-image-2.0-pro",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Qwen/Qwen-Image-2.0-Pro; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "qwen/qwen-image-2.0-pro stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
     },
     "qwen/qwen1.5-0.5b": {
       "model": "qwen/qwen1.5-0.5b",
@@ -3890,22 +4449,87 @@
       "title": "qwen/qwen3.5-397b-a17b stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "qwen/qwen3.6-plus": {
+      "model": "qwen/qwen3.6-plus",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Qwen/Qwen3.6-Plus; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "qwen/qwen3.6-plus stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "qwen/qwen3.7-max": {
+      "model": "qwen/qwen3.7-max",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Qwen/Qwen3.7-Max; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "qwen/qwen3.7-max stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "qwen/qwen3.7-plus": {
+      "model": "qwen/qwen3.7-plus",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Qwen/Qwen3.7-Plus; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "qwen/qwen3.7-plus stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
     "qwen/qwen3.8-2.4t-a95b": {
-      "migration_guide": "Move to Qwen/Qwen3.7-Max, recommended by Together AI.",
+      "migration_guide": "The initial recommended replacement is qwen/qwen3.7-max, but it will stop working on December 18, 2026. No replacement that holds is named yet.",
       "model": "qwen/qwen3.8-2.4t-a95b",
       "outcome": "fails",
       "published_at": "2026-10-31T00:21:12.523Z",
       "quote": "Removal date: 2026-11-04; Model: Qwen/Qwen3.8-2.4T-A95B; Recommended replacement: Qwen/Qwen3.7-Max; Supported by on-demand dedicated endpoints: No",
-      "replacement": "Move to Qwen/Qwen3.7-Max, recommended by Together AI.",
+      "replacement": "qwen/qwen3.7-max, named first, stops working on 2026-12-18. No replacement that holds is named yet.",
       "shutdown_on": "2026-11-04",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On November 4, 2026, Together AI retired model qwen/qwen3.8-2.4t-a95b. Requests targeting model qwen/qwen3.8-2.4t-a95b fail starting on this day. Any calls relying on this model identifier no longer work.",
+      "summary": "On November 4, 2026, Together AI retired model qwen/qwen3.8-2.4t-a95b across api.together.xyz. Any API calls sent to model qwen/qwen3.8-2.4t-a95b fail since that day. The provider does not redirect these requests to another model, and on-demand dedicated endpoints do not support it.",
       "text_by": "writer",
       "title": "qwen/qwen3.8-2.4t-a95b stops working",
-      "updated_at": "2026-11-04T22:07:29.198Z"
+      "updated_at": "2026-12-15T13:56:22.349Z"
+    },
+    "qwen/qwen3.8-flash": {
+      "model": "qwen/qwen3.8-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Qwen/Qwen3.8-Flash; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "qwen/qwen3.8-flash stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "qwen/qwen4-max": {
+      "model": "qwen/qwen4-max",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Qwen/Qwen4-Max; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "qwen/qwen4-max stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
     },
     "qwen/qwq-32b": {
       "model": "qwen/qwq-32b",
@@ -3949,6 +4573,32 @@
       "text_by": "writer",
       "title": "reflection/beam-1.0-501b-a23b stops working",
       "updated_at": "2026-12-05T05:18:21.340Z"
+    },
+    "rundiffusion/juggernaut-lightning-flux": {
+      "model": "rundiffusion/juggernaut-lightning-flux",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Rundiffusion/Juggernaut-Lightning-Flux; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "rundiffusion/juggernaut-lightning-flux stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "rundiffusion/juggernaut-pro-flux": {
+      "model": "rundiffusion/juggernaut-pro-flux",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: RunDiffusion/Juggernaut-pro-flux; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "rundiffusion/juggernaut-pro-flux stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
     },
     "runwayml/stable-diffusion-v1-5": {
       "model": "runwayml/stable-diffusion-v1-5",
@@ -4464,6 +5114,110 @@
       },
       "title": "upstage-solar-10-7b-instruct-v1 stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
+    },
+    "vidu/vidu-q1": {
+      "model": "vidu/vidu-q1",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: vidu/vidu-q1; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "vidu/vidu-q1 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "vidu/vidu-q3": {
+      "model": "vidu/vidu-q3",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: vidu/vidu-q3; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "vidu/vidu-q3 stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "vidu/vidu-q3-turbo": {
+      "model": "vidu/vidu-q3-turbo",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: vidu/vidu-q3-turbo; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "vidu/vidu-q3-turbo stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "wan-ai/wan2.6-image": {
+      "model": "wan-ai/wan2.6-image",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Wan-AI/Wan2.6-image; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "wan-ai/wan2.6-image stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "wan-ai/wan2.7-i2v": {
+      "model": "wan-ai/wan2.7-i2v",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Wan-AI/wan2.7-i2v; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "wan-ai/wan2.7-i2v stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "wan-ai/wan2.7-r2v": {
+      "model": "wan-ai/wan2.7-r2v",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Wan-AI/wan2.7-r2v; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "wan-ai/wan2.7-r2v stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "wan-ai/wan2.7-t2v": {
+      "model": "wan-ai/wan2.7-t2v",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Wan-AI/wan2.7-t2v; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "wan-ai/wan2.7-t2v stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "wan-ai/wan2.7-videoedit": {
+      "model": "wan-ai/wan2.7-videoedit",
+      "outcome": "fails",
+      "published_at": "2026-12-15T12:03:20.165Z",
+      "quote": "Removal date: 2026-12-18; Model: Wan-AI/wan2.7-videoedit; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "wan-ai/wan2.7-videoedit stops working",
+      "updated_at": "2026-12-15T12:03:20.165Z"
     },
     "wavymulder/analog-diffusion": {
       "model": "wavymulder/analog-diffusion",

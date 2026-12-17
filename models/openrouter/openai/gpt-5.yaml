@@ -1,19 +1,16 @@
 model: openai/gpt-5
 title: openai/gpt-5 stops working
 outcome: fails
-shutdown_on: 2026-12-11
+shutdown_on: 2027-02-09
 replacement: "OpenRouter stops serving it: move to another model it lists."
 summary: >-
-  OpenRouter retired model openai/gpt-5 on December 11, 2026. Any requests specifying model
-  openai/gpt-5 fail since that date. This change directly impacts all API calls using model
-  openai/gpt-5 on openrouter.ai, as the provider has stopped answering them and returns failures
-  instead.
-migration_guide: >-
-  OpenRouter stops serving model openai/gpt-5. Update your integration to point to another model
-  listed by OpenRouter.
+  OpenRouter will retire model openai/gpt-5 on February 9, 2027. All calls specifying model
+  openai/gpt-5 will fail after this date. The provider will not redirect requests to another model,
+  causing calls that continue using the retired identifier to break.
+migration_guide: OpenRouter stops serving it, so you must move your requests to another model it lists.
 text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-11-12T14:13:05.167Z
-updated_at: 2026-12-11T00:43:10.738Z
+updated_at: 2026-12-15T16:56:45.552Z

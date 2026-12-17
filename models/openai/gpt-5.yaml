@@ -4,16 +4,17 @@ outcome: fails
 shutdown_on: 2026-12-11
 replacement: Move to gpt-6.2-sol, recommended by OpenAI.
 summary: >-
-  On December 11, 2026, OpenAI retired model gpt-5. API calls targeting model gpt-5 fail since this
-  date, as the provider shut down the model instead of redirecting traffic. This model retirement
-  affects all requests sent to model gpt-5 on api.openai.com.
-migration_guide: Move to gpt-6.2-sol, which is the replacement recommended by OpenAI.
+  OpenAI shut down model gpt-5 on December 11, 2026. This change impacts any API calls specifying
+  model gpt-5. Since that date, all requests made to model gpt-5 fail. Existing integrations
+  targeting model gpt-5 must switch models, as calls to the retired identifier are no longer
+  answered.
+migration_guide: Update calls to use gpt-6.2-sol, which is the replacement recommended by OpenAI.
 text_by: writer
 quote: >-
-  Shutdown date: Dec 11, 2026; Affected model: gpt-5 , gpt-5-2025-08-07; Status: Deprecated;
-  Recommended replacement: gpt-6.2-sol; Notice date: Jun 11, 2026
+  Shutdown date: Dec 11, 2026; Affected model or feature: gpt-5 , gpt-5-2025-08-07; Listed
+  replacement: gpt-6.2-sol; Notice date: Jun 11, 2026
 source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-19T22:50:15.565Z
-updated_at: 2026-12-11T00:42:34.618Z
+updated_at: 2026-12-15T18:56:04.866Z

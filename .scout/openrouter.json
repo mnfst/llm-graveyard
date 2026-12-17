@@ -1,6 +1,54 @@
 {
   "logo": "e126ec3a2af1463796356f3b1e5574f986d19d8c067dc9036f36c32ce9220f4c",
   "models": {
+    "anthropic/claude-4.1-opus-20250805": {
+      "migration_guide": "OpenRouter stops serving this model, so move to another model it lists.",
+      "model": "anthropic/claude-4.1-opus-20250805",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 28, 2026, OpenRouter will retire model anthropic/claude-4.1-opus-20250805. Following this cutoff, all requests sent to model anthropic/claude-4.1-opus-20250805 will fail. Applications relying on this model identifier must transition before that day to avoid interruptions.",
+      "text_by": "writer",
+      "title": "anthropic/claude-4.1-opus-20250805 stops working",
+      "updated_at": "2026-12-15T16:55:20.476Z"
+    },
+    "anthropic/claude-opus-4.1": {
+      "migration_guide": "OpenRouter stops serving it, so you must move your integration to another model it lists.",
+      "model": "anthropic/claude-opus-4.1",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-08",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 8, 2027, model anthropic/claude-opus-4.1 will be retired on OpenRouter. Requests specifying model anthropic/claude-opus-4.1 will fail after this date. Any applications relying on this specific model identifier will need to be updated before the cutoff to avoid broken requests.",
+      "text_by": "writer",
+      "title": "anthropic/claude-opus-4.1 stops working",
+      "updated_at": "2026-12-15T16:55:59.264Z"
+    },
+    "anthropic/claude-opus-4.1-batch": {
+      "migration_guide": "OpenRouter will stop serving this model. Move your requests to another model listed by OpenRouter.",
+      "model": "anthropic/claude-opus-4.1:batch",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 28, 2026, OpenRouter will retire model anthropic/claude-opus-4.1:batch. Calls targeting model anthropic/claude-opus-4.1:batch will fail after that day instead of returning responses. Developers making requests to this model must transition their workloads before the effective date.",
+      "text_by": "writer",
+      "title": "anthropic/claude-opus-4.1:batch stops working",
+      "updated_at": "2026-12-15T16:55:06.296Z"
+    },
     "arcee-ai/trinity-large-thinking": {
       "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
       "model": "arcee-ai/trinity-large-thinking",
@@ -145,6 +193,22 @@
       "title": "google/gemini-2.5-flash:batch stops working",
       "updated_at": "2026-11-05T02:07:44.993Z"
     },
+    "google/gemini-2.5-flash-image": {
+      "migration_guide": "OpenRouter stops serving this model, so you must move to another model it lists.",
+      "model": "google/gemini-2.5-flash-image",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-03-15",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "Starting March 15, 2027, OpenRouter will stop serving model google/gemini-2.5-flash-image. Any API calls specifying model google/gemini-2.5-flash-image will fail after this date rather than being redirected to a newer version. Integrations targeting this identifier must transition prior to the shutdown.",
+      "text_by": "writer",
+      "title": "google/gemini-2.5-flash-image stops working",
+      "updated_at": "2026-12-15T16:56:51.580Z"
+    },
     "google/gemini-2.5-flash-lite": {
       "migration_guide": "OpenRouter stopped serving this model, so update your configuration to move to another model it lists.",
       "model": "google/gemini-2.5-flash-lite",
@@ -192,6 +256,230 @@
       "text_by": "writer",
       "title": "google/gemini-2.5-pro:batch stops working",
       "updated_at": "2026-11-05T02:07:47.120Z"
+    },
+    "google/gemini-2.5-pro-preview": {
+      "migration_guide": "OpenRouter stops serving this model, so move to another model it lists.",
+      "model": "google/gemini-2.5-pro-preview",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "OpenRouter will retire google/gemini-2.5-pro-preview on December 28, 2026. Calls made to model google/gemini-2.5-pro-preview will fail after that day. Systems configured to use this model identifier will receive failures once the retirement takes effect.",
+      "text_by": "writer",
+      "title": "google/gemini-2.5-pro-preview stops working",
+      "updated_at": "2026-12-15T16:55:34.619Z"
+    },
+    "google/gemini-2.5-pro-preview-06-05": {
+      "migration_guide": "OpenRouter will stop serving this model. Update your integration by moving to another model listed by OpenRouter.",
+      "model": "google/gemini-2.5-pro-preview-06-05",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 28, 2026, OpenRouter will retire model google/gemini-2.5-pro-preview-06-05. Requests targeting model google/gemini-2.5-pro-preview-06-05 will fail after that date.",
+      "text_by": "writer",
+      "title": "google/gemini-2.5-pro-preview-06-05 stops working",
+      "updated_at": "2026-12-15T16:55:10.852Z"
+    },
+    "google/gemini-3-pro-image-preview": {
+      "migration_guide": "OpenRouter stops serving this model, so you must move to another model it lists.",
+      "model": "google/gemini-3-pro-image-preview",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "OpenRouter will retire model google/gemini-3-pro-image-preview on December 28, 2026. API calls specifying model google/gemini-3-pro-image-preview will fail after this date. Any workflows or applications sending requests to this model identifier must be updated before the shutdown.",
+      "text_by": "writer",
+      "title": "google/gemini-3-pro-image-preview stops working",
+      "updated_at": "2026-12-15T17:55:15.746Z"
+    },
+    "google/gemini-3-pro-image-preview-20251120": {
+      "migration_guide": "OpenRouter stops serving it: move to another model it lists.",
+      "model": "google/gemini-3-pro-image-preview-20251120",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 28, 2026, OpenRouter will retire model google/gemini-3-pro-image-preview-20251120. This model retirement affects any calls that specify model google/gemini-3-pro-image-preview-20251120. After December 28, 2026, OpenRouter stops serving the model, and all requests targeting it will fail.",
+      "text_by": "writer",
+      "title": "google/gemini-3-pro-image-preview-20251120 stops working",
+      "updated_at": "2026-12-15T16:55:28.946Z"
+    },
+    "google/gemini-3.1-flash-image-preview": {
+      "migration_guide": "Because OpenRouter stops serving this model, update your integrations to move to another model it lists.",
+      "model": "google/gemini-3.1-flash-image-preview",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "OpenRouter will retire model google/gemini-3.1-flash-image-preview on December 28, 2026. This retirement affects all API requests sent to model google/gemini-3.1-flash-image-preview. Starting on that date, calls referencing this model will fail rather than return a response, as OpenRouter stops serving it.",
+      "text_by": "writer",
+      "title": "google/gemini-3.1-flash-image-preview stops working",
+      "updated_at": "2026-12-15T16:55:51.583Z"
+    },
+    "google/gemini-3.1-flash-image-preview-20260226": {
+      "migration_guide": "OpenRouter will stop serving this model, so update your requests to point to another model it lists.",
+      "model": "google/gemini-3.1-flash-image-preview-20260226",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 28, 2026, OpenRouter will retire model google/gemini-3.1-flash-image-preview-20260226. This shutdown affects all requests sent to model google/gemini-3.1-flash-image-preview-20260226. After that date, any calls using this identifier will fail.",
+      "text_by": "writer",
+      "title": "google/gemini-3.1-flash-image-preview-20260226 stops working",
+      "updated_at": "2026-12-15T16:55:42.349Z"
+    },
+    "google/gemini-3.1-flash-lite-preview": {
+      "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
+      "model": "google/gemini-3.1-flash-lite-preview",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 28, 2026, OpenRouter will retire model google/gemini-3.1-flash-lite-preview. All calls targeting model google/gemini-3.1-flash-lite-preview will fail after this date. OpenRouter will stop serving the model once the shutdown takes effect, causing any subsequent requests to fail.",
+      "text_by": "writer",
+      "title": "google/gemini-3.1-flash-lite-preview stops working",
+      "updated_at": "2026-12-15T16:55:53.412Z"
+    },
+    "google/gemini-3.1-flash-lite-preview-20260303": {
+      "migration_guide": "OpenRouter stops serving this model, so you must move your integration to another model it lists.",
+      "model": "google/gemini-3.1-flash-lite-preview-20260303",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 28, 2026, OpenRouter will shut down access to model google/gemini-3.1-flash-lite-preview-20260303 as part of a model retirement. Requests sent to model google/gemini-3.1-flash-lite-preview-20260303 will fail once the retirement takes effect. Applications relying on this model identifier will need to update their configuration before this deadline to avoid request failures.",
+      "text_by": "writer",
+      "title": "google/gemini-3.1-flash-lite-preview-20260303 stops working",
+      "updated_at": "2026-12-15T17:55:04.211Z"
+    },
+    "google/gemini-3.6-flash": {
+      "migration_guide": "OpenRouter will stop serving the model, so update your configuration to move to another model it lists.",
+      "model": "google/gemini-3.6-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 28, 2027, OpenRouter will retire model google/gemini-3.6-flash. Calls that use model google/gemini-3.6-flash will fail after that day. Any requests sent to this model identifier will no longer be served once the change takes effect.",
+      "text_by": "writer",
+      "title": "google/gemini-3.6-flash stops working",
+      "updated_at": "2026-12-15T16:56:33.747Z"
+    },
+    "google/gemini-3.6-flash-20260721": {
+      "migration_guide": "OpenRouter stops serving this model. Switch your application to another model listed by the provider.",
+      "model": "google/gemini-3.6-flash-20260721",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 28, 2027, OpenRouter will shut down model google/gemini-3.6-flash-20260721. After this day, all calls specifying model google/gemini-3.6-flash-20260721 will fail. Applications relying on this model identifier must update their configurations before the retirement date.",
+      "text_by": "writer",
+      "title": "google/gemini-3.6-flash-20260721 stops working",
+      "updated_at": "2026-12-15T17:55:12.132Z"
+    },
+    "google/gemini-3.6-flash-batch": {
+      "migration_guide": "OpenRouter stops serving this model. Move your calls to another model that OpenRouter lists.",
+      "model": "google/gemini-3.6-flash:batch",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 28, 2027, OpenRouter will retire model google/gemini-3.6-flash:batch. This change affects all calls made to model google/gemini-3.6-flash:batch. Requests sent to this model will fail after that day because the provider will no longer serve it.",
+      "text_by": "writer",
+      "title": "google/gemini-3.6-flash:batch stops working",
+      "updated_at": "2026-12-15T16:56:21.954Z"
+    },
+    "google/gemini-3.7-flash": {
+      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "model": "google/gemini-3.7-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 28, 2027, OpenRouter will retire model google/gemini-3.7-flash. Any calls specifying model google/gemini-3.7-flash will fail after that day because the provider will stop serving it. Requests sent to this model will no longer be handled once the retirement takes effect.",
+      "text_by": "writer",
+      "title": "google/gemini-3.7-flash stops working",
+      "updated_at": "2026-12-15T16:56:31.062Z"
+    },
+    "google/gemini-3.7-flash-20260813": {
+      "migration_guide": "OpenRouter will stop serving this model, so you must move to another model it lists.",
+      "model": "google/gemini-3.7-flash-20260813",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "Starting January 28, 2027, OpenRouter will retire model google/gemini-3.7-flash-20260813. This change affects calls sent to openrouter.ai that specify model google/gemini-3.7-flash-20260813. After that date, any requests using this model will fail instead of being redirected to a newer version.",
+      "text_by": "writer",
+      "title": "google/gemini-3.7-flash-20260813 stops working",
+      "updated_at": "2026-12-15T16:56:21.191Z"
+    },
+    "google/gemini-3.7-flash-batch": {
+      "migration_guide": "OpenRouter stops serving this model, so you must move to another model it lists.",
+      "model": "google/gemini-3.7-flash:batch",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-28",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 28, 2027, OpenRouter will retire model google/gemini-3.7-flash:batch. Any calls sent to model google/gemini-3.7-flash:batch will fail after this day. Developers using this model must update their applications before January 28, 2027, to prevent automated requests from failing.",
+      "text_by": "writer",
+      "title": "google/gemini-3.7-flash:batch stops working",
+      "updated_at": "2026-12-15T16:56:42.774Z"
     },
     "inception/mercury-2": {
       "migration_guide": "OpenRouter stopped serving this model, so you must move to another model it lists.",
@@ -290,7 +578,7 @@
       "updated_at": "2026-11-08T00:16:19.302Z"
     },
     "inclusionai/ling-3.0-flash-vl": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter has stopped serving this model, so you must move to another model it lists.",
       "model": "inclusionai/ling-3.0-flash-vl",
       "outcome": "fails",
       "published_at": "2026-12-08T11:04:36.310Z",
@@ -300,13 +588,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 15, 2026, the model inclusionai/ling-3.0-flash-vl will be retired on OpenRouter. Any calls targeting model inclusionai/ling-3.0-flash-vl will fail after this date. Update any active integrations using this identifier before the shutdown day.",
+      "summary": "On December 15, 2026, OpenRouter retired inclusionai/ling-3.0-flash-vl. This change affects calls made to model inclusionai/ling-3.0-flash-vl. All calls targeting this model fail since that date rather than being redirected to an alternative option. The provider has completely stopped serving requests addressed to this identifier.",
       "text_by": "writer",
       "title": "inclusionai/ling-3.0-flash-vl stops working",
-      "updated_at": "2026-12-08T12:03:55.841Z"
+      "updated_at": "2026-12-15T01:01:10.187Z"
     },
     "inclusionai/ling-3.0-flash-vl-20260910": {
-      "migration_guide": "OpenRouter stops serving this model, so you must switch your requests to another model it lists.",
+      "migration_guide": "Because OpenRouter stops serving it, move requests to another model it lists.",
       "model": "inclusionai/ling-3.0-flash-vl-20260910",
       "outcome": "fails",
       "published_at": "2026-12-08T11:04:36.310Z",
@@ -316,10 +604,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 15, 2026, model inclusionai/ling-3.0-flash-vl-20260910 will be retired. Calls targeting this model will fail after that date.",
+      "summary": "OpenRouter retired the model inclusionai/ling-3.0-flash-vl-20260910 on December 15, 2026. All calls specifying model inclusionai/ling-3.0-flash-vl-20260910 fail since that day. The provider no longer serves this identifier, meaning any applications that continue calling it receive failure responses.",
       "text_by": "writer",
       "title": "inclusionai/ling-3.0-flash-vl-20260910 stops working",
-      "updated_at": "2026-12-08T12:04:00.594Z"
+      "updated_at": "2026-12-15T02:00:55.863Z"
     },
     "inclusionai/lingsante-3.1-air-vl": {
       "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
@@ -673,6 +961,54 @@
       "title": "nvidia/nemotron-3.5-content-safety-20260604 stops working",
       "updated_at": "2026-11-30T00:41:28.338Z"
     },
+    "openai/gpt-4.1-mini": {
+      "migration_guide": "OpenRouter stops serving it, so move your requests to another model it lists.",
+      "model": "openai/gpt-4.1-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-14",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 14, 2027, OpenRouter will shut down model openai/gpt-4.1-mini. Any API requests targeting model openai/gpt-4.1-mini will fail after that day. Developers currently sending calls to this model need to update their configuration before the retirement date to prevent downtime.",
+      "text_by": "writer",
+      "title": "openai/gpt-4.1-mini stops working",
+      "updated_at": "2026-12-15T16:56:08.666Z"
+    },
+    "openai/gpt-4.1-mini-2025-04-14": {
+      "migration_guide": "OpenRouter will stop serving this model, so you must update your requests to move to another model it lists.",
+      "model": "openai/gpt-4.1-mini-2025-04-14",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-14",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "Starting on January 14, 2027, OpenRouter will retire model openai/gpt-4.1-mini-2025-04-14. This breaking change affects all requests specifying model openai/gpt-4.1-mini-2025-04-14. Any calls made with this model identifier after that day will fail instead of receiving a response or being routed to another model.",
+      "text_by": "writer",
+      "title": "openai/gpt-4.1-mini-2025-04-14 stops working",
+      "updated_at": "2026-12-15T16:56:08.168Z"
+    },
+    "openai/gpt-4.1-mini-batch": {
+      "migration_guide": "OpenRouter stops serving it, so you must switch requests to another model that OpenRouter lists.",
+      "model": "openai/gpt-4.1-mini:batch",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-14",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 14, 2027, OpenRouter will retire model openai/gpt-4.1-mini:batch. Calls requesting this model will fail after that day. Any integration targeting this specific batch model ID will be affected once the retirement takes effect.",
+      "text_by": "writer",
+      "title": "openai/gpt-4.1-mini:batch stops working",
+      "updated_at": "2026-12-15T16:55:55.487Z"
+    },
     "openai/gpt-4o-2024-05-13": {
       "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
       "model": "openai/gpt-4o-2024-05-13",
@@ -690,36 +1026,36 @@
       "updated_at": "2026-12-08T12:04:25.481Z"
     },
     "openai/gpt-5": {
-      "migration_guide": "OpenRouter stops serving model openai/gpt-5. Update your integration to point to another model listed by OpenRouter.",
+      "migration_guide": "OpenRouter stops serving it, so you must move your requests to another model it lists.",
       "model": "openai/gpt-5",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-12-11",
+      "shutdown_on": "2027-02-09",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "OpenRouter retired model openai/gpt-5 on December 11, 2026. Any requests specifying model openai/gpt-5 fail since that date. This change directly impacts all API calls using model openai/gpt-5 on openrouter.ai, as the provider has stopped answering them and returns failures instead.",
+      "summary": "OpenRouter will retire model openai/gpt-5 on February 9, 2027. All calls specifying model openai/gpt-5 will fail after this date. The provider will not redirect requests to another model, causing calls that continue using the retired identifier to break.",
       "text_by": "writer",
       "title": "openai/gpt-5 stops working",
-      "updated_at": "2026-12-11T00:43:10.738Z"
+      "updated_at": "2026-12-15T16:56:45.552Z"
     },
     "openai/gpt-5-2025-08-07": {
-      "migration_guide": "OpenRouter has stopped serving this model. Switch requests to another model that OpenRouter currently lists.",
+      "migration_guide": "OpenRouter stops serving this model, so you must move to another model listed by OpenRouter.",
       "model": "openai/gpt-5-2025-08-07",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-12-11",
+      "shutdown_on": "2027-02-09",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "OpenRouter retired model openai/gpt-5-2025-08-07 on December 11, 2026. Any requests targeting model openai/gpt-5-2025-08-07 now fail instead of redirecting to a newer alternative. Applications sending traffic to this identifier are directly affected as the endpoint no longer processes them.",
+      "summary": "On February 9, 2027, OpenRouter will retire model openai/gpt-5-2025-08-07. Calls requesting model openai/gpt-5-2025-08-07 will fail after this date. Any integration relying on this specific model identifier must be updated to avoid disruptions.",
       "text_by": "writer",
       "title": "openai/gpt-5-2025-08-07 stops working",
-      "updated_at": "2026-12-11T00:42:59.452Z"
+      "updated_at": "2026-12-15T16:56:37.760Z"
     },
     "openai/gpt-5-batch": {
       "migration_guide": "OpenRouter stopped serving this model, so you must transition to another model available in its catalog.",
@@ -818,36 +1154,36 @@
       "updated_at": "2026-12-11T04:41:35.703Z"
     },
     "openai/gpt-5-nano": {
-      "migration_guide": "OpenRouter has stopped serving this model, so move to another model it lists.",
+      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
       "model": "openai/gpt-5-nano",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-12-11",
+      "shutdown_on": "2027-02-09",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "OpenRouter retired the model openai/gpt-5-nano on December 11, 2026. Requests that specify model openai/gpt-5-nano fail since that date. The provider stopped serving this model, so any calls that continue to reference model openai/gpt-5-nano fail.",
+      "summary": "On February 9, 2027, OpenRouter will retire model openai/gpt-5-nano. Requests targeting model openai/gpt-5-nano will fail after this date. Check your API integrations to ensure applications do not rely on this identifier.",
       "text_by": "writer",
       "title": "openai/gpt-5-nano stops working",
-      "updated_at": "2026-12-11T01:42:32.364Z"
+      "updated_at": "2026-12-15T17:55:13.139Z"
     },
     "openai/gpt-5-nano-2025-08-07": {
-      "migration_guide": "OpenRouter stops serving it. Update your configuration to move to another model it lists.",
+      "migration_guide": "OpenRouter will stop serving this model, so you should move to another model it lists.",
       "model": "openai/gpt-5-nano-2025-08-07",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-12-11",
+      "shutdown_on": "2027-02-09",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter retired model openai/gpt-5-nano-2025-08-07. Calls specifying model openai/gpt-5-nano-2025-08-07 fail since this date, as the provider has shut down access to it. Any applications that continue to invoke model openai/gpt-5-nano-2025-08-07 can no longer complete their requests.",
+      "summary": "On February 9, 2027, OpenRouter will shut down model openai/gpt-5-nano-2025-08-07. Any requests using model openai/gpt-5-nano-2025-08-07 will fail after that day. Applications actively relying on this model must be updated before the scheduled retirement to avoid service disruptions.",
       "text_by": "writer",
       "title": "openai/gpt-5-nano-2025-08-07 stops working",
-      "updated_at": "2026-12-11T02:41:55.992Z"
+      "updated_at": "2026-12-15T16:56:50.661Z"
     },
     "openai/gpt-5-nano-batch": {
       "migration_guide": "OpenRouter stops serving this identifier. Update your requests to move to another model it lists.",
@@ -912,6 +1248,38 @@
       "text_by": "writer",
       "title": "openai/gpt-5-pro:batch stops working",
       "updated_at": "2026-12-11T00:42:53.509Z"
+    },
+    "openai/gpt-audio": {
+      "migration_guide": "OpenRouter will stop serving model openai/gpt-audio. Update your application to move to another model it lists.",
+      "model": "openai/gpt-audio",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-20",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 20, 2027, OpenRouter will retire model openai/gpt-audio. Following this date, all API requests that call model openai/gpt-audio will fail. Any applications configured to use model openai/gpt-audio must be updated prior to the retirement to prevent traffic from failing.",
+      "text_by": "writer",
+      "title": "openai/gpt-audio stops working",
+      "updated_at": "2026-12-15T17:55:10.655Z"
+    },
+    "openai/gpt-audio-mini": {
+      "migration_guide": "OpenRouter will stop serving openai/gpt-audio-mini. Update your configuration to use another model listed by OpenRouter.",
+      "model": "openai/gpt-audio-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-15T15:56:15.984Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-20",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 20, 2027, OpenRouter will shut down support for the model openai/gpt-audio-mini. Calls targeting model openai/gpt-audio-mini will fail after that day. Developers sending requests to this model identifier should update their integrations to prevent downtime once the model is retired.",
+      "text_by": "writer",
+      "title": "openai/gpt-audio-mini stops working",
+      "updated_at": "2026-12-15T16:56:21.863Z"
     },
     "openai/o3": {
       "migration_guide": "OpenRouter stopped serving this model. Update your requests to use another model listed by OpenRouter.",
@@ -1600,38 +1968,6 @@
       "text_by": "writer",
       "title": "z-ai/glm-4.5v stops working",
       "updated_at": "2026-10-28T04:37:14.442Z"
-    },
-    "z-ai/glm-4.7": {
-      "migration_guide": "OpenRouter stops serving it, so update your requests to another model it lists.",
-      "model": "z-ai/glm-4.7",
-      "outcome": "fails",
-      "published_at": "2026-12-14T15:12:47.600Z",
-      "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-12-31",
-      "source": {
-        "kind": "gateway_models",
-        "url": "https://openrouter.ai/api/v1/models"
-      },
-      "summary": "OpenRouter will retire model z-ai/glm-4.7 on December 31, 2026. Requests calling model z-ai/glm-4.7 will fail after this date. The provider will no longer serve responses for this model.",
-      "text_by": "writer",
-      "title": "z-ai/glm-4.7 stops working",
-      "updated_at": "2026-12-14T16:12:08.112Z"
-    },
-    "z-ai/glm-4.7-20251222": {
-      "migration_guide": "OpenRouter stops serving this model, so move your requests to another model it lists.",
-      "model": "z-ai/glm-4.7-20251222",
-      "outcome": "fails",
-      "published_at": "2026-12-14T15:12:47.600Z",
-      "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-12-31",
-      "source": {
-        "kind": "gateway_models",
-        "url": "https://openrouter.ai/api/v1/models"
-      },
-      "summary": "OpenRouter will retire model z-ai/glm-4.7-20251222 on December 31, 2026. All calls using model z-ai/glm-4.7-20251222 will fail after that day. The provider will stop serving the model entirely, so any future requests sent to this identifier will result in failures.",
-      "text_by": "writer",
-      "title": "z-ai/glm-4.7-20251222 stops working",
-      "updated_at": "2026-12-14T17:12:31.304Z"
     }
   },
   "provider": {

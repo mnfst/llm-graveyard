@@ -3,17 +3,19 @@ title: inworld-ai/inworld-tts-1.5-mini stops working
 outcome: fails
 shutdown_on: 2026-05-05
 replacement: >-
-  Move to inworld-ai/realtime-tts-2. inworld-ai/realtime-tts-1.5-mini, named first, stops working on
-  2026-12-15.
+  Move to inworld-ai/realtime-tts-2. inworld-ai/realtime-tts-1.5-mini, named first, stopped working
+  on 2026-12-15.
 summary: >-
-  DeepInfra retired the model inworld-ai/inworld-tts-1.5-mini on May 5, 2026. Calls specifying this
-  model fail since that date. Requests targeting this identifier are no longer served.
+  DeepInfra permanently retired model inworld-ai/inworld-tts-1.5-mini on May 5, 2026. Calls directed
+  to model inworld-ai/inworld-tts-1.5-mini fail since that date. The provider no longer serves
+  requests for this identifier, meaning any integration still calling model
+  inworld-ai/inworld-tts-1.5-mini fails to receive a valid response.
 migration_guide: >-
-  Move to inworld-ai/realtime-tts-2. Note that inworld-ai/realtime-tts-1.5-mini, named first, stops
-  working on December 15, 2026.
+  Move to inworld-ai/realtime-tts-2. The model inworld-ai/realtime-tts-1.5-mini, named first,
+  stopped working on December 15, 2026.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-19T18:49:40.115Z
-updated_at: 2026-12-02T02:25:54.876Z
+updated_at: 2026-12-16T13:55:07.862Z

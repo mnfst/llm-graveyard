@@ -2,14 +2,20 @@ model: xpuct/deliberate
 title: xpuct/deliberate stops working
 outcome: fails
 shutdown_on: 2026-12-01
-replacement: Move to black-forest-labs/FLUX-1-schnell, recommended by DeepInfra.
+replacement: >-
+  Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-schnell, named first, stops
+  working on 2027-01-31.
 summary: >-
-  DeepInfra retired model xpuct/deliberate on December 1, 2026. Calls to model xpuct/deliberate fail
-  since that day. Requests are no longer served under this identifier.
-migration_guide: Move to black-forest-labs/FLUX-1-schnell, which is recommended by DeepInfra.
+  DeepInfra retired model xpuct/deliberate on December 1, 2026. All API requests sent to model
+  xpuct/deliberate fail since that day, as the provider no longer supports or answers calls for this
+  model. Any systems currently relying on model xpuct/deliberate must be updated to avoid continued
+  request failures.
+migration_guide: >-
+  Move to black-forest-labs/flux-2-klein-9b. The model black-forest-labs/flux-1-schnell, named
+  first, stops working on January 31, 2027.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-19T18:49:40.115Z
-updated_at: 2026-12-02T02:25:44.073Z
+updated_at: 2026-12-15T13:55:28.489Z

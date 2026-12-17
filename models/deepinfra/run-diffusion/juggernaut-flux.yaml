@@ -2,14 +2,20 @@ model: run-diffusion/juggernaut-flux
 title: run-diffusion/juggernaut-flux stops working
 outcome: fails
 shutdown_on: 2025-06-30
-replacement: Move to black-forest-labs/FLUX-1-dev, recommended by DeepInfra.
+replacement: >-
+  Move to black-forest-labs/flux-2-klein-9b. black-forest-labs/flux-1-dev, named first, stops
+  working on 2027-01-31.
 summary: >-
-  DeepInfra retired the model run-diffusion/juggernaut-flux on June 30, 2025. Any requests sent to
-  model run-diffusion/juggernaut-flux fail since that date.
-migration_guide: DeepInfra recommends moving to black-forest-labs/FLUX-1-dev.
+  On June 30, 2025, DeepInfra retired model run-diffusion/juggernaut-flux. Calls targeting model
+  run-diffusion/juggernaut-flux fail since that date rather than being redirected to another model.
+  Any integrations that still send requests to this model identifier fail and require an update to a
+  supported model.
+migration_guide: >-
+  Move to black-forest-labs/flux-2-klein-9b. Note that black-forest-labs/flux-1-dev, which was named
+  first, stops working on January 31, 2027.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-19T18:49:40.115Z
-updated_at: 2026-11-07T01:33:59.818Z
+updated_at: 2026-12-15T14:55:26.099Z

@@ -4,12 +4,13 @@ outcome: fails
 shutdown_on: 2026-12-15
 replacement: Move to inworld-ai/realtime-tts-2, recommended by DeepInfra.
 summary: >-
-  DeepInfra will retire the model inworld-ai/realtime-tts-1.5-max on December 15, 2026. Calls
-  specifying this model will fail after that date.
-migration_guide: Move to inworld-ai/realtime-tts-2, as recommended by DeepInfra.
+  DeepInfra retired model inworld-ai/realtime-tts-1.5-max on December 15, 2026. Calls to model
+  inworld-ai/realtime-tts-1.5-max fail since that date. Applications making requests to this model
+  on api.deepinfra.com are no longer served and receive errors instead.
+migration_guide: Move to inworld-ai/realtime-tts-2, which is recommended by DeepInfra.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-12-02T01:26:35.032Z
-updated_at: 2026-12-02T02:25:39.514Z
+updated_at: 2026-12-15T02:00:53.004Z

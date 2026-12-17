@@ -1,0 +1,19 @@
+model: openai/gpt-audio-mini
+title: openai/gpt-audio-mini stops working
+outcome: fails
+shutdown_on: 2027-01-20
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On January 20, 2027, OpenRouter will shut down support for the model openai/gpt-audio-mini. Calls
+  targeting model openai/gpt-audio-mini will fail after that day. Developers sending requests to
+  this model identifier should update their integrations to prevent downtime once the model is
+  retired.
+migration_guide: >-
+  OpenRouter will stop serving openai/gpt-audio-mini. Update your configuration to use another model
+  listed by OpenRouter.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-15T15:56:15.984Z
+updated_at: 2026-12-15T16:56:21.863Z
