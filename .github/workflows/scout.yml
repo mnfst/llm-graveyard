@@ -71,4 +71,11 @@ jobs:
         if: steps.pr.outputs.pull-request-number
         env:
           GH_TOKEN: ${{ secrets.SCOUT_PR_TOKEN || github.token }}
-        run: gh pr merge "${{ steps.pr.outputs.pull-request-number }}" --squash --auto
+        # Auto-merge can't be turned on while a non-required check (Vercel's
+        # preview) is still running: GitHub answers "unstable status". Wait for
+        # every check instead, then merge.
+        run: |
+          PR="${{ steps.pr.outputs.pull-request-number }}"
+          sleep 20
+          gh pr checks "$PR" --watch --fail-fast --interval 15
+          gh pr merge "$PR" --squash
