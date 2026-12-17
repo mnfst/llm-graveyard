@@ -1,6 +1,6 @@
 // An import, from the scout's snapshot to the files: the plan of every
 // provider (src/scout/plan.ts), refused whole when one of them would lose too
-// many models, then written. `.scout/` remembers what the scout said, so the
+// many models, then written. `data/.scout/` remembers what the scout said, so the
 // next import can tell a person's edit from old scout data.
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
@@ -42,7 +42,7 @@ export const PROVIDER_ORDER = [
   "errors",
 ];
 
-/** What `.scout/<provider>.json` holds. */
+/** What `data/.scout/<provider>.json` holds. */
 interface Base {
   provider?: ScoutProviderFields;
   logo: string | null;

@@ -72,7 +72,7 @@ describe("build", () => {
       },
       indexable: true,
       shortfall: [],
-      file: "models/openai/gpt-4.yaml",
+      file: "data/models/openai/gpt-4.yaml",
     });
   });
 
@@ -88,7 +88,7 @@ describe("build", () => {
     expect(qwen).toMatchObject({
       slug: "qwen/qwen3-4b",
       calls: ["model Qwen/Qwen3-4B", "model qwen3"],
-      file: "models/together-ai/qwen/qwen3-4b.yaml",
+      file: "data/models/together-ai/qwen/qwen3-4b.yaml",
     });
   });
 
@@ -131,7 +131,7 @@ describe("the old domain's redirects", () => {
     expect(redirects.site).toBe("https://manifest.build");
     const config =
       "site_url: https://manifest.build\nredirect_site_url: https://www.okapi.bot/\nimminent_days: 30\n";
-    writeFileSync(join(root, "catalog.config.yaml"), config);
+    writeFileSync(join(root, "data/catalog.config.yaml"), config);
     build(root, join(root, "dist"));
     const rebuilt = JSON.parse(readFileSync(join(root, "dist/redirects.json"), "utf8"));
     expect(rebuilt.site).toBe("https://www.okapi.bot");
@@ -151,19 +151,21 @@ describe("loadCatalog", () => {
     const root = emptyRepo();
     importSnapshot(root, snapshot([api("openai")], [change("openai", "gpt-4")]));
     writeFileSync(
-      join(root, "models/openai/gpt-4.yaml"),
+      join(root, "data/models/openai/gpt-4.yaml"),
       "model: gpt-4\ntitle: t\noutcome: maybe\nshutdown_on: 2027-02-31\n",
     );
-    writeFileSync(join(root, "models/openai/Bad Name.yaml"), "model: x\n");
+    writeFileSync(join(root, "data/models/openai/Bad Name.yaml"), "model: x\n");
     expect(() => loadCatalog(root)).toThrow(CatalogError);
     try {
       loadCatalog(root);
     } catch (err) {
       const text = (err as CatalogError).problems.join("\n");
-      expect(text).toContain("models/openai/gpt-4.yaml: outcome");
-      expect(text).toContain("models/openai/gpt-4.yaml: shutdown_on: not a day of the calendar");
+      expect(text).toContain("data/models/openai/gpt-4.yaml: outcome");
       expect(text).toContain(
-        "models/openai/Bad Name.yaml: a model's file is models/<provider>/<slug>.yaml",
+        "data/models/openai/gpt-4.yaml: shutdown_on: not a day of the calendar",
+      );
+      expect(text).toContain(
+        "data/models/openai/Bad Name.yaml: a model's file is data/models/<provider>/<slug>.yaml",
       );
     }
   });
@@ -171,7 +173,7 @@ describe("loadCatalog", () => {
   it("refuses a model whose provider has no file", () => {
     const root = emptyRepo();
     importSnapshot(root, snapshot([api("openai")], [change("openai", "gpt-4")]));
-    writeFileSync(join(root, "providers/openai.yaml"), "name: [broken");
-    expect(() => loadCatalog(root)).toThrow(/no providers\/openai.yaml for its provider/);
+    writeFileSync(join(root, "data/providers/openai.yaml"), "name: [broken");
+    expect(() => loadCatalog(root)).toThrow(/no data\/providers\/openai.yaml for its provider/);
   });
 });

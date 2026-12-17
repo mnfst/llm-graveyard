@@ -5,17 +5,18 @@ import { mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync }
 import { dirname, join, relative, sep } from "node:path";
 import yaml from "js-yaml";
 
-/** The catalogue's directories and files, under the repo's root. */
+/** The catalogue's directories and files, under the repo's root: all in `data/`. */
 export const DIRS = {
-  models: "models",
-  providers: "providers",
-  intros: "intros",
-  logos: "logos",
-  scout: ".scout",
+  models: "data/models",
+  providers: "data/providers",
+  intros: "data/intros",
+  logos: "data/logos",
+  scout: "data/.scout",
 } as const;
-export const CONFIG_FILE = "catalog.config.yaml";
-export const MOVED_FILE = ".scout/_moved.json";
-export const META_FILE = ".scout/_meta.json";
+export const CONFIG_FILE = "data/catalog.config.yaml";
+export const MOVED_FILE = "data/.scout/_moved.json";
+export const META_FILE = "data/.scout/_meta.json";
+export const LEGACY_FILE = "data/redirects/legacy-map.json";
 
 /** YAML read with days and numbers-looking ids left as the text they are. */
 export function readYaml(file: string): unknown {

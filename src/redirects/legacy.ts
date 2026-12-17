@@ -2,7 +2,7 @@
 // manifest.build. Every URL it ever had redirects for good to the page that
 // answers the same question there: a model to that model, a provider to its
 // models, the rest to the catalogue's front page. The old paths are a frozen
-// list (redirects/legacy-map.json); the build checks each target is still a
+// list (data/redirects/legacy-map.json); the build checks each target is still a
 // page (src/redirects/settle.ts) and writes dist/redirects.json for respond.ts.
 
 /** Provider slugs the old site renamed in its time: the old one is the new one. */

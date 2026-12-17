@@ -1,8 +1,8 @@
 node_modules/
 dist/
-models/
-providers/
-logos/
-.scout/
-redirects/legacy-map.json
+data/models/
+data/providers/
+data/logos/
+data/.scout/
+data/redirects/legacy-map.json
 package-lock.json

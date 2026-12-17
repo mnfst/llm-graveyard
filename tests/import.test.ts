@@ -12,7 +12,7 @@ const model = (root: string, path: string) => readYaml(file(root, path)) as Reco
 const edit = (root: string, path: string, from: string, to: string) =>
   writeFileSync(file(root, path), readFileSync(file(root, path), "utf8").replace(from, to));
 
-const GPT = "models/openai/gpt-4.yaml";
+const GPT = "data/models/openai/gpt-4.yaml";
 const first = () =>
   snapshot([api("openai")], [change("openai", "gpt-4"), change("openai", "gpt-3")]);
 
@@ -29,11 +29,11 @@ describe("importSnapshot", () => {
       shutdown_on: "2027-01-06",
       replacement: "Move to next-model.",
     });
-    expect(model(root, "providers/openai.yaml")).toMatchObject({
+    expect(model(root, "data/providers/openai.yaml")).toMatchObject({
       name: "OPENAI",
       host: "api.openai.com",
     });
-    expect(existsSync(file(root, ".scout/openai.json"))).toBe(true);
+    expect(existsSync(file(root, "data/.scout/openai.json"))).toBe(true);
     expect(loadCatalog(root).models).toHaveLength(2);
   });
 
@@ -96,7 +96,7 @@ describe("importSnapshot", () => {
   });
 
   it("never touches a file a person added, and merges once the scout finds the model", () => {
-    const mine = "models/openai/gpt-2.yaml";
+    const mine = "data/models/openai/gpt-2.yaml";
     writeFileSync(
       file(root, mine),
       readFileSync(file(root, GPT), "utf8")
@@ -115,16 +115,16 @@ describe("importSnapshot", () => {
   });
 
   it("removes a model the scout withdrew when nobody edited it, keeps it when someone did", () => {
-    edit(root, "models/openai/gpt-3.yaml", "Move to next-model.", "Move to gpt-4.");
+    edit(root, "data/models/openai/gpt-3.yaml", "Move to next-model.", "Move to gpt-4.");
     const result = importSnapshot(
       root,
       snapshot([api("openai"), api("groq")], [change("groq", "llama")]),
       { allowRemovals: true },
     );
     expect(existsSync(file(root, GPT))).toBe(false);
-    expect(model(root, "models/openai/gpt-3.yaml").replacement).toBe("Move to gpt-4.");
+    expect(model(root, "data/models/openai/gpt-3.yaml").replacement).toBe("Move to gpt-4.");
     expect(countsOf(result)).toMatchObject({ removed: 1, adopted: 1, added: 1 });
-    expect(existsSync(file(root, ".scout/openai.json"))).toBe(false);
+    expect(existsSync(file(root, "data/.scout/openai.json"))).toBe(false);
     expect(reportOf(result)).toContain("kept because a person edited them");
   });
 
@@ -136,8 +136,8 @@ describe("importSnapshot", () => {
       [change("openai", "gpt-4"), change("groq", "llama")],
     );
     expect(() => importSnapshot(root, broken)).toThrow(ImportRefused);
-    expect(existsSync(file(root, "models/openai/a.yaml"))).toBe(true);
-    expect(existsSync(file(root, "models/groq/llama.yaml"))).toBe(false);
+    expect(existsSync(file(root, "data/models/openai/a.yaml"))).toBe(true);
+    expect(existsSync(file(root, "data/models/groq/llama.yaml"))).toBe(false);
   });
 
   it("keeps a model whose shutdown has passed when the scout stops listing it", () => {
@@ -160,7 +160,7 @@ describe("importSnapshot", () => {
     );
     importSnapshot(root, snapshot([api("openai")], [...first().breakingChanges, ...undated]));
     const result = importSnapshot(root, first());
-    expect(existsSync(file(root, "models/openai/a.yaml"))).toBe(false);
+    expect(existsSync(file(root, "data/models/openai/a.yaml"))).toBe(false);
     expect(countsOf(result).removed).toBe(5);
   });
 
@@ -172,11 +172,11 @@ describe("importSnapshot", () => {
 
   it("leaves a provider's aliases and errors, a person's, through every import", () => {
     writeFileSync(
-      file(root, "providers/openai.yaml"),
-      `${readFileSync(file(root, "providers/openai.yaml"), "utf8")}aliases:\n  - oai\n`,
+      file(root, "data/providers/openai.yaml"),
+      `${readFileSync(file(root, "data/providers/openai.yaml"), "utf8")}aliases:\n  - oai\n`,
     );
     importSnapshot(root, snapshot([api("openai", { name: "OpenAI" })], first().breakingChanges));
-    expect(model(root, "providers/openai.yaml")).toMatchObject({
+    expect(model(root, "data/providers/openai.yaml")).toMatchObject({
       name: "OpenAI",
       aliases: ["oai"],
     });
@@ -188,10 +188,10 @@ describe("importSnapshot", () => {
       first().breakingChanges,
     );
     importSnapshot(root, withLogo);
-    expect(readFileSync(file(root, "logos/openai.png")).toString("base64")).toBe(PNG);
-    writeFileSync(file(root, "logos/openai.png"), "mine");
+    expect(readFileSync(file(root, "data/logos/openai.png")).toString("base64")).toBe(PNG);
+    writeFileSync(file(root, "data/logos/openai.png"), "mine");
     importSnapshot(root, withLogo);
-    expect(readFileSync(file(root, "logos/openai.png"), "utf8")).toBe("mine");
+    expect(readFileSync(file(root, "data/logos/openai.png"), "utf8")).toBe("mine");
   });
 
   it("leaves alone an entry the schema refuses, and reports it", () => {
@@ -222,17 +222,17 @@ describe("excluded providers", () => {
     );
     const root = emptyRepo(["box-api"]);
     importSnapshot(root, both);
-    expect(existsSync(file(root, "models/box-api"))).toBe(false);
+    expect(existsSync(file(root, "data/models/box-api"))).toBe(false);
     const open = emptyRepo();
     importSnapshot(open, both);
-    expect(existsSync(file(open, "models/box-api/template.yaml"))).toBe(true);
+    expect(existsSync(file(open, "data/models/box-api/template.yaml"))).toBe(true);
     writeFileSync(
-      file(open, "catalog.config.yaml"),
-      readFileSync(file(root, "catalog.config.yaml")),
+      file(open, "data/catalog.config.yaml"),
+      readFileSync(file(root, "data/catalog.config.yaml")),
     );
     importSnapshot(open, both);
-    expect(existsSync(file(open, "models/box-api"))).toBe(false);
-    expect(existsSync(file(open, "providers/box-api.yaml"))).toBe(false);
+    expect(existsSync(file(open, "data/models/box-api"))).toBe(false);
+    expect(existsSync(file(open, "data/providers/box-api.yaml"))).toBe(false);
     expect(loadCatalog(open).providers.size).toBe(1);
   });
 });

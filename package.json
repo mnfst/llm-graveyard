@@ -28,7 +28,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "worker:dev": "wrangler dev",
-    "prepare": "husky || true"
+    "prepare": "husky .github/husky || true"
   },
   "dependencies": {
     "js-yaml": "^4.1.0",
@@ -56,6 +56,50 @@
     ],
     "*.{yaml,yml,json,md}": [
       "prettier --write"
+    ]
+  },
+  "prettier": {
+    "semi": true,
+    "singleQuote": false,
+    "trailingComma": "all",
+    "printWidth": 100,
+    "tabWidth": 2,
+    "useTabs": false,
+    "arrowParens": "always",
+    "endOfLine": "lf"
+  },
+  "eslintConfig": {
+    "root": true,
+    "parser": "@typescript-eslint/parser",
+    "plugins": [
+      "@typescript-eslint"
+    ],
+    "extends": [
+      "eslint:recommended",
+      "plugin:@typescript-eslint/recommended"
+    ],
+    "parserOptions": {
+      "ecmaVersion": 2022,
+      "sourceType": "module"
+    },
+    "env": {
+      "node": true,
+      "es2022": true
+    },
+    "rules": {
+      "@typescript-eslint/no-unused-vars": [
+        "error",
+        {
+          "argsIgnorePattern": "^_",
+          "varsIgnorePattern": "^_"
+        }
+      ],
+      "@typescript-eslint/no-explicit-any": "warn"
+    },
+    "ignorePatterns": [
+      "dist/",
+      "build/",
+      "node_modules/"
     ]
   }
 }

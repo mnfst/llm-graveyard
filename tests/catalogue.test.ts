@@ -8,11 +8,11 @@ import { redirectPath } from "../src/redirects/legacy.js";
 import { settleMap, targetsOf } from "../src/redirects/settle.js";
 
 const catalog = loadCatalog(".");
-const legacy = JSON.parse(readFileSync("redirects/legacy-map.json", "utf8")) as Record<
+const legacy = JSON.parse(readFileSync("data/redirects/legacy-map.json", "utf8")) as Record<
   string,
   string
 >;
-const moves = JSON.parse(readFileSync(".scout/_moved.json", "utf8")) as Array<{
+const moves = JSON.parse(readFileSync("data/.scout/_moved.json", "utf8")) as Array<{
   from: string;
   to: string;
 }>;

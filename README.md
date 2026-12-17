@@ -213,7 +213,7 @@ https://raw.githubusercontent.com/mnfst/llm-graveyard/dist/shutdowns.ics
 
 ## 🤝 Fix a date or add a model
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](.github/CONTRIBUTING.md).
 
 ## License
 

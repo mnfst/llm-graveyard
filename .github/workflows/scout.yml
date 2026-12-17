@@ -58,10 +58,10 @@ jobs:
           token: ${{ secrets.SCOUT_PR_TOKEN || github.token }}
           branch: automation/scout-import
           add-paths: |
-            models
-            providers
-            logos
-            .scout
+            data/models
+            data/providers
+            data/logos
+            data/.scout
           commit-message: "data: scout import"
           title: "data: scout import"
           body-path: ${{ runner.temp }}/report.md
