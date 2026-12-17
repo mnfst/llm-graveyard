@@ -53,7 +53,7 @@ Delete its file and say why in the pull request. The scout will not bring it bac
 ## How the data gets here
 
 - **A scout.** Every day a program reads the providers' deprecation pages, changelogs and model lists, and opens a
-  pull request here with what changed. It merges by itself when nothing needs a person's eye.
+  pull request here with what changed. It merges by itself once its checks pass.
 - **People.** Anyone can correct a date, add a replacement or add a model the scout missed.
 
 The scout remembers what it last said about each field (`.scout/`). A field someone has changed since is left alone;

@@ -1,8 +1,9 @@
 name: Scout import
 
 # Every day: read the scout's snapshot, merge it into the catalogue without
-# overwriting a person's edits, and open a pull request. It merges by itself
-# when nothing needs a person's eye (no conflict, nothing left untouched).
+# overwriting a person's edits, and open a pull request that merges by itself
+# once its checks pass. Conflicts and entries left untouched stay listed in its
+# description; the person's file is kept either way.
 
 on:
   schedule:
@@ -45,8 +46,6 @@ jobs:
         run: |
           npm run scout:import -- --report "$RUNNER_TEMP/report.md" --result "$RUNNER_TEMP/result.json" \
             ${{ inputs.allow_removals && '--allow-removals' || '' }}
-          echo "needs_review=$(node -p "require('$RUNNER_TEMP/result.json').needsReview")" >> "$GITHUB_OUTPUT"
-        id: import
 
       - run: npm run validate
       - run: npm test
@@ -68,8 +67,8 @@ jobs:
           body-path: ${{ runner.temp }}/report.md
           labels: data
 
-      - name: Merge when nothing needs a person
-        if: steps.pr.outputs.pull-request-number && steps.import.outputs.needs_review == 'false'
+      - name: Merge once the checks pass
+        if: steps.pr.outputs.pull-request-number
         env:
           GH_TOKEN: ${{ secrets.SCOUT_PR_TOKEN || github.token }}
         run: gh pr merge "${{ steps.pr.outputs.pull-request-number }}" --squash --auto
