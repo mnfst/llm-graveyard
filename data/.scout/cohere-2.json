@@ -1,0 +1,46 @@
+{
+  "logo": "fc40ce178a940a2a5643691557ee44974ef19a2d79fc3bd93b1e375af10b839c",
+  "models": {
+    "parse-v5.0": {
+      "migration_guide": "Move to parse-v5.1, which is recommended by Cohere as the replacement model.",
+      "model": "parse-v5.0",
+      "outcome": "fails",
+      "published_at": "2026-12-16T18:55:38.351Z",
+      "quote": "Deprecation Date: February 15, 2027; Deprecated Model: parse-v5.0; Deprecated Model Price: $1.50 / 1K pages; Recommended Replacement: parse-v5.1",
+      "replacement": "Move to parse-v5.1, recommended by Cohere.",
+      "shutdown_on": "2027-02-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "On February 15, 2027, the parse-v5.0 model will reach its deprecation date and will be fully retired. After that day, any API requests specifying model parse-v5.0 will fail. Developers using this model should ensure their systems are updated prior to the scheduled shutdown.",
+      "text_by": "writer",
+      "title": "parse-v5.0 stops working",
+      "updated_at": "2026-12-16T19:55:09.805Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.cohere.com",
+    "name": "Cohere (api.cohere.com)",
+    "site": "https://cohere.com",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.cohere.com/changelog"
+      },
+      {
+        "kind": "openapi",
+        "url": "https://raw.githubusercontent.com/cohere-ai/cohere-developer-experience/main/cohere-openapi.yaml"
+      },
+      {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#cohere"
+      }
+    ]
+  }
+}

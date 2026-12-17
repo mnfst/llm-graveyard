@@ -1,0 +1,19 @@
+model: s1
+title: s1 is redirected to a newer model
+outcome: redirected
+shutdown_on: 2026-12-30
+replacement: Switch to s3-pro.
+summary: >-
+  On December 30, 2026, the Retell AI API will retire model s1. Calls using model s1 will not fail;
+  instead, the provider will automatically switch requests to S3 Pro (s3-pro). After that date, any
+  traffic targeting model s1 will be answered from the newer s3-pro model.
+migration_guide: Switch to s3-pro.
+text_by: writer
+quote: >-
+  At **12:00 AM Pacific time on December 30, 2026**, Retell automatically switches agents using Fish
+  Audio S1 (`s1`) to S3 Pro (`s3-pro`).
+source:
+  kind: changelog
+  url: https://docs.retellai.com/deprecation-notice/overview
+published_at: 2026-12-17T05:56:23.701Z
+updated_at: 2026-12-17T06:55:05.977Z
