@@ -18,6 +18,23 @@
       "text_by": "writer",
       "title": "GPT-4.1 is redirected to a newer model",
       "updated_at": "2026-12-09T00:31:00.200Z"
+    },
+    "s1": {
+      "migration_guide": "Switch to s3-pro.",
+      "model": "s1",
+      "outcome": "redirected",
+      "published_at": "2026-12-17T05:56:23.701Z",
+      "quote": "At **12:00 AM Pacific time on December 30, 2026**, Retell automatically switches agents using Fish Audio S1 (`s1`) to S3 Pro (`s3-pro`).",
+      "replacement": "Switch to s3-pro.",
+      "shutdown_on": "2026-12-30",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.retellai.com/deprecation-notice/overview"
+      },
+      "summary": "On December 30, 2026, the Retell AI API will retire model s1. Calls using model s1 will not fail; instead, the provider will automatically switch requests to S3 Pro (s3-pro). After that date, any traffic targeting model s1 will be answered from the newer s3-pro model.",
+      "text_by": "writer",
+      "title": "s1 is redirected to a newer model",
+      "updated_at": "2026-12-17T06:55:05.977Z"
     }
   },
   "provider": {

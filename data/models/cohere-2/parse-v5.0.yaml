@@ -1,0 +1,19 @@
+model: parse-v5.0
+title: parse-v5.0 stops working
+outcome: fails
+shutdown_on: 2027-02-15
+replacement: Move to parse-v5.1, recommended by Cohere.
+summary: >-
+  On February 15, 2027, the parse-v5.0 model will reach its deprecation date and will be fully
+  retired. After that day, any API requests specifying model parse-v5.0 will fail. Developers using
+  this model should ensure their systems are updated prior to the scheduled shutdown.
+migration_guide: Move to parse-v5.1, which is recommended by Cohere as the replacement model.
+text_by: writer
+quote: >-
+  Deprecation Date: February 15, 2027; Deprecated Model: parse-v5.0; Deprecated Model Price: $1.50 /
+  1K pages; Recommended Replacement: parse-v5.1
+source:
+  kind: model_deprecations
+  url: https://docs.cohere.com/docs/deprecations
+published_at: 2026-12-16T18:55:38.351Z
+updated_at: 2026-12-16T19:55:09.805Z
