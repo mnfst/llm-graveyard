@@ -2,11 +2,17 @@ model: deepseek/deepseek-prover-v2-671b
 title: deepseek/deepseek-prover-v2-671b stops working
 outcome: fails
 shutdown_on: 2026-06-19
-replacement: Move to deepseek/deepseek-v4-pro, recommended by Novita.
+replacement: >-
+  Move to deepseek/deepseek-v4-pro-0813. deepseek/deepseek-v4-pro, named first, stops working on
+  2026-12-31.
 summary: >-
-  Novita AI retired model deepseek/deepseek-prover-v2-671b on June 19, 2026. Calls requesting this
-  model fail since that date. The change affects all requests directed to this specific identifier.
-migration_guide: Move to deepseek/deepseek-v4-pro, which is recommended by Novita.
+  On June 19, 2026, model deepseek/deepseek-prover-v2-671b was retired from Novita AI. The provider
+  designated it as a deprecated model, and all requests targeting model
+  deepseek/deepseek-prover-v2-671b fail since that date. Applications sending requests to this model
+  on api.novita.ai must update their configuration.
+migration_guide: >-
+  Move to deepseek/deepseek-v4-pro-0813. While deepseek/deepseek-v4-pro was named first as an
+  alternative, it stops working on December 31, 2026.
 text_by: writer
 quote: >-
   Deprecated model: deepseek/deepseek-prover-v2-671b; Recommended alternative:
@@ -15,4 +21,4 @@ source:
   kind: model_index
   url: https://novita.ai/docs/llms-full.txt#deprecation-notice
 published_at: 2026-10-19T18:50:26.292Z
-updated_at: 2026-11-06T02:50:13.779Z
+updated_at: 2026-12-17T16:25:52.353Z

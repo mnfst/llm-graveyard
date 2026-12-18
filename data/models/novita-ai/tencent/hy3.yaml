@@ -1,0 +1,17 @@
+model: tencent/hy3
+title: tencent/hy3 stops working
+outcome: fails
+shutdown_on: 2026-12-31
+replacement: Move to tencent/hy4, recommended by Novita.
+summary: >-
+  Novita AI will retire model tencent/hy3 on December 31, 2026. Following this date, all API
+  requests specifying model tencent/hy3 will fail. Any applications connecting to api.novita.ai that
+  rely on this model must be updated before the shutdown to prevent service disruptions.
+migration_guide: Switch your requests to the replacement model tencent/hy4, as recommended by Novita.
+text_by: writer
+quote: "Model ID: tencent/hy3; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model: tencent/hy4"
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-12-17T15:26:23.515Z
+updated_at: 2026-12-17T16:25:32.131Z

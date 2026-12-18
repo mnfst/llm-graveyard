@@ -5,23 +5,25 @@
       "model": "muse-spark-1.2-contributor",
       "outcome": "fails",
       "published_at": "2026-12-14T21:15:29.898Z",
+      "shutdown_on": "2026-12-17",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#meta"
       },
-      "title": "muse-spark-1.2-contributor is deprecated",
-      "updated_at": "2026-12-14T21:15:29.898Z"
+      "title": "muse-spark-1.2-contributor stops working",
+      "updated_at": "2026-12-17T23:13:16.791Z"
     },
     "muse-spark-1.3-contributor": {
       "model": "muse-spark-1.3-contributor",
       "outcome": "fails",
       "published_at": "2026-12-14T21:15:29.898Z",
+      "shutdown_on": "2026-12-17",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#meta"
       },
-      "title": "muse-spark-1.3-contributor is deprecated",
-      "updated_at": "2026-12-14T21:15:29.898Z"
+      "title": "muse-spark-1.3-contributor stops working",
+      "updated_at": "2026-12-17T23:13:16.791Z"
     }
   },
   "provider": {

@@ -1,0 +1,19 @@
+model: zai-org/glm-4.5-air
+title: zai-org/glm-4.5-air stops working
+outcome: fails
+shutdown_on: 2026-12-31
+replacement: Move to zai-org/glm-5.4, recommended by Novita.
+summary: >-
+  Novita AI will retire the model zai-org/glm-4.5-air on December 31, 2026. Starting on that date,
+  requests sent to api.novita.ai targeting model zai-org/glm-4.5-air will fail. Applications relying
+  on this model will no longer receive responses once the retirement takes effect.
+migration_guide: Move to zai-org/glm-5.4, which is the replacement model recommended by Novita.
+text_by: writer
+quote: >-
+  Model ID: zai-org/glm-4.5-air; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model:
+  zai-org/glm-5.4
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-12-17T15:26:23.515Z
+updated_at: 2026-12-17T16:25:46.906Z

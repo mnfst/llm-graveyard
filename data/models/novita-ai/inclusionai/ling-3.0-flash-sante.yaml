@@ -1,0 +1,12 @@
+model: inclusionai/ling-3.0-flash-sante
+title: inclusionai/ling-3.0-flash-sante stops working
+outcome: fails
+shutdown_on: 2026-12-31
+quote: >-
+  Model ID: inclusionai/ling-3.0-flash-sante; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement
+  model: —
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-12-17T15:26:23.515Z
+updated_at: 2026-12-17T15:26:23.515Z

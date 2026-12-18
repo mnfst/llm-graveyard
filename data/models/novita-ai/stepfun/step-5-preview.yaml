@@ -1,0 +1,20 @@
+model: stepfun/step-5-preview
+title: stepfun/step-5-preview stops working
+outcome: fails
+shutdown_on: 2026-12-31
+replacement: Move to stepfun/step-5, recommended by Novita.
+summary: >-
+  Novita AI will retire model stepfun/step-5-preview on December 31, 2026. This change impacts all
+  API requests specifying model stepfun/step-5-preview against api.novita.ai. After this date, any
+  calls using this model identifier will fail. Systems making requests to this model must update
+  before the scheduled retirement.
+migration_guide: Switch to the replacement model stepfun/step-5, as recommended by Novita.
+text_by: writer
+quote: >-
+  Model ID: stepfun/step-5-preview; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model:
+  stepfun/step-5
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-12-17T15:26:23.515Z
+updated_at: 2026-12-17T16:25:33.914Z

@@ -1,0 +1,19 @@
+model: zai-org/glm-4.6
+title: zai-org/glm-4.6 stops working
+outcome: fails
+shutdown_on: 2026-12-31
+replacement: Move to zai-org/glm-5.4, recommended by Novita.
+summary: >-
+  On December 31, 2026, Novita AI will shut down model zai-org/glm-4.6. Any calls specifying model
+  zai-org/glm-4.6 will fail after this date. Developers making requests to this model must update
+  their applications before the retirement takes effect to avoid errors.
+migration_guide: Move to zai-org/glm-5.4, which is recommended by Novita as the replacement model.
+text_by: writer
+quote: >-
+  Model ID: zai-org/glm-4.6; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model:
+  zai-org/glm-5.4
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-12-17T15:26:23.515Z
+updated_at: 2026-12-17T16:25:42.344Z

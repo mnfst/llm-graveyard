@@ -1,0 +1,19 @@
+model: deepseek/deepseek-v4-pro
+title: deepseek/deepseek-v4-pro stops working
+outcome: fails
+shutdown_on: 2026-12-31
+replacement: Move to deepseek/deepseek-v4-pro-0813, recommended by Novita.
+summary: >-
+  On December 31, 2026, Novita AI will retire model deepseek/deepseek-v4-pro. All calls that specify
+  model deepseek/deepseek-v4-pro will fail after that day. Anyone making API requests with this
+  model ID will need to update their integration before the retirement date.
+migration_guide: Move to deepseek/deepseek-v4-pro-0813, as recommended by Novita.
+text_by: writer
+quote: >-
+  Model ID: deepseek/deepseek-v4-pro; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model:
+  deepseek/deepseek-v4-pro-0813
+source:
+  kind: model_index
+  url: https://novita.ai/docs/llms-full.txt#deprecation-notice
+published_at: 2026-12-17T15:26:23.515Z
+updated_at: 2026-12-17T16:25:55.450Z

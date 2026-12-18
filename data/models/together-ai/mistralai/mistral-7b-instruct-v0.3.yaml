@@ -4,13 +4,13 @@ outcome: redirected
 shutdown_on: 2026-12-18
 replacement: Move to mistralai/Ministral-3-14B-Instruct-2512, recommended by Together AI.
 summary: >-
-  On December 18, 2026, Together AI will retire the model mistralai/mistral-7b-instruct-v0.3. Calls
-  specifying this model will not fail, but the provider will instead answer them from
-  mistralai/Ministral-3-14B-Instruct-2512. Together AI describes the replacement as an upgraded
-  version from the same lineage.
+  On December 18, 2026, model mistralai/mistral-7b-instruct-v0.3 was retired on Together AI. Calls
+  specifying model mistralai/mistral-7b-instruct-v0.3 are not rejected; instead, the provider
+  redirects them to a newer version. Requests continue to succeed, but responses are now served from
+  mistralai/Ministral-3-14B-Instruct-2512.
 migration_guide: >-
-  Update your requests to use mistralai/Ministral-3-14B-Instruct-2512, which is recommended by
-  Together AI.
+  Update your requests to use model mistralai/Ministral-3-14B-Instruct-2512, which Together AI
+  recommends as the replacement.
 text_by: writer
 quote: >-
   Original model: mistralai/Mistral-7B-Instruct-v0.3; Redirects to:
@@ -19,4 +19,4 @@ source:
   kind: model_deprecations
   url: https://docs.together.ai/docs/deprecations
 published_at: 2026-10-19T18:49:51.342Z
-updated_at: 2026-12-05T05:18:49.945Z
+updated_at: 2026-12-18T00:10:47.254Z

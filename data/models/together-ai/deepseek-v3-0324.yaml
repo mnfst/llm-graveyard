@@ -4,10 +4,11 @@ outcome: redirected
 shutdown_on: 2026-12-18
 replacement: Move to DeepSeek-V3.1, recommended by Together AI.
 summary: >-
-  On December 18, 2026, Together AI will redirect calls specifying model deepseek-v3-0324 to a newer
-  model. After that day, requests targeting this model will not fail, but will be answered by
-  DeepSeek-V3.1 instead.
-migration_guide: Move to DeepSeek-V3.1, which is recommended by Together AI.
+  On December 18, 2026, Together AI retired model deepseek-v3-0324. Calls targeting model
+  deepseek-v3-0324 are now redirected to DeepSeek-V3.1 instead of running on the original version.
+  The provider answers these requests using the newer model, which features the same architecture
+  with targeted improvements.
+migration_guide: Move to DeepSeek-V3.1, as recommended by Together AI.
 text_by: writer
 quote: >-
   Original model: DeepSeek-V3-0324; Redirects to: DeepSeek-V3.1; Notes: Same architecture, targeted
@@ -16,4 +17,4 @@ source:
   kind: model_deprecations
   url: https://docs.together.ai/docs/deprecations
 published_at: 2026-10-19T18:49:51.342Z
-updated_at: 2026-12-05T05:18:33.710Z
+updated_at: 2026-12-18T00:10:51.134Z
