@@ -4,9 +4,13 @@ outcome: fails
 shutdown_on: 2026-12-18
 replacement: Move to thinkingmachines/Inkling-2-Small, recommended by Together AI.
 summary: >-
-  Together AI will retire the model reflection/beam-1.0-501b-a23b on December 18, 2026. Calls to
-  this model will fail after that date.
-migration_guide: Move to thinkingmachines/Inkling-2-Small, which is recommended by Together AI.
+  Together AI retired model reflection/beam-1.0-501b-a23b on December 18, 2026. Requests sent to
+  model reflection/beam-1.0-501b-a23b fail rather than being routed to an alternative. This removal
+  applies to api.together.xyz, where the model was previously supported by on-demand dedicated
+  endpoints.
+migration_guide: >-
+  Move to thinkingmachines/Inkling-2-Small, which is recommended by Together AI as the replacement
+  model.
 text_by: writer
 quote: >-
   Removal date: 2026-12-18; Model: reflection/Beam-1.0-501B-A23B; Recommended replacement:
@@ -15,4 +19,4 @@ source:
   kind: model_deprecations
   url: https://docs.together.ai/docs/deprecations
 published_at: 2026-12-05T04:19:28.549Z
-updated_at: 2026-12-05T05:18:21.340Z
+updated_at: 2026-12-18T01:10:26.702Z

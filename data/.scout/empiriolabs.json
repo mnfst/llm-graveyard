@@ -71,12 +71,13 @@
       "model": "step-5-preview",
       "outcome": "fails",
       "published_at": "2026-12-16T08:59:24.363Z",
+      "shutdown_on": "2026-12-18",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#empiriolabs"
       },
-      "title": "step-5-preview is deprecated",
-      "updated_at": "2026-12-16T08:59:24.363Z"
+      "title": "step-5-preview stops working",
+      "updated_at": "2026-12-18T10:14:13.845Z"
     }
   },
   "provider": {

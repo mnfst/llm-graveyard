@@ -53,6 +53,19 @@
       "title": "alibaba/happyhorse-1.0-t2v stops working",
       "updated_at": "2026-12-15T12:03:20.165Z"
     },
+    "alibaba/happyhorse-1.0-video-edit": {
+      "model": "alibaba/happyhorse-1.0-video-edit",
+      "outcome": "fails",
+      "published_at": "2026-12-17T13:27:31.859Z",
+      "quote": "Removal date: 2026-12-18; Model: alibaba/happyhorse-1.0-video-edit; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "alibaba/happyhorse-1.0-video-edit stops working",
+      "updated_at": "2026-12-17T13:27:31.859Z"
+    },
     "alibaba/happyhorse-1.1-i2v": {
       "model": "alibaba/happyhorse-1.1-i2v",
       "outcome": "fails",
@@ -1060,7 +1073,7 @@
       "updated_at": "2026-12-12T09:15:33.941Z"
     },
     "deepseek-r1": {
-      "migration_guide": "Update your requests to use DeepSeek-R1-0528, as recommended by Together AI.",
+      "migration_guide": "Update your requests to call DeepSeek-R1-0528, as recommended by Together AI.",
       "model": "deepseek-r1",
       "outcome": "redirected",
       "published_at": "2026-10-19T18:49:51.342Z",
@@ -1071,13 +1084,13 @@
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On December 18, 2026, Together AI will retire the deepseek-r1 model. Calls targeting model deepseek-r1 will not fail, but will be redirected to DeepSeek-R1-0528 instead. The provider notes that the replacement shares the same architecture with targeted improvements.",
+      "summary": "On December 18, 2026, Together AI redirected requests using model deepseek-r1 to a newer model. Calls specifying model deepseek-r1 are now served by DeepSeek-R1-0528 rather than failing. The provider notes that the updated model maintains the same architecture while offering targeted improvements.",
       "text_by": "writer",
       "title": "deepseek-r1 is redirected to a newer model",
-      "updated_at": "2026-12-05T05:18:18.891Z"
+      "updated_at": "2026-12-18T00:10:42.502Z"
     },
     "deepseek-v3": {
-      "migration_guide": "Move to DeepSeek-V3.1, which is recommended by Together AI.",
+      "migration_guide": "Update your requests to move to DeepSeek-V3.1, as recommended by Together AI.",
       "model": "deepseek-v3",
       "outcome": "redirected",
       "published_at": "2026-10-19T18:49:51.342Z",
@@ -1088,13 +1101,13 @@
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On December 18, 2026, Together AI will retire model deepseek-v3. Calls to this model will not fail, but the provider will redirect them to DeepSeek-V3.1 instead. This replacement provides the same architecture with targeted improvements.",
+      "summary": "On December 18, 2026, Together AI retired model deepseek-v3. Calls specifying model deepseek-v3 are now redirected rather than failing. The provider answers incoming requests with DeepSeek-V3.1, which provides targeted improvements over the same architecture.",
       "text_by": "writer",
       "title": "deepseek-v3 is redirected to a newer model",
-      "updated_at": "2026-12-05T05:18:18.801Z"
+      "updated_at": "2026-12-18T00:10:43.938Z"
     },
     "deepseek-v3-0324": {
-      "migration_guide": "Move to DeepSeek-V3.1, which is recommended by Together AI.",
+      "migration_guide": "Move to DeepSeek-V3.1, as recommended by Together AI.",
       "model": "deepseek-v3-0324",
       "outcome": "redirected",
       "published_at": "2026-10-19T18:49:51.342Z",
@@ -1105,10 +1118,10 @@
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On December 18, 2026, Together AI will redirect calls specifying model deepseek-v3-0324 to a newer model. After that day, requests targeting this model will not fail, but will be answered by DeepSeek-V3.1 instead.",
+      "summary": "On December 18, 2026, Together AI retired model deepseek-v3-0324. Calls targeting model deepseek-v3-0324 are now redirected to DeepSeek-V3.1 instead of running on the original version. The provider answers these requests using the newer model, which features the same architecture with targeted improvements.",
       "text_by": "writer",
       "title": "deepseek-v3-0324 is redirected to a newer model",
-      "updated_at": "2026-12-05T05:18:33.710Z"
+      "updated_at": "2026-12-18T00:10:51.134Z"
     },
     "garage-baind/platypus2-70b-instruct": {
       "model": "garage-baind/platypus2-70b-instruct",
@@ -1556,6 +1569,19 @@
       "title": "gryphe-mythomax-l2-13b-lite stops working",
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
+    "happyhorse/happyhorse-1.0-i2v": {
+      "model": "happyhorse/happyhorse-1.0-i2v",
+      "outcome": "fails",
+      "published_at": "2026-12-17T13:27:31.859Z",
+      "quote": "Removal date: 2026-12-18; Model: HappyHorse/HappyHorse-1.0-I2V; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "happyhorse/happyhorse-1.0-i2v stops working",
+      "updated_at": "2026-12-17T13:27:31.859Z"
+    },
     "happyhorse/happyhorse-1.0-t2v": {
       "model": "happyhorse/happyhorse-1.0-t2v",
       "outcome": "fails",
@@ -1622,7 +1648,7 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "kimi-k2": {
-      "migration_guide": "Update your requests to move to Kimi-K2-0905 as recommended by Together AI.",
+      "migration_guide": "Update your requests to use Kimi-K2-0905 as recommended by Together AI.",
       "model": "kimi-k2",
       "outcome": "redirected",
       "published_at": "2026-10-19T18:49:51.342Z",
@@ -1633,10 +1659,10 @@
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On December 18, 2026, Together AI will redirect calls using model kimi-k2 to a newer version. Requests targeting kimi-k2 will not fail, but the provider will answer them using Kimi-K2-0905 instead. This transition provides the same architecture with improved post-training.",
+      "summary": "On December 18, 2026, Together AI retired model kimi-k2. Calls targeting model kimi-k2 are now redirected to a newer model rather than failing. The provider answers these requests using Kimi-K2-0905, which features the same architecture with improved post-training.",
       "text_by": "writer",
       "title": "kimi-k2 is redirected to a newer model",
-      "updated_at": "2026-12-05T05:18:19.210Z"
+      "updated_at": "2026-12-18T00:10:33.804Z"
     },
     "lmsys/vicuna-13b-v1.5": {
       "model": "lmsys/vicuna-13b-v1.5",
@@ -2737,7 +2763,7 @@
       "updated_at": "2026-11-05T15:15:18.016Z"
     },
     "mistralai/mistral-7b-instruct-v0.3": {
-      "migration_guide": "Update your requests to use mistralai/Ministral-3-14B-Instruct-2512, which is recommended by Together AI.",
+      "migration_guide": "Update your requests to use model mistralai/Ministral-3-14B-Instruct-2512, which Together AI recommends as the replacement.",
       "model": "mistralai/mistral-7b-instruct-v0.3",
       "outcome": "redirected",
       "published_at": "2026-10-19T18:49:51.342Z",
@@ -2748,10 +2774,10 @@
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On December 18, 2026, Together AI will retire the model mistralai/mistral-7b-instruct-v0.3. Calls specifying this model will not fail, but the provider will instead answer them from mistralai/Ministral-3-14B-Instruct-2512. Together AI describes the replacement as an upgraded version from the same lineage.",
+      "summary": "On December 18, 2026, model mistralai/mistral-7b-instruct-v0.3 was retired on Together AI. Calls specifying model mistralai/mistral-7b-instruct-v0.3 are not rejected; instead, the provider redirects them to a newer version. Requests continue to succeed, but responses are now served from mistralai/Ministral-3-14B-Instruct-2512.",
       "text_by": "writer",
       "title": "mistralai/mistral-7b-instruct-v0.3 is redirected to a newer model",
-      "updated_at": "2026-12-05T05:18:49.945Z"
+      "updated_at": "2026-12-18T00:10:47.254Z"
     },
     "mistralai/mistral-7b-v0.1": {
       "migration_guide": "The initially suggested replacement, mistralai/mixtral-8x7b-instruct-v0.1, stopped working on April 16, 2026. No replacement that holds is named yet.",
@@ -3352,6 +3378,32 @@
       },
       "title": "prunaai/p-image-ideogram stops working",
       "updated_at": "2026-12-15T12:03:20.165Z"
+    },
+    "prunaai/p-video-animate": {
+      "model": "prunaai/p-video-animate",
+      "outcome": "fails",
+      "published_at": "2026-12-17T13:27:31.859Z",
+      "quote": "Removal date: 2026-12-18; Model: prunaai/p-video-animate; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "prunaai/p-video-animate stops working",
+      "updated_at": "2026-12-17T13:27:31.859Z"
+    },
+    "prunaai/p-video-replace": {
+      "model": "prunaai/p-video-replace",
+      "outcome": "fails",
+      "published_at": "2026-12-17T13:27:31.859Z",
+      "quote": "Removal date: 2026-12-18; Model: prunaai/p-video-replace; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-12-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.together.ai/docs/deprecations"
+      },
+      "title": "prunaai/p-video-replace stops working",
+      "updated_at": "2026-12-17T13:27:31.859Z"
     },
     "qwen-qwen2-5-14b-instruct-lora": {
       "model": "qwen-qwen2-5-14b-instruct-lora",
@@ -4558,7 +4610,7 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "reflection/beam-1.0-501b-a23b": {
-      "migration_guide": "Move to thinkingmachines/Inkling-2-Small, which is recommended by Together AI.",
+      "migration_guide": "Move to thinkingmachines/Inkling-2-Small, which is recommended by Together AI as the replacement model.",
       "model": "reflection/beam-1.0-501b-a23b",
       "outcome": "fails",
       "published_at": "2026-12-05T04:19:28.549Z",
@@ -4569,10 +4621,10 @@
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI will retire the model reflection/beam-1.0-501b-a23b on December 18, 2026. Calls to this model will fail after that date.",
+      "summary": "Together AI retired model reflection/beam-1.0-501b-a23b on December 18, 2026. Requests sent to model reflection/beam-1.0-501b-a23b fail rather than being routed to an alternative. This removal applies to api.together.xyz, where the model was previously supported by on-demand dedicated endpoints.",
       "text_by": "writer",
       "title": "reflection/beam-1.0-501b-a23b stops working",
-      "updated_at": "2026-12-05T05:18:21.340Z"
+      "updated_at": "2026-12-18T01:10:26.702Z"
     },
     "rundiffusion/juggernaut-lightning-flux": {
       "model": "rundiffusion/juggernaut-lightning-flux",

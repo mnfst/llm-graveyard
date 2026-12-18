@@ -1,0 +1,12 @@
+model: prunaai/p-video-animate
+title: prunaai/p-video-animate stops working
+outcome: fails
+shutdown_on: 2026-12-18
+quote: >-
+  Removal date: 2026-12-18; Model: prunaai/p-video-animate; Supported by on-demand dedicated
+  endpoints: No
+source:
+  kind: model_deprecations
+  url: https://docs.together.ai/docs/deprecations
+published_at: 2026-12-17T13:27:31.859Z
+updated_at: 2026-12-17T13:27:31.859Z

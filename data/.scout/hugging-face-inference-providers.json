@@ -1,6 +1,28 @@
 {
   "logo": "0883f028e63c352bf5ad9984067e91363fb257e3a87c2fb00d367adaccc0b5d4",
   "models": {
+    "inclusionai/ling-3.0-flash": {
+      "model": "inclusionai/ling-3.0-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:21.525Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#huggingface"
+      },
+      "title": "inclusionai/ling-3.0-flash is deprecated",
+      "updated_at": "2026-12-17T15:26:21.525Z"
+    },
+    "inclusionai/ling-3.0-flash-vl": {
+      "model": "inclusionai/ling-3.0-flash-vl",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:21.525Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#huggingface"
+      },
+      "title": "inclusionai/ling-3.0-flash-vl is deprecated",
+      "updated_at": "2026-12-17T15:26:21.525Z"
+    },
     "qwen/qwen3.8-flash-next": {
       "model": "qwen/qwen3.8-flash-next",
       "outcome": "fails",

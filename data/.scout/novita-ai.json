@@ -1,6 +1,19 @@
 {
   "logo": "6fea7b868ef275e4fa8a80e340ef8c5ea25d933b161c3c7e82e710835c819100",
   "models": {
+    "baai/bge-m3": {
+      "model": "baai/bge-m3",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:23.515Z",
+      "quote": "Model ID: baai/bge-m3; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model: —",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
+      },
+      "title": "baai/bge-m3 stops working",
+      "updated_at": "2026-12-17T15:26:23.515Z"
+    },
     "baai/bge-reranker-v2-m3": {
       "model": "baai/bge-reranker-v2-m3",
       "outcome": "fails",
@@ -143,21 +156,21 @@
       "updated_at": "2026-11-05T06:08:06.697Z"
     },
     "deepseek/deepseek-prover-v2-671b": {
-      "migration_guide": "Move to deepseek/deepseek-v4-pro, which is recommended by Novita.",
+      "migration_guide": "Move to deepseek/deepseek-v4-pro-0813. While deepseek/deepseek-v4-pro was named first as an alternative, it stops working on December 31, 2026.",
       "model": "deepseek/deepseek-prover-v2-671b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:26.292Z",
       "quote": "Deprecated model: deepseek/deepseek-prover-v2-671b; Recommended alternative: deepseek/deepseek-v4-pro",
-      "replacement": "Move to deepseek/deepseek-v4-pro, recommended by Novita.",
+      "replacement": "Move to deepseek/deepseek-v4-pro-0813. deepseek/deepseek-v4-pro, named first, stops working on 2026-12-31.",
       "shutdown_on": "2026-06-19",
       "source": {
         "kind": "model_index",
         "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
       },
-      "summary": "Novita AI retired model deepseek/deepseek-prover-v2-671b on June 19, 2026. Calls requesting this model fail since that date. The change affects all requests directed to this specific identifier.",
+      "summary": "On June 19, 2026, model deepseek/deepseek-prover-v2-671b was retired from Novita AI. The provider designated it as a deprecated model, and all requests targeting model deepseek/deepseek-prover-v2-671b fail since that date. Applications sending requests to this model on api.novita.ai must update their configuration.",
       "text_by": "writer",
       "title": "deepseek/deepseek-prover-v2-671b stops working",
-      "updated_at": "2026-11-06T02:50:13.779Z"
+      "updated_at": "2026-12-17T16:25:52.353Z"
     },
     "deepseek/deepseek-r1": {
       "migration_guide": "Move to deepseek/deepseek-v4.1-flash, which Novita recommends as the replacement model.",
@@ -359,6 +372,23 @@
       "title": "deepseek/deepseek-v4-flash-vision-exp stops working",
       "updated_at": "2026-11-05T04:07:50.421Z"
     },
+    "deepseek/deepseek-v4-pro": {
+      "migration_guide": "Move to deepseek/deepseek-v4-pro-0813, as recommended by Novita.",
+      "model": "deepseek/deepseek-v4-pro",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:23.515Z",
+      "quote": "Model ID: deepseek/deepseek-v4-pro; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model: deepseek/deepseek-v4-pro-0813",
+      "replacement": "Move to deepseek/deepseek-v4-pro-0813, recommended by Novita.",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
+      },
+      "summary": "On December 31, 2026, Novita AI will retire model deepseek/deepseek-v4-pro. All calls that specify model deepseek/deepseek-v4-pro will fail after that day. Anyone making API requests with this model ID will need to update their integration before the retirement date.",
+      "text_by": "writer",
+      "title": "deepseek/deepseek-v4-pro stops working",
+      "updated_at": "2026-12-17T16:25:55.450Z"
+    },
     "google/gemma-3-12b-it": {
       "migration_guide": "The recommended alternative google/gemma-3-27b-it stopped working on November 26, 2026. No replacement that holds is named yet.",
       "model": "google/gemma-3-12b-it",
@@ -482,6 +512,32 @@
       "text_by": "writer",
       "title": "inclusionai/ling-3.0-flash-fast stops working",
       "updated_at": "2026-11-05T11:46:00.743Z"
+    },
+    "inclusionai/ling-3.0-flash-fin": {
+      "model": "inclusionai/ling-3.0-flash-fin",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:23.515Z",
+      "quote": "Model ID: inclusionai/ling-3.0-flash-fin; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model: —",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
+      },
+      "title": "inclusionai/ling-3.0-flash-fin stops working",
+      "updated_at": "2026-12-17T15:26:23.515Z"
+    },
+    "inclusionai/ling-3.0-flash-sante": {
+      "model": "inclusionai/ling-3.0-flash-sante",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:23.515Z",
+      "quote": "Model ID: inclusionai/ling-3.0-flash-sante; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model: —",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
+      },
+      "title": "inclusionai/ling-3.0-flash-sante stops working",
+      "updated_at": "2026-12-17T15:26:23.515Z"
     },
     "inclusionai/ling-3.0-flash-vl": {
       "announced_on": "2026-12-22",
@@ -907,6 +963,19 @@
       "text_by": "writer",
       "title": "qwen/qwen-2.5-72b-instruct stops working",
       "updated_at": "2026-11-05T04:07:47.274Z"
+    },
+    "qwen/qwen-mt-plus": {
+      "model": "qwen/qwen-mt-plus",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:23.515Z",
+      "quote": "Model ID: qwen/qwen-mt-plus; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model: —",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
+      },
+      "title": "qwen/qwen-mt-plus stops working",
+      "updated_at": "2026-12-17T15:26:23.515Z"
     },
     "qwen/qwen2.5-32b-instruct": {
       "migration_guide": "Move to qwen/qwen3.5-27b or qwen/qwen3.6-27b, which are recommended by Novita.",
@@ -1513,6 +1582,57 @@
       "title": "sao10k/l31-70b-euryale-v2.2 stops working",
       "updated_at": "2026-11-04T05:15:39.960Z"
     },
+    "stepfun/step-3.7-flash": {
+      "migration_guide": "Move to stepfun/step-5, which is recommended by Novita.",
+      "model": "stepfun/step-3.7-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:23.515Z",
+      "quote": "Model ID: stepfun/step-3.7-flash; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model: stepfun/step-5",
+      "replacement": "Move to stepfun/step-5, recommended by Novita.",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
+      },
+      "summary": "On December 31, 2026, Novita AI will retire model stepfun/step-3.7-flash. Following this retirement, all requests made to model stepfun/step-3.7-flash will fail. Applications relying on this model should be updated before the cutoff date to avoid service disruptions.",
+      "text_by": "writer",
+      "title": "stepfun/step-3.7-flash stops working",
+      "updated_at": "2026-12-17T16:25:31.414Z"
+    },
+    "stepfun/step-5-preview": {
+      "migration_guide": "Switch to the replacement model stepfun/step-5, as recommended by Novita.",
+      "model": "stepfun/step-5-preview",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:23.515Z",
+      "quote": "Model ID: stepfun/step-5-preview; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model: stepfun/step-5",
+      "replacement": "Move to stepfun/step-5, recommended by Novita.",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
+      },
+      "summary": "Novita AI will retire model stepfun/step-5-preview on December 31, 2026. This change impacts all API requests specifying model stepfun/step-5-preview against api.novita.ai. After this date, any calls using this model identifier will fail. Systems making requests to this model must update before the scheduled retirement.",
+      "text_by": "writer",
+      "title": "stepfun/step-5-preview stops working",
+      "updated_at": "2026-12-17T16:25:33.914Z"
+    },
+    "tencent/hy3": {
+      "migration_guide": "Switch your requests to the replacement model tencent/hy4, as recommended by Novita.",
+      "model": "tencent/hy3",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:23.515Z",
+      "quote": "Model ID: tencent/hy3; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model: tencent/hy4",
+      "replacement": "Move to tencent/hy4, recommended by Novita.",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
+      },
+      "summary": "Novita AI will retire model tencent/hy3 on December 31, 2026. Following this date, all API requests specifying model tencent/hy3 will fail. Any applications connecting to api.novita.ai that rely on this model must be updated before the shutdown to prevent service disruptions.",
+      "text_by": "writer",
+      "title": "tencent/hy3 stops working",
+      "updated_at": "2026-12-17T16:25:32.131Z"
+    },
     "tencent/hy4-preview": {
       "migration_guide": "Switch calls to the recommended replacement model tencent/hy4.",
       "model": "tencent/hy4-preview",
@@ -1644,6 +1764,40 @@
       "text_by": "writer",
       "title": "zai-org/glm-4.5 stops working",
       "updated_at": "2026-11-06T02:50:13.973Z"
+    },
+    "zai-org/glm-4.5-air": {
+      "migration_guide": "Move to zai-org/glm-5.4, which is the replacement model recommended by Novita.",
+      "model": "zai-org/glm-4.5-air",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:23.515Z",
+      "quote": "Model ID: zai-org/glm-4.5-air; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model: zai-org/glm-5.4",
+      "replacement": "Move to zai-org/glm-5.4, recommended by Novita.",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
+      },
+      "summary": "Novita AI will retire the model zai-org/glm-4.5-air on December 31, 2026. Starting on that date, requests sent to api.novita.ai targeting model zai-org/glm-4.5-air will fail. Applications relying on this model will no longer receive responses once the retirement takes effect.",
+      "text_by": "writer",
+      "title": "zai-org/glm-4.5-air stops working",
+      "updated_at": "2026-12-17T16:25:46.906Z"
+    },
+    "zai-org/glm-4.6": {
+      "migration_guide": "Move to zai-org/glm-5.4, which is recommended by Novita as the replacement model.",
+      "model": "zai-org/glm-4.6",
+      "outcome": "fails",
+      "published_at": "2026-12-17T15:26:23.515Z",
+      "quote": "Model ID: zai-org/glm-4.6; Retirement time: Dec 31, 2026, 10:00 UTC; Replacement model: zai-org/glm-5.4",
+      "replacement": "Move to zai-org/glm-5.4, recommended by Novita.",
+      "shutdown_on": "2026-12-31",
+      "source": {
+        "kind": "model_index",
+        "url": "https://novita.ai/docs/llms-full.txt#deprecation-notice"
+      },
+      "summary": "On December 31, 2026, Novita AI will shut down model zai-org/glm-4.6. Any calls specifying model zai-org/glm-4.6 will fail after this date. Developers making requests to this model must update their applications before the retirement takes effect to avoid errors.",
+      "text_by": "writer",
+      "title": "zai-org/glm-4.6 stops working",
+      "updated_at": "2026-12-17T16:25:42.344Z"
     },
     "zai-org/glm-5-turbo": {
       "migration_guide": "Switch calls to the replacement model zai-org/glm-5.3-flash, recommended by Novita.",

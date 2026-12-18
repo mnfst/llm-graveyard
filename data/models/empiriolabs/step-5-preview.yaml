@@ -1,8 +1,9 @@
 model: step-5-preview
-title: step-5-preview is deprecated
+title: step-5-preview stops working
 outcome: fails
+shutdown_on: 2026-12-18
 source:
   kind: models_dev
   url: https://models.dev/api.json#empiriolabs
 published_at: 2026-12-16T08:59:24.363Z
-updated_at: 2026-12-16T08:59:24.363Z
+updated_at: 2026-12-18T10:14:13.845Z

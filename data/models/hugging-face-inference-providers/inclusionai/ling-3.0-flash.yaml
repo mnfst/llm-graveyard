@@ -1,0 +1,8 @@
+model: inclusionai/ling-3.0-flash
+title: inclusionai/ling-3.0-flash is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#huggingface
+published_at: 2026-12-17T15:26:21.525Z
+updated_at: 2026-12-17T15:26:21.525Z

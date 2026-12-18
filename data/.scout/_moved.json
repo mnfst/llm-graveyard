@@ -2880,6 +2880,10 @@
     "to": "/models/cohere/embed-multilingual-v2.0/"
   },
   {
+    "from": "/models/cohere-2/parse-v5.0/",
+    "to": "/models/cohere/parse-v5.0/"
+  },
+  {
     "from": "/models/cohere-2/rerank-english-v2.0/",
     "to": "/models/cohere/rerank-english-v2.0/"
   },
@@ -3158,6 +3162,10 @@
   {
     "from": "/models/together-ai-2/alibaba/happyhorse-1.0-t2v/",
     "to": "/models/together-ai/alibaba/happyhorse-1.0-t2v/"
+  },
+  {
+    "from": "/models/together-ai-2/alibaba/happyhorse-1.0-video-edit/",
+    "to": "/models/together-ai/alibaba/happyhorse-1.0-video-edit/"
   },
   {
     "from": "/models/together-ai-2/alibaba/happyhorse-1.1-i2v/",
@@ -3586,6 +3594,10 @@
   {
     "from": "/models/together-ai-2/gryphe-mythomax-l2-13b/",
     "to": "/models/together-ai/gryphe-mythomax-l2-13b/"
+  },
+  {
+    "from": "/models/together-ai-2/happyhorse/happyhorse-1.0-i2v/",
+    "to": "/models/together-ai/happyhorse/happyhorse-1.0-i2v/"
   },
   {
     "from": "/models/together-ai-2/happyhorse/happyhorse-1.0-t2v/",
@@ -4094,6 +4106,14 @@
   {
     "from": "/models/together-ai-2/prunaai/p-image-ideogram/",
     "to": "/models/together-ai/prunaai/p-image-ideogram/"
+  },
+  {
+    "from": "/models/together-ai-2/prunaai/p-video-animate/",
+    "to": "/models/together-ai/prunaai/p-video-animate/"
+  },
+  {
+    "from": "/models/together-ai-2/prunaai/p-video-replace/",
+    "to": "/models/together-ai/prunaai/p-video-replace/"
   },
   {
     "from": "/models/together-ai-2/qwen-qwen2-5-14b-instruct-lora/",

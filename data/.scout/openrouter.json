@@ -1681,21 +1681,37 @@
       "title": "thinkingmachines/inkling:free stops working",
       "updated_at": "2026-11-04T22:07:29.808Z"
     },
-    "thinkingmachines/inkling-small-20260730": {
-      "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
-      "model": "thinkingmachines/inkling-small-20260730",
+    "thinkingmachines/inkling-small": {
+      "migration_guide": "OpenRouter stops serving this model, so you must move your requests to another model it lists.",
+      "model": "thinkingmachines/inkling-small",
       "outcome": "fails",
-      "published_at": "2026-11-03T07:27:58.163Z",
+      "published_at": "2026-12-17T17:26:40.110Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-11-04",
+      "shutdown_on": "2026-12-24",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "Calls to model thinkingmachines/inkling-small-20260730 fail since November 4, 2026. OpenRouter retired this model on that date. Requests targeting this identifier no longer succeed.",
+      "summary": "On December 24, 2026, OpenRouter will retire the model thinkingmachines/inkling-small. Any API calls using model thinkingmachines/inkling-small will fail after that day because the platform stops serving it. Applications targeting this model will no longer receive responses once the retirement takes effect.",
+      "text_by": "writer",
+      "title": "thinkingmachines/inkling-small stops working",
+      "updated_at": "2026-12-17T19:25:28.723Z"
+    },
+    "thinkingmachines/inkling-small-20260730": {
+      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "model": "thinkingmachines/inkling-small-20260730",
+      "outcome": "fails",
+      "published_at": "2026-11-03T07:27:58.163Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2026-12-24",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On December 24, 2026, OpenRouter will retire model thinkingmachines/inkling-small-20260730. All requests directed to model thinkingmachines/inkling-small-20260730 will fail after this date. Applications currently relying on this specific model must be updated before the provider stops serving it.",
       "text_by": "writer",
       "title": "thinkingmachines/inkling-small-20260730 stops working",
-      "updated_at": "2026-11-04T22:07:31.683Z"
+      "updated_at": "2026-12-17T18:25:31.696Z"
     },
     "thinkingmachines/inkling-small-free": {
       "migration_guide": "OpenRouter stops serving it, so update your configuration to use another model it lists.",

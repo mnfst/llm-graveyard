@@ -160,6 +160,23 @@
       "title": "embed-multilingual-v2.0 stops working",
       "updated_at": "2026-11-06T12:02:38.515Z"
     },
+    "parse-v5.0": {
+      "migration_guide": "Move to parse-v5.1, which is recommended by Cohere as the replacement.",
+      "model": "parse-v5.0",
+      "outcome": "fails",
+      "published_at": "2026-12-17T13:27:26.296Z",
+      "quote": "Deprecation Date: February 15, 2027; Deprecated Model: parse-v5.0; Deprecated Model Price: $1.50 / 1K pages; Recommended Replacement: parse-v5.1",
+      "replacement": "Move to parse-v5.1, recommended by Cohere.",
+      "shutdown_on": "2027-02-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cohere.com/docs/deprecations"
+      },
+      "summary": "On February 15, 2027, Cohere will retire model parse-v5.0. Requests specifying model parse-v5.0 will fail once this change takes effect. Integrations making calls to this model must be updated before February 15, 2027, to avoid service disruptions.",
+      "text_by": "writer",
+      "title": "parse-v5.0 stops working",
+      "updated_at": "2026-12-17T14:25:32.351Z"
+    },
     "rerank-english-v2.0": {
       "migration_guide": "Move to rerank-v3.5, recommended by Cohere.",
       "model": "rerank-english-v2.0",

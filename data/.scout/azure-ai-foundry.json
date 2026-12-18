@@ -1428,23 +1428,6 @@
       "title": "gpt-image-2.5-sunburst stops working",
       "updated_at": "2026-11-04T01:19:54.141Z"
     },
-    "gpt-live-1": {
-      "migration_guide": "Move to gpt-live-1.1, which is recommended by Microsoft as the replacement.",
-      "model": "gpt-live-1",
-      "outcome": "fails",
-      "published_at": "2026-11-19T12:53:03.610Z",
-      "quote": "Model: gpt-live-1; Version: 2026-09-10; Lifecycle: GA; Retirement date: 2027-09-10; Replacement: gpt-live-1.1",
-      "replacement": "Move to gpt-live-1.1, recommended by Microsoft.",
-      "shutdown_on": "2027-09-10",
-      "source": {
-        "kind": "model_deprecations",
-        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
-      },
-      "summary": "On September 10, 2027, the gpt-live-1 model will be retired on Azure AI Foundry. This change affects all requests using model gpt-live-1. After that day, calls targeting this model will fail.",
-      "text_by": "writer",
-      "title": "gpt-live-1 stops working",
-      "updated_at": "2026-12-10T08:43:21.298Z"
-    },
     "gpt-live-transcribe": {
       "model": "gpt-live-transcribe",
       "outcome": "fails",

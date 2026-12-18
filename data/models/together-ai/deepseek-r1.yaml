@@ -4,10 +4,11 @@ outcome: redirected
 shutdown_on: 2026-12-18
 replacement: Move to DeepSeek-R1-0528, recommended by Together AI.
 summary: >-
-  On December 18, 2026, Together AI will retire the deepseek-r1 model. Calls targeting model
-  deepseek-r1 will not fail, but will be redirected to DeepSeek-R1-0528 instead. The provider notes
-  that the replacement shares the same architecture with targeted improvements.
-migration_guide: Update your requests to use DeepSeek-R1-0528, as recommended by Together AI.
+  On December 18, 2026, Together AI redirected requests using model deepseek-r1 to a newer model.
+  Calls specifying model deepseek-r1 are now served by DeepSeek-R1-0528 rather than failing. The
+  provider notes that the updated model maintains the same architecture while offering targeted
+  improvements.
+migration_guide: Update your requests to call DeepSeek-R1-0528, as recommended by Together AI.
 text_by: writer
 quote: >-
   Original model: DeepSeek-R1; Redirects to: DeepSeek-R1-0528; Notes: Same architecture, targeted
@@ -16,4 +17,4 @@ source:
   kind: model_deprecations
   url: https://docs.together.ai/docs/deprecations
 published_at: 2026-10-19T18:49:51.342Z
-updated_at: 2026-12-05T05:18:18.891Z
+updated_at: 2026-12-18T00:10:42.502Z
