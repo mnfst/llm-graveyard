@@ -107,15 +107,15 @@
     },
     "google/gemini-3.5-flash": {
       "model": "google/gemini-3.5-flash",
-      "outcome": "redirected",
+      "outcome": "fails",
       "published_at": "2026-10-14T20:15:40.770Z",
-      "replacement": "Lovable AI Gateway sends its calls to a replacement model: move to another model it lists.",
+      "replacement": "Lovable AI Gateway stops serving it: move to another model it lists.",
       "source": {
         "kind": "gateway_models",
         "url": "https://ai.gateway.lovable.dev/v1/models"
       },
       "title": "google/gemini-3.5-flash is deprecated",
-      "updated_at": "2026-10-16T12:10:36.421Z"
+      "updated_at": "2026-12-18T13:17:38.018Z"
     },
     "google/gemini-3.6-flash": {
       "migration_guide": "Lovable AI Gateway automatically sends calls to a replacement model. To update your integration, move to another model listed by the provider.",
@@ -134,20 +134,20 @@
       "updated_at": "2026-11-19T00:48:38.862Z"
     },
     "google/gemini-3.7-flash": {
-      "migration_guide": "Lovable AI Gateway sends its calls to a replacement model, so move to another model it lists.",
+      "migration_guide": "Lovable AI Gateway stops serving it, so you must move to another model it lists.",
       "model": "google/gemini-3.7-flash",
-      "outcome": "redirected",
+      "outcome": "fails",
       "published_at": "2026-10-14T20:15:40.770Z",
-      "replacement": "Lovable AI Gateway sends its calls to a replacement model: move to another model it lists.",
+      "replacement": "Lovable AI Gateway stops serving it: move to another model it lists.",
       "shutdown_on": "2027-01-28",
       "source": {
         "kind": "gateway_models",
         "url": "https://ai.gateway.lovable.dev/v1/models"
       },
-      "summary": "On January 28, 2027, Lovable AI Gateway will retire google/gemini-3.7-flash. This change affects requests to model google/gemini-3.7-flash. After that date, the provider will not fail these calls but will answer them by redirecting them to a newer model.",
+      "summary": "On January 28, 2027, Lovable AI Gateway will retire model google/gemini-3.7-flash. Requests specifying model google/gemini-3.7-flash will fail after this cutoff date. Any integration relying on this model identifier will need to be updated.",
       "text_by": "writer",
-      "title": "google/gemini-3.7-flash is redirected to a newer model",
-      "updated_at": "2026-10-22T21:24:07.223Z"
+      "title": "google/gemini-3.7-flash stops working",
+      "updated_at": "2026-12-18T14:10:23.731Z"
     },
     "openai/gpt-4o-mini-transcribe": {
       "migration_guide": "Lovable AI Gateway stops serving it, so update your configuration to move to another model it lists.",
@@ -247,43 +247,43 @@
     },
     "openai/gpt-5.2": {
       "model": "openai/gpt-5.2",
-      "outcome": "redirected",
+      "outcome": "fails",
       "published_at": "2026-10-14T20:15:40.770Z",
-      "replacement": "Lovable AI Gateway sends its calls to a replacement model: move to another model it lists.",
+      "replacement": "Lovable AI Gateway stops serving it: move to another model it lists.",
       "source": {
         "kind": "gateway_models",
         "url": "https://ai.gateway.lovable.dev/v1/models"
       },
       "title": "openai/gpt-5.2 is deprecated",
-      "updated_at": "2026-10-16T12:10:36.421Z"
+      "updated_at": "2026-12-18T13:17:38.018Z"
     },
     "openai/gpt-5.4-nano": {
-      "migration_guide": "Move your calls to another model listed by Lovable AI Gateway, which otherwise sends requests to a replacement model.",
+      "migration_guide": "Lovable AI Gateway stops serving this model, so you must transition your requests to another model listed by the gateway.",
       "model": "openai/gpt-5.4-nano",
-      "outcome": "redirected",
+      "outcome": "fails",
       "published_at": "2026-10-14T20:15:40.770Z",
-      "replacement": "Lovable AI Gateway sends its calls to a replacement model: move to another model it lists.",
+      "replacement": "Lovable AI Gateway stops serving it: move to another model it lists.",
       "shutdown_on": "2027-04-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://ai.gateway.lovable.dev/v1/models"
       },
-      "summary": "On April 1, 2027, model openai/gpt-5.4-nano will retire on Lovable AI Gateway. Requests sent to this model will not fail, as the provider will answer them by redirecting traffic to a newer model instead.",
+      "summary": "On April 1, 2027, Lovable AI Gateway will retire model openai/gpt-5.4-nano. Requests sent to ai.gateway.lovable.dev using model openai/gpt-5.4-nano will fail after this date. Developers calling this model must update their configurations before the shutdown takes effect.",
       "text_by": "writer",
-      "title": "openai/gpt-5.4-nano is redirected to a newer model",
-      "updated_at": "2026-10-22T22:24:00.446Z"
+      "title": "openai/gpt-5.4-nano stops working",
+      "updated_at": "2026-12-18T14:10:27.861Z"
     },
     "openai/gpt-5.4-pro": {
       "model": "openai/gpt-5.4-pro",
-      "outcome": "redirected",
+      "outcome": "fails",
       "published_at": "2026-10-14T20:15:40.770Z",
-      "replacement": "Lovable AI Gateway sends its calls to a replacement model: move to another model it lists.",
+      "replacement": "Lovable AI Gateway stops serving it: move to another model it lists.",
       "source": {
         "kind": "gateway_models",
         "url": "https://ai.gateway.lovable.dev/v1/models"
       },
       "title": "openai/gpt-5.4-pro is deprecated",
-      "updated_at": "2026-10-16T12:10:36.421Z"
+      "updated_at": "2026-12-18T13:17:38.018Z"
     },
     "openai/gpt-image-1-mini": {
       "migration_guide": "Lovable AI Gateway stops serving it, so move to another model it lists.",

@@ -716,6 +716,17 @@
       "title": "step-5-preview-free is deprecated",
       "updated_at": "2026-10-19T18:50:22.396Z"
     },
+    "tidepool-alpha-free": {
+      "model": "tidepool-alpha-free",
+      "outcome": "fails",
+      "published_at": "2026-12-18T16:10:56.381Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "tidepool-alpha-free is deprecated",
+      "updated_at": "2026-12-18T16:10:56.381Z"
+    },
     "tinsel-alpha-free": {
       "model": "tinsel-alpha-free",
       "outcome": "fails",

@@ -1367,40 +1367,40 @@
       "model": "gpt-image-1-mini",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-image-1-mini; Version: 2025-10-06; Lifecycle: GA; Retirement date: 2027-04-07; Replacement: —",
-      "shutdown_on": "2027-04-07",
+      "quote": "Model: gpt-image-1-mini; Version: 2025-10-06; Lifecycle: GA; Retirement date: 2027-03-01; Replacement: —",
+      "shutdown_on": "2027-03-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
       "title": "gpt-image-1-mini stops working",
-      "updated_at": "2026-11-04T01:19:54.141Z"
+      "updated_at": "2026-12-18T14:12:44.617Z"
     },
     "gpt-image-1.5": {
       "model": "gpt-image-1.5",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-image-1.5; Version: 2025-12-16; Lifecycle: GA; Retirement date: 2027-06-16; Replacement: —",
-      "shutdown_on": "2027-06-16",
+      "quote": "Model: gpt-image-1.5; Version: 2025-12-16; Lifecycle: GA; Retirement date: 2027-03-01; Replacement: —",
+      "shutdown_on": "2027-03-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
       "title": "gpt-image-1.5 stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
+      "updated_at": "2026-12-18T14:12:44.617Z"
     },
     "gpt-image-2": {
       "model": "gpt-image-2",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-image-2; Version: 2026-04-21; Lifecycle: GA; Retirement date: 2027-10-21; Replacement: —",
-      "shutdown_on": "2027-10-21",
+      "quote": "Model: gpt-image-2; Version: 2026-04-21; Lifecycle: GA; Retirement date: 2027-03-01; Replacement: —",
+      "shutdown_on": "2027-03-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
       "title": "gpt-image-2 stops working",
-      "updated_at": "2026-11-04T01:19:54.141Z"
+      "updated_at": "2026-12-18T14:12:44.617Z"
     },
     "gpt-image-2.5-flare": {
       "model": "gpt-image-2.5-flare",
@@ -1471,23 +1471,6 @@
       "title": "gpt-realtime stops working",
       "updated_at": "2026-12-10T08:43:20.331Z"
     },
-    "gpt-realtime-1.5": {
-      "migration_guide": "The listed replacement is gpt-realtime-2.1, but it stops working earlier on July 31, 2027. No lasting replacement is named yet.",
-      "model": "gpt-realtime-1.5",
-      "outcome": "fails",
-      "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-realtime-1.5; Version: 2026-02-23; Lifecycle: GA; Retirement date: 2027-08-24; Replacement: gpt-realtime-2.1",
-      "replacement": "gpt-realtime-2.1, named first, stops working on 2027-07-31. No replacement that holds is named yet.",
-      "shutdown_on": "2027-08-24",
-      "source": {
-        "kind": "model_deprecations",
-        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
-      },
-      "summary": "On August 24, 2027, model gpt-realtime-1.5 will be retired on Azure AI Foundry. Calls that use model gpt-realtime-1.5 will fail after that day.",
-      "text_by": "writer",
-      "title": "gpt-realtime-1.5 stops working",
-      "updated_at": "2026-12-10T08:43:06.194Z"
-    },
     "gpt-realtime-2": {
       "migration_guide": "Switch to gpt-realtime-2.1. Note that gpt-realtime-2.1 stops working on July 31, 2027, and no replacement that holds is named yet.",
       "model": "gpt-realtime-2",
@@ -1504,32 +1487,6 @@
       "text_by": "writer",
       "title": "gpt-realtime-2 stops working",
       "updated_at": "2026-11-19T13:48:41.887Z"
-    },
-    "gpt-realtime-2.1": {
-      "model": "gpt-realtime-2.1",
-      "outcome": "fails",
-      "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-realtime-2.1; Version: 2026-07-07; Lifecycle: GA; Retirement date: 2027-07-31; Replacement: —",
-      "shutdown_on": "2027-07-31",
-      "source": {
-        "kind": "model_deprecations",
-        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
-      },
-      "title": "gpt-realtime-2.1 stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
-    },
-    "gpt-realtime-2.1-mini": {
-      "model": "gpt-realtime-2.1-mini",
-      "outcome": "fails",
-      "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-realtime-2.1-mini; Version: 2026-07-07; Lifecycle: GA; Retirement date: 2027-07-31; Replacement: —",
-      "shutdown_on": "2027-07-31",
-      "source": {
-        "kind": "model_deprecations",
-        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
-      },
-      "title": "gpt-realtime-2.1-mini stops working",
-      "updated_at": "2026-11-19T12:53:03.610Z"
     },
     "gpt-realtime-mini": {
       "migration_guide": "Migrate to gpt-realtime-2.1-mini. Note that gpt-realtime-2.1-mini stops working on July 31, 2027, and no lasting replacement has been named yet.",

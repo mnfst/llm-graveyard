@@ -1,0 +1,17 @@
+model: GPT-5
+title: GPT-5 stops working
+outcome: fails
+replacement: Use GPT-5.4 instead.
+summary: >-
+  The provider deprecated model GPT-5 without a shutdown date. All calls that specify model GPT-5
+  fail because the model is retired. Any requests sent to model GPT-5 on the Neon API fail rather
+  than returning responses, leaving integrations that rely on it unable to complete their calls.
+migration_guide: Use GPT-5.4 instead.
+text_by: writer
+quote: GPT-5, GPT-5 Mini, and GPT-5 Nano are retired.
+source:
+  kind: changelog
+  url: https://neon.com/docs/changelog
+shortfall: []
+published_at: 2026-12-19T07:11:11.313Z
+updated_at: 2026-12-19T08:09:47.918Z

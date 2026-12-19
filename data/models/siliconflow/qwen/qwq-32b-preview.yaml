@@ -1,0 +1,21 @@
+model: Qwen/QwQ-32B-Preview
+title: Qwen/QwQ-32B-Preview model stops working
+outcome: fails
+announced_on: 2025-06-06
+shutdown_on: 2025-07-03
+replacement: Switch to other models as soon as possible.
+summary: >-
+  On July 3, 2025, SiliconFlow took the model Qwen/QwQ-32B-Preview offline following an announcement
+  on June 6, 2025. This change directly affects all API requests sent to api.siliconflow.cn
+  specifying model Qwen/QwQ-32B-Preview. Any calls directed to this model fail since that date.
+migration_guide: Switch to other models as soon as possible.
+text_by: writer
+quote: |-
+  the platform will take the following models offline on July 3, 2025:
+
+  - Qwen/QwQ-32B-Preview
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-12-19T01:12:04.263Z
+updated_at: 2026-12-19T02:09:44.656Z

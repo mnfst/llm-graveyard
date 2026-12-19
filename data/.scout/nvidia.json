@@ -31,6 +31,19 @@
       "title": "nvidia/cosmos-reason2-8b stops working",
       "updated_at": "2026-12-13T00:12:21.288Z"
     },
+    "nvidia/nemoretriever-ocr-v1": {
+      "model": "nvidia/nemoretriever-ocr-v1",
+      "outcome": "fails",
+      "published_at": "2026-12-18T23:11:47.160Z",
+      "quote": "This API will be deprecated on 05/18/2026. It will no longer be supported after 05/18/2026. Please transition to another model to avoid any service interruptions. For more models information, visit our API Reference.",
+      "shutdown_on": "2026-05-18",
+      "source": {
+        "kind": "nvidia_catalog",
+        "url": "https://api.ngc.nvidia.com/v2/endpoints/qc69jvmznzxy/nemoretriever-ocr-v1/spec"
+      },
+      "title": "nvidia/nemoretriever-ocr-v1 stops working",
+      "updated_at": "2026-12-18T23:11:47.160Z"
+    },
     "nvidia/nemotron-3.5-content-safety": {
       "model": "nvidia/nemotron-3.5-content-safety",
       "outcome": "fails",

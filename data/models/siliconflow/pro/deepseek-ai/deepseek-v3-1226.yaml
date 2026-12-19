@@ -1,0 +1,22 @@
+model: Pro/deepseek-ai/DeepSeek-V3-1226
+title: Pro/deepseek-ai/DeepSeek-V3-1226 model stops working
+outcome: fails
+announced_on: 2025-06-06
+shutdown_on: 2025-07-03
+replacement: Switch to other models as soon as possible.
+summary: >-
+  SiliconFlow took model Pro/deepseek-ai/DeepSeek-V3-1226 offline on July 3, 2025, following an
+  announcement made on June 6, 2025. This change directly affects any integration specifying model
+  Pro/deepseek-ai/DeepSeek-V3-1226. All requests made to model Pro/deepseek-ai/DeepSeek-V3-1226 fail
+  since that date.
+migration_guide: Switch to other models as soon as possible.
+text_by: writer
+quote: |-
+  the platform will take the following models offline on July 3, 2025:
+
+  - Pro/deepseek-ai/DeepSeek-V3-1226
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-12-19T01:12:04.263Z
+updated_at: 2026-12-19T02:09:45.367Z

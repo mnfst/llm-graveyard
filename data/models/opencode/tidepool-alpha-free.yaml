@@ -1,0 +1,8 @@
+model: tidepool-alpha-free
+title: tidepool-alpha-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-12-18T16:10:56.381Z
+updated_at: 2026-12-18T16:10:56.381Z

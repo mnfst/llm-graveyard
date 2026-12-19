@@ -1,0 +1,9 @@
+name: Neon API
+host: console.neon.tech
+site: https://neon.tech
+category: cloud
+sources:
+  - kind: changelog
+    url: https://neon.com/docs/changelog
+  - kind: openapi
+    url: https://neon.com/api_spec/release/v2.json

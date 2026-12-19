@@ -91,6 +91,42 @@
       "title": "Pro/01-ai/Yi-1.5-9B-Chat-16K stops working",
       "updated_at": "2026-11-24T08:48:52.258Z"
     },
+    "pro/deepseek-ai/deepseek-r1-0120": {
+      "announced_on": "2025-06-06",
+      "migration_guide": "Switch to other models as soon as possible.",
+      "model": "Pro/deepseek-ai/DeepSeek-R1-0120",
+      "outcome": "fails",
+      "published_at": "2026-12-19T01:12:04.263Z",
+      "quote": "the platform will take the following models offline on July 3, 2025:\n\n- Pro/deepseek-ai/DeepSeek-R1-0120",
+      "replacement": "Switch to other models as soon as possible.",
+      "shutdown_on": "2025-07-03",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow retired model Pro/deepseek-ai/DeepSeek-R1-0120 on July 3, 2025. The platform took the model offline following an announcement on June 6, 2025. All API requests sent to model Pro/deepseek-ai/DeepSeek-R1-0120 fail since the shutdown date.",
+      "text_by": "writer",
+      "title": "Pro/deepseek-ai/DeepSeek-R1-0120 model stops working",
+      "updated_at": "2026-12-19T02:09:44.891Z"
+    },
+    "pro/deepseek-ai/deepseek-v3-1226": {
+      "announced_on": "2025-06-06",
+      "migration_guide": "Switch to other models as soon as possible.",
+      "model": "Pro/deepseek-ai/DeepSeek-V3-1226",
+      "outcome": "fails",
+      "published_at": "2026-12-19T01:12:04.263Z",
+      "quote": "the platform will take the following models offline on July 3, 2025:\n\n- Pro/deepseek-ai/DeepSeek-V3-1226",
+      "replacement": "Switch to other models as soon as possible.",
+      "shutdown_on": "2025-07-03",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow took model Pro/deepseek-ai/DeepSeek-V3-1226 offline on July 3, 2025, following an announcement made on June 6, 2025. This change directly affects any integration specifying model Pro/deepseek-ai/DeepSeek-V3-1226. All requests made to model Pro/deepseek-ai/DeepSeek-V3-1226 fail since that date.",
+      "text_by": "writer",
+      "title": "Pro/deepseek-ai/DeepSeek-V3-1226 model stops working",
+      "updated_at": "2026-12-19T02:09:45.367Z"
+    },
     "pro/internlm/internlm2_5-7b-chat": {
       "announced_on": "2024-10-09",
       "migration_guide": "Migrate your requests to other models available on the platform.",
@@ -180,6 +216,24 @@
       "text_by": "writer",
       "title": "Qwen/Qwen2.5-Math-72B-Instruct model stops working",
       "updated_at": "2026-11-28T12:41:23.042Z"
+    },
+    "qwen/qwq-32b-preview": {
+      "announced_on": "2025-06-06",
+      "migration_guide": "Switch to other models as soon as possible.",
+      "model": "Qwen/QwQ-32B-Preview",
+      "outcome": "fails",
+      "published_at": "2026-12-19T01:12:04.263Z",
+      "quote": "the platform will take the following models offline on July 3, 2025:\n\n- Qwen/QwQ-32B-Preview",
+      "replacement": "Switch to other models as soon as possible.",
+      "shutdown_on": "2025-07-03",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "On July 3, 2025, SiliconFlow took the model Qwen/QwQ-32B-Preview offline following an announcement on June 6, 2025. This change directly affects all API requests sent to api.siliconflow.cn specifying model Qwen/QwQ-32B-Preview. Any calls directed to this model fail since that date.",
+      "text_by": "writer",
+      "title": "Qwen/QwQ-32B-Preview model stops working",
+      "updated_at": "2026-12-19T02:09:44.656Z"
     },
     "tencent/hunyuan-a52b-instruct": {
       "announced_on": "2024-11-14",
