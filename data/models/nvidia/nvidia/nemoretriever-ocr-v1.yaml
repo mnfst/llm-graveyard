@@ -1,0 +1,13 @@
+model: nvidia/nemoretriever-ocr-v1
+title: nvidia/nemoretriever-ocr-v1 stops working
+outcome: fails
+shutdown_on: 2026-05-18
+quote: >-
+  This API will be deprecated on 05/18/2026. It will no longer be supported after 05/18/2026. Please
+  transition to another model to avoid any service interruptions. For more models information, visit
+  our API Reference.
+source:
+  kind: nvidia_catalog
+  url: https://api.ngc.nvidia.com/v2/endpoints/qc69jvmznzxy/nemoretriever-ocr-v1/spec
+published_at: 2026-12-18T23:11:47.160Z
+updated_at: 2026-12-18T23:11:47.160Z

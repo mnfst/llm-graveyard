@@ -1,0 +1,21 @@
+model: Pro/deepseek-ai/DeepSeek-R1-0120
+title: Pro/deepseek-ai/DeepSeek-R1-0120 model stops working
+outcome: fails
+announced_on: 2025-06-06
+shutdown_on: 2025-07-03
+replacement: Switch to other models as soon as possible.
+summary: >-
+  SiliconFlow retired model Pro/deepseek-ai/DeepSeek-R1-0120 on July 3, 2025. The platform took the
+  model offline following an announcement on June 6, 2025. All API requests sent to model
+  Pro/deepseek-ai/DeepSeek-R1-0120 fail since the shutdown date.
+migration_guide: Switch to other models as soon as possible.
+text_by: writer
+quote: |-
+  the platform will take the following models offline on July 3, 2025:
+
+  - Pro/deepseek-ai/DeepSeek-R1-0120
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-12-19T01:12:04.263Z
+updated_at: 2026-12-19T02:09:44.891Z

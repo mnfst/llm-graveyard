@@ -23,6 +23,17 @@
       "title": "deepseek-v4.1-flash is deprecated",
       "updated_at": "2026-12-02T01:26:43.158Z"
     },
+    "deepseek-v4.1-flash-1017": {
+      "model": "deepseek-v4.1-flash-1017",
+      "outcome": "fails",
+      "published_at": "2026-12-18T14:12:46.047Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#kimchi"
+      },
+      "title": "deepseek-v4.1-flash-1017 is deprecated",
+      "updated_at": "2026-12-18T14:12:46.047Z"
+    },
     "kimi-k3": {
       "model": "kimi-k3",
       "outcome": "fails",

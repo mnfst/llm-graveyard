@@ -338,7 +338,7 @@
       "updated_at": "2026-11-04T23:07:42.698Z"
     },
     "cloudflare/clef-flash": {
-      "migration_guide": "Move to Cloudflare/clef, as recommended by DeepInfra.",
+      "migration_guide": "Switch to Cloudflare/clef, which is recommended by DeepInfra.",
       "model": "cloudflare/clef-flash",
       "outcome": "fails",
       "published_at": "2026-12-12T09:15:13.586Z",
@@ -348,10 +348,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire model cloudflare/clef-flash on December 19, 2026. After this date, any requests made to model cloudflare/clef-flash will fail instead of returning responses. Developers using this model on api.deepinfra.com must update their implementations before the effective date to prevent their calls from breaking.",
+      "summary": "On December 19, 2026, DeepInfra retired model cloudflare/clef-flash. All requests sent to model cloudflare/clef-flash fail since that date. Applications connecting to api.deepinfra.com that rely on model cloudflare/clef-flash no longer receive successful responses and must update their configured model to continue operating.",
       "text_by": "writer",
       "title": "cloudflare/clef-flash stops working",
-      "updated_at": "2026-12-12T10:12:22.162Z"
+      "updated_at": "2026-12-19T01:09:49.265Z"
     },
     "cognitivecomputations/dolphin-2.6-mixtral-8x7b": {
       "migration_guide": "DeepInfra recommends moving to Qwen/Qwen2.5-72B-Instruct as a replacement.",
@@ -1823,7 +1823,7 @@
       "updated_at": "2026-11-05T06:07:40.181Z"
     },
     "nace-ai/drex-max": {
-      "migration_guide": "Move to nace-ai/drex-max-v2, which is recommended by DeepInfra.",
+      "migration_guide": "Move to nace-ai/drex-max-v2, which is recommended by DeepInfra as the replacement.",
       "model": "nace-ai/drex-max",
       "outcome": "fails",
       "published_at": "2026-12-12T09:15:13.586Z",
@@ -1833,13 +1833,13 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "On December 19, 2026, DeepInfra will retire model nace-ai/drex-max. All requests directed to model nace-ai/drex-max will fail after that day. Workloads depending on model nace-ai/drex-max must transition before December 19, 2026, because the provider will no longer serve responses for this model.",
+      "summary": "On December 19, 2026, DeepInfra shut down the model nace-ai/drex-max. All requests calling model nace-ai/drex-max fail as of this date rather than returning completions. Systems actively sending traffic to this model must be updated to prevent failed calls.",
       "text_by": "writer",
       "title": "nace-ai/drex-max stops working",
-      "updated_at": "2026-12-12T11:12:16.105Z"
+      "updated_at": "2026-12-19T00:09:43.064Z"
     },
     "nace-ai/drex-max-finance": {
-      "migration_guide": "Move to nace-ai/drex-max-v2, which is recommended by DeepInfra.",
+      "migration_guide": "Move to nace-ai/drex-max-v2, recommended by DeepInfra.",
       "model": "nace-ai/drex-max-finance",
       "outcome": "fails",
       "published_at": "2026-12-12T09:15:13.586Z",
@@ -1849,10 +1849,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "On December 19, 2026, DeepInfra will retire model nace-ai/drex-max-finance. Any API calls using model nace-ai/drex-max-finance will fail after that day. Developers sending traffic to this model must update their integrations before the cutoff date.",
+      "summary": "On December 19, 2026, DeepInfra retired model nace-ai/drex-max-finance. Calls targeting model nace-ai/drex-max-finance fail since that day. Existing applications that rely on this model must be updated because all incoming requests to it now fail.",
       "text_by": "writer",
       "title": "nace-ai/drex-max-finance stops working",
-      "updated_at": "2026-12-12T10:12:09.322Z"
+      "updated_at": "2026-12-19T01:09:44.305Z"
     },
     "nace-ai/drex-v1.5": {
       "migration_guide": "Update your integration to use nace-ai/drex-max-v2. Although nace-ai/drex-max was named first, it stops working on December 19, 2026.",
@@ -3106,20 +3106,47 @@
       "updated_at": "2026-11-27T00:50:24.189Z"
     },
     "thinkingmachines/inkling": {
-      "migration_guide": "DeepInfra recommends moving to thinkingmachines/Inkling-Small as the replacement.",
+      "migration_guide": "Move to thinkingmachines/inkling-2-small. The thinkingmachines/inkling-small model, named first, stops working on December 24, 2026.",
       "model": "thinkingmachines/inkling",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to thinkingmachines/Inkling-Small, recommended by DeepInfra.",
+      "replacement": "Move to thinkingmachines/inkling-2-small. thinkingmachines/inkling-small, named first, stops working on 2026-12-24.",
       "shutdown_on": "2026-10-22",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the thinkingmachines/inkling model on October 22, 2026. Calls to this model fail since that date. Any integration relying on this specific model identifier is affected.",
+      "summary": "On October 22, 2026, model thinkingmachines/inkling was retired on DeepInfra. All calls to model thinkingmachines/inkling fail since that day because the model is no longer available. Developers submitting requests to this model identifier need to switch to an available replacement.",
       "text_by": "writer",
       "title": "thinkingmachines/inkling stops working",
-      "updated_at": "2026-11-05T01:07:35.078Z"
+      "updated_at": "2026-12-18T18:10:39.874Z"
+    },
+    "thinkingmachines/inkling-small": {
+      "migration_guide": "Move to thinkingmachines/Inkling-2-Small, which is recommended by DeepInfra.",
+      "model": "thinkingmachines/inkling-small",
+      "outcome": "fails",
+      "published_at": "2026-12-18T14:12:30.057Z",
+      "replacement": "Move to thinkingmachines/Inkling-2-Small, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-24",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire model thinkingmachines/inkling-small on December 24, 2026. Calls to this model will fail after that date. The change affects any integration sending requests to thinkingmachines/inkling-small.",
+      "text_by": "writer",
+      "title": "thinkingmachines/inkling-small stops working",
+      "updated_at": "2026-12-18T15:10:25.060Z"
+    },
+    "thinkingmachines/inkling-small-2": {
+      "model": "thinkingmachines/inkling-small",
+      "outcome": "fails",
+      "published_at": "2026-12-18T16:10:50.229Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#deepinfra"
+      },
+      "title": "thinkingmachines/inkling-small is deprecated",
+      "updated_at": "2026-12-18T16:10:50.229Z"
     },
     "wan-ai/wan2.1-t2v-1.3b": {
       "migration_guide": "Move to Wan-AI/Wan2.2-T2V-A14B, which is recommended by DeepInfra.",
