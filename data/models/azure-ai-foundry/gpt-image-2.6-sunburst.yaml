@@ -1,0 +1,12 @@
+model: gpt-image-2.6-sunburst
+title: gpt-image-2.6-sunburst stops working
+outcome: fails
+shutdown_on: 2027-11-04
+quote: >-
+  Model: gpt-image-2.6-sunburst; Version: 2026-11-04; Lifecycle: GA; Retirement date: 2027-11-04;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-12-19T15:11:51.463Z
+updated_at: 2026-12-19T15:11:51.463Z

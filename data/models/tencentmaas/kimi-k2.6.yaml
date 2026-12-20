@@ -1,8 +1,0 @@
-model: kimi-k2.6
-title: kimi-k2.6 is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#tencent-tokenhub
-published_at: 2026-12-12T05:15:37.043Z
-updated_at: 2026-12-12T05:15:37.043Z

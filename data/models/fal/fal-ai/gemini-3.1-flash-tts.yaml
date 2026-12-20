@@ -1,0 +1,18 @@
+model: fal-ai/gemini-3.1-flash-tts
+title: fal-ai/gemini-3.1-flash-tts stops working
+outcome: fails
+announced_on: 2026-12-16
+shutdown_on: 2026-12-18
+replacement: Move to Gemini 3.8 Flash TTS.
+summary: >-
+  On December 18, 2026, Fal retired model fal-ai/gemini-3.1-flash-tts on fal.run, following an
+  announcement on December 16, 2026. This change impacts any integration making requests with model
+  fal-ai/gemini-3.1-flash-tts. All calls directed to this model fail since that day.
+migration_guide: Move to Gemini 3.8 Flash TTS.
+text_by: writer
+quote: Gemini 3.1 Flash Tts was sunset on Dec 18, 2026
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-19T12:11:48.483Z
+updated_at: 2026-12-19T13:09:45.041Z

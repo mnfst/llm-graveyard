@@ -1,0 +1,18 @@
+model: fal-ai/topaz/upscale/video
+title: fal-ai/topaz/upscale/video is deprecated
+outcome: fails
+announced_on: 2026-12-16
+shutdown_on: 2027-01-16
+replacement: Move to Topaz Upscale Video Generative.
+summary: >-
+  On January 16, 2027, model fal-ai/topaz/upscale/video will be retired. Any API calls targeting
+  model fal-ai/topaz/upscale/video will fail after that day. Fal announced this deprecation on
+  December 16, 2026, stating that the service will be sunset.
+migration_guide: Move to Topaz Upscale Video Generative.
+text_by: writer
+quote: "Action required: Topaz Video Upscale is being deprecated and will be sunset on Jan 16, 2027"
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-19T12:11:48.483Z
+updated_at: 2026-12-19T13:09:45.157Z

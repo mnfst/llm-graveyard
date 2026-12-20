@@ -1000,17 +1000,6 @@
       "title": "inclusionai/lingsante-3.1-air-vl stops working",
       "updated_at": "2026-12-12T10:12:27.192Z"
     },
-    "inclusionai/lingsante-3.1-air-vl-2": {
-      "model": "inclusionai/lingsante-3.1-air-vl",
-      "outcome": "fails",
-      "published_at": "2026-12-12T11:12:41.383Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#deepinfra"
-      },
-      "title": "inclusionai/lingsante-3.1-air-vl is deprecated",
-      "updated_at": "2026-12-12T11:12:41.383Z"
-    },
     "inclusionai/ming-image-0.1-design": {
       "migration_guide": "Move to black-forest-labs/flux-2-klein-9b. The model black-forest-labs/flux-2-klein-4b, named first, stops working on January 31, 2027.",
       "model": "inclusionai/ming-image-0.1-design",
@@ -1443,17 +1432,6 @@
       "title": "microsoft/phi-4 stops working",
       "updated_at": "2026-12-02T02:25:37.953Z"
     },
-    "microsoft/phi-4-2": {
-      "model": "microsoft/phi-4",
-      "outcome": "fails",
-      "published_at": "2026-12-02T03:26:16.365Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#deepinfra"
-      },
-      "title": "microsoft/phi-4 is deprecated",
-      "updated_at": "2026-12-02T03:26:16.365Z"
-    },
     "microsoft/phi-4-multimodal-instruct": {
       "migration_guide": "Move to google/gemma-3-12b-it, which is recommended by DeepInfra.",
       "model": "microsoft/phi-4-multimodal-instruct",
@@ -1855,36 +1833,36 @@
       "updated_at": "2026-12-19T01:09:44.305Z"
     },
     "nace-ai/drex-v1.5": {
-      "migration_guide": "Update your integration to use nace-ai/drex-max-v2. Although nace-ai/drex-max was named first, it stops working on December 19, 2026.",
+      "migration_guide": "Update your requests to use nace-ai/drex-max-v2, which is recommended by DeepInfra.",
       "model": "nace-ai/drex-v1.5",
       "outcome": "fails",
       "published_at": "2026-12-09T07:31:26.955Z",
-      "replacement": "Move to nace-ai/drex-max-v2. nace-ai/drex-max, named first, stops working on 2026-12-19.",
-      "shutdown_on": "2026-12-15",
+      "replacement": "Move to nace-ai/drex-max-v2, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-19",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra shut down model nace-ai/drex-v1.5 on December 15, 2026. This retirement affects all requests made to model nace-ai/drex-v1.5 across the API. Calls targeting this model fail since that date, as the service no longer accepts or processes queries using this model identifier.",
+      "summary": "On December 19, 2026, DeepInfra retired model nace-ai/drex-v1.5. Any API requests sent to model nace-ai/drex-v1.5 fail since that date. The endpoint no longer serves traffic for this retired model.",
       "text_by": "writer",
       "title": "nace-ai/drex-v1.5 stops working",
-      "updated_at": "2026-12-15T01:01:30.463Z"
+      "updated_at": "2026-12-19T16:09:40.427Z"
     },
     "nace-ai/drex-v2.0": {
-      "migration_guide": "Move to nace-ai/drex-max-v2. Note that nace-ai/drex-max, named first, stops working on December 19, 2026.",
+      "migration_guide": "Update your requests to use nace-ai/drex-max-v2, which is recommended by DeepInfra.",
       "model": "nace-ai/drex-v2.0",
       "outcome": "fails",
       "published_at": "2026-12-09T07:31:26.955Z",
-      "replacement": "Move to nace-ai/drex-max-v2. nace-ai/drex-max, named first, stops working on 2026-12-19.",
-      "shutdown_on": "2026-12-15",
+      "replacement": "Move to nace-ai/drex-max-v2, recommended by DeepInfra.",
+      "shutdown_on": "2026-12-19",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired the model nace-ai/drex-v2.0 on December 15, 2026. Calls targeting model nace-ai/drex-v2.0 fail as of that date. Requests sent using this model identifier no longer receive responses.",
+      "summary": "DeepInfra retired model nace-ai/drex-v2.0 on December 19, 2026. All API requests specifying model nace-ai/drex-v2.0 fail since that date. Any integration or workflow relying on this model identifier no longer receives responses from api.deepinfra.com.",
       "text_by": "writer",
       "title": "nace-ai/drex-v2.0 stops working",
-      "updated_at": "2026-12-15T02:00:57.052Z"
+      "updated_at": "2026-12-19T16:09:43.951Z"
     },
     "nousresearch/hermes-3-llama-3.1-405b": {
       "migration_guide": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, which is recommended by DeepInfra.",
@@ -3136,17 +3114,6 @@
       "text_by": "writer",
       "title": "thinkingmachines/inkling-small stops working",
       "updated_at": "2026-12-18T15:10:25.060Z"
-    },
-    "thinkingmachines/inkling-small-2": {
-      "model": "thinkingmachines/inkling-small",
-      "outcome": "fails",
-      "published_at": "2026-12-18T16:10:50.229Z",
-      "source": {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#deepinfra"
-      },
-      "title": "thinkingmachines/inkling-small is deprecated",
-      "updated_at": "2026-12-18T16:10:50.229Z"
     },
     "wan-ai/wan2.1-t2v-1.3b": {
       "migration_guide": "Move to Wan-AI/Wan2.2-T2V-A14B, which is recommended by DeepInfra.",
