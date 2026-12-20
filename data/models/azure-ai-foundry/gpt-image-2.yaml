@@ -2,11 +2,22 @@ model: gpt-image-2
 title: gpt-image-2 stops working
 outcome: fails
 shutdown_on: 2027-03-01
+replacement: >-
+  gpt-image-2.6-flare, named first, stops working on 2027-11-04. gpt-image-2.6-sunburst, named
+  first, stops working on 2027-11-04. No replacement that holds is named yet.
+summary: >-
+  On March 1, 2027, model gpt-image-2 will be retired. Calls to model gpt-image-2 will fail after
+  this date. This retirement affects version 2026-04-21 of the model.
+migration_guide: >-
+  Migrate your requests to gpt-image-2.6-flare or gpt-image-2.6-sunburst. Note that both
+  gpt-image-2.6-flare and gpt-image-2.6-sunburst also stop working on November 4, 2027, and no
+  lasting replacement has been named yet.
+text_by: writer
 quote: >-
   Model: gpt-image-2; Version: 2026-04-21; Lifecycle: GA; Retirement date: 2027-03-01; Replacement:
-  —
+  gpt-image-2.6-flare or gpt-image-2.6-sunburst
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-12-18T14:12:44.617Z
+updated_at: 2026-12-19T18:09:40.102Z

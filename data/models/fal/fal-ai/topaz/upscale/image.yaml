@@ -1,0 +1,20 @@
+model: fal-ai/topaz/upscale/image
+title: fal-ai/topaz/upscale/image is deprecated
+outcome: fails
+announced_on: 2026-12-16
+shutdown_on: 2027-01-16
+replacement: Move to Topaz Upscale Image Precision.
+summary: >-
+  On January 16, 2027, Fal will retire the model fal-ai/topaz/upscale/image. Any requests directed
+  to this model after that date will fail. The change applies to all API calls targeting
+  fal-ai/topaz/upscale/image on fal.run.
+migration_guide: Move to Topaz Upscale Image Precision.
+text_by: writer
+quote: >-
+  Action required: Topaz (fal-ai/topaz/upscale/image) is being deprecated and will be sunset on Jan
+  16, 2027
+source:
+  kind: changelog
+  url: https://fal.ai/docs/changelog
+published_at: 2026-12-19T12:11:48.483Z
+updated_at: 2026-12-19T13:09:40.831Z

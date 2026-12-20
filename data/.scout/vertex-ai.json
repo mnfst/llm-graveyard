@@ -174,23 +174,25 @@
       "model": "claude-opus-4-1@20250805",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:20.608Z",
+      "shutdown_on": "2026-12-19",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#google-vertex"
       },
-      "title": "claude-opus-4-1@20250805 is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
+      "title": "claude-opus-4-1@20250805 stops working",
+      "updated_at": "2026-12-19T17:10:18.776Z"
     },
     "claude-opus-4-20250514": {
       "model": "claude-opus-4@20250514",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:20.608Z",
+      "shutdown_on": "2026-12-19",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#google-vertex"
       },
-      "title": "claude-opus-4@20250514 is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
+      "title": "claude-opus-4@20250514 stops working",
+      "updated_at": "2026-12-19T17:10:18.776Z"
     },
     "claude-opus-4-5": {
       "model": "claude-opus-4-5",
@@ -219,12 +221,13 @@
       "model": "claude-sonnet-4@20250514",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:20.608Z",
+      "shutdown_on": "2026-12-19",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#google-vertex"
       },
-      "title": "claude-sonnet-4@20250514 is deprecated",
-      "updated_at": "2026-10-19T18:50:20.608Z"
+      "title": "claude-sonnet-4@20250514 stops working",
+      "updated_at": "2026-12-19T17:10:18.776Z"
     },
     "claude-sonnet-4-5": {
       "model": "claude-sonnet-4-5",

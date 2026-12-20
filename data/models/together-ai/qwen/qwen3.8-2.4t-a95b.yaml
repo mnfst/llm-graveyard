@@ -3,15 +3,16 @@ title: qwen/qwen3.8-2.4t-a95b stops working
 outcome: fails
 shutdown_on: 2026-11-04
 replacement: >-
-  qwen/qwen3.7-max, named first, stops working on 2026-12-18. No replacement that holds is named
+  qwen/qwen3.7-max, named first, stopped working on 2026-12-18. No replacement that holds is named
   yet.
 summary: >-
-  On November 4, 2026, Together AI retired model qwen/qwen3.8-2.4t-a95b across api.together.xyz. Any
-  API calls sent to model qwen/qwen3.8-2.4t-a95b fail since that day. The provider does not redirect
-  these requests to another model, and on-demand dedicated endpoints do not support it.
+  On November 4, 2026, Together AI shut down model qwen/qwen3.8-2.4t-a95b. Requests sent to
+  api.together.xyz using model qwen/qwen3.8-2.4t-a95b fail since that date. The provider does not
+  redirect these requests to another version, and the model is not supported by on-demand dedicated
+  endpoints.
 migration_guide: >-
-  The initial recommended replacement is qwen/qwen3.7-max, but it will stop working on December 18,
-  2026. No replacement that holds is named yet.
+  The initially recommended replacement, qwen/qwen3.7-max, stopped working on December 18, 2026. No
+  replacement that holds is named yet.
 text_by: writer
 quote: >-
   Removal date: 2026-11-04; Model: Qwen/Qwen3.8-2.4T-A95B; Recommended replacement:
@@ -20,4 +21,4 @@ source:
   kind: model_deprecations
   url: https://docs.together.ai/docs/deprecations
 published_at: 2026-10-31T00:21:12.523Z
-updated_at: 2026-12-15T13:56:22.349Z
+updated_at: 2026-12-19T16:10:13.459Z

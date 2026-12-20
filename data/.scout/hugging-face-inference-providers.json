@@ -27,12 +27,13 @@
       "model": "qwen/qwen3.8-flash-next",
       "outcome": "fails",
       "published_at": "2026-12-11T10:42:20.856Z",
+      "shutdown_on": "2026-12-19",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#huggingface"
       },
-      "title": "qwen/qwen3.8-flash-next is deprecated",
-      "updated_at": "2026-12-11T10:42:20.856Z"
+      "title": "qwen/qwen3.8-flash-next stops working",
+      "updated_at": "2026-12-19T17:10:22.043Z"
     }
   },
   "provider": {

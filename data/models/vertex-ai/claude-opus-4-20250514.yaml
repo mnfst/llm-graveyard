@@ -1,8 +1,9 @@
 model: claude-opus-4@20250514
-title: claude-opus-4@20250514 is deprecated
+title: claude-opus-4@20250514 stops working
 outcome: fails
+shutdown_on: 2026-12-19
 source:
   kind: models_dev
   url: https://models.dev/api.json#google-vertex
 published_at: 2026-10-19T18:50:20.608Z
-updated_at: 2026-10-19T18:50:20.608Z
+updated_at: 2026-12-19T17:10:18.776Z

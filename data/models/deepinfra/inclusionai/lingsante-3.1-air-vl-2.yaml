@@ -1,8 +1,0 @@
-model: inclusionai/lingsante-3.1-air-vl
-title: inclusionai/lingsante-3.1-air-vl is deprecated
-outcome: fails
-source:
-  kind: models_dev
-  url: https://models.dev/api.json#deepinfra
-published_at: 2026-12-12T11:12:41.383Z
-updated_at: 2026-12-12T11:12:41.383Z

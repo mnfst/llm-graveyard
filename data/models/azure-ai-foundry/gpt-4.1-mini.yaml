@@ -2,11 +2,18 @@ model: gpt-4.1-mini
 title: gpt-4.1-mini stops working
 outcome: fails
 shutdown_on: 2027-04-14
+replacement: Move to gpt-6-luna. gpt-5-mini, also named, stops working on 2027-07-13.
+summary: >-
+  On April 14, 2027, Azure AI Foundry will retire model gpt-4.1-mini. Any API requests sent to model
+  gpt-4.1-mini will fail after that date rather than being redirected to a newer version. The model
+  has been deprecated ahead of its permanent shutdown.
+migration_guide: Move to gpt-6-luna. The model gpt-5-mini is also named, but it stops working on July 13, 2027.
+text_by: writer
 quote: >-
   Model: gpt-4.1-mini; Version: 2025-04-14; Lifecycle: Deprecated; Retirement date: 2027-04-14 3;
-  Replacement: —
+  Replacement: Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5-mini (2025-08-07)
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:28.244Z
-updated_at: 2026-11-04T01:19:54.141Z
+updated_at: 2026-12-19T16:10:12.717Z
