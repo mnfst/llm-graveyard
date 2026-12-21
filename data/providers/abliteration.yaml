@@ -1,0 +1,7 @@
+name: Abliteration
+host: api.abliteration.ai
+site: https://abliteration.ai
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#abliteration-ai

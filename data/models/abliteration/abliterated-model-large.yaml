@@ -1,0 +1,8 @@
+model: abliterated-model-large
+title: abliterated-model-large is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#abliteration-ai
+published_at: 2026-12-20T13:14:22.529Z
+updated_at: 2026-12-20T13:14:22.529Z

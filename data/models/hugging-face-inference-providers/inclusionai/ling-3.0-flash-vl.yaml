@@ -1,8 +1,9 @@
 model: inclusionai/ling-3.0-flash-vl
-title: inclusionai/ling-3.0-flash-vl is deprecated
+title: inclusionai/ling-3.0-flash-vl stops working
 outcome: fails
+shutdown_on: 2026-12-20
 source:
   kind: models_dev
   url: https://models.dev/api.json#huggingface
 published_at: 2026-12-17T15:26:21.525Z
-updated_at: 2026-12-17T15:26:21.525Z
+updated_at: 2026-12-20T18:10:20.476Z

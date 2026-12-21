@@ -5,23 +5,25 @@
       "model": "inclusionai/ling-3.0-flash",
       "outcome": "fails",
       "published_at": "2026-12-17T15:26:21.525Z",
+      "shutdown_on": "2026-12-20",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#huggingface"
       },
-      "title": "inclusionai/ling-3.0-flash is deprecated",
-      "updated_at": "2026-12-17T15:26:21.525Z"
+      "title": "inclusionai/ling-3.0-flash stops working",
+      "updated_at": "2026-12-20T18:10:20.476Z"
     },
     "inclusionai/ling-3.0-flash-vl": {
       "model": "inclusionai/ling-3.0-flash-vl",
       "outcome": "fails",
       "published_at": "2026-12-17T15:26:21.525Z",
+      "shutdown_on": "2026-12-20",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#huggingface"
       },
-      "title": "inclusionai/ling-3.0-flash-vl is deprecated",
-      "updated_at": "2026-12-17T15:26:21.525Z"
+      "title": "inclusionai/ling-3.0-flash-vl stops working",
+      "updated_at": "2026-12-20T18:10:20.476Z"
     },
     "qwen/qwen3.8-flash-next": {
       "model": "qwen/qwen3.8-flash-next",

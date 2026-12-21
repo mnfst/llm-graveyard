@@ -4,15 +4,14 @@ outcome: fails
 shutdown_on: 2026-12-21
 replacement: Move to zai-org/GLM-5.3-Flash, recommended by Nebius.
 summary: >-
-  Starting December 21, 2026, Nebius will retire model google/gemma-3-27b-it. All requests targeting
-  model google/gemma-3-27b-it on api.studio.nebius.ai will fail after that day instead of returning
-  responses. Teams calling this endpoint need to update their configurations before the model is
-  decommissioned.
-migration_guide: Switch to zai-org/GLM-5.3-Flash, which is the recommended replacement from Nebius.
+  Nebius retired model google/gemma-3-27b-it on December 21, 2026. All API requests directed to
+  model google/gemma-3-27b-it on api.studio.nebius.ai fail since this change took effect.
+  Applications calling this model no longer receive responses and now result in failures.
+migration_guide: Switch your requests to zai-org/GLM-5.3-Flash, which is the replacement recommended by Nebius.
 text_by: writer
 quote: "Deprecating Model: google/gemma-3-27b-it; Recommended Replacement: zai-org/GLM-5.3-Flash"
 source:
   kind: model_index
   url: https://docs.tokenfactory.nebius.com/llms.txt#deprecation
 published_at: 2026-12-09T18:34:59.470Z
-updated_at: 2026-12-10T19:42:18.153Z
+updated_at: 2026-12-21T01:10:04.018Z

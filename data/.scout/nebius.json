@@ -96,7 +96,7 @@
       "updated_at": "2026-11-10T15:13:01.525Z"
     },
     "google/gemma-3-27b-it": {
-      "migration_guide": "Switch to zai-org/GLM-5.3-Flash, which is the recommended replacement from Nebius.",
+      "migration_guide": "Switch your requests to zai-org/GLM-5.3-Flash, which is the replacement recommended by Nebius.",
       "model": "google/gemma-3-27b-it",
       "outcome": "fails",
       "published_at": "2026-12-09T18:34:59.470Z",
@@ -107,10 +107,10 @@
         "kind": "model_index",
         "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
       },
-      "summary": "Starting December 21, 2026, Nebius will retire model google/gemma-3-27b-it. All requests targeting model google/gemma-3-27b-it on api.studio.nebius.ai will fail after that day instead of returning responses. Teams calling this endpoint need to update their configurations before the model is decommissioned.",
+      "summary": "Nebius retired model google/gemma-3-27b-it on December 21, 2026. All API requests directed to model google/gemma-3-27b-it on api.studio.nebius.ai fail since this change took effect. Applications calling this model no longer receive responses and now result in failures.",
       "text_by": "writer",
       "title": "google/gemma-3-27b-it stops working",
-      "updated_at": "2026-12-10T19:42:18.153Z"
+      "updated_at": "2026-12-21T01:10:04.018Z"
     },
     "meta-llama/llama-3.3-70b-instruct": {
       "migration_guide": "Move to nvidia/Nemotron-3_5-Lightning, which is recommended by Nebius.",
@@ -160,7 +160,7 @@
       "updated_at": "2026-11-04T14:03:41.470Z"
     },
     "minimaxai/minimax-m3": {
-      "migration_guide": "Move to nvidia/Nemotron-3.5-Super-VL, which is recommended by Nebius as the replacement.",
+      "migration_guide": "Switch your requests to use nvidia/Nemotron-3.5-Super-VL, which Nebius recommends as the replacement.",
       "model": "minimaxai/minimax-m3",
       "outcome": "fails",
       "published_at": "2026-12-09T18:34:59.470Z",
@@ -171,10 +171,10 @@
         "kind": "model_index",
         "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
       },
-      "summary": "Nebius is deprecating model minimaxai/minimax-m3 on its platform at api.studio.nebius.ai. On December 21, 2026, the model will be retired, and calls to model minimaxai/minimax-m3 will fail after that day. Any systems currently sending requests to this model will receive failures once the retirement takes effect.",
+      "summary": "On December 21, 2026, Nebius retired model minimaxai/minimax-m3 across its API host api.studio.nebius.ai. All requests calling model minimaxai/minimax-m3 fail since this date instead of being redirected. Applications still configured to query this model must be updated because the endpoint no longer serves responses for it.",
       "text_by": "writer",
       "title": "minimaxai/minimax-m3 stops working",
-      "updated_at": "2026-12-10T20:41:27.977Z"
+      "updated_at": "2026-12-21T01:09:59.311Z"
     },
     "moonshotai/kimi-k2.5": {
       "model": "moonshotai/kimi-k2.5",
@@ -248,10 +248,10 @@
         "kind": "model_index",
         "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
       },
-      "summary": "Nebius will retire model nousresearch/hermes-4-405b on December 21, 2026. This change impacts requests made to model nousresearch/hermes-4-405b on api.studio.nebius.ai. Starting on that date, all calls sent to this model will fail rather than return a response.",
+      "summary": "Nebius retired model nousresearch/hermes-4-405b on December 21, 2026. Any requests to the host api.studio.nebius.ai using model nousresearch/hermes-4-405b fail since that day. This change affects all calls referencing the retired identifier, which are no longer supported by the provider.",
       "text_by": "writer",
       "title": "nousresearch/hermes-4-405b stops working",
-      "updated_at": "2026-12-10T19:42:17.109Z"
+      "updated_at": "2026-12-21T00:10:28.508Z"
     },
     "nousresearch/hermes-4-70b": {
       "migration_guide": "Move to nvidia/Nemotron-3_5-Lightning, which is recommended by Nebius.",
@@ -322,7 +322,7 @@
       "updated_at": "2026-11-05T11:45:37.244Z"
     },
     "nvidia/nemotron-3-super-120b-a12b": {
-      "migration_guide": "Switch to nvidia/Nemotron-3.5-Super-VL, which is the replacement recommended by Nebius.",
+      "migration_guide": "Switch your requests to nvidia/Nemotron-3.5-Super-VL, which Nebius recommends as the replacement.",
       "model": "nvidia/nemotron-3-super-120b-a12b",
       "outcome": "fails",
       "published_at": "2026-10-27T09:37:45.875Z",
@@ -333,13 +333,13 @@
         "kind": "model_index",
         "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
       },
-      "summary": "On December 21, 2026, Nebius will retire nvidia/nemotron-3-super-120b-a12b. Any API calls that specify model nvidia/nemotron-3-super-120b-a12b will fail after that day. The provider has formally deprecated the model and will cease answering requests sent to it once the retirement date arrives.",
+      "summary": "On December 21, 2026, Nebius retired model nvidia/nemotron-3-super-120b-a12b. Requests sent to host api.studio.nebius.ai using model nvidia/nemotron-3-super-120b-a12b fail since that day. Any API calls configured with this identifier are no longer served by the provider.",
       "text_by": "writer",
       "title": "nvidia/nemotron-3-super-120b-a12b stops working",
-      "updated_at": "2026-12-10T19:41:31.170Z"
+      "updated_at": "2026-12-21T02:09:46.953Z"
     },
     "nvidia/nemotron-3-ultra-550b-a55b": {
-      "migration_guide": "Update your requests to use nvidia/Nemotron-3.5-Super-VL, which is the replacement recommended by Nebius.",
+      "migration_guide": "Update your requests to use nvidia/Nemotron-3.5-Super-VL, which Nebius recommends as the replacement.",
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
       "outcome": "fails",
       "published_at": "2026-12-09T18:34:59.470Z",
@@ -350,13 +350,13 @@
         "kind": "model_index",
         "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
       },
-      "summary": "On December 21, 2026, Nebius will shut down model nvidia/nemotron-3-ultra-550b-a55b. Any API calls that use model nvidia/nemotron-3-ultra-550b-a55b will fail after that day. The provider is deprecating the model, so calls sent to it will no longer be processed.",
+      "summary": "On December 21, 2026, Nebius retired model nvidia/nemotron-3-ultra-550b-a55b. Requests targeting this model fail since that day. Any applications sending traffic to api.studio.nebius.ai with this identifier are affected.",
       "text_by": "writer",
       "title": "nvidia/nemotron-3-ultra-550b-a55b stops working",
-      "updated_at": "2026-12-10T19:42:32.864Z"
+      "updated_at": "2026-12-21T01:10:03.518Z"
     },
     "nvidia/nvidia-nemotron-3-nano-30b-a3b": {
-      "migration_guide": "Move to nvidia/Nemotron-3_5-Lightning, which Nebius recommends as the replacement.",
+      "migration_guide": "Switch your requests to nvidia/Nemotron-3_5-Lightning, which Nebius recommends as the replacement.",
       "model": "nvidia/nvidia-nemotron-3-nano-30b-a3b",
       "outcome": "fails",
       "published_at": "2026-10-27T09:37:45.875Z",
@@ -367,10 +367,10 @@
         "kind": "model_index",
         "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
       },
-      "summary": "On December 21, 2026, Nebius will retire the nvidia/nvidia-nemotron-3-nano-30b-a3b model. API requests specifying model nvidia/nvidia-nemotron-3-nano-30b-a3b will fail after this date. Anyone sending traffic to this model must update their requests before the retirement to prevent failed calls.",
+      "summary": "On December 21, 2026, Nebius retired model nvidia/nvidia-nemotron-3-nano-30b-a3b. Calls specifying model nvidia/nvidia-nemotron-3-nano-30b-a3b on api.studio.nebius.ai fail as of that day. The provider does not automatically redirect requests to a newer model version, causing all subsequent calls to this identifier to fail.",
       "text_by": "writer",
       "title": "nvidia/nvidia-nemotron-3-nano-30b-a3b stops working",
-      "updated_at": "2026-12-10T19:41:31.947Z"
+      "updated_at": "2026-12-21T01:09:45.377Z"
     },
     "openai/gpt-oss-120b-fast": {
       "model": "openai/gpt-oss-120b-fast",
@@ -570,7 +570,7 @@
       "updated_at": "2026-11-10T15:13:37.209Z"
     },
     "zai-org/glm-5.2": {
-      "migration_guide": "Update your requests to use zai-org/GLM-5.4, which is recommended by Nebius as the replacement.",
+      "migration_guide": "Update your requests to call zai-org/GLM-5.4, which is the replacement recommended by Nebius.",
       "model": "zai-org/glm-5.2",
       "outcome": "fails",
       "published_at": "2026-12-09T18:34:59.470Z",
@@ -581,10 +581,10 @@
         "kind": "model_index",
         "url": "https://docs.tokenfactory.nebius.com/llms.txt#deprecation"
       },
-      "summary": "On December 21, 2026, Nebius will retire the model zai-org/glm-5.2. Calls directed to api.studio.nebius.ai that use model zai-org/glm-5.2 will fail after this date. Any integration relying on this specific model identifier will receive errors once the retirement takes effect.",
+      "summary": "On December 21, 2026, Nebius retired model zai-org/glm-5.2 on api.studio.nebius.ai. All API requests specifying model zai-org/glm-5.2 fail since that day. The provider deprecated the model and stopped serving it, causing further calls to this model identifier to fail.",
       "text_by": "writer",
       "title": "zai-org/glm-5.2 stops working",
-      "updated_at": "2026-12-10T19:42:55.963Z"
+      "updated_at": "2026-12-21T00:10:41.525Z"
     }
   },
   "provider": {

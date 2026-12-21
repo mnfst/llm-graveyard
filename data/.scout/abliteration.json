@@ -1,0 +1,28 @@
+{
+  "logo": "8d85a74bcdc0210bed09765380d0081b5ff2ab95c7b8400f5415b986b2b277fb",
+  "models": {
+    "abliterated-model-large": {
+      "model": "abliterated-model-large",
+      "outcome": "fails",
+      "published_at": "2026-12-20T13:14:22.529Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#abliteration-ai"
+      },
+      "title": "abliterated-model-large is deprecated",
+      "updated_at": "2026-12-20T13:14:22.529Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.abliteration.ai",
+    "name": "Abliteration",
+    "site": "https://abliteration.ai",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#abliteration-ai"
+      }
+    ]
+  }
+}

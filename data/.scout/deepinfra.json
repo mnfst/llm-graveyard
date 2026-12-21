@@ -918,12 +918,13 @@
       "model": "inclusionai/ling-3.0-flash",
       "outcome": "fails",
       "published_at": "2026-12-08T09:04:34.592Z",
+      "shutdown_on": "2026-12-20",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#deepinfra"
       },
-      "title": "inclusionai/ling-3.0-flash is deprecated",
-      "updated_at": "2026-12-08T09:04:34.592Z"
+      "title": "inclusionai/ling-3.0-flash stops working",
+      "updated_at": "2026-12-20T18:10:12.382Z"
     },
     "inclusionai/ling-3.0-flash-fin": {
       "migration_guide": "Move to inclusionAI/Ling-3.2-flash, recommended by DeepInfra.",
@@ -961,12 +962,13 @@
       "model": "inclusionai/ling-3.0-flash-vl",
       "outcome": "fails",
       "published_at": "2026-12-08T09:04:34.592Z",
+      "shutdown_on": "2026-12-20",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#deepinfra"
       },
-      "title": "inclusionai/ling-3.0-flash-vl is deprecated",
-      "updated_at": "2026-12-08T09:04:34.592Z"
+      "title": "inclusionai/ling-3.0-flash-vl stops working",
+      "updated_at": "2026-12-20T18:10:12.382Z"
     },
     "inclusionai/ling-3.1-flash": {
       "migration_guide": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, which is recommended by DeepInfra.",
