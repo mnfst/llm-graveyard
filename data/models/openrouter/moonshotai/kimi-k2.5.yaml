@@ -1,0 +1,16 @@
+model: moonshotai/kimi-k2.5
+title: moonshotai/kimi-k2.5 stops working
+outcome: fails
+shutdown_on: 2027-01-26
+replacement: "OpenRouter stops serving it: move to another model it lists."
+summary: >-
+  On January 26, 2027, OpenRouter will shut down access to the model moonshotai/kimi-k2.5. Calls
+  specifying model moonshotai/kimi-k2.5 will fail after that date as the provider ceases to serve
+  it. Applications sending traffic to this identifier must be updated prior to the cutoff.
+migration_guide: OpenRouter stops serving this model, so you must move your integrations to another model it lists.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://openrouter.ai/api/v1/models
+published_at: 2026-12-21T21:10:40.798Z
+updated_at: 2026-12-21T22:09:42.425Z

@@ -3,11 +3,12 @@ title: claude-opus-4-5-20251101 stops working
 outcome: fails
 announced_on: 2026-11-23
 shutdown_on: 2027-01-22
-replacement: Move to claude-opus-5-5, recommended by Anthropic.
+replacement: Move to claude-opus-5-6 or claude-opus-5-5, recommended by Anthropic.
 summary: >-
-  On January 22, 2027, Anthropic will retire the model claude-opus-4-5-20251101, which was
-  deprecated on November 23, 2026. Calls specifying this model will fail after that date.
-migration_guide: Move to claude-opus-5-5, which is recommended by Anthropic.
+  On January 22, 2027, Anthropic will retire model claude-opus-4-5-20251101 following its
+  deprecation on November 23, 2026. This change affects all calls made using model
+  claude-opus-4-5-20251101. Any requests sent to this model will fail after January 22, 2027.
+migration_guide: Move to claude-opus-5-6 or claude-opus-5-5, as recommended by Anthropic.
 text_by: writer
 quote: >-
   API model name: claude-opus-4-5-20251101; Current state: Deprecated; Deprecated: November 23,
@@ -16,4 +17,4 @@ source:
   kind: model_deprecations
   url: https://platform.claude.com/docs/en/about-claude/model-deprecations
 published_at: 2026-11-23T23:50:39.222Z
-updated_at: 2026-11-24T00:48:38.656Z
+updated_at: 2026-12-22T04:10:00.086Z

@@ -897,6 +897,38 @@
       "title": "mistralai/codestral-2508:batch stops working",
       "updated_at": "2026-12-08T12:04:44.803Z"
     },
+    "moonshotai/kimi-k2.5": {
+      "migration_guide": "OpenRouter stops serving this model, so you must move your integrations to another model it lists.",
+      "model": "moonshotai/kimi-k2.5",
+      "outcome": "fails",
+      "published_at": "2026-12-21T21:10:40.798Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-26",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 26, 2027, OpenRouter will shut down access to the model moonshotai/kimi-k2.5. Calls specifying model moonshotai/kimi-k2.5 will fail after that date as the provider ceases to serve it. Applications sending traffic to this identifier must be updated prior to the cutoff.",
+      "text_by": "writer",
+      "title": "moonshotai/kimi-k2.5 stops working",
+      "updated_at": "2026-12-21T22:09:42.425Z"
+    },
+    "moonshotai/kimi-k2.5-0127": {
+      "migration_guide": "OpenRouter stops serving it, requiring you to move your calls to another model it lists.",
+      "model": "moonshotai/kimi-k2.5-0127",
+      "outcome": "fails",
+      "published_at": "2026-12-21T21:10:40.798Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-26",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 26, 2027, OpenRouter will retire model moonshotai/kimi-k2.5-0127. Any API calls that specify model moonshotai/kimi-k2.5-0127 will fail after this cutoff date. Following the retirement date, OpenRouter will no longer process requests directed to this model.",
+      "text_by": "writer",
+      "title": "moonshotai/kimi-k2.5-0127 stops working",
+      "updated_at": "2026-12-21T22:09:45.852Z"
+    },
     "nousresearch/hermes-3-llama-3.1-405b": {
       "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
       "model": "nousresearch/hermes-3-llama-3.1-405b",

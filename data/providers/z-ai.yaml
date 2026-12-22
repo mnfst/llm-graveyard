@@ -1,0 +1,8 @@
+name: Z.ai
+host: open.bigmodel.cn
+site: https://bigmodel.cn
+category: inference
+changelog_url: https://docs.bigmodel.cn/cn/update/new-releases.md
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#zhipuai
