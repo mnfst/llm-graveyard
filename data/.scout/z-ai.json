@@ -1,0 +1,40 @@
+{
+  "logo": "12aee1325d3fff54d74bdf59097997aa4eb0f91498c5cb5989f56c2baea85d7a",
+  "models": {
+    "glm-4.5": {
+      "model": "glm-4.5",
+      "outcome": "fails",
+      "published_at": "2026-12-21T19:10:17.263Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#zhipuai"
+      },
+      "title": "glm-4.5 is deprecated",
+      "updated_at": "2026-12-21T19:10:17.263Z"
+    },
+    "glm-4.5-flash": {
+      "model": "glm-4.5-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-21T19:10:17.263Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#zhipuai"
+      },
+      "title": "glm-4.5-flash is deprecated",
+      "updated_at": "2026-12-21T19:10:17.263Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "changelog_url": "https://docs.bigmodel.cn/cn/update/new-releases.md",
+    "host": "open.bigmodel.cn",
+    "name": "Z.ai",
+    "site": "https://bigmodel.cn",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#zhipuai"
+      }
+    ]
+  }
+}
