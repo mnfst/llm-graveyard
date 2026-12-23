@@ -2016,6 +2016,70 @@
       "text_by": "writer",
       "title": "z-ai/glm-4.5v stops working",
       "updated_at": "2026-12-19T20:09:46.271Z"
+    },
+    "z-ai/glm-5.3-20260816": {
+      "migration_guide": "OpenRouter will stop serving this model, so you must update your requests to use another model listed by the provider.",
+      "model": "z-ai/glm-5.3-20260816",
+      "outcome": "fails",
+      "published_at": "2026-12-22T22:10:43.819Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-07",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 7, 2027, OpenRouter will retire model z-ai/glm-5.3-20260816. Any API requests targeting model z-ai/glm-5.3-20260816 will fail after that date.",
+      "text_by": "writer",
+      "title": "z-ai/glm-5.3-20260816 stops working",
+      "updated_at": "2026-12-22T23:09:46.586Z"
+    },
+    "z-ai/glm-5.3-free": {
+      "migration_guide": "OpenRouter will stop serving this model. To migrate, update your integration to call another model listed by OpenRouter.",
+      "model": "z-ai/glm-5.3:free",
+      "outcome": "fails",
+      "published_at": "2026-12-22T22:10:43.819Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-07",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 7, 2027, OpenRouter will retire model z-ai/glm-5.3:free. Any requests directed to model z-ai/glm-5.3:free will fail after that day rather than being redirected to an alternative version. Integrations that continue to call this model identifier will encounter failures once the retirement date passes.",
+      "text_by": "writer",
+      "title": "z-ai/glm-5.3:free stops working",
+      "updated_at": "2026-12-22T23:09:45.432Z"
+    },
+    "z-ai/glm-latest": {
+      "migration_guide": "OpenRouter stops serving this model. You must update your integration to move to another model that OpenRouter lists.",
+      "model": "~z-ai/glm-latest",
+      "outcome": "fails",
+      "published_at": "2026-12-22T22:10:43.819Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-07",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 7, 2027, OpenRouter will retire the model ~z-ai/glm-latest. Any API calls targeting model ~z-ai/glm-latest after that date will fail, as the provider will no longer support requests to it. Systems relying on this model will need updates before the retirement date to avoid service interruptions.",
+      "text_by": "writer",
+      "title": "~z-ai/glm-latest stops working",
+      "updated_at": "2026-12-22T23:09:44.634Z"
+    },
+    "z-ai/glm-latest-free": {
+      "migration_guide": "OpenRouter stops serving this model, so you must move to another model it lists.",
+      "model": "~z-ai/glm-latest:free",
+      "outcome": "fails",
+      "published_at": "2026-12-22T22:10:43.819Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-01-07",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On January 7, 2027, OpenRouter will retire the model ~z-ai/glm-latest:free. This change impacts all API requests specifying model ~z-ai/glm-latest:free. After this date, any calls made to this identifier will fail, as the provider will no longer serve it.",
+      "text_by": "writer",
+      "title": "~z-ai/glm-latest:free stops working",
+      "updated_at": "2026-12-22T23:09:43.177Z"
     }
   },
   "provider": {

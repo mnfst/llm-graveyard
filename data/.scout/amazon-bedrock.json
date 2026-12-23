@@ -4985,6 +4985,17 @@
       "title": "global.moonshotai.kimi-k2-thinking stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
     },
+    "global.moonshotai.kimi-k3": {
+      "model": "global.moonshotai.kimi-k3",
+      "outcome": "fails",
+      "published_at": "2026-12-22T19:10:06.747Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#amazon-bedrock"
+      },
+      "title": "global.moonshotai.kimi-k3 is deprecated",
+      "updated_at": "2026-12-22T19:10:06.747Z"
+    },
     "global.nvidia.nemotron-nano-12b-v2": {
       "announced_on": "2026-09-30",
       "model": "global.nvidia.nemotron-nano-12b-v2",
@@ -5391,6 +5402,17 @@
       "title": "global.zai.glm-4.7-flash stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
     },
+    "global.zai.glm-5.3": {
+      "model": "global.zai.glm-5.3",
+      "outcome": "fails",
+      "published_at": "2026-12-22T19:10:06.747Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#amazon-bedrock"
+      },
+      "title": "global.zai.glm-5.3 is deprecated",
+      "updated_at": "2026-12-22T19:10:06.747Z"
+    },
     "google.gemma-3-12b-it": {
       "announced_on": "2026-09-30",
       "model": "google.gemma-3-12b-it",
@@ -5432,6 +5454,17 @@
       },
       "title": "google.gemma-3-4b-it stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
+    },
+    "in.moonshotai.kimi-k3": {
+      "model": "in.moonshotai.kimi-k3",
+      "outcome": "fails",
+      "published_at": "2026-12-22T19:10:06.747Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#amazon-bedrock"
+      },
+      "title": "in.moonshotai.kimi-k3 is deprecated",
+      "updated_at": "2026-12-22T19:10:06.747Z"
     },
     "jp.ai21.jamba-1-5-large-v1-0": {
       "announced_on": "2026-05-26",
@@ -8781,6 +8814,17 @@
       "title": "us.moonshotai.kimi-k2-thinking stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
     },
+    "us.moonshotai.kimi-k3": {
+      "model": "us.moonshotai.kimi-k3",
+      "outcome": "fails",
+      "published_at": "2026-12-22T19:10:06.747Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#amazon-bedrock"
+      },
+      "title": "us.moonshotai.kimi-k3 is deprecated",
+      "updated_at": "2026-12-22T19:10:06.747Z"
+    },
     "us.nvidia.nemotron-nano-12b-v2": {
       "announced_on": "2026-09-30",
       "model": "us.nvidia.nemotron-nano-12b-v2",
@@ -9186,6 +9230,17 @@
       },
       "title": "us.zai.glm-4.7-flash stops working",
       "updated_at": "2026-11-04T04:15:31.652Z"
+    },
+    "us.zai.glm-5.3": {
+      "model": "us.zai.glm-5.3",
+      "outcome": "fails",
+      "published_at": "2026-12-22T19:10:06.747Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#amazon-bedrock"
+      },
+      "title": "us.zai.glm-5.3 is deprecated",
+      "updated_at": "2026-12-22T19:10:06.747Z"
     },
     "writer.palmyra-x4-v1-0": {
       "announced_on": "2026-09-09",

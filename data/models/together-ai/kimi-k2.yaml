@@ -1,13 +1,14 @@
 model: kimi-k2
 title: kimi-k2 is redirected to a newer model
 outcome: redirected
-shutdown_on: 2026-12-18
+shutdown_on: 2027-01-04
 replacement: Move to Kimi-K2-0905, recommended by Together AI.
 summary: >-
-  On December 18, 2026, Together AI retired model kimi-k2. Calls targeting model kimi-k2 are now
-  redirected to a newer model rather than failing. The provider answers these requests using
-  Kimi-K2-0905, which features the same architecture with improved post-training.
-migration_guide: Update your requests to use Kimi-K2-0905 as recommended by Together AI.
+  Starting January 4, 2027, calls to model kimi-k2 will be automatically redirected to Kimi-K2-0905.
+  Existing requests using model kimi-k2 will continue to be answered rather than fail, but the
+  provider will serve them from the newer model. This change features the same architecture with
+  improved post-training.
+migration_guide: Update your requests to move to Kimi-K2-0905, as recommended by Together AI.
 text_by: writer
 quote: >-
   Original model: Kimi-K2; Redirects to: Kimi-K2-0905; Notes: Same architecture, improved
@@ -16,4 +17,4 @@ source:
   kind: model_deprecations
   url: https://docs.together.ai/docs/deprecations
 published_at: 2026-10-19T18:49:51.342Z
-updated_at: 2026-12-18T00:10:33.804Z
+updated_at: 2026-12-22T19:09:44.640Z
