@@ -1,12 +1,12 @@
 model: alibaba/happyhorse-1.0-r2v
 title: alibaba/happyhorse-1.0-r2v stops working
 outcome: fails
-shutdown_on: 2026-12-18
+shutdown_on: 2027-01-04
 quote: >-
-  Removal date: 2026-12-18; Model: alibaba/happyhorse-1.0-r2v; Supported by on-demand dedicated
+  Removal date: 2027-01-04; Model: alibaba/happyhorse-1.0-r2v; Supported by on-demand dedicated
   endpoints: No
 source:
   kind: model_deprecations
   url: https://docs.together.ai/docs/deprecations
 published_at: 2026-12-15T12:03:20.165Z
-updated_at: 2026-12-15T12:03:20.165Z
+updated_at: 2026-12-22T18:12:11.077Z
