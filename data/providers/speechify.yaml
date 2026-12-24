@@ -1,0 +1,7 @@
+name: Speechify
+host: api.speechify.ai
+site: https://speechify.ai
+category: inference
+sources:
+  - kind: changelog
+    url: https://docs.speechify.ai/build/changelog

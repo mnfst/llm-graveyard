@@ -5,23 +5,25 @@
       "model": "deepseek-ai/deepseek-v3.1",
       "outcome": "fails",
       "published_at": "2026-12-15T08:05:09.046Z",
+      "shutdown_on": "2026-12-23",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#wandb"
       },
-      "title": "deepseek-ai/deepseek-v3.1 is deprecated",
-      "updated_at": "2026-12-15T08:05:09.046Z"
+      "title": "deepseek-ai/deepseek-v3.1 stops working",
+      "updated_at": "2026-12-23T15:14:24.063Z"
     },
     "nvidia/nvidia-nemotron-3-ultra-550b-a55b": {
       "model": "nvidia/nvidia-nemotron-3-ultra-550b-a55b",
       "outcome": "fails",
       "published_at": "2026-12-15T08:05:09.046Z",
+      "shutdown_on": "2026-12-23",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#wandb"
       },
-      "title": "nvidia/nvidia-nemotron-3-ultra-550b-a55b is deprecated",
-      "updated_at": "2026-12-15T08:05:09.046Z"
+      "title": "nvidia/nvidia-nemotron-3-ultra-550b-a55b stops working",
+      "updated_at": "2026-12-23T15:14:24.063Z"
     }
   },
   "provider": {

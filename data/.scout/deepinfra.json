@@ -3102,7 +3102,7 @@
       "updated_at": "2026-12-18T18:10:39.874Z"
     },
     "thinkingmachines/inkling-small": {
-      "migration_guide": "Move to thinkingmachines/Inkling-2-Small, which is recommended by DeepInfra.",
+      "migration_guide": "Update your calls to use thinkingmachines/Inkling-2-Small, which is the replacement recommended by DeepInfra.",
       "model": "thinkingmachines/inkling-small",
       "outcome": "fails",
       "published_at": "2026-12-18T14:12:30.057Z",
@@ -3112,10 +3112,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire model thinkingmachines/inkling-small on December 24, 2026. Calls to this model will fail after that date. The change affects any integration sending requests to thinkingmachines/inkling-small.",
+      "summary": "DeepInfra retired model thinkingmachines/inkling-small on December 24, 2026. All API requests sent to api.deepinfra.com that specify model thinkingmachines/inkling-small fail since that day. The provider does not redirect these calls to an alternate model, so any application still invoking this identifier receives an immediate failure.",
       "text_by": "writer",
       "title": "thinkingmachines/inkling-small stops working",
-      "updated_at": "2026-12-18T15:10:25.060Z"
+      "updated_at": "2026-12-24T00:09:47.517Z"
     },
     "wan-ai/wan2.1-t2v-1.3b": {
       "migration_guide": "Move to Wan-AI/Wan2.2-T2V-A14B, which is recommended by DeepInfra.",

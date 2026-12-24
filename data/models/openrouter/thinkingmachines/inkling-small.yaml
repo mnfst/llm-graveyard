@@ -4,14 +4,14 @@ outcome: fails
 shutdown_on: 2026-12-24
 replacement: "OpenRouter stops serving it: move to another model it lists."
 summary: >-
-  On December 24, 2026, OpenRouter will retire the model thinkingmachines/inkling-small. Any API
-  calls using model thinkingmachines/inkling-small will fail after that day because the platform
-  stops serving it. Applications targeting this model will no longer receive responses once the
-  retirement takes effect.
-migration_guide: OpenRouter stops serving this model, so you must move your requests to another model it lists.
+  On December 24, 2026, OpenRouter shut down thinkingmachines/inkling-small. Calls using model
+  thinkingmachines/inkling-small fail since that date, as the provider has stopped serving the
+  model. Applications sending requests to this model identifier must update their configuration to
+  prevent further call failures.
+migration_guide: OpenRouter stops serving this model. Update your requests by moving to another model it lists.
 text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-12-17T17:26:40.110Z
-updated_at: 2026-12-17T19:25:28.723Z
+updated_at: 2026-12-24T00:09:45.162Z
