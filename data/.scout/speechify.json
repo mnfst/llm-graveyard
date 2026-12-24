@@ -1,0 +1,35 @@
+{
+  "logo": "1c2a3912804785ba99cf417d622056f7186cc0735439ce7c02fb8747dbd9c969",
+  "models": {
+    "simba-base": {
+      "announced_on": "2024-06-20",
+      "migration_guide": "Update integrations to use the new specialized model IDs simba-english or simba-multilingual instead of model simba-base.",
+      "model": "simba-base",
+      "outcome": "fails",
+      "published_at": "2026-12-24T07:10:20.705Z",
+      "quote": "The single simba-base model ID has been deprecated in favor of the two specialized IDs: simba-english and simba-multilingual.",
+      "replacement": "It is advised to use these new model IDs for integrations.",
+      "shortfall": [],
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.speechify.ai/build/changelog"
+      },
+      "summary": "Speechify has deprecated model simba-base without providing a specific shutdown date. Any API requests configured with model simba-base will fail. This change affects all client integrations that continue to send the single base model identifier instead of the updated alternatives.",
+      "text_by": "writer",
+      "title": "simba-base model is deprecated",
+      "updated_at": "2026-12-24T08:09:47.872Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.speechify.ai",
+    "name": "Speechify",
+    "site": "https://speechify.ai",
+    "sources": [
+      {
+        "kind": "changelog",
+        "url": "https://docs.speechify.ai/build/changelog"
+      }
+    ]
+  }
+}

@@ -1524,6 +1524,10 @@
     "to": "/models/amazon-bedrock/global.moonshotai.kimi-k2-thinking/"
   },
   {
+    "from": "/models/amazon-bedrock-2/global.moonshotai.kimi-k3/",
+    "to": "/models/amazon-bedrock/global.moonshotai.kimi-k3/"
+  },
+  {
     "from": "/models/amazon-bedrock-2/global.nvidia.nemotron-nano-12b-v2/",
     "to": "/models/amazon-bedrock/global.nvidia.nemotron-nano-12b-v2/"
   },
@@ -1640,6 +1644,10 @@
     "to": "/models/amazon-bedrock/global.zai.glm-4.7/"
   },
   {
+    "from": "/models/amazon-bedrock-2/global.zai.glm-5.3/",
+    "to": "/models/amazon-bedrock/global.zai.glm-5.3/"
+  },
+  {
     "from": "/models/amazon-bedrock-2/google.gemma-3-12b-it/",
     "to": "/models/amazon-bedrock/google.gemma-3-12b-it/"
   },
@@ -1650,6 +1658,10 @@
   {
     "from": "/models/amazon-bedrock-2/google.gemma-3-4b-it/",
     "to": "/models/amazon-bedrock/google.gemma-3-4b-it/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/in.moonshotai.kimi-k3/",
+    "to": "/models/amazon-bedrock/in.moonshotai.kimi-k3/"
   },
   {
     "from": "/models/amazon-bedrock-2/jp.ai21.jamba-1-5-large-v1-0/",
@@ -2612,6 +2624,10 @@
     "to": "/models/amazon-bedrock/us.moonshotai.kimi-k2-thinking/"
   },
   {
+    "from": "/models/amazon-bedrock-2/us.moonshotai.kimi-k3/",
+    "to": "/models/amazon-bedrock/us.moonshotai.kimi-k3/"
+  },
+  {
     "from": "/models/amazon-bedrock-2/us.nvidia.nemotron-nano-12b-v2/",
     "to": "/models/amazon-bedrock/us.nvidia.nemotron-nano-12b-v2/"
   },
@@ -2726,6 +2742,10 @@
   {
     "from": "/models/amazon-bedrock-2/us.zai.glm-4.7/",
     "to": "/models/amazon-bedrock/us.zai.glm-4.7/"
+  },
+  {
+    "from": "/models/amazon-bedrock-2/us.zai.glm-5.3/",
+    "to": "/models/amazon-bedrock/us.zai.glm-5.3/"
   },
   {
     "from": "/models/amazon-bedrock-2/writer.palmyra-x4-v1-0/",
