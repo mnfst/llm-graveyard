@@ -1,0 +1,8 @@
+model: thinkingmachines/inkling-small
+title: thinkingmachines/inkling-small is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#deepinfra
+published_at: 2026-12-24T22:10:11.732Z
+updated_at: 2026-12-24T22:10:11.732Z

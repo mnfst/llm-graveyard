@@ -1,20 +1,19 @@
 model: thinkingmachines/inkling
 title: thinkingmachines/inkling stops working
 outcome: fails
-shutdown_on: 2026-10-22
-replacement: >-
-  Move to thinkingmachines/inkling-2-small. thinkingmachines/inkling-small, named first, stops
-  working on 2026-12-24.
+shutdown_on: 2026-12-24
+replacement: Move to thinkingmachines/Inkling-2-Small, recommended by DeepInfra.
 summary: >-
-  On October 22, 2026, model thinkingmachines/inkling was retired on DeepInfra. All calls to model
-  thinkingmachines/inkling fail since that day because the model is no longer available. Developers
-  submitting requests to this model identifier need to switch to an available replacement.
+  On December 24, 2026, DeepInfra retired model thinkingmachines/inkling. All requests targeting
+  model thinkingmachines/inkling fail since that day. Applications calling api.deepinfra.com with
+  this identifier must switch to an alternative, as the model is no longer available to handle
+  traffic.
 migration_guide: >-
-  Move to thinkingmachines/inkling-2-small. The thinkingmachines/inkling-small model, named first,
-  stops working on December 24, 2026.
+  DeepInfra recommends moving to thinkingmachines/Inkling-2-Small. Update your requests to specify
+  thinkingmachines/Inkling-2-Small instead.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-19T18:49:40.115Z
-updated_at: 2026-12-18T18:10:39.874Z
+updated_at: 2026-12-24T21:09:47.736Z
