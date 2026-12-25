@@ -1,0 +1,21 @@
+model: tencent/HunyuanVideo-HD
+title: tencent/HunyuanVideo-HD model stops working
+outcome: fails
+announced_on: 2025-06-23
+shutdown_on: 2025-09-04
+replacement: Switch to other models as soon as possible to avoid any impact on your services.
+summary: >-
+  On September 4, 2025, SiliconFlow took the model tencent/HunyuanVideo-HD offline. Any API calls
+  specifying model tencent/HunyuanVideo-HD fail since that date. SiliconFlow originally announced
+  the retirement on June 23, 2025, warning that the model would be removed from the platform.
+migration_guide: Switch to other models as soon as possible to avoid any impact on your services.
+text_by: writer
+quote: |-
+  the platform will take the following models offline on September 4, 2025:
+
+  - tencent/HunyuanVideo-HD
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-12-25T07:11:50.712Z
+updated_at: 2026-12-25T08:09:47.441Z

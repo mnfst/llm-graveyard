@@ -1,0 +1,22 @@
+model: Wan-AI/Wan2.1-I2V-14B-720P
+title: Wan-AI/Wan2.1-I2V-14B-720P model stops working
+outcome: fails
+announced_on: 2025-06-23
+shutdown_on: 2025-09-04
+replacement: Switch to other models as soon as possible to avoid any impact on your services.
+summary: >-
+  SiliconFlow took model Wan-AI/Wan2.1-I2V-14B-720P offline on September 4, 2025, following an
+  announcement on June 23, 2025. Any API calls targeting model Wan-AI/Wan2.1-I2V-14B-720P fail since
+  that day. The platform has retired this model identifier and no longer processes incoming requests
+  for it.
+migration_guide: Switch to other models to avoid any impact on your services.
+text_by: writer
+quote: |-
+  the platform will take the following models offline on September 4, 2025:
+
+  - Wan-AI/Wan2.1-I2V-14B-720P
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-12-25T07:11:50.712Z
+updated_at: 2026-12-25T08:09:52.762Z

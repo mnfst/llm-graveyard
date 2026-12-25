@@ -716,6 +716,17 @@
       "title": "step-5-preview-free is deprecated",
       "updated_at": "2026-10-19T18:50:22.396Z"
     },
+    "subq-savant-1.4-free": {
+      "model": "subq-savant-1.4-free",
+      "outcome": "fails",
+      "published_at": "2026-12-24T22:10:17.931Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "subq-savant-1.4-free is deprecated",
+      "updated_at": "2026-12-24T22:10:17.931Z"
+    },
     "tidepool-alpha-free": {
       "model": "tidepool-alpha-free",
       "outcome": "fails",

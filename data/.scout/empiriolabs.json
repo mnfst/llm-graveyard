@@ -1,6 +1,17 @@
 {
   "logo": "eb3a9de5a7b1450e94cc7980a2fab971b8a949847c7df8ed3dcf9b787e54aceb",
   "models": {
+    "kimi-k2-7-code-highspeed": {
+      "model": "kimi-k2-7-code-highspeed",
+      "outcome": "fails",
+      "published_at": "2026-12-24T16:13:31.841Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#empiriolabs"
+      },
+      "title": "kimi-k2-7-code-highspeed is deprecated",
+      "updated_at": "2026-12-24T16:13:31.841Z"
+    },
     "qwen3-5-122b-a10b": {
       "model": "qwen3-5-122b-a10b",
       "outcome": "fails",

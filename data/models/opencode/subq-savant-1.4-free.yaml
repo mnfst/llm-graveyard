@@ -1,0 +1,8 @@
+model: subq-savant-1.4-free
+title: subq-savant-1.4-free is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-12-24T22:10:17.931Z
+updated_at: 2026-12-24T22:10:17.931Z

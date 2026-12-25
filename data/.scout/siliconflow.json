@@ -253,6 +253,24 @@
       "title": "Tencent/Hunyuan-A52B-Instruct model stops working",
       "updated_at": "2026-11-28T12:41:23.344Z"
     },
+    "tencent/hunyuanvideo-hd": {
+      "announced_on": "2025-06-23",
+      "migration_guide": "Switch to other models as soon as possible to avoid any impact on your services.",
+      "model": "tencent/HunyuanVideo-HD",
+      "outcome": "fails",
+      "published_at": "2026-12-25T07:11:50.712Z",
+      "quote": "the platform will take the following models offline on September 4, 2025:\n\n- tencent/HunyuanVideo-HD",
+      "replacement": "Switch to other models as soon as possible to avoid any impact on your services.",
+      "shutdown_on": "2025-09-04",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "On September 4, 2025, SiliconFlow took the model tencent/HunyuanVideo-HD offline. Any API calls specifying model tencent/HunyuanVideo-HD fail since that date. SiliconFlow originally announced the retirement on June 23, 2025, warning that the model would be removed from the platform.",
+      "text_by": "writer",
+      "title": "tencent/HunyuanVideo-HD model stops working",
+      "updated_at": "2026-12-25T08:09:47.441Z"
+    },
     "vendor-a/qwen/qwen2-72b-instruct": {
       "announced_on": "2024-12-05",
       "migration_guide": "Migrate your integrations to other models available on the platform.",
@@ -270,6 +288,78 @@
       "text_by": "writer",
       "title": "Vendor-A/Qwen/Qwen2-72B-Instruct stops working",
       "updated_at": "2026-11-30T14:23:37.659Z"
+    },
+    "wan-ai/wan2.1-i2v-14b-720p": {
+      "announced_on": "2025-06-23",
+      "migration_guide": "Switch to other models to avoid any impact on your services.",
+      "model": "Wan-AI/Wan2.1-I2V-14B-720P",
+      "outcome": "fails",
+      "published_at": "2026-12-25T07:11:50.712Z",
+      "quote": "the platform will take the following models offline on September 4, 2025:\n\n- Wan-AI/Wan2.1-I2V-14B-720P",
+      "replacement": "Switch to other models as soon as possible to avoid any impact on your services.",
+      "shutdown_on": "2025-09-04",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "SiliconFlow took model Wan-AI/Wan2.1-I2V-14B-720P offline on September 4, 2025, following an announcement on June 23, 2025. Any API calls targeting model Wan-AI/Wan2.1-I2V-14B-720P fail since that day. The platform has retired this model identifier and no longer processes incoming requests for it.",
+      "text_by": "writer",
+      "title": "Wan-AI/Wan2.1-I2V-14B-720P model stops working",
+      "updated_at": "2026-12-25T08:09:52.762Z"
+    },
+    "wan-ai/wan2.1-i2v-14b-720p-turbo": {
+      "announced_on": "2025-06-23",
+      "migration_guide": "Switch to other models to avoid any impact on your services.",
+      "model": "Wan-AI/Wan2.1-I2V-14B-720P-Turbo",
+      "outcome": "fails",
+      "published_at": "2026-12-25T07:11:50.712Z",
+      "quote": "the platform will take the following models offline on September 4, 2025:\n\n- Wan-AI/Wan2.1-I2V-14B-720P-Turbo",
+      "replacement": "Switch to other models as soon as possible to avoid any impact on your services.",
+      "shutdown_on": "2025-09-04",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "On September 4, 2025, SiliconFlow took the model Wan-AI/Wan2.1-I2V-14B-720P-Turbo offline. API calls directed to model Wan-AI/Wan2.1-I2V-14B-720P-Turbo fail since that date. The retirement was announced on June 23, 2025, when the platform scheduled the model to be taken offline.",
+      "text_by": "writer",
+      "title": "Wan-AI/Wan2.1-I2V-14B-720P-Turbo model stops working",
+      "updated_at": "2026-12-25T08:09:46.615Z"
+    },
+    "wan-ai/wan2.1-t2v-14b": {
+      "announced_on": "2025-06-23",
+      "migration_guide": "Switch to other models to avoid disruption to your services.",
+      "model": "Wan-AI/Wan2.1-T2V-14B",
+      "outcome": "fails",
+      "published_at": "2026-12-25T07:11:50.712Z",
+      "quote": "the platform will take the following models offline on September 4, 2025:\n\n- Wan-AI/Wan2.1-T2V-14B",
+      "replacement": "Switch to other models as soon as possible to avoid any impact on your services.",
+      "shutdown_on": "2025-09-04",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "On September 4, 2025, SiliconFlow took model Wan-AI/Wan2.1-T2V-14B offline following an announcement on June 23, 2025. Any API calls configured to use model Wan-AI/Wan2.1-T2V-14B fail since that day. Requests directed to this model are no longer processed by the platform.",
+      "text_by": "writer",
+      "title": "Wan-AI/Wan2.1-T2V-14B model stops working",
+      "updated_at": "2026-12-25T08:09:43.510Z"
+    },
+    "wan-ai/wan2.1-t2v-14b-turbo": {
+      "announced_on": "2025-06-23",
+      "migration_guide": "Switch your integrations to other models to avoid service disruptions.",
+      "model": "Wan-AI/Wan2.1-T2V-14B-Turbo",
+      "outcome": "fails",
+      "published_at": "2026-12-25T07:11:50.712Z",
+      "quote": "the platform will take the following models offline on September 4, 2025:\n\n- Wan-AI/Wan2.1-T2V-14B-Turbo",
+      "replacement": "Switch to other models as soon as possible to avoid any impact on your services.",
+      "shutdown_on": "2025-09-04",
+      "source": {
+        "kind": "changelog",
+        "url": "https://docs.siliconflow.cn/docs/release-notes/overview"
+      },
+      "summary": "On September 4, 2025, the Wan-AI/Wan2.1-T2V-14B-Turbo model was taken offline on SiliconFlow. Any API requests directed to model Wan-AI/Wan2.1-T2V-14B-Turbo fail since that date. The change immediately stops service for all workloads calling this specific model identifier.",
+      "text_by": "writer",
+      "title": "Wan-AI/Wan2.1-T2V-14B-Turbo model stops working",
+      "updated_at": "2026-12-25T08:09:53.396Z"
     }
   },
   "provider": {
