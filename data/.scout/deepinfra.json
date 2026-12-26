@@ -3121,12 +3121,13 @@
       "model": "thinkingmachines/inkling-small",
       "outcome": "fails",
       "published_at": "2026-12-24T22:10:11.732Z",
+      "shutdown_on": "2026-12-25",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#deepinfra"
       },
-      "title": "thinkingmachines/inkling-small is deprecated",
-      "updated_at": "2026-12-24T22:10:11.732Z"
+      "title": "thinkingmachines/inkling-small stops working",
+      "updated_at": "2026-12-25T23:10:00.855Z"
     },
     "wan-ai/wan2.1-t2v-1.3b": {
       "migration_guide": "Move to Wan-AI/Wan2.2-T2V-A14B, which is recommended by DeepInfra.",
