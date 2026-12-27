@@ -48,10 +48,10 @@
         "kind": "changelog",
         "url": "https://fal.ai/docs/changelog"
       },
-      "summary": "Fal is deprecating the Decart model. Starting December 27, 2026, calls to model Decart will fail. Developers relying on this model must update their integrations before this shutdown takes effect.",
+      "summary": "Fal shut down model Decart on December 27, 2026. All requests directed to model Decart fail since that day, as the provider has stopped service for it. Any existing applications that rely on this model no longer receive successful responses.",
       "text_by": "writer",
       "title": "Decart is deprecated",
-      "updated_at": "2026-12-01T23:25:38.492Z"
+      "updated_at": "2026-12-27T00:19:36.531Z"
     },
     "decart/lucy-2-5/realtime": {
       "announced_on": "2026-11-27",
@@ -66,14 +66,14 @@
         "kind": "changelog",
         "url": "https://fal.ai/docs/changelog"
       },
-      "summary": "The model decart/lucy-2-5/realtime will be retired on December 27, 2026. Starting on that date, requests sent to this model will fail. The change affects calls made to model decart/lucy-2-5/realtime on fal.run.",
+      "summary": "On December 27, 2026, Fal shut down model decart/lucy-2-5/realtime. Calls targeting model decart/lucy-2-5/realtime fail since this date, as the model stopped operating at 00:00 PT (08:00 UTC). Applications sending requests to this model on fal.run receive failures instead of responses.",
       "text_by": "writer",
       "title": "decart/lucy-2-5/realtime stops working",
-      "updated_at": "2026-12-09T05:30:47.908Z"
+      "updated_at": "2026-12-27T00:19:34.339Z"
     },
     "decart/lucy-2-6/realtime": {
       "announced_on": "2026-11-27",
-      "migration_guide": "Move to Eden Live 5B Video as the replacement.",
+      "migration_guide": "Move to Eden Live 5B Video.",
       "model": "decart/lucy-2-6/realtime",
       "outcome": "fails",
       "published_at": "2026-12-09T04:38:13.580Z",
@@ -84,10 +84,10 @@
         "kind": "changelog",
         "url": "https://fal.ai/docs/changelog"
       },
-      "summary": "On December 27, 2026, model decart/lucy-2-6/realtime will be retired and stop working. Any requests sent to this model on or after that date will fail.",
+      "summary": "Fal retired model decart/lucy-2-6/realtime on December 27, 2026. Any API requests sent to model decart/lucy-2-6/realtime fail since that day. The change was announced on November 27, 2026, and processing for the model stopped at 00:00 PT (08:00 UTC).",
       "text_by": "writer",
       "title": "decart/lucy-2-6/realtime stops working",
-      "updated_at": "2026-12-09T05:30:47.851Z"
+      "updated_at": "2026-12-27T01:19:32.401Z"
     },
     "decart/lucy-edit/dev": {
       "announced_on": "2026-11-27",
@@ -147,7 +147,7 @@
     },
     "decart/lucy2-vton/realtime": {
       "announced_on": "2026-11-27",
-      "migration_guide": "Move to Eden Live 5B Video as the replacement.",
+      "migration_guide": "Move to Eden Live 5B Video.",
       "model": "decart/lucy2-vton/realtime",
       "outcome": "fails",
       "published_at": "2026-12-09T04:38:13.580Z",
@@ -158,10 +158,10 @@
         "kind": "changelog",
         "url": "https://fal.ai/docs/changelog"
       },
-      "summary": "On December 27, 2026, the model decart/lucy2-vton/realtime will be retired. Calls targeting this model will fail after that date. The change affects all requests sent to model decart/lucy2-vton/realtime on fal.run.",
+      "summary": "On December 27, 2026, model decart/lucy2-vton/realtime was retired. Requests targeting model decart/lucy2-vton/realtime fail since that day. This change affects all calls made to the endpoint on fal.run following its announcement on November 27, 2026.",
       "text_by": "writer",
       "title": "decart/lucy2-vton/realtime stops working",
-      "updated_at": "2026-12-09T05:30:42.526Z"
+      "updated_at": "2026-12-27T00:19:33.095Z"
     },
     "fal-ai/decart/lucy-5b/image-to-video": {
       "announced_on": "2026-11-27",
