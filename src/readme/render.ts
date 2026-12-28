@@ -18,7 +18,7 @@ import { dataSections } from "./data.js";
 export const SHOWN_LINES = 30;
 
 const HEAD = [
-  "| Shutdown | Provider | Model | After that | Use instead |",
+  "| Shutdown | Provider | Model | Event | Use instead |",
   "| :-- | :-- | :-- | :-- | :-- |",
 ];
 
@@ -39,7 +39,7 @@ function soonSection(board: Board): string {
     ...board.soonElsewhere.map((row) => ({ row, rank: 1 })),
   ].sort((a, b) => a.row.day.localeCompare(b.row.day) || a.rank - b.rank);
   const lines = rows.flatMap(({ row }) => linesOf(row, board.today));
-  const parts = [`## Next ${board.imminentDays} days`];
+  const parts = [`## Shutdowns in the next ${board.imminentDays} days`];
   if (!lines.length) return [...parts, "_No model stops. Enjoy it._"].join("\n\n");
   parts.push(table(lines.slice(0, SHOWN_LINES)));
   const more = lines.slice(SHOWN_LINES);
@@ -52,5 +52,5 @@ function soonSection(board: Board): string {
 
 /** The board's Markdown, without the markers around it. */
 export function renderBoard(board: Board): string {
-  return [dataSections(board), soonSection(board)].join("\n\n");
+  return [soonSection(board), dataSections(board)].join("\n\n");
 }

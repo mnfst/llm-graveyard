@@ -14,33 +14,9 @@
 <!-- board:start: written every day by `npm run readme`, edits here are lost -->
 <!-- prettier-ignore-start -->
 
-## Use the API
+## Shutdowns in the next 30 days
 
-Free, no key. Each model's file gives its shutdown date and the model to use instead.
-
-```bash
-curl https://manifest.build/models/openai.json        # one provider
-curl https://manifest.build/models/openai/tts-1.json  # one model
-curl https://manifest.build/models/catalog.json       # every model
-```
-
-```json
-{
-  "version": 1,
-  "generated_at": "2026-12-28T14:21:15.030Z",
-  "provider": "openai",
-  "model": "tts-1",
-  "outcome": "fails",
-  "announced_on": null,
-  "shutdown_on": "2027-01-06",
-  "replacement": "Move to gpt-realtime-2.1-mini, recommended by OpenAI.",
-  "url": "https://manifest.build/models/openai/tts-1/"
-}
-```
-
-## Next 30 days
-
-| Shutdown | Provider | Model | After that | Use instead |
+| Shutdown | Provider | Model | Event | Use instead |
 | :-- | :-- | :-- | :-- | :-- |
 | **Dec 28** | <img src="data/logos/openrouter.png" alt="" width="16" height="16"> [OpenRouter](https://manifest.build/models/openrouter/) | [`google/gemini-2.5-pro-preview`](https://manifest.build/models/openrouter/google/gemini-2.5-pro-preview/) | ❌ fails | another model it lists |
 | **Dec 28** | <img src="data/logos/openrouter.png" alt="" width="16" height="16"> [OpenRouter](https://manifest.build/models/openrouter/) | [`anthropic/claude-opus-4.1:batch`](https://manifest.build/models/openrouter/anthropic/claude-opus-4.1-batch/) | ❌ fails | another model it lists |
@@ -76,7 +52,7 @@ curl https://manifest.build/models/catalog.json       # every model
 <details>
 <summary><b>144 more models</b></summary>
 
-| Shutdown | Provider | Model | After that | Use instead |
+| Shutdown | Provider | Model | Event | Use instead |
 | :-- | :-- | :-- | :-- | :-- |
 | **Dec 31** | <img src="data/logos/openrouter.png" alt="" width="16" height="16"> [OpenRouter](https://manifest.build/models/openrouter/) | [`mistralai/codestral-2508:batch`](https://manifest.build/models/openrouter/mistralai/codestral-2508-batch/) | ❌ fails | another model it lists |
 | **Jan 4, 2027** | [Fal](https://manifest.build/models/fal/) | [`Vace`](https://manifest.build/models/fal/vace/) | ❌ fails | another |
@@ -224,6 +200,30 @@ curl https://manifest.build/models/catalog.json       # every model
 | **Jan 27, 2027** | <img src="data/logos/azure-ai-foundry.png" alt="" width="16" height="16"> [Azure AI Foundry](https://manifest.build/models/azure-ai-foundry/) | [`model-router`](https://manifest.build/models/azure-ai-foundry/model-router/) | ❌ fails | — |
 
 </details>
+
+## Use the API
+
+Free, no key. Each model's file gives its shutdown date and the model to use instead.
+
+```bash
+curl https://manifest.build/models/openai.json        # one provider
+curl https://manifest.build/models/openai/tts-1.json  # one model
+curl https://manifest.build/models/catalog.json       # every model
+```
+
+```json
+{
+  "version": 1,
+  "generated_at": "2026-12-28T14:21:15.030Z",
+  "provider": "openai",
+  "model": "tts-1",
+  "outcome": "fails",
+  "announced_on": null,
+  "shutdown_on": "2027-01-06",
+  "replacement": "Move to gpt-realtime-2.1-mini, recommended by OpenAI.",
+  "url": "https://manifest.build/models/openai/tts-1/"
+}
+```
 
 <!-- prettier-ignore-end -->
 <!-- board:end -->

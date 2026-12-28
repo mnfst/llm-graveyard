@@ -139,8 +139,8 @@ describe("renderBoard", () => {
   });
 
   it("writes one line per model, every provider in one table", () => {
-    expect(md).toContain("## Next 30 days");
-    expect(md).toContain("| Shutdown | Provider | Model | After that | Use instead |");
+    expect(md).toContain("## Shutdowns in the next 30 days");
+    expect(md).toContain("| Shutdown | Provider | Model | Event | Use instead |");
     const lines = md.split("\n").filter((l) => l.startsWith("| **Dec 11**"));
     expect(lines).toHaveLength(3);
     expect(lines.filter((l) => l.includes("[OpenAI]"))).toHaveLength(2);
@@ -181,8 +181,10 @@ describe("renderBoard", () => {
 describe("the API section", () => {
   const md = renderBoard(boardOf(catalog, TODAY));
 
-  it("leads the README, with the next model to stop as the example", () => {
-    expect(md.indexOf("## Use the API")).toBeLessThan(md.indexOf("## Next 30 days"));
+  it("follows the table, with the next model to stop as the example", () => {
+    expect(md.indexOf("## Shutdowns in the next 30 days")).toBeLessThan(
+      md.indexOf("## Use the API"),
+    );
     expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/openai\.json +# one provider/);
     expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/openai\/gpt-5\.json +# one model/);
     expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/catalog\.json +# every model/);
