@@ -1,96 +1,56 @@
-// The board as Markdown, for the README: a countdown a person reads in ten
-// seconds. Every row links to the model's page, where the whole story is.
-import { type Board, type BoardRow, type ProviderLine, RETIRED_DAYS } from "./board.js";
+// The board as Markdown, for the README: one table of the models that stop in
+// the coming days, one line per model, every provider together. Every line
+// links to the model's page, where the whole story is.
+import type { Board, BoardRow } from "./board.js";
 import {
   OUTCOME,
-  at,
   cell,
-  count,
   insteadCell,
-  modelsCell,
+  mainIds,
+  modelCell,
   plural,
-  shortDate,
+  providerCell,
   whenCell,
 } from "./cells.js";
 import { dataSections } from "./data.js";
 
-const MONTH = new Intl.DateTimeFormat("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+/** Lines the table shows before it folds the rest away. */
+export const SHOWN_LINES = 30;
 
-const modelsIn = (rows: BoardRow[]) => rows.reduce((n, r) => n + r.models.length, 0);
+const HEAD = [
+  "| Shutdown | Provider | Model | After that | Use instead |",
+  "| :-- | :-- | :-- | :-- | :-- |",
+];
 
-function table(rows: BoardRow[], today: string, whenTitle = "When", afterTitle = "After that") {
-  const line = (r: BoardRow) =>
-    `| ${whenCell(r, today)} | [${cell(r.providerName)}](${r.providerUrl}) | ${modelsCell(r)} | ${OUTCOME[r.outcome]} | ${cell(insteadCell(r.instead))} |`;
-  return [
-    `| ${whenTitle} | Provider | Model | ${afterTitle} | Use instead |`,
-    "| :-- | :-- | :-- | :-- | :-- |",
-    ...rows.map(line),
-  ].join("\n");
+/** A row's lines: one per model, regional copies counted under their own id. */
+function linesOf(row: BoardRow, today: string): string[] {
+  const rest = `${OUTCOME[row.outcome]} | ${cell(insteadCell(row.instead))} |`;
+  return mainIds(row).main.map(
+    (m) => `| ${whenCell(row, today)} | ${providerCell(row)} | ${modelCell(row, m)} | ${rest}`,
+  );
 }
+
+const table = (lines: string[]) => [...HEAD, ...lines].join("\n");
 
 function soonSection(board: Board): string {
-  const parts = [
-    `## ⏳ Buried in the next ${board.imminentDays} days`,
-    board.soon.length
-      ? table(board.soon, board.today)
-      : "_Nothing from the main providers. Enjoy it._",
-  ];
-  if (board.soonElsewhere.length) {
-    const n = modelsIn(board.soonElsewhere);
-    const summary = `<b>On gateways and inference platforms: ${plural(n, "more model")}</b>`;
-    parts.push(
-      `<details>\n<summary>${summary}</summary>\n\n${table(board.soonElsewhere, board.today)}\n\n</details>`,
-    );
+  // By day; on one day the featured providers lead, so the labs are read first.
+  const rows = [
+    ...board.soon.map((row) => ({ row, rank: 0 })),
+    ...board.soonElsewhere.map((row) => ({ row, rank: 1 })),
+  ].sort((a, b) => a.row.day.localeCompare(b.row.day) || a.rank - b.rank);
+  const lines = rows.flatMap(({ row }) => linesOf(row, board.today));
+  const parts = [`## Next ${board.imminentDays} days`];
+  if (!lines.length) return [...parts, "_No model stops. Enjoy it._"].join("\n\n");
+  parts.push(table(lines.slice(0, SHOWN_LINES)));
+  const more = lines.slice(SHOWN_LINES);
+  if (more.length) {
+    const summary = `<b>${plural(more.length, "more model")}</b>`;
+    parts.push(`<details>\n<summary>${summary}</summary>\n\n${table(more)}\n\n</details>`);
   }
-  return parts.filter(Boolean).join("\n\n");
-}
-
-function laterSection(board: Board): string {
-  if (!board.later.length) return "";
-  const months = new Map<string, BoardRow[]>();
-  for (const row of board.later) {
-    const month = row.day.slice(0, 7);
-    months.set(month, [...(months.get(month) ?? []), row]);
-  }
-  const folds = [...months].map(([month, rows], i) => {
-    const title = `<b>${MONTH.format(at(`${month}-01`))}: ${plural(modelsIn(rows), "model")}</b>`;
-    const open = i === 0 ? " open" : "";
-    return `<details${open}>\n<summary>${title}</summary>\n\n${table(rows, board.today)}\n\n</details>`;
-  });
-  return ["## 🗓️ Buried later, month by month", ...folds].join("\n\n");
-}
-
-function retiredSection(board: Board): string {
-  if (!board.retired.length) return "";
-  return [
-    `## 🪦 Buried in the last ${RETIRED_DAYS} days`,
-    table(board.retired, board.today, "Retired", "Now"),
-  ].join("\n\n");
-}
-
-function providersSection(board: Board): string {
-  const row = (p: ProviderLine) => {
-    const next = p.next ? shortDate(p.next, board.today) : "—";
-    return `| [${cell(p.name)}](${p.url}) | ${p.soon || "—"} | ${count(p.scheduled)} | ${next} | ${cell(p.policy ?? "—")} |`;
-  };
-  const head = [
-    `| Provider | Next ${board.imminentDays} days | Scheduled | Next shutdown | How much notice they give |`,
-    "| :-- | --: | --: | :-- | :-- |",
-  ];
-  return ["## 🏢 Shutdowns by provider", [...head, ...board.providers.map(row)].join("\n")].join(
-    "\n\n",
-  );
+  return parts.join("\n\n");
 }
 
 /** The board's Markdown, without the markers around it. */
 export function renderBoard(board: Board): string {
-  return [
-    soonSection(board),
-    dataSections(board),
-    laterSection(board),
-    retiredSection(board),
-    providersSection(board),
-  ]
-    .filter(Boolean)
-    .join("\n\n");
+  return [soonSection(board), dataSections(board)].join("\n\n");
 }

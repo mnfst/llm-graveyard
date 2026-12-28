@@ -2,9 +2,6 @@
 // a replacement. Short, linked, and the same everywhere.
 import type { BoardRow } from "./board.js";
 
-/** Model ids a row shows before "+N more". */
-const SHOWN_IDS = 3;
-
 /** Amazon Bedrock's cross-region inference profiles: `us.` + the model's own id. */
 const REGION_PREFIX = /^(?:us|eu|apac|ap|au|ca|jp|global|us-gov)\.(.+)$/;
 
@@ -57,13 +54,19 @@ export function mainIds(row: BoardRow): { main: BoardRow["models"]; regional: nu
   return { main, regional: row.models.length - main.length };
 }
 
-export function modelsCell(row: BoardRow): string {
-  const { main, regional } = mainIds(row);
-  const shown = main.slice(0, SHOWN_IDS).map((m) => `[${code(m.id)}](${m.url})`);
-  const more = main.length - SHOWN_IDS;
-  if (more > 0) shown.push(`[+${count(more)} more](${row.providerUrl})`);
-  if (regional) shown.push(`+${count(regional)} regional`);
-  return shown.join(", ");
+/** One model of a row, with the regional copies of its id counted under it. */
+export function modelCell(row: BoardRow, model: BoardRow["models"][number]): string {
+  const copies = row.models.filter((m) => REGION_PREFIX.exec(m.id)?.[1] === model.id).length;
+  const link = `[${code(model.id)}](${model.url})`;
+  return copies ? `${link}, +${count(copies)} regional` : link;
+}
+
+/** The provider's name, linked, after its logo when it has one. */
+export function providerCell(row: BoardRow): string {
+  const logo = row.providerLogo
+    ? `<img src="${row.providerLogo}" alt="" width="16" height="16"> `
+    : "";
+  return `${logo}[${cell(row.providerName)}](${row.providerUrl})`;
 }
 
 export function insteadCell(instead: string | null): string {

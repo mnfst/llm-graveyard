@@ -23,6 +23,8 @@ export interface BoardRow {
   provider: string;
   providerName: string;
   providerUrl: string;
+  /** The provider's logo file from the root, or null without one. */
+  providerLogo: string | null;
   day: string;
   /** Days from today: 0 today, negative once past. */
   days: number;
@@ -85,6 +87,7 @@ function rowsOf(models: Dated[], catalog: Catalog, site: string): BoardRow[] {
         provider: m.provider,
         providerName: catalog.providers.get(m.provider)?.entry.name ?? m.provider,
         providerUrl: `${site}/models/${m.provider}/`,
+        providerLogo: catalog.providers.get(m.provider)?.logo ?? null,
         day: m.day,
         days: m.days,
         outcome: m.entry.outcome,

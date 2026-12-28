@@ -4,9 +4,8 @@ import { describe, expect, it } from "vitest";
 import { calendarOf } from "../src/build/calendar.js";
 import type { Catalog, LoadedModel } from "../src/data/load.js";
 import { boardOf, daysBetween } from "../src/readme/board.js";
-import { modelsCell } from "../src/readme/cells.js";
 import { END, START, spliceBoard } from "../src/readme/generate.js";
-import { renderBoard } from "../src/readme/render.js";
+import { SHOWN_LINES, renderBoard } from "../src/readme/render.js";
 import { shortReplacement } from "../src/readme/replacement.js";
 import type { ModelEntry, ProviderEntry } from "../src/schema/model.js";
 
@@ -134,49 +133,64 @@ describe("boardOf", () => {
 describe("renderBoard", () => {
   const md = renderBoard(boardOf(catalog, TODAY));
 
-  it("says what goes next, and when", () => {
+  it("says what stops next, and when", () => {
     expect(md).toContain(
       "| 🟠 **Dec 11** · in 9 days | [OpenAI](https://manifest.build/models/openai/)",
     );
     expect(md).toContain("| ❌ fails | `next-1` |");
   });
 
-  it("writes every section", () => {
-    for (const heading of ["## ⏳", "## 🗓️", "## 🪦", "## 🏢"]) expect(md).toContain(heading);
-    expect(md).toContain("<b>January 2027: 1 model</b>");
-    expect(md).not.toContain("<sub>");
-    expect(md).toContain("| 🔀 redirected |");
+  it("writes one line per model, every provider in one table", () => {
+    expect(md).toContain("## Next 30 days");
+    expect(md).toContain("| Shutdown | Provider | Model | After that | Use instead |");
+    const lines = md.split("\n").filter((l) => l.startsWith("| 🟠"));
+    expect(lines).toHaveLength(3);
+    expect(lines.filter((l) => l.includes("[OpenAI]"))).toHaveLength(2);
+    expect(lines.filter((l) => l.includes("[Router]"))).toHaveLength(1);
+    expect(md).not.toContain("more</a>");
   });
 
-  it("folds regional copies of an id under it", () => {
+  it("leaves out what stops later and what already stopped", () => {
+    expect(md).not.toContain("gpt-4o");
+    expect(md).not.toContain("dall-e-2");
+    expect(md).not.toContain("calendar");
+  });
+
+  it("folds the lines after the first ones", () => {
+    const many = Array.from({ length: SHOWN_LINES + 5 }, (_, i) =>
+      model("openai", `m-${i}`, { replacement: `Move to n-${i}, recommended by Them.` }),
+    );
+    const text = renderBoard(boardOf(catalogOf(many), TODAY));
+    const [shown = "", folded = ""] = text.split("<details>");
+    expect(shown.split("\n").filter((l) => l.startsWith("| 🟠"))).toHaveLength(SHOWN_LINES);
+    expect(folded).toContain("<b>5 more models</b>");
+    expect(folded.split("\n").filter((l) => l.startsWith("| 🟠"))).toHaveLength(5);
+  });
+
+  it("counts regional copies of an id under it", () => {
     const ids = [
       "anthropic.claude-x-v1:0",
       "us.anthropic.claude-x-v1:0",
       "eu.anthropic.claude-x-v1:0",
     ];
-    const row = boardOf(catalogOf(ids.map((id) => model("openai", id))), TODAY).soon[0];
-    const text = row ? modelsCell(row) : "";
+    const text = renderBoard(boardOf(catalogOf(ids.map((id) => model("openai", id))), TODAY));
     expect(text).toContain("`anthropic.claude-x-v1:0`");
     expect(text).not.toContain("`us.anthropic");
     expect(text).toContain("+2 regional");
   });
 });
 
-describe("the data sections", () => {
+describe("the API section", () => {
   const md = renderBoard(boardOf(catalog, TODAY));
 
-  it("follow the first table, with the next model to go as the example", () => {
-    const soon = md.indexOf("## ⏳");
-    const data = md.indexOf("## 🔌 Use the data");
-    expect(soon).toBeLessThan(data);
-    expect(data).toBeLessThan(md.indexOf("## 🗓️"));
+  it("follows the table, with the next model to stop as the example", () => {
+    expect(md.indexOf("## Next 30 days")).toBeLessThan(md.indexOf("## Use the API"));
     expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/openai\.json +# one provider/);
     expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/openai\/gpt-5\.json +# one model/);
     expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/catalog\.json +# every model/);
     expect(md).toContain('"version": 1');
     expect(md).toContain('"model": "gpt-5"');
     expect(md).toContain('"shutdown_on": "2026-12-11"');
-    expect(md).toContain("## 📅 Add the shutdowns to your calendar");
   });
 });
 
