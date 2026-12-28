@@ -1,0 +1,21 @@
+model: Qwen/Qwen3-235B-A22B
+title: Qwen/Qwen3-235B-A22B model is deprecated
+outcome: fails
+announced_on: 2025-12-17
+shutdown_on: 2025-12-31
+replacement: Please switch to alternative models as soon as possible.
+summary: >-
+  SiliconFlow discontinued model Qwen/Qwen3-235B-A22B on December 31, 2025. This retirement affects
+  all requests specifying model Qwen/Qwen3-235B-A22B. Any calls directed to this model fail since
+  that date. The platform previously announced the shutdown on December 17, 2025.
+migration_guide: Switch to alternative models as soon as possible to resolve failed requests.
+text_by: writer
+quote: |-
+  the platform will discontinue the following models on 2025-12-31:
+
+  - Qwen/Qwen3-235B-A22B
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-12-28T09:22:23.028Z
+updated_at: 2026-12-28T10:19:38.375Z

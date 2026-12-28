@@ -1,0 +1,22 @@
+model: deepseek-ai/DeepSeek-V3.1
+title: deepseek-ai/DeepSeek-V3.1 model is deprecated
+outcome: fails
+announced_on: 2025-09-16
+shutdown_on: 2025-10-09
+replacement: Please switch to V3.1 Terminus as soon as possible.
+summary: >-
+  SiliconFlow discontinued the model deepseek-ai/DeepSeek-V3.1 on October 9, 2025. Following this
+  change, all requests targeting model deepseek-ai/DeepSeek-V3.1 fail. The provider announced the
+  discontinuation on September 16, 2025, confirming that the platform would stop serving the model
+  on the effective date.
+migration_guide: Switch to V3.1 Terminus as soon as possible.
+text_by: writer
+quote: |-
+  the platform will discontinue the following models on 2025-10-09:
+
+  - deepseek-ai/DeepSeek-V3.1
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-12-28T09:22:23.028Z
+updated_at: 2026-12-28T10:19:43.633Z

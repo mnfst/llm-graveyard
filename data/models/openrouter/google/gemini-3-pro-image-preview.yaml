@@ -4,13 +4,15 @@ outcome: fails
 shutdown_on: 2026-12-28
 replacement: "OpenRouter stops serving it: move to another model it lists."
 summary: >-
-  OpenRouter will retire model google/gemini-3-pro-image-preview on December 28, 2026. API calls
-  specifying model google/gemini-3-pro-image-preview will fail after this date. Any workflows or
-  applications sending requests to this model identifier must be updated before the shutdown.
-migration_guide: OpenRouter stops serving this model, so you must move to another model it lists.
+  On December 28, 2026, OpenRouter retired model google/gemini-3-pro-image-preview. All API requests
+  specifying model google/gemini-3-pro-image-preview fail since that day. Applications calling this
+  identifier can no longer receive responses from the service.
+migration_guide: >-
+  OpenRouter stops serving this model. Update your integration to move to another model that
+  OpenRouter lists.
 text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-12-15T15:56:15.984Z
-updated_at: 2026-12-15T17:55:15.746Z
+updated_at: 2026-12-28T00:19:31.179Z

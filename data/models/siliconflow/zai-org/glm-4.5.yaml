@@ -1,0 +1,21 @@
+model: zai-org/GLM-4.5
+title: zai-org/GLM-4.5 model is deprecated
+outcome: fails
+announced_on: 2025-12-17
+shutdown_on: 2025-12-31
+replacement: Please switch to alternative models as soon as possible.
+summary: >-
+  SiliconFlow discontinued the model zai-org/GLM-4.5 on December 31, 2025, following an announcement
+  on December 17, 2025. This change directly affects any API calls sent to api.siliconflow.cn that
+  specify model zai-org/GLM-4.5. Since that date, all requests attempting to call this model fail.
+migration_guide: Switch to alternative models as soon as possible to resume normal operation.
+text_by: writer
+quote: |-
+  the platform will discontinue the following models on 2025-12-31:
+
+  - zai-org/GLM-4.5
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-12-28T09:22:23.028Z
+updated_at: 2026-12-28T10:19:35.063Z

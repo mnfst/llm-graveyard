@@ -4,13 +4,16 @@ outcome: fails
 shutdown_on: 2026-12-28
 replacement: "OpenRouter stops serving it: move to another model it lists."
 summary: >-
-  On December 28, 2026, OpenRouter will retire model google/gemini-3.1-flash-lite-preview. All calls
-  targeting model google/gemini-3.1-flash-lite-preview will fail after this date. OpenRouter will
-  stop serving the model once the shutdown takes effect, causing any subsequent requests to fail.
-migration_guide: OpenRouter stops serving it, so move to another model it lists.
+  On December 28, 2026, model google/gemini-3.1-flash-lite-preview was retired from OpenRouter. This
+  breaking change affects all API requests targeting model google/gemini-3.1-flash-lite-preview.
+  Calls sent with this model identifier fail since that date because the provider has stopped
+  serving it.
+migration_guide: >-
+  OpenRouter has stopped serving this model, so update your configuration to move to another model
+  it lists.
 text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-12-15T15:56:15.984Z
-updated_at: 2026-12-15T16:55:53.412Z
+updated_at: 2026-12-28T03:19:34.515Z

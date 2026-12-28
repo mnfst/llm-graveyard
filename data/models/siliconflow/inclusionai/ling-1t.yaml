@@ -1,0 +1,22 @@
+model: inclusionAI/Ling-1T
+title: inclusionAI/Ling-1T model is deprecated
+outcome: fails
+announced_on: 2025-11-11
+shutdown_on: 2025-11-20
+replacement: Please switch to an alternative model as soon as possible.
+summary: >-
+  SiliconFlow discontinued the model inclusionAI/Ling-1T on November 20, 2025. The change was
+  announced on November 11, 2025, when the platform confirmed it would discontinue the model. Calls
+  specifying model inclusionAI/Ling-1T fail since that date. Any systems attempting to use model
+  inclusionAI/Ling-1T fail because the model has been retired.
+migration_guide: Switch to an alternative model as soon as possible.
+text_by: writer
+quote: |-
+  the platform will discontinue the following models on 2025-11-20 :
+
+  - inclusionAI/Ling-1T
+source:
+  kind: changelog
+  url: https://docs.siliconflow.cn/docs/release-notes/overview
+published_at: 2026-12-28T09:22:23.028Z
+updated_at: 2026-12-28T10:19:35.950Z
