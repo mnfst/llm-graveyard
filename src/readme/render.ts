@@ -44,7 +44,7 @@ function soonSection(board: Board): string {
   parts.push(table(lines.slice(0, SHOWN_LINES)));
   const more = lines.slice(SHOWN_LINES);
   if (more.length) {
-    const summary = `<b>${plural(more.length, "more model")}</b>`;
+    const summary = `<b>${plural(more.length, "more model shutdown")}</b>`;
     parts.push(`<details>\n<summary>${summary}</summary>\n\n${table(more)}\n\n</details>`);
   }
   return parts.join("\n\n");

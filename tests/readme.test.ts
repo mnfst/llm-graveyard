@@ -161,7 +161,7 @@ describe("renderBoard", () => {
     const text = renderBoard(boardOf(catalogOf(many), TODAY));
     const [shown = "", folded = ""] = text.split("<details>");
     expect(shown.split("\n").filter((l) => l.startsWith("| **Dec 11**"))).toHaveLength(SHOWN_LINES);
-    expect(folded).toContain("<b>5 more models</b>");
+    expect(folded).toContain("<b>5 more model shutdowns</b>");
     expect(folded.split("\n").filter((l) => l.startsWith("| **Dec 11**"))).toHaveLength(5);
   });
 

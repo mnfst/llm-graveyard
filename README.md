@@ -50,7 +50,7 @@
 | **Dec 31** | <img src="data/logos/openrouter.png" alt="" width="16" height="16"> [OpenRouter](https://manifest.build/models/openrouter/) | [`mistralai/codestral-2508`](https://manifest.build/models/openrouter/mistralai/codestral-2508/) | ❌ fails | another model it lists |
 
 <details>
-<summary><b>144 more models</b></summary>
+<summary><b>144 more model shutdowns</b></summary>
 
 | Shutdown | Provider | Model | Event | Use instead |
 | :-- | :-- | :-- | :-- | :-- |
