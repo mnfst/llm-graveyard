@@ -37,6 +37,8 @@ export interface BoardRow {
 export interface ProviderLine {
   name: string;
   url: string;
+  /** The provider's logo file from the root, or null without one. */
+  logo: string | null;
   soon: number;
   scheduled: number;
   next: string | null;
@@ -111,6 +113,7 @@ function providerLines(catalog: Catalog, upcoming: Dated[], site: string): Provi
     const line = lines.get(m.provider) ?? {
       name: p?.entry.name ?? m.provider,
       url: `${site}/models/${m.provider}/`,
+      logo: p?.logo ?? null,
       soon: 0,
       scheduled: 0,
       next: null,

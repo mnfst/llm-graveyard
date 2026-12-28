@@ -3,6 +3,9 @@
 import type { Board, BoardRow } from "./board.js";
 import { mainIds } from "./cells.js";
 
+export const CALENDAR_URL =
+  "https://raw.githubusercontent.com/mnfst/llm-graveyard/dist/shutdowns.ics";
+
 /** The example skips a row whose replacement sentence would not fit on a screen. */
 const SHORT_REPLACEMENT = 90;
 
@@ -44,5 +47,7 @@ export function dataSections(board: Board): string {
     "## Use the data",
     "Free, no key. Each model's file gives its shutdown date and the model to use instead.",
     ...(next ? examplesOf(next, board) : []),
+    "Every shutdown as a calendar event: subscribe to this address in your calendar app.",
+    ["```text", CALENDAR_URL, "```"].join("\n"),
   ].join("\n\n");
 }

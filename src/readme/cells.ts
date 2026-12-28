@@ -47,13 +47,14 @@ export function modelCell(row: BoardRow, model: BoardRow["models"][number]): str
   return copies ? `${link}, +${count(copies)} regional` : link;
 }
 
-/** The provider's name, linked, after its logo when it has one. */
-export function providerCell(row: BoardRow): string {
-  const logo = row.providerLogo
-    ? `<img src="${row.providerLogo}" alt="" width="16" height="16"> `
-    : "";
-  return `${logo}[${cell(row.providerName)}](${row.providerUrl})`;
+/** A provider's name, linked, after its logo when it has one. */
+export function providerLink(name: string, url: string, logo: string | null): string {
+  const img = logo ? `<img src="${logo}" alt="" width="16" height="16"> ` : "";
+  return `${img}[${cell(name)}](${url})`;
 }
+
+export const providerCell = (row: BoardRow) =>
+  providerLink(row.providerName, row.providerUrl, row.providerLogo);
 
 export function insteadCell(instead: string | null): string {
   if (!instead) return "—";

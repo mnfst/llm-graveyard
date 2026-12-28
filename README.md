@@ -201,6 +201,31 @@
 
 </details>
 
+## Shutdowns by provider
+
+| Provider | Next 30 days | All upcoming | Next shutdown | How much notice they give |
+| :-- | --: | --: | :-- | :-- |
+| [Together AI](https://manifest.build/models/together-ai/) | 67 | 67 | Jan 4, 2027 | — |
+| <img src="data/logos/openrouter.png" alt="" width="16" height="16"> [OpenRouter](https://manifest.build/models/openrouter/) | 28 | 39 | Dec 28 | — |
+| <img src="data/logos/openai.png" alt="" width="16" height="16"> [OpenAI](https://manifest.build/models/openai/) | 27 | 42 | Jan 6, 2027 | OpenAI gives at least 6 months' notice before it shuts down a generally available model. |
+| <img src="data/logos/azure-ai-foundry.png" alt="" width="16" height="16"> [Azure AI Foundry](https://manifest.build/models/azure-ai-foundry/) | 17 | 118 | Jan 5, 2027 | — |
+| <img src="data/logos/novita-ai.png" alt="" width="16" height="16"> [Novita AI](https://manifest.build/models/novita-ai/) | 16 | 16 | Dec 31 | — |
+| <img src="data/logos/amazon-bedrock.png" alt="" width="16" height="16"> [Amazon Bedrock](https://manifest.build/models/amazon-bedrock/) | 9 | 477 | Jan 8, 2027 | Amazon Bedrock gives 6 months' or 45 days' notice before a model reaches end of life. |
+| [Fal](https://manifest.build/models/fal/) | 4 | 8 | Jan 4, 2027 | — |
+| <img src="data/logos/anthropic.png" alt="" width="16" height="16"> [Anthropic](https://manifest.build/models/anthropic/) | 4 | 4 | Jan 22, 2027 | Anthropic gives at least 60 days' notice before retiring a publicly released model. |
+| <img src="data/logos/ovhcloud-ai-endpoints.png" alt="" width="16" height="16"> [OVHcloud AI Endpoints](https://manifest.build/models/ovhcloud-ai-endpoints/) | 2 | 10 | Jan 21, 2027 | — |
+| <img src="data/logos/deepinfra.png" alt="" width="16" height="16"> [DeepInfra](https://manifest.build/models/deepinfra/) | 2 | 6 | Dec 31 | — |
+| <img src="data/logos/assemblyai-api.png" alt="" width="16" height="16"> [AssemblyAI API](https://manifest.build/models/assemblyai-api/) | 2 | 2 | Jan 14, 2027 | — |
+| <img src="data/logos/retell-ai-api.png" alt="" width="16" height="16"> [Retell AI API](https://manifest.build/models/retell-ai-api/) | 2 | 2 | Dec 30 | — |
+| [Vertex AI](https://manifest.build/models/vertex-ai/) | 1 | 8 | Jan 22, 2027 | Google posts Vertex AI retirement dates at least 45 days ahead, never moving them earlier. |
+| <img src="data/logos/lovable-ai-gateway.png" alt="" width="16" height="16"> [Lovable AI Gateway](https://manifest.build/models/lovable-ai-gateway/) | 1 | 6 | Jan 6, 2027 | — |
+| <img src="data/logos/azure-openai.png" alt="" width="16" height="16"> [Azure OpenAI](https://manifest.build/models/azure-openai/) | — | 6 | Oct 1, 2027 | Azure sets a model's retirement date at launch and notifies at least 60 days before. |
+| <img src="data/logos/mistral.png" alt="" width="16" height="16"> [Mistral](https://manifest.build/models/mistral/) | — | 5 | Apr 30, 2027 | Mistral gives 6 months' notice before retiring a GA model, 1 month for others. |
+| [Gemini API](https://manifest.build/models/gemini-api/) | — | 4 | Mar 15, 2027 | Google lists each Gemini model's earliest shutdown day and gives the exact day ahead. |
+| <img src="data/logos/elevenlabs.png" alt="" width="16" height="16"> [ElevenLabs](https://manifest.build/models/elevenlabs/) | — | 2 | Jan 31, 2027 | — |
+| <img src="data/logos/anam.png" alt="" width="16" height="16"> [Anam](https://manifest.build/models/anam/) | — | 1 | Feb 10, 2027 | — |
+| <img src="data/logos/cohere.png" alt="" width="16" height="16"> [Cohere](https://manifest.build/models/cohere/) | — | 1 | Feb 15, 2027 | A deprecated Cohere model serves only existing users until its shutdown date. |
+
 ## Use the data
 
 Free, no key. Each model's file gives its shutdown date and the model to use instead.
@@ -225,12 +250,21 @@ curl https://manifest.build/models/catalog.json       # every model
 }
 ```
 
+Every shutdown as a calendar event: subscribe to this address in your calendar app.
+
+```text
+https://raw.githubusercontent.com/mnfst/llm-graveyard/dist/shutdowns.ics
+```
+
 <!-- prettier-ignore-end -->
 <!-- board:end -->
 
-## Already stopped
+## See more
 
-The models that stopped, and every later date, are on [manifest.build/models](https://manifest.build/models/).
+- [Shutdowns of the last 30 days](https://manifest.build/models/last-30/)
+- [Shutdowns of the next 7 days](https://manifest.build/models/next-7/)
+- [Models with no shutdown date yet](https://manifest.build/models/undated/)
+- [Every model and every provider](https://manifest.build/models/)
 
 ## Fix a date or add a model
 

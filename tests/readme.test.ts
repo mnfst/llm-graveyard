@@ -149,9 +149,15 @@ describe("renderBoard", () => {
   });
 
   it("leaves out what stops later and what already stopped", () => {
-    expect(md).not.toContain("gpt-4o");
+    expect(md).not.toContain("`gpt-4o`");
     expect(md).not.toContain("dall-e-2");
-    expect(md).not.toContain("calendar");
+  });
+
+  it("counts the shutdowns of each provider, with its notice", () => {
+    expect(md).toContain("## Shutdowns by provider");
+    expect(md).toContain("| Provider | Next 30 days | All upcoming | Next shutdown |");
+    expect(md).toContain("| [OpenAI](https://manifest.build/models/openai/) | 2 | 3 | Dec 11 |");
+    expect(md).toContain("6 months");
   });
 
   it("folds the lines after the first ones", () => {
@@ -191,6 +197,7 @@ describe("the data section", () => {
     expect(md).toContain('"version": 1');
     expect(md).toContain('"model": "gpt-5"');
     expect(md).toContain('"shutdown_on": "2026-12-11"');
+    expect(md).toContain("/dist/shutdowns.ics");
   });
 });
 

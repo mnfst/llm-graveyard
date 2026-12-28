@@ -1,7 +1,7 @@
 // The board as Markdown, for the README: one table of the models that stop in
 // the coming days, one line per model, every provider together. Every line
 // links to the model's page, where the whole story is.
-import type { Board, BoardRow } from "./board.js";
+import type { Board, BoardRow, ProviderLine } from "./board.js";
 import {
   OUTCOME,
   cell,
@@ -10,6 +10,9 @@ import {
   modelCell,
   plural,
   providerCell,
+  providerLink,
+  count,
+  shortDate,
   whenCell,
 } from "./cells.js";
 import { dataSections } from "./data.js";
@@ -50,7 +53,24 @@ function soonSection(board: Board): string {
   return parts.join("\n\n");
 }
 
+function providersSection(board: Board): string {
+  if (!board.providers.length) return "";
+  const row = (p: ProviderLine) => {
+    const next = p.next ? shortDate(p.next, board.today) : "—";
+    return `| ${providerLink(p.name, p.url, p.logo)} | ${p.soon || "—"} | ${count(p.scheduled)} | ${next} | ${cell(p.policy ?? "—")} |`;
+  };
+  const head = [
+    `| Provider | Next ${board.imminentDays} days | All upcoming | Next shutdown | How much notice they give |`,
+    "| :-- | --: | --: | :-- | :-- |",
+  ];
+  return ["## Shutdowns by provider", [...head, ...board.providers.map(row)].join("\n")].join(
+    "\n\n",
+  );
+}
+
 /** The board's Markdown, without the markers around it. */
 export function renderBoard(board: Board): string {
-  return [soonSection(board), dataSections(board)].join("\n\n");
+  return [soonSection(board), providersSection(board), dataSections(board)]
+    .filter(Boolean)
+    .join("\n\n");
 }
