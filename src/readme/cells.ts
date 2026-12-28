@@ -25,22 +25,8 @@ export function shortDate(day: string, today: string): string {
   return (day.slice(0, 4) === today.slice(0, 4) ? SHORT : WITH_YEAR).format(at(day));
 }
 
-export function relative(days: number): string {
-  if (days === 0) return "today";
-  if (days === 1) return "tomorrow";
-  if (days === -1) return "yesterday";
-  return days > 0 ? `in ${days} days` : `${-days} days ago`;
-}
-
-function urgency(days: number): string {
-  if (days < 0) return "";
-  if (days <= 7) return "🔴 ";
-  if (days <= 30) return "🟠 ";
-  return "🟡 ";
-}
-
 export function whenCell(row: BoardRow, today: string): string {
-  return `${urgency(row.days)}**${shortDate(row.day, today)}** · ${relative(row.days)}`;
+  return `**${shortDate(row.day, today)}**`;
 }
 
 /** The row's ids, without the regional copies of an id it already holds. */

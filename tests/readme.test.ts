@@ -134,16 +134,14 @@ describe("renderBoard", () => {
   const md = renderBoard(boardOf(catalog, TODAY));
 
   it("says what stops next, and when", () => {
-    expect(md).toContain(
-      "| 🟠 **Dec 11** · in 9 days | [OpenAI](https://manifest.build/models/openai/)",
-    );
+    expect(md).toContain("| **Dec 11** | [OpenAI](https://manifest.build/models/openai/)");
     expect(md).toContain("| ❌ fails | `next-1` |");
   });
 
   it("writes one line per model, every provider in one table", () => {
     expect(md).toContain("## Next 30 days");
     expect(md).toContain("| Shutdown | Provider | Model | After that | Use instead |");
-    const lines = md.split("\n").filter((l) => l.startsWith("| 🟠"));
+    const lines = md.split("\n").filter((l) => l.startsWith("| **Dec 11**"));
     expect(lines).toHaveLength(3);
     expect(lines.filter((l) => l.includes("[OpenAI]"))).toHaveLength(2);
     expect(lines.filter((l) => l.includes("[Router]"))).toHaveLength(1);
@@ -162,9 +160,9 @@ describe("renderBoard", () => {
     );
     const text = renderBoard(boardOf(catalogOf(many), TODAY));
     const [shown = "", folded = ""] = text.split("<details>");
-    expect(shown.split("\n").filter((l) => l.startsWith("| 🟠"))).toHaveLength(SHOWN_LINES);
+    expect(shown.split("\n").filter((l) => l.startsWith("| **Dec 11**"))).toHaveLength(SHOWN_LINES);
     expect(folded).toContain("<b>5 more models</b>");
-    expect(folded.split("\n").filter((l) => l.startsWith("| 🟠"))).toHaveLength(5);
+    expect(folded.split("\n").filter((l) => l.startsWith("| **Dec 11**"))).toHaveLength(5);
   });
 
   it("counts regional copies of an id under it", () => {
@@ -183,8 +181,8 @@ describe("renderBoard", () => {
 describe("the API section", () => {
   const md = renderBoard(boardOf(catalog, TODAY));
 
-  it("follows the table, with the next model to stop as the example", () => {
-    expect(md.indexOf("## Next 30 days")).toBeLessThan(md.indexOf("## Use the API"));
+  it("leads the README, with the next model to stop as the example", () => {
+    expect(md.indexOf("## Use the API")).toBeLessThan(md.indexOf("## Next 30 days"));
     expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/openai\.json +# one provider/);
     expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/openai\/gpt-5\.json +# one model/);
     expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/catalog\.json +# every model/);

@@ -1,4 +1,4 @@
-// The README's "use the API" section, right under the table. The examples call the next model to go and its provider, and the JSON
+// The README's "use the API" section, first in the README. The examples call the next model to go and its provider, and the JSON
 // shown is what that model's file answers, so none of it goes stale.
 import type { Board, BoardRow } from "./board.js";
 import { mainIds } from "./cells.js";

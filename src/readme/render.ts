@@ -52,5 +52,5 @@ function soonSection(board: Board): string {
 
 /** The board's Markdown, without the markers around it. */
 export function renderBoard(board: Board): string {
-  return [soonSection(board), dataSections(board)].join("\n\n");
+  return [dataSections(board), soonSection(board)].join("\n\n");
 }
