@@ -2,7 +2,7 @@
   <a href="https://manifest.build/models/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="media/llm-shutdowns-dark.png">
-      <img src="media/llm-shutdowns-light.png" width="600" alt="LLM Shutdowns">
+      <img src="media/llm-shutdowns-light.png" width="500" alt="LLM Shutdowns">
     </picture>
   </a>
 </h1>
