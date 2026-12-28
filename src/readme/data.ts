@@ -1,4 +1,4 @@
-// The README's "use the API" section, right under the table. The examples call the next model to go and its provider, and the JSON
+// The README's "use the data" section, right under the table. The examples call the next model to go and its provider, and the JSON
 // shown is what that model's file answers, so none of it goes stale.
 import type { Board, BoardRow } from "./board.js";
 import { mainIds } from "./cells.js";
@@ -41,7 +41,7 @@ export function dataSections(board: Board): string {
   const readable = (r: BoardRow) => (r.models[0]?.replacement?.length ?? 999) <= SHORT_REPLACEMENT;
   const next = rows.find(readable) ?? rows[0];
   return [
-    "## Use the API",
+    "## Use the data",
     "Free, no key. Each model's file gives its shutdown date and the model to use instead.",
     ...(next ? examplesOf(next, board) : []),
   ].join("\n\n");

@@ -7,9 +7,9 @@
   </a>
 </h1>
 
-<p align="center"><b>The free API of AI model shutdown dates: when each model stops, and what to use instead.</b></p>
+<p align="center"><b>Every AI model about to stop working, the day it stops, and what to use instead.</b></p>
 
-<p align="center"><sub>Updated every day from the providers' own pages. No key, no sign-up.</sub></p>
+<p align="center"><sub>Updated every day from the providers' own pages.</sub></p>
 
 <!-- board:start: written every day by `npm run readme`, edits here are lost -->
 <!-- prettier-ignore-start -->
@@ -201,7 +201,7 @@
 
 </details>
 
-## Use the API
+## Use the data
 
 Free, no key. Each model's file gives its shutdown date and the model to use instead.
 

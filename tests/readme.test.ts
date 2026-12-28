@@ -178,12 +178,12 @@ describe("renderBoard", () => {
   });
 });
 
-describe("the API section", () => {
+describe("the data section", () => {
   const md = renderBoard(boardOf(catalog, TODAY));
 
   it("follows the table, with the next model to stop as the example", () => {
     expect(md.indexOf("## Shutdowns in the next 30 days")).toBeLessThan(
-      md.indexOf("## Use the API"),
+      md.indexOf("## Use the data"),
     );
     expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/openai\.json +# one provider/);
     expect(md).toMatch(/curl https:\/\/manifest\.build\/models\/openai\/gpt-5\.json +# one model/);
