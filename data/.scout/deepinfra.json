@@ -899,20 +899,20 @@
       "updated_at": "2026-12-03T00:18:36.825Z"
     },
     "inclusionai/ling-3.0-flash": {
-      "migration_guide": "Update your requests to use inclusionAI/Ling-3.2-flash instead, which is recommended by DeepInfra.",
+      "migration_guide": "Move calls to inclusionai/ling-3.3-flash. Although inclusionai/ling-3.2-flash was named first, it stops working on January 4, 2027.",
       "model": "inclusionai/ling-3.0-flash",
       "outcome": "fails",
       "published_at": "2026-12-08T07:04:32.162Z",
-      "replacement": "Move to inclusionAI/Ling-3.2-flash, recommended by DeepInfra.",
+      "replacement": "Move to inclusionai/ling-3.3-flash. inclusionai/ling-3.2-flash, named first, stops working on 2027-01-04.",
       "shutdown_on": "2026-12-15",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired model inclusionai/ling-3.0-flash on December 15, 2026. Any API requests specifying model inclusionai/ling-3.0-flash fail since that date. The endpoint no longer serves completions for this model identifier.",
+      "summary": "On December 15, 2026, DeepInfra retired model inclusionai/ling-3.0-flash. Calls specifying model inclusionai/ling-3.0-flash fail since that day, as the model is no longer available on api.deepinfra.com. Developers whose integrations still target this model must update their requests to avoid errors.",
       "text_by": "writer",
       "title": "inclusionai/ling-3.0-flash stops working",
-      "updated_at": "2026-12-15T01:00:47.924Z"
+      "updated_at": "2026-12-29T00:19:30.907Z"
     },
     "inclusionai/ling-3.0-flash-2": {
       "model": "inclusionai/ling-3.0-flash",
@@ -927,36 +927,36 @@
       "updated_at": "2026-12-20T18:10:12.382Z"
     },
     "inclusionai/ling-3.0-flash-fin": {
-      "migration_guide": "Move to inclusionAI/Ling-3.2-flash, recommended by DeepInfra.",
+      "migration_guide": "Move to inclusionai/ling-3.3-flash. While inclusionai/ling-3.2-flash was named first, it stops working on January 4, 2027.",
       "model": "inclusionai/ling-3.0-flash-fin",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:40.115Z",
-      "replacement": "Move to inclusionAI/Ling-3.2-flash, recommended by DeepInfra.",
+      "replacement": "Move to inclusionai/ling-3.3-flash. inclusionai/ling-3.2-flash, named first, stops working on 2027-01-04.",
       "shutdown_on": "2026-10-09",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "The model inclusionai/ling-3.0-flash-fin was retired on October 9, 2026. Calls specifying model inclusionai/ling-3.0-flash-fin fail since that day, as the provider stopped serving requests for it. Any integrations or workloads relying on this model identifier can no longer execute successfully.",
+      "summary": "On October 9, 2026, DeepInfra retired model inclusionai/ling-3.0-flash-fin. Calls targeting model inclusionai/ling-3.0-flash-fin fail since that date. The provider does not redirect these calls to a newer model or version, so any applications sending requests with this identifier encounter failures.",
       "text_by": "writer",
       "title": "inclusionai/ling-3.0-flash-fin stops working",
-      "updated_at": "2026-12-15T14:55:14.482Z"
+      "updated_at": "2026-12-29T01:19:36.416Z"
     },
     "inclusionai/ling-3.0-flash-vl": {
-      "migration_guide": "Move to inclusionAI/Ling-3.2-flash, which is recommended by DeepInfra.",
+      "migration_guide": "Move to inclusionai/ling-3.3-flash. The model inclusionai/ling-3.2-flash, named first, stops working on January 4, 2027.",
       "model": "inclusionai/ling-3.0-flash-vl",
       "outcome": "fails",
       "published_at": "2026-12-08T07:04:32.162Z",
-      "replacement": "Move to inclusionAI/Ling-3.2-flash, recommended by DeepInfra.",
+      "replacement": "Move to inclusionai/ling-3.3-flash. inclusionai/ling-3.2-flash, named first, stops working on 2027-01-04.",
       "shutdown_on": "2026-12-15",
       "source": {
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra retired model inclusionai/ling-3.0-flash-vl on December 15, 2026. Calls specifying model inclusionai/ling-3.0-flash-vl fail since that date rather than being redirected to a newer version. Applications sending requests to this identifier must update their model selection to restore functionality.",
+      "summary": "On December 15, 2026, DeepInfra retired model inclusionai/ling-3.0-flash-vl. Any API calls directed to model inclusionai/ling-3.0-flash-vl fail since that date. The model has stopped working completely, meaning any further requests using this identifier fail rather than being redirected to a newer version.",
       "text_by": "writer",
       "title": "inclusionai/ling-3.0-flash-vl stops working",
-      "updated_at": "2026-12-15T03:00:51.054Z"
+      "updated_at": "2026-12-29T00:19:36.134Z"
     },
     "inclusionai/ling-3.0-flash-vl-2": {
       "model": "inclusionai/ling-3.0-flash-vl",
@@ -985,6 +985,22 @@
       "text_by": "writer",
       "title": "inclusionai/ling-3.1-flash stops working",
       "updated_at": "2026-11-12T11:11:50.227Z"
+    },
+    "inclusionai/ling-3.2-flash": {
+      "migration_guide": "Update your requests to use model inclusionAI/Ling-3.3-flash, which is recommended by DeepInfra as the replacement.",
+      "model": "inclusionai/ling-3.2-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-28T23:21:10.286Z",
+      "replacement": "Move to inclusionAI/Ling-3.3-flash, recommended by DeepInfra.",
+      "shutdown_on": "2027-01-04",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire model inclusionai/ling-3.2-flash on January 4, 2027. This change hits all API calls that request model inclusionai/ling-3.2-flash. Starting on that date, any requests using this model identifier will fail instead of being processed or redirected to a newer release.",
+      "text_by": "writer",
+      "title": "inclusionai/ling-3.2-flash stops working",
+      "updated_at": "2026-12-29T00:19:35.888Z"
     },
     "inclusionai/lingsante-3.1-air-vl": {
       "migration_guide": "DeepInfra will stop serving inclusionai/lingsante-3.1-air-vl. Move your requests to another model listed by DeepInfra.",

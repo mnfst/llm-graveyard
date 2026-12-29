@@ -22,6 +22,36 @@
       },
       "title": "k3-256k is deprecated",
       "updated_at": "2026-12-10T07:45:19.394Z"
+    },
+    "kimi-for-coding": {
+      "migration_guide": "Use model k3.2-flash instead of kimi-for-coding in your requests.",
+      "model": "kimi-for-coding",
+      "outcome": "redirected",
+      "published_at": "2026-12-28T21:22:07.623Z",
+      "quote": "Currently K2.8 Preview (retires on 2027-01-12 at 20:00 (UTC+8), after which this ID will point to K3.2 Flash)",
+      "replacement": "Use model k3.2-flash instead of kimi-for-coding.",
+      "shutdown_on": "2027-01-12",
+      "source": {
+        "kind": "changelog",
+        "url": "https://www.kimi.com/code/docs/en/"
+      },
+      "summary": "On January 12, 2027, calls to model kimi-for-coding will be redirected. The provider is retiring the underlying K2.8 Preview version and will answer subsequent requests from K3.2 Flash instead. Existing calls will not fail, but they will automatically resolve to the newer model.",
+      "text_by": "writer",
+      "title": "kimi-for-coding is redirected to a newer model",
+      "updated_at": "2026-12-28T22:19:29.924Z"
+    },
+    "kimi-for-coding-highspeed": {
+      "model": "kimi-for-coding-highspeed",
+      "outcome": "fails",
+      "published_at": "2026-12-28T21:22:28.686Z",
+      "quote": "(retires 2027-01-12 20:00 (UTC+8))",
+      "shutdown_on": "2027-01-12",
+      "source": {
+        "kind": "changelog",
+        "url": "https://www.kimi.com/code/docs/en/"
+      },
+      "title": "kimi-for-coding-highspeed stops working",
+      "updated_at": "2026-12-28T21:22:28.686Z"
     }
   },
   "provider": {

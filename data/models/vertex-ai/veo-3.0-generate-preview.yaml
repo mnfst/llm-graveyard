@@ -1,0 +1,18 @@
+model: veo-3.0-generate-preview
+title: veo-3.0-generate-preview stops working
+outcome: fails
+announced_on: 2026-03-03
+shutdown_on: 2026-04-02
+replacement: We recommend updating your model endpoints to veo-3.0-generate-001.
+summary: >-
+  On April 2, 2026, Vertex AI retired the model veo-3.0-generate-preview following an announcement
+  on March 3, 2026. This shutdown affects all calls specifying model veo-3.0-generate-preview on
+  us-central1-aiplatform.googleapis.com. Any requests sent to this model fail since that date.
+migration_guide: Update your model endpoints to veo-3.0-generate-001.
+text_by: writer
+quote: We recommend updating your model endpoints before April 2, 2026, to avoid service disruption.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes
+published_at: 2026-12-28T20:28:58.022Z
+updated_at: 2026-12-28T21:19:43.481Z

@@ -1,0 +1,10 @@
+model: kimi-for-coding-highspeed
+title: kimi-for-coding-highspeed stops working
+outcome: fails
+shutdown_on: 2027-01-12
+quote: (retires 2027-01-12 20:00 (UTC+8))
+source:
+  kind: changelog
+  url: https://www.kimi.com/code/docs/en/
+published_at: 2026-12-28T21:22:28.686Z
+updated_at: 2026-12-28T21:22:28.686Z

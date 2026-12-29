@@ -1,0 +1,19 @@
+model: imagegeneration@003
+title: imagegeneration@003 stops working
+outcome: fails
+announced_on: 2026-03-24
+shutdown_on: 2026-06-30
+replacement: We recommend updating your model endpoints to gemini-2.5-flash-image.
+summary: >-
+  On June 30, 2026, Vertex AI retired model imagegeneration@003 following an announcement made on
+  March 24, 2026. Requests sent to model imagegeneration@003 fail since that date. The provider
+  warned developers to update their endpoints before the retirement date to avoid service
+  disruption.
+migration_guide: Update your model endpoints to gemini-2.5-flash-image.
+text_by: writer
+quote: We recommend updating your model endpoints before June 30, 2026, to avoid service disruption.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes
+published_at: 2026-12-28T20:28:58.022Z
+updated_at: 2026-12-28T21:19:34.792Z

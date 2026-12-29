@@ -1,0 +1,19 @@
+model: gemini-2.5-flash-image-generation-preview
+title: gemini-2.5-flash-image-generation-preview stops working
+outcome: fails
+announced_on: 2026-02-17
+shutdown_on: 2026-03-19
+replacement: We recommend updating your model endpoints to imagen-4.0-generate-001 or gemini-2.5-flash-image.
+summary: >-
+  On March 19, 2026, Vertex AI retired model gemini-2.5-flash-image-generation-preview. Calls
+  targeting model gemini-2.5-flash-image-generation-preview fail since that date. The change was
+  announced on February 17, 2026, with guidance to update model endpoints before the shutdown to
+  avoid service disruption.
+migration_guide: Update model endpoints to imagen-4.0-generate-001 or gemini-2.5-flash-image.
+text_by: writer
+quote: We recommend updating your model endpoints before March 19, 2026, to avoid service disruption.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes
+published_at: 2026-12-28T20:28:58.022Z
+updated_at: 2026-12-28T21:19:50.636Z

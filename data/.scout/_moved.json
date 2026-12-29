@@ -4820,6 +4820,10 @@
     "to": "/models/vertex-ai/gemini-2.0-flash/"
   },
   {
+    "from": "/models/vertex-ai-2/gemini-2.5-flash-image-generation-preview/",
+    "to": "/models/vertex-ai/gemini-2.5-flash-image-generation-preview/"
+  },
+  {
     "from": "/models/vertex-ai-2/gemini-2.5-flash-image/",
     "to": "/models/vertex-ai/gemini-2.5-flash-image/"
   },
@@ -4846,6 +4850,10 @@
   {
     "from": "/models/vertex-ai-2/gemini-2.5-flash/",
     "to": "/models/vertex-ai/gemini-2.5-flash/"
+  },
+  {
+    "from": "/models/vertex-ai-2/gemini-2.5-pro-preview-03-25/",
+    "to": "/models/vertex-ai/gemini-2.5-pro-preview-03-25/"
   },
   {
     "from": "/models/vertex-ai-2/gemini-2.5-pro-preview-05-06/",
@@ -4900,12 +4908,28 @@
     "to": "/models/vertex-ai/imagegeneration-002/"
   },
   {
+    "from": "/models/vertex-ai-2/imagegeneration-003/",
+    "to": "/models/vertex-ai/imagegeneration-003/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagegeneration-004/",
+    "to": "/models/vertex-ai/imagegeneration-004/"
+  },
+  {
     "from": "/models/vertex-ai-2/imagegeneration-005/",
     "to": "/models/vertex-ai/imagegeneration-005/"
   },
   {
     "from": "/models/vertex-ai-2/imagegeneration-006/",
     "to": "/models/vertex-ai/imagegeneration-006/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-2.0-edit-preview-0627/",
+    "to": "/models/vertex-ai/imagen-2.0-edit-preview-0627/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-3.0-capability-001/",
+    "to": "/models/vertex-ai/imagen-3.0-capability-001/"
   },
   {
     "from": "/models/vertex-ai-2/imagen-3.0-capability-002/",
@@ -4966,6 +4990,10 @@
   {
     "from": "/models/vertex-ai-2/imagen-4.0-ultra-generate-preview-06-06/",
     "to": "/models/vertex-ai/imagen-4.0-ultra-generate-preview-06-06/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagen-product-recontext-preview-06-30/",
+    "to": "/models/vertex-ai/imagen-product-recontext-preview-06-30/"
   },
   {
     "from": "/models/vertex-ai-2/imagetext-001/",
@@ -5048,12 +5076,20 @@
     "to": "/models/vertex-ai/veo-001-preview-0815/"
   },
   {
+    "from": "/models/vertex-ai-2/veo-001-preview/",
+    "to": "/models/vertex-ai/veo-001-preview/"
+  },
+  {
     "from": "/models/vertex-ai-2/veo-2.0-generate-001/",
     "to": "/models/vertex-ai/veo-2.0-generate-001/"
   },
   {
     "from": "/models/vertex-ai-2/veo-2.0-generate-exp/",
     "to": "/models/vertex-ai/veo-2.0-generate-exp/"
+  },
+  {
+    "from": "/models/vertex-ai-2/veo-2.0-generate-preview/",
+    "to": "/models/vertex-ai/veo-2.0-generate-preview/"
   },
   {
     "from": "/models/vertex-ai-2/veo-3.0-fast-generate-001/",
@@ -5064,11 +5100,19 @@
     "to": "/models/vertex-ai/veo-3.0-generate-001/"
   },
   {
+    "from": "/models/vertex-ai-2/veo-3.0-generate-preview/",
+    "to": "/models/vertex-ai/veo-3.0-generate-preview/"
+  },
+  {
     "from": "/models/vertex-ai-2/veo-3.1-fast-generate-preview/",
     "to": "/models/vertex-ai/veo-3.1-fast-generate-preview/"
   },
   {
     "from": "/models/vertex-ai-2/veo-3.1-generate-preview/",
     "to": "/models/vertex-ai/veo-3.1-generate-preview/"
+  },
+  {
+    "from": "/models/vertex-ai-2/virtual-try-on-preview-08-04/",
+    "to": "/models/vertex-ai/virtual-try-on-preview-08-04/"
   }
 ]

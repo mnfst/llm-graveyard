@@ -1,0 +1,19 @@
+model: kimi-for-coding
+title: kimi-for-coding is redirected to a newer model
+outcome: redirected
+shutdown_on: 2027-01-12
+replacement: Use model k3.2-flash instead of kimi-for-coding.
+summary: >-
+  On January 12, 2027, calls to model kimi-for-coding will be redirected. The provider is retiring
+  the underlying K2.8 Preview version and will answer subsequent requests from K3.2 Flash instead.
+  Existing calls will not fail, but they will automatically resolve to the newer model.
+migration_guide: Use model k3.2-flash instead of kimi-for-coding in your requests.
+text_by: writer
+quote: >-
+  Currently K2.8 Preview (retires on 2027-01-12 at 20:00 (UTC+8), after which this ID will point to
+  K3.2 Flash)
+source:
+  kind: changelog
+  url: https://www.kimi.com/code/docs/en/
+published_at: 2026-12-28T21:22:07.623Z
+updated_at: 2026-12-28T22:19:29.924Z
