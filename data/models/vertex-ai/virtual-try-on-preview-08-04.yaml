@@ -1,0 +1,18 @@
+model: virtual-try-on-preview-08-04
+title: virtual-try-on-preview-08-04 stops working
+outcome: fails
+announced_on: 2026-02-17
+shutdown_on: 2026-03-19
+replacement: We recommend updating your model endpoints to virtual-try-on-001.
+summary: >-
+  On March 19, 2026, Vertex AI retired model virtual-try-on-preview-08-04. Any calls using model
+  virtual-try-on-preview-08-04 fail since that date. The retirement was announced on February 17,
+  2026, advising teams to update their configurations to avoid service disruption.
+migration_guide: Update your model endpoints to virtual-try-on-001.
+text_by: writer
+quote: We recommend updating your model endpoints before March 19, 2026, to avoid service disruption.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes
+published_at: 2026-12-28T20:28:58.022Z
+updated_at: 2026-12-28T21:19:54.891Z

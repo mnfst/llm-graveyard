@@ -2,16 +2,20 @@ model: inclusionai/ling-3.0-flash-fin
 title: inclusionai/ling-3.0-flash-fin stops working
 outcome: fails
 shutdown_on: 2026-10-09
-replacement: Move to inclusionAI/Ling-3.2-flash, recommended by DeepInfra.
+replacement: >-
+  Move to inclusionai/ling-3.3-flash. inclusionai/ling-3.2-flash, named first, stops working on
+  2027-01-04.
 summary: >-
-  The model inclusionai/ling-3.0-flash-fin was retired on October 9, 2026. Calls specifying model
-  inclusionai/ling-3.0-flash-fin fail since that day, as the provider stopped serving requests for
-  it. Any integrations or workloads relying on this model identifier can no longer execute
-  successfully.
-migration_guide: Move to inclusionAI/Ling-3.2-flash, recommended by DeepInfra.
+  On October 9, 2026, DeepInfra retired model inclusionai/ling-3.0-flash-fin. Calls targeting model
+  inclusionai/ling-3.0-flash-fin fail since that date. The provider does not redirect these calls to
+  a newer model or version, so any applications sending requests with this identifier encounter
+  failures.
+migration_guide: >-
+  Move to inclusionai/ling-3.3-flash. While inclusionai/ling-3.2-flash was named first, it stops
+  working on January 4, 2027.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-10-19T18:49:40.115Z
-updated_at: 2026-12-15T14:55:14.482Z
+updated_at: 2026-12-29T01:19:36.416Z

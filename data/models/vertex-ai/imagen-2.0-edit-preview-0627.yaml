@@ -1,0 +1,19 @@
+model: imagen-2.0-edit-preview-0627
+title: imagen-2.0-edit-preview-0627 stops working
+outcome: fails
+announced_on: 2026-02-17
+shutdown_on: 2026-03-19
+replacement: We recommend updating your model endpoints to gemini-2.5-flash-image.
+summary: >-
+  On March 19, 2026, Vertex AI retired model imagen-2.0-edit-preview-0627 on host
+  us-central1-aiplatform.googleapis.com. Calls requesting model imagen-2.0-edit-preview-0627 fail
+  since that day. The shutdown was announced on February 17, 2026, with guidance to update endpoints
+  prior to the cutoff to avoid service disruption.
+migration_guide: Update your model endpoints to gemini-2.5-flash-image.
+text_by: writer
+quote: We recommend updating your model endpoints before March 19, 2026, to avoid service disruption.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes
+published_at: 2026-12-28T20:28:58.022Z
+updated_at: 2026-12-28T21:19:52.788Z

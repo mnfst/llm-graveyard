@@ -1,0 +1,17 @@
+model: imagen-3.0-capability-001
+title: imagen-3.0-capability-001 stops working
+outcome: fails
+announced_on: 2026-03-24
+shutdown_on: 2026-06-30
+replacement: We recommend updating your model endpoints to gemini-2.5-flash-image.
+summary: >-
+  On June 30, 2026, Vertex AI retired model imagen-3.0-capability-001. Calls targeting model
+  imagen-3.0-capability-001 fail since that date. The change was announced on March 24, 2026.
+migration_guide: Update your model endpoints to gemini-2.5-flash-image.
+text_by: writer
+quote: We recommend updating your model endpoints before June 30, 2026, to avoid service disruption.
+source:
+  kind: changelog
+  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes
+published_at: 2026-12-28T20:28:58.022Z
+updated_at: 2026-12-28T21:19:27.890Z

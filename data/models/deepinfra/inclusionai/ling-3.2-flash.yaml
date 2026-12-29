@@ -1,0 +1,18 @@
+model: inclusionai/ling-3.2-flash
+title: inclusionai/ling-3.2-flash stops working
+outcome: fails
+shutdown_on: 2027-01-04
+replacement: Move to inclusionAI/Ling-3.3-flash, recommended by DeepInfra.
+summary: >-
+  DeepInfra will retire model inclusionai/ling-3.2-flash on January 4, 2027. This change hits all
+  API calls that request model inclusionai/ling-3.2-flash. Starting on that date, any requests using
+  this model identifier will fail instead of being processed or redirected to a newer release.
+migration_guide: >-
+  Update your requests to use model inclusionAI/Ling-3.3-flash, which is recommended by DeepInfra as
+  the replacement.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-28T23:21:10.286Z
+updated_at: 2026-12-29T00:19:35.888Z
