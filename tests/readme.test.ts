@@ -134,14 +134,16 @@ describe("renderBoard", () => {
   const md = renderBoard(boardOf(catalog, TODAY));
 
   it("says what stops next, and when", () => {
-    expect(md).toContain("| **Dec 11** | [OpenAI](https://manifest.build/models/openai/)");
-    expect(md).toContain("| ❌ fails | `next-1` |");
+    expect(md).toContain(
+      "| <sub>**Dec 11**</sub> | <sub>[OpenAI](https://manifest.build/models/openai/)</sub>",
+    );
+    expect(md).toContain("| <sub>❌ fails</sub> | <sub>`next-1`</sub> |");
   });
 
   it("writes one line per model, every provider in one table", () => {
     expect(md).toContain("## Shutdowns in the next 30 days");
     expect(md).toContain("| Shutdown | Provider | Model | Event | Use instead |");
-    const lines = md.split("\n").filter((l) => l.startsWith("| **Dec 11**"));
+    const lines = md.split("\n").filter((l) => l.startsWith("| <sub>**Dec 11**"));
     expect(lines).toHaveLength(3);
     expect(lines.filter((l) => l.includes("[OpenAI]"))).toHaveLength(2);
     expect(lines.filter((l) => l.includes("[Router]"))).toHaveLength(1);
@@ -156,7 +158,9 @@ describe("renderBoard", () => {
   it("counts the shutdowns of each provider, with its notice", () => {
     expect(md).toContain("## Shutdowns by provider");
     expect(md).toContain("| Provider | Next 30 days | All upcoming | Next shutdown |");
-    expect(md).toContain("| [OpenAI](https://manifest.build/models/openai/) | 2 | 3 | Dec 11 |");
+    expect(md).toContain(
+      "| <sub>[OpenAI](https://manifest.build/models/openai/)</sub> | <sub>2</sub> | <sub>3</sub> | <sub>Dec 11</sub> |",
+    );
     expect(md).toContain("6 months");
   });
 
@@ -166,9 +170,11 @@ describe("renderBoard", () => {
     );
     const text = renderBoard(boardOf(catalogOf(many), TODAY));
     const [shown = "", folded = ""] = text.split("<details>");
-    expect(shown.split("\n").filter((l) => l.startsWith("| **Dec 11**"))).toHaveLength(SHOWN_LINES);
+    expect(shown.split("\n").filter((l) => l.startsWith("| <sub>**Dec 11**"))).toHaveLength(
+      SHOWN_LINES,
+    );
     expect(folded).toContain("<b>5 more model shutdowns</b>");
-    expect(folded.split("\n").filter((l) => l.startsWith("| **Dec 11**"))).toHaveLength(5);
+    expect(folded.split("\n").filter((l) => l.startsWith("| <sub>**Dec 11**"))).toHaveLength(5);
   });
 
   it("counts regional copies of an id under it", () => {

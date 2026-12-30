@@ -25,11 +25,20 @@ const HEAD = [
   "| :-- | :-- | :-- | :-- | :-- |",
 ];
 
+/** GitHub drops styles from a README: `<sub>` is its one way to write smaller. */
+const small = (text: string) => `<sub>${text}</sub>`;
+const line = (cells: string[]) => `| ${cells.map(small).join(" | ")} |`;
+
 /** A row's lines: one per model, regional copies counted under their own id. */
 function linesOf(row: BoardRow, today: string): string[] {
-  const rest = `${OUTCOME[row.outcome]} | ${cell(insteadCell(row.instead))} |`;
-  return mainIds(row).main.map(
-    (m) => `| ${whenCell(row, today)} | ${providerCell(row)} | ${modelCell(row, m)} | ${rest}`,
+  return mainIds(row).main.map((m) =>
+    line([
+      whenCell(row, today),
+      providerCell(row),
+      modelCell(row, m),
+      OUTCOME[row.outcome],
+      cell(insteadCell(row.instead)),
+    ]),
   );
 }
 
@@ -55,10 +64,14 @@ function soonSection(board: Board): string {
 
 function providersSection(board: Board): string {
   if (!board.providers.length) return "";
-  const row = (p: ProviderLine) => {
-    const next = p.next ? shortDate(p.next, board.today) : "—";
-    return `| ${providerLink(p.name, p.url, p.logo)} | ${p.soon || "—"} | ${count(p.scheduled)} | ${next} | ${cell(p.policy ?? "—")} |`;
-  };
+  const row = (p: ProviderLine) =>
+    line([
+      providerLink(p.name, p.url, p.logo),
+      String(p.soon || "—"),
+      count(p.scheduled),
+      p.next ? shortDate(p.next, board.today) : "—",
+      cell(p.policy ?? "—"),
+    ]);
   const head = [
     `| Provider | Next ${board.imminentDays} days | All upcoming | Next shutdown | How much notice they give |`,
     "| :-- | --: | --: | :-- | :-- |",
