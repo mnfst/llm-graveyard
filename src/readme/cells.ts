@@ -7,6 +7,8 @@ const REGION_PREFIX = /^(?:us|eu|apac|ap|au|ca|jp|global|us-gov)\.(.+)$/;
 
 export const at = (day: string) => new Date(`${day}T00:00:00Z`);
 export const cell = (text: string) => text.replace(/\|/g, "\\|").replace(/\n/g, " ");
+/** Text that stays on one line of its cell. */
+export const nowrap = (text: string) => text.replace(/ /g, "&nbsp;");
 export const code = (text: string) => `\`${text.replace(/`/g, "'")}\``;
 export const count = (n: number) => n.toLocaleString("en-US");
 export const plural = (n: number, one: string, many = `${one}s`) =>
@@ -26,7 +28,7 @@ export function shortDate(day: string, today: string): string {
 }
 
 export function whenCell(row: BoardRow, today: string): string {
-  return `**${shortDate(row.day, today)}**`;
+  return `**${nowrap(shortDate(row.day, today))}**`;
 }
 
 /** The row's ids, without the regional copies of an id it already holds. */
@@ -49,8 +51,10 @@ export function modelCell(row: BoardRow, model: BoardRow["models"][number]): str
 
 /** A provider's name, linked, after its logo when it has one. */
 export function providerLink(name: string, url: string, logo: string | null): string {
-  const img = logo ? `<img src="${logo}" alt="" width="14" height="14" align="absmiddle"> ` : "";
-  return `${img}[${cell(name)}](${url})`;
+  const img = logo
+    ? `<img src="${logo}" alt="" width="14" height="14" align="absmiddle">&nbsp;`
+    : "";
+  return `${img}[${nowrap(cell(name))}](${url})`;
 }
 
 export const providerCell = (row: BoardRow) =>
@@ -63,4 +67,4 @@ export function insteadCell(instead: string | null): string {
   return allIds ? ids.map(code).join(" or ") : instead;
 }
 
-export const OUTCOME = { fails: "❌ fails", redirected: "🔀 redirected" } as const;
+export const OUTCOME = { fails: "❌&nbsp;fails", redirected: "🔀&nbsp;redirected" } as const;

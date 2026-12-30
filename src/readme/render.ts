@@ -25,10 +25,12 @@ export const SHOWN_LINES = 30;
  * the page, in two headers stretches the table to the README's full width, and
  * the room goes to the two columns that hold the longest text.
  */
-const WIDE = '<img src="media/spacer.png" width="1000" height="1" alt="">';
+const spacer = (width: number) =>
+  `<br><img src="media/spacer.png" width="${width}" height="1" alt="">`;
+const [THIN, WIDE] = [spacer(1), spacer(1000)];
 
 const HEAD = [
-  `| Shutdown | Provider | Model ${WIDE} | Event | Use instead ${WIDE} |`,
+  `| Shutdown${THIN} | Provider${THIN} | Model${WIDE} | Event${THIN} | Use instead${WIDE} |`,
   "| :-- | :-- | :-- | :-- | :-- |",
 ];
 

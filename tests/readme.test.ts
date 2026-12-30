@@ -135,9 +135,9 @@ describe("renderBoard", () => {
 
   it("says what stops next, and when", () => {
     expect(md).toContain(
-      "| <sub>**Dec 11**</sub> | <sub>[OpenAI](https://manifest.build/models/openai/)</sub>",
+      "| <sub>**Dec&nbsp;11**</sub> | <sub>[OpenAI](https://manifest.build/models/openai/)</sub>",
     );
-    expect(md).toContain("| <sub>❌ fails</sub> | <sub>`next-1`</sub> |");
+    expect(md).toContain("| <sub>❌&nbsp;fails</sub> | <sub>`next-1`</sub> |");
   });
 
   it("writes one line per model, every provider in one table", () => {
@@ -145,7 +145,7 @@ describe("renderBoard", () => {
     expect(md).toMatch(
       /\| Shutdown \| Provider \| Model <img [^>]+> \| Event \| Use instead <img [^>]+> \|/,
     );
-    const lines = md.split("\n").filter((l) => l.startsWith("| <sub>**Dec 11**"));
+    const lines = md.split("\n").filter((l) => l.startsWith("| <sub>**Dec&nbsp;11**"));
     expect(lines).toHaveLength(3);
     expect(lines.filter((l) => l.includes("[OpenAI]"))).toHaveLength(2);
     expect(lines.filter((l) => l.includes("[Router]"))).toHaveLength(1);
@@ -172,11 +172,13 @@ describe("renderBoard", () => {
     );
     const text = renderBoard(boardOf(catalogOf(many), TODAY));
     const [shown = "", folded = ""] = text.split("<details>");
-    expect(shown.split("\n").filter((l) => l.startsWith("| <sub>**Dec 11**"))).toHaveLength(
+    expect(shown.split("\n").filter((l) => l.startsWith("| <sub>**Dec&nbsp;11**"))).toHaveLength(
       SHOWN_LINES,
     );
     expect(folded).toContain("<b>5 more model shutdowns</b>");
-    expect(folded.split("\n").filter((l) => l.startsWith("| <sub>**Dec 11**"))).toHaveLength(5);
+    expect(folded.split("\n").filter((l) => l.startsWith("| <sub>**Dec&nbsp;11**"))).toHaveLength(
+      5,
+    );
   });
 
   it("counts regional copies of an id under it", () => {
