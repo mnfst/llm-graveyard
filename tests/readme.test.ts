@@ -135,7 +135,7 @@ describe("renderBoard", () => {
 
   it("says what stops next, and when", () => {
     expect(md).toContain(
-      "| <sub>**Dec&nbsp;11**</sub> | <sub>[OpenAI](https://manifest.build/models/openai/)</sub>",
+      "| <sub>**Dec&nbsp;11**</sub> | <sub>[`gpt-5`](https://manifest.build/models/openai/gpt-5/)</sub> | <sub>[OpenAI](https://manifest.build/models/openai/)</sub>",
     );
     expect(md).toContain("| <sub>❌&nbsp;fails</sub> | <sub>`next-1`</sub> |");
   });
@@ -143,7 +143,7 @@ describe("renderBoard", () => {
   it("writes one line per model, every provider in one table", () => {
     expect(md).toContain("## Shutdowns in the next 30 days");
     expect(md).toMatch(
-      /\| Shutdown<br><img [^>]+> \| Provider<br><img [^>]+> \| Model<br><img [^>]+> \|/,
+      /\| Shutdown<br><img [^>]+> \| Model<br><img [^>]+> \| Provider<br><img [^>]+> \|/,
     );
     const lines = md.split("\n").filter((l) => l.startsWith("| <sub>**Dec&nbsp;11**"));
     expect(lines).toHaveLength(3);

@@ -30,7 +30,7 @@ const spacer = (width: number) =>
 const [THIN, WIDE] = [spacer(1), spacer(1000)];
 
 const HEAD = [
-  `| Shutdown${THIN} | Provider${THIN} | Model${WIDE} | Event${THIN} | Use instead${WIDE} |`,
+  `| Shutdown${THIN} | Model${WIDE} | Provider${THIN} | Event${THIN} | Use instead${WIDE} |`,
   "| :-- | :-- | :-- | :-- | :-- |",
 ];
 
@@ -43,8 +43,8 @@ function linesOf(row: BoardRow, today: string): string[] {
   return mainIds(row).main.map((m) =>
     line([
       whenCell(row, today),
-      providerCell(row),
       modelCell(row, m),
+      providerCell(row),
       OUTCOME[row.outcome],
       cell(insteadCell(row.instead)),
     ]),
