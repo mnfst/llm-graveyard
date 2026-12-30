@@ -49,7 +49,7 @@ export function modelCell(row: BoardRow, model: BoardRow["models"][number]): str
 
 /** A provider's name, linked, after its logo when it has one. */
 export function providerLink(name: string, url: string, logo: string | null): string {
-  const img = logo ? `<img src="${logo}" alt="" width="16" height="16"> ` : "";
+  const img = logo ? `<img src="${logo}" alt="" width="14" height="14" align="absmiddle"> ` : "";
   return `${img}[${cell(name)}](${url})`;
 }
 
