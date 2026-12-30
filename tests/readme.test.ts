@@ -142,7 +142,9 @@ describe("renderBoard", () => {
 
   it("writes one line per model, every provider in one table", () => {
     expect(md).toContain("## Shutdowns in the next 30 days");
-    expect(md).toContain("| Shutdown | Provider | Model | Event | Use instead |");
+    expect(md).toMatch(
+      /\| Shutdown \| Provider \| Model <img [^>]+> \| Event \| Use instead <img [^>]+> \|/,
+    );
     const lines = md.split("\n").filter((l) => l.startsWith("| <sub>**Dec 11**"));
     expect(lines).toHaveLength(3);
     expect(lines.filter((l) => l.includes("[OpenAI]"))).toHaveLength(2);

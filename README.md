@@ -16,7 +16,7 @@
 
 ## Shutdowns in the next 30 days
 
-| Shutdown | Provider | Model | Event | Use instead |
+| Shutdown | Provider | Model <img src="media/spacer.png" width="1000" height="1" alt=""> | Event | Use instead <img src="media/spacer.png" width="1000" height="1" alt=""> |
 | :-- | :-- | :-- | :-- | :-- |
 | <sub>**Dec 30**</sub> | <sub><img src="data/logos/retell-ai-api.png" alt="" width="16" height="16"> [Retell AI API](https://manifest.build/models/retell-ai-api/)</sub> | <sub>[`s1`](https://manifest.build/models/retell-ai-api/s1/)</sub> | <sub>🔀 redirected</sub> | <sub>—</sub> |
 | <sub>**Dec 31**</sub> | <sub><img src="data/logos/deepinfra.png" alt="" width="16" height="16"> [DeepInfra](https://manifest.build/models/deepinfra/)</sub> | <sub>[`microsoft/phi-4`](https://manifest.build/models/deepinfra/microsoft/phi-4/)</sub> | <sub>❌ fails</sub> | <sub>`google/gemma-4-26B-A4B-it`</sub> |
@@ -52,7 +52,7 @@
 <details>
 <summary><b>152 more model shutdowns</b></summary>
 
-| Shutdown | Provider | Model | Event | Use instead |
+| Shutdown | Provider | Model <img src="media/spacer.png" width="1000" height="1" alt=""> | Event | Use instead <img src="media/spacer.png" width="1000" height="1" alt=""> |
 | :-- | :-- | :-- | :-- | :-- |
 | <sub>**Jan 4, 2027**</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="16" height="16"> [Together AI](https://manifest.build/models/together-ai/)</sub> | <sub>[`mistralai/mistral-7b-instruct-v0.3`](https://manifest.build/models/together-ai/mistralai/mistral-7b-instruct-v0.3/)</sub> | <sub>🔀 redirected</sub> | <sub>`mistralai/Ministral-3-14B-Instruct-2512`</sub> |
 | <sub>**Jan 4, 2027**</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="16" height="16"> [Together AI](https://manifest.build/models/together-ai/)</sub> | <sub>[`vidu/vidu-q1`](https://manifest.build/models/together-ai/vidu/vidu-q1/)</sub> | <sub>❌ fails</sub> | <sub>—</sub> |

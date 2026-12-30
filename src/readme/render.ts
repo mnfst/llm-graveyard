@@ -20,8 +20,15 @@ import { dataSections } from "./data.js";
 /** Lines the table shows before it folds the rest away. */
 export const SHOWN_LINES = 30;
 
+/**
+ * GitHub draws a table only as wide as its text. An invisible image, wider than
+ * the page, in two headers stretches the table to the README's full width, and
+ * the room goes to the two columns that hold the longest text.
+ */
+const WIDE = '<img src="media/spacer.png" width="1000" height="1" alt="">';
+
 const HEAD = [
-  "| Shutdown | Provider | Model | Event | Use instead |",
+  `| Shutdown | Provider | Model ${WIDE} | Event | Use instead ${WIDE} |`,
   "| :-- | :-- | :-- | :-- | :-- |",
 ];
 
