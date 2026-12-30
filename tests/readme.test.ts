@@ -143,7 +143,7 @@ describe("renderBoard", () => {
   it("writes one line per model, every provider in one table", () => {
     expect(md).toContain("## Shutdowns in the next 30 days");
     expect(md).toMatch(
-      /\| Shutdown<br><img [^>]+> \| Model<br><img [^>]+> \| Provider<br><img [^>]+> \|/,
+      /\| Shutdown<br><img [^>]+> \| Model<br><img [^>]+> \| Provider(&nbsp;)*<br><img [^>]+> \|/,
     );
     const lines = md.split("\n").filter((l) => l.startsWith("| <sub>**Dec&nbsp;11**"));
     expect(lines).toHaveLength(3);
@@ -159,7 +159,7 @@ describe("renderBoard", () => {
 
   it("counts the shutdowns of each provider, with its notice", () => {
     expect(md).toContain("## Shutdowns by provider");
-    expect(md).toContain("| Provider | Next 30 days | All upcoming | Next shutdown |");
+    expect(md).toMatch(/\| Provider(&nbsp;)* \| Next 30 days \| All upcoming \| Next shutdown \|/);
     expect(md).toContain(
       "| <sub>[OpenAI](https://manifest.build/models/openai/)</sub> | <sub>2</sub> | <sub>3</sub> | <sub>Dec 11</sub> |",
     );

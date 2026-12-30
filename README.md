@@ -16,7 +16,7 @@
 
 ## Shutdowns in the next 30 days
 
-| Shutdown<br><img src="media/spacer.png" width="1" height="1" alt=""> | Model<br><img src="media/spacer.png" width="1000" height="1" alt=""> | Provider<br><img src="media/spacer.png" width="1" height="1" alt=""> | Event<br><img src="media/spacer.png" width="1" height="1" alt=""> | Use instead<br><img src="media/spacer.png" width="1000" height="1" alt=""> |
+| Shutdown<br><img src="media/spacer.png" width="1" height="1" alt=""> | Model<br><img src="media/spacer.png" width="1000" height="1" alt=""> | Provider&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><img src="media/spacer.png" width="1" height="1" alt=""> | Event<br><img src="media/spacer.png" width="1" height="1" alt=""> | Use instead<br><img src="media/spacer.png" width="1000" height="1" alt=""> |
 | :-- | :-- | :-- | :-- | :-- |
 | <sub>**Dec&nbsp;30**</sub> | <sub>[`s1`](https://manifest.build/models/retell-ai-api/s1/)</sub> | <sub><img src="data/logos/retell-ai-api.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Retell&nbsp;AI&nbsp;API](https://manifest.build/models/retell-ai-api/)</sub> | <sub>🔀&nbsp;redirected</sub> | <sub>—</sub> |
 | <sub>**Dec&nbsp;31**</sub> | <sub>[`microsoft/phi-4`](https://manifest.build/models/deepinfra/microsoft/phi-4/)</sub> | <sub><img src="data/logos/deepinfra.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[DeepInfra](https://manifest.build/models/deepinfra/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>`google/gemma-4-26B-A4B-it`</sub> |
@@ -52,7 +52,7 @@
 <details>
 <summary><b>152 more model shutdowns</b></summary>
 
-| Shutdown<br><img src="media/spacer.png" width="1" height="1" alt=""> | Model<br><img src="media/spacer.png" width="1000" height="1" alt=""> | Provider<br><img src="media/spacer.png" width="1" height="1" alt=""> | Event<br><img src="media/spacer.png" width="1" height="1" alt=""> | Use instead<br><img src="media/spacer.png" width="1000" height="1" alt=""> |
+| Shutdown<br><img src="media/spacer.png" width="1" height="1" alt=""> | Model<br><img src="media/spacer.png" width="1000" height="1" alt=""> | Provider&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><img src="media/spacer.png" width="1" height="1" alt=""> | Event<br><img src="media/spacer.png" width="1" height="1" alt=""> | Use instead<br><img src="media/spacer.png" width="1000" height="1" alt=""> |
 | :-- | :-- | :-- | :-- | :-- |
 | <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`mistralai/mistral-7b-instruct-v0.3`](https://manifest.build/models/together-ai/mistralai/mistral-7b-instruct-v0.3/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>🔀&nbsp;redirected</sub> | <sub>`mistralai/Ministral-3-14B-Instruct-2512`</sub> |
 | <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`vidu/vidu-q1`](https://manifest.build/models/together-ai/vidu/vidu-q1/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>—</sub> |
@@ -211,7 +211,7 @@
 
 ## Shutdowns by provider
 
-| Provider | Next 30 days | All upcoming | Next shutdown | How much notice they give |
+| Provider&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Next 30 days | All upcoming | Next shutdown | How much notice they give |
 | :-- | --: | --: | :-- | :-- |
 | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>67</sub> | <sub>67</sub> | <sub>Jan 4, 2027</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/openai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[OpenAI](https://manifest.build/models/openai/)</sub> | <sub>27</sub> | <sub>42</sub> | <sub>Jan 6, 2027</sub> | <sub>OpenAI gives at least 6 months' notice before it shuts down a generally available model.</sub> |

@@ -29,8 +29,20 @@ const spacer = (width: number) =>
   `<br><img src="media/spacer.png" width="${width}" height="1" alt="">`;
 const [THIN, WIDE] = [spacer(1), spacer(1000)];
 
-const HEAD = [
-  `| Shutdown${THIN} | Model${WIDE} | Provider${THIN} | Event${THIN} | Use instead${WIDE} |`,
+/**
+ * "Provider", followed by spaces that do not break: they hold the column wide
+ * enough for the longest name and its logo, so a logo never sits above its name
+ * when GitHub squeezes the table. Widths are those of GitHub's fonts, rounded up.
+ */
+function providerHead(names: string[]): string {
+  const longest = Math.max(0, ...names.map((n) => n.length));
+  const needed = longest * 6.6 + 30;
+  const pad = Math.max(0, Math.ceil((needed - 70) / 4.2));
+  return `Provider${"&nbsp;".repeat(pad)}`;
+}
+
+const head = (names: string[]) => [
+  `| Shutdown${THIN} | Model${WIDE} | ${providerHead(names)}${THIN} | Event${THIN} | Use instead${WIDE} |`,
   "| :-- | :-- | :-- | :-- | :-- |",
 ];
 
@@ -51,7 +63,7 @@ function linesOf(row: BoardRow, today: string): string[] {
   );
 }
 
-const table = (lines: string[]) => [...HEAD, ...lines].join("\n");
+const table = (lines: string[], names: string[]) => [...head(names), ...lines].join("\n");
 
 function soonSection(board: Board): string {
   // By day; on one day the featured providers lead, so the labs are read first.
@@ -62,11 +74,12 @@ function soonSection(board: Board): string {
   const lines = rows.flatMap(({ row }) => linesOf(row, board.today));
   const parts = [`## Shutdowns in the next ${board.imminentDays} days`];
   if (!lines.length) return [...parts, "_No model stops. Enjoy it._"].join("\n\n");
-  parts.push(table(lines.slice(0, SHOWN_LINES)));
+  const names = rows.map(({ row }) => row.providerName);
+  parts.push(table(lines.slice(0, SHOWN_LINES), names));
   const more = lines.slice(SHOWN_LINES);
   if (more.length) {
     const summary = `<b>${plural(more.length, "more model shutdown")}</b>`;
-    parts.push(`<details>\n<summary>${summary}</summary>\n\n${table(more)}\n\n</details>`);
+    parts.push(`<details>\n<summary>${summary}</summary>\n\n${table(more, names)}\n\n</details>`);
   }
   return parts.join("\n\n");
 }
@@ -82,7 +95,7 @@ function providersSection(board: Board): string {
       cell(p.policy ?? "—"),
     ]);
   const head = [
-    `| Provider | Next ${board.imminentDays} days | All upcoming | Next shutdown | How much notice they give |`,
+    `| ${providerHead(board.providers.map((p) => p.name))} | Next ${board.imminentDays} days | All upcoming | Next shutdown | How much notice they give |`,
     "| :-- | --: | --: | :-- | :-- |",
   ];
   return ["## Shutdowns by provider", [...head, ...board.providers.map(row)].join("\n")].join(
