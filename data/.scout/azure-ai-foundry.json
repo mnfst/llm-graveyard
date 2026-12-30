@@ -816,21 +816,21 @@
       "updated_at": "2026-12-10T08:41:27.697Z"
     },
     "gpt-4o-transcribe": {
-      "migration_guide": "Move to gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5, or MAI-Transcribe-2.5 5, as recommended by Microsoft.",
+      "migration_guide": "Microsoft recommends moving to gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5, Azure LLM Speech 5, or MAI-Transcribe-2.5 5.",
       "model": "gpt-4o-transcribe",
       "outcome": "fails",
       "published_at": "2026-10-28T17:19:29.198Z",
-      "quote": "Model: gpt-4o-transcribe; Version: 2025-03-20; Lifecycle: GA; Retirement date: 2027-02-26; Replacement: gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
-      "replacement": "Move to gpt-transcribe, gpt-live-transcribe, Azure LLM Speech 5, MAI-Transcribe-2.5 5, recommended by Microsoft.",
+      "quote": "Model: gpt-4o-transcribe; Version: 2025-03-20; Lifecycle: GA; Retirement date: 2027-02-26; Replacement: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+      "replacement": "Move to gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5, Azure LLM Speech 5, MAI-Transcribe-2.5 5, recommended by Microsoft.",
       "shutdown_on": "2027-02-26",
       "source": {
         "kind": "model_deprecations",
         "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
       },
-      "summary": "On February 26, 2027, model gpt-4o-transcribe will be retired on Azure AI Foundry. Calls relying on model gpt-4o-transcribe will fail after this date. Check whether your application targets this model to prevent service interruptions.",
+      "summary": "On February 26, 2027, model gpt-4o-transcribe will reach its retirement date and be shut down in Azure AI Foundry. The change applies to calls using model gpt-4o-transcribe, specifically version 2025-03-20. After this deadline, all requests made to this model will fail.",
       "text_by": "writer",
       "title": "gpt-4o-transcribe stops working",
-      "updated_at": "2026-12-10T08:42:01.886Z"
+      "updated_at": "2026-12-30T01:19:36.169Z"
     },
     "gpt-4o-transcribe-diarize": {
       "migration_guide": "Migrate to Azure Transcribe 5, Azure LLM Speech 5, or MAI-Transcribe-2.5 5 (with diarization enabled).",

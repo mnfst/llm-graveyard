@@ -17,6 +17,22 @@
       "title": "anthropic/claude-4.1-opus-20250805 stops working",
       "updated_at": "2026-12-29T04:19:31.075Z"
     },
+    "anthropic/claude-4.5-sonnet-20250929": {
+      "migration_guide": "OpenRouter stops serving it, so callers must move to another model it lists.",
+      "model": "anthropic/claude-4.5-sonnet-20250929",
+      "outcome": "fails",
+      "published_at": "2026-12-30T04:19:53.449Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "Starting March 30, 2027, OpenRouter will retire model anthropic/claude-4.5-sonnet-20250929. Any API requests targeting model anthropic/claude-4.5-sonnet-20250929 will fail after this day. Applications making calls to this identifier will receive errors once the change takes effect.",
+      "text_by": "writer",
+      "title": "anthropic/claude-4.5-sonnet-20250929 stops working",
+      "updated_at": "2026-12-30T05:19:33.002Z"
+    },
     "anthropic/claude-opus-4.1": {
       "migration_guide": "OpenRouter stops serving it, so you must move your integration to another model it lists.",
       "model": "anthropic/claude-opus-4.1",
@@ -48,6 +64,22 @@
       "text_by": "writer",
       "title": "anthropic/claude-opus-4.1:batch stops working",
       "updated_at": "2026-12-28T01:19:29.264Z"
+    },
+    "anthropic/claude-sonnet-4.5": {
+      "migration_guide": "OpenRouter will stop serving this model, so you must switch your requests to another model that OpenRouter lists.",
+      "model": "anthropic/claude-sonnet-4.5",
+      "outcome": "fails",
+      "published_at": "2026-12-30T04:19:53.449Z",
+      "replacement": "OpenRouter stops serving it: move to another model it lists.",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://openrouter.ai/api/v1/models"
+      },
+      "summary": "On March 30, 2027, OpenRouter will retire model anthropic/claude-sonnet-4.5. Requests using this model identifier will fail after that date. Anyone calling model anthropic/claude-sonnet-4.5 directly will be affected by this shutdown.",
+      "text_by": "writer",
+      "title": "anthropic/claude-sonnet-4.5 stops working",
+      "updated_at": "2026-12-30T05:19:27.974Z"
     },
     "arcee-ai/trinity-large-thinking": {
       "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",

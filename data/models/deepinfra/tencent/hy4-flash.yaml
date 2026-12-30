@@ -1,0 +1,16 @@
+model: tencent/hy4-flash
+title: tencent/hy4-flash stops working
+outcome: fails
+shutdown_on: 2027-01-05
+replacement: Move to tencent/Hy4.1-flash, recommended by DeepInfra.
+summary: >-
+  DeepInfra will retire the model tencent/hy4-flash on January 5, 2027. Any API requests targeting
+  model tencent/hy4-flash after this date will fail. Developers relying on this model should update
+  their applications before the shutdown date.
+migration_guide: Move to tencent/Hy4.1-flash, which is recommended by DeepInfra.
+text_by: writer
+source:
+  kind: gateway_models
+  url: https://api.deepinfra.com/models/list
+published_at: 2026-12-30T00:22:05.706Z
+updated_at: 2026-12-30T01:19:30.064Z

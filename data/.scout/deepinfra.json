@@ -3085,6 +3085,22 @@
       "title": "tencent/hy3 stops working",
       "updated_at": "2026-11-27T22:41:22.902Z"
     },
+    "tencent/hy4-flash": {
+      "migration_guide": "Move to tencent/Hy4.1-flash, which is recommended by DeepInfra.",
+      "model": "tencent/hy4-flash",
+      "outcome": "fails",
+      "published_at": "2026-12-30T00:22:05.706Z",
+      "replacement": "Move to tencent/Hy4.1-flash, recommended by DeepInfra.",
+      "shutdown_on": "2027-01-05",
+      "source": {
+        "kind": "gateway_models",
+        "url": "https://api.deepinfra.com/models/list"
+      },
+      "summary": "DeepInfra will retire the model tencent/hy4-flash on January 5, 2027. Any API requests targeting model tencent/hy4-flash after this date will fail. Developers relying on this model should update their applications before the shutdown date.",
+      "text_by": "writer",
+      "title": "tencent/hy4-flash stops working",
+      "updated_at": "2026-12-30T01:19:30.064Z"
+    },
     "tencent/hy4-preview": {
       "migration_guide": "DeepInfra recommends moving to tencent/Hy4.",
       "model": "tencent/hy4-preview",
