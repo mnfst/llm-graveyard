@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 1280" width="1280" height="1280" role="img" aria-labelledby="title">
+  <title id="title">LLM Shutdowns</title>
+  <defs>
+    <path id="ring" d="M300 239
+      A100 100 0 0 1 430 391
+      C374 439 345 491 345 554
+      C345 690 467 790 620 790
+      C773 790 895 690 895 554
+      C895 491 866 439 810 391
+      A100 100 0 0 1 940 239
+      C1036 321 1095 427 1095 554
+      C1095 680 1039 789 950 868
+      C919 896 919 917 921 971
+      C922 987 923 1005 923 1025
+      C923 1072 894 1104 853 1104
+      C809 1104 783 1070 783 1024
+      V982
+      C783 957 774 943 749 943
+      C712 943 691 976 691 1013
+      C691 1051 695 1088 695 1114
+      C695 1179 661 1218 606 1218
+      C553 1218 519 1174 519 1112
+      C519 1081 526 1040 526 1012
+      C526 967 511 941 469 941
+      C443 941 430 955 430 978
+      C430 1018 403 1043 365 1043
+      C325 1043 301 1017 301 975
+      C301 956 304 938 304 921
+      C304 901 299 887 280 870
+      C188 788 145 676 145 554
+      C145 427 204 321 300 239Z"/>
+    <rect id="switch" x="520" y="52" width="200" height="532" rx="100"/>
+    <g id="symbol">
+      <use xlink:href="#ring"/>
+      <use xlink:href="#switch"/>
+    </g>
+    <clipPath id="inside">
+      <use xlink:href="#ring"/>
+      <use xlink:href="#switch"/>
+    </clipPath>
+  </defs>
+  <g transform="translate(20 5)" stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#symbol" fill="#fff" stroke="#fff" stroke-width="76"/>
+    <use xlink:href="#symbol" fill="#ff285c"/>
+    <g fill="#00efbf" clip-path="url(#inside)">
+      <path d="M531 544Q690 516 721 353L736 609H531Z"/>
+      <path d="M288 979C353 999 378 973 394 938C414 893 456 896 506 931L490 1070H283Z"/>
+      <path d="M496 1126C589 1155 641 1096 641 1013C641 932 680 913 768 873C970 782 1095 588 1010 332L1173 413V1240H493Z"/>
+    </g>
+    <use xlink:href="#symbol" fill="none" stroke="#100e19" stroke-width="37"/>
+    <g stroke="#fff" stroke-width="36" fill="none">
+      <path d="M570 177Q570 132 604 112M570 224V231"/>
+      <path d="M254 381Q284 317 342 284M224 446L229 432"/>
+    </g>
+  </g>
+</svg>
