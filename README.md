@@ -262,7 +262,7 @@ curl https://manifest.build/models/catalog.json       # every model
 Every shutdown as a calendar event: subscribe to this address in your calendar app.
 
 ```text
-https://raw.githubusercontent.com/mnfst/llm-graveyard/dist/shutdowns.ics
+https://raw.githubusercontent.com/mnfst/llm-shutdowns/dist/shutdowns.ics
 ```
 
 <!-- prettier-ignore-end -->
