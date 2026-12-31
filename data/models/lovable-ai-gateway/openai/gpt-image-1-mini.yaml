@@ -1,16 +1,18 @@
 model: openai/gpt-image-1-mini
-title: openai/gpt-image-1-mini stops working
-outcome: fails
+title: openai/gpt-image-1-mini is redirected to a newer model
+outcome: redirected
 shutdown_on: 2026-12-01
-replacement: "Lovable AI Gateway stops serving it: move to another model it lists."
+replacement: Move to openai/gpt-image-2.5-flare, recommended by Lovable AI Gateway.
 summary: >-
-  On December 1, 2026, the model openai/gpt-image-1-mini was retired on Lovable AI Gateway. Calls
-  specifying model openai/gpt-image-1-mini fail since that date. The gateway no longer serves
-  requests directed to this model.
-migration_guide: Lovable AI Gateway stops serving it, so move to another model it lists.
+  On December 1, 2026, Lovable AI Gateway retired model openai/gpt-image-1-mini. Calls targeting
+  model openai/gpt-image-1-mini are no longer served directly by that model. Instead, the provider
+  now answers these incoming requests by redirecting them to a newer model.
+migration_guide: >-
+  Update your integration to use openai/gpt-image-2.5-flare, which is the replacement recommended by
+  Lovable AI Gateway.
 text_by: writer
 source:
   kind: gateway_models
   url: https://ai.gateway.lovable.dev/v1/models
 published_at: 2026-10-14T20:15:40.770Z
-updated_at: 2026-12-01T00:25:33.424Z
+updated_at: 2026-12-31T01:29:03.928Z

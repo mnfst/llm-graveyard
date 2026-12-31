@@ -1,0 +1,25 @@
+model: tts-hd
+title: tts-hd stops working
+outcome: fails
+shutdown_on: 2027-01-20
+replacement: >-
+  Recommended by Microsoft: Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech
+  DragonHDOmni 7, MAI-Voice-2.1 8, MAI-Voice-2.1-Flash 8.
+summary: >-
+  On January 20, 2027, Azure OpenAI will retire model tts-hd version 001. All API calls targeting
+  model tts-hd will fail after that day. Applications sending requests to this model across
+  openai.azure.com must transition to an alternative before the shutdown date.
+migration_guide: >-
+  Microsoft recommends migrating to Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech
+  DragonHDOmni 7, MAI-Voice-2.1 8, or MAI-Voice-2.1-Flash 8.
+text_by: writer
+quote: >-
+  Model: tts-hd; Version: 001; Lifecycle: GA; Retirement date: 2027-01-20; Replacement: Azure Text
+  to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 ,
+  MAI-Voice-2.1-Flash 8
+source:
+  kind: model_deprecations
+  url: >-
+    https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai
+published_at: 2026-12-30T18:25:54.397Z
+updated_at: 2026-12-30T22:27:11.866Z

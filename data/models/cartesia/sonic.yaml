@@ -1,0 +1,10 @@
+model: sonic
+title: sonic stops working
+outcome: fails
+shutdown_on: 2026-06-01
+quote: "Model: sonic; Snapshots affected: All; Sunsetted languages: All; Sunset date: June 1, 2026"
+source:
+  kind: model_deprecations
+  url: https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes
+published_at: 2026-12-31T10:58:49.452Z
+updated_at: 2026-12-31T10:58:49.452Z

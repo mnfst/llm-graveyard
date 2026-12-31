@@ -1,11 +1,18 @@
 model: moonshot-v1-32k
-title: moonshot-v1-32k is deprecated
+title: moonshot-v1-32k stops working
 outcome: fails
+shutdown_on: 2026-08-31
+replacement: Move to kimi-k3.1-pro, recommended by Moonshot AI.
+summary: >-
+  On August 31, 2026, model moonshot-v1-32k was retired by Moonshot AI. Requests to model
+  moonshot-v1-32k fail since that date. The provider marked the description of model moonshot-v1-32k
+  as Deprecated. Calls made to api.moonshot.ai referencing model moonshot-v1-32k fail rather than
+  being redirected.
+migration_guide: Move to kimi-k3.1-pro, as recommended by Moonshot AI.
+text_by: writer
 quote: "Model Name: moonshot-v1-32k; Description: Deprecated"
 source:
   kind: model_deprecations
   url: https://platform.kimi.ai/docs/models.md
-shortfall:
-  - no_migration
 published_at: 2026-10-15T08:52:38.493Z
-updated_at: 2026-11-05T06:08:02.191Z
+updated_at: 2026-12-31T04:28:36.379Z

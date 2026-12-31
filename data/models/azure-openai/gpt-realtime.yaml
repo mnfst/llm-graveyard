@@ -1,0 +1,22 @@
+model: gpt-realtime
+title: gpt-realtime stops working
+outcome: fails
+shutdown_on: 2027-03-02
+replacement: Move to gpt-realtime-2.1, recommended by Microsoft.
+summary: >-
+  On March 2, 2027, Azure OpenAI will retire model gpt-realtime. All requests targeting model
+  gpt-realtime, specifically version 2025-08-28, will fail after that day. Any applications that
+  continue sending traffic to this model will encounter failures once the retirement takes effect.
+migration_guide: >-
+  Update your integration to use gpt-realtime-2.1, which is recommended by Microsoft as the
+  replacement.
+text_by: writer
+quote: >-
+  Model: gpt-realtime; Version: 2025-08-28; Lifecycle: GA; Retirement date: 2027-03-02; Replacement:
+  gpt-realtime-2.1
+source:
+  kind: model_deprecations
+  url: >-
+    https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai
+published_at: 2026-12-30T18:25:54.397Z
+updated_at: 2026-12-30T22:27:35.533Z

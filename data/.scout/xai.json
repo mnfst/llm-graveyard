@@ -6,65 +6,60 @@
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:06.372Z",
       "replacement": "Move to grok-4.3. Our suggestion, not xAI's - xAI removed the model's page rather than publishing a migration target for it.",
-      "shutdown_on": "2026-10-14",
       "source": {
         "kind": "models_dev",
         "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
       },
       "title": "grok-2 stops working",
-      "updated_at": "2026-10-14T20:16:06.372Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "grok-2-1212": {
       "model": "grok-2-1212",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:06.372Z",
       "replacement": "Move to grok-4.3. Our suggestion, not xAI's - xAI removed the model's page rather than publishing a migration target for it.",
-      "shutdown_on": "2026-10-14",
       "source": {
         "kind": "models_dev",
         "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
       },
       "title": "grok-2-1212 stops working",
-      "updated_at": "2026-10-14T20:16:06.372Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "grok-2-image-1212": {
       "model": "grok-2-image-1212",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:06.372Z",
       "replacement": "Move to grok-imagine-image. The Imagine line is the direct successor, but xAI's public docs no longer carry the notice that said so.",
-      "shutdown_on": "2026-10-14",
       "source": {
         "kind": "models_dev",
         "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
       },
       "title": "grok-2-image-1212 stops working",
-      "updated_at": "2026-10-14T20:16:06.372Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "grok-2-latest": {
       "model": "grok-2-latest",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:06.372Z",
       "replacement": "Move to grok-4.3. Our suggestion, not xAI's - xAI removed the model's page rather than publishing a migration target for it.",
-      "shutdown_on": "2026-10-14",
       "source": {
         "kind": "models_dev",
         "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
       },
       "title": "grok-2-latest stops working",
-      "updated_at": "2026-10-14T20:16:06.372Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "grok-2-vision-1212": {
       "model": "grok-2-vision-1212",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:06.372Z",
       "replacement": "Move to grok-4.3. grok-4.3 accepts images natively with a 1M window. This is our reading of the path, not a migration xAI documented.",
-      "shutdown_on": "2026-10-14",
       "source": {
         "kind": "models_dev",
         "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
       },
       "title": "grok-2-vision-1212 stops working",
-      "updated_at": "2026-10-14T20:16:06.372Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "grok-3": {
       "migration_guide": "Move to grok-4.3 with none reasoning effort.",
@@ -88,13 +83,12 @@
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:06.372Z",
       "replacement": "Move to grok-4.3. grok-4.3 with a low reasoning effort is the closest equivalent, though the price floor is considerably higher than Grok 3 Mini's was.",
-      "shutdown_on": "2026-10-14",
       "source": {
         "kind": "models_dev",
         "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
       },
       "title": "grok-3-mini stops working",
-      "updated_at": "2026-10-14T20:16:06.372Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "grok-4": {
       "model": "grok-4",
@@ -212,13 +206,12 @@
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:06.372Z",
       "replacement": "Move to grok-4.3. Two full generations later. Treat this as a rewrite rather than a model swap.",
-      "shutdown_on": "2026-10-14",
       "source": {
         "kind": "models_dev",
         "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
       },
       "title": "grok-beta stops working",
-      "updated_at": "2026-10-14T20:16:06.372Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "grok-code-fast-1": {
       "migration_guide": "The original target grok-build-0.1 stopped working on November 19, 2026. No replacement that holds is named yet.",
@@ -259,13 +252,12 @@
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:06.372Z",
       "replacement": "Move to grok-4.3. Our suggestion. xAI published no migration path for the beta ids.",
-      "shutdown_on": "2026-10-14",
       "source": {
         "kind": "models_dev",
         "url": "https://modeldeprecations.dev/api/v1/models.json?provider=xai"
       },
       "title": "grok-vision-beta stops working",
-      "updated_at": "2026-10-14T20:16:06.372Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     }
   },
   "provider": {

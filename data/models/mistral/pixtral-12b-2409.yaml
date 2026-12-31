@@ -3,14 +3,15 @@ title: pixtral-12b-2409 stops working
 outcome: fails
 announced_on: 2025-12-02
 shutdown_on: 2025-12-31
-replacement: "Recommended by Mistral: Ministral 3 14B."
+replacement: "Recommended by Mistral: Ministral 3 (14B)."
 summary: >-
-  Mistral retired model pixtral-12b-2409 on December 31, 2025. API requests specifying model
-  pixtral-12b-2409 fail since that date. The change was announced on December 2, 2025.
-migration_guide: Mistral recommends migrating to Ministral 3 14B.
+  On December 31, 2025, Mistral retired model pixtral-12b-2409. API requests sent to api.mistral.ai
+  specifying model pixtral-12b-2409 fail since that date. The retirement was announced on December
+  2, 2025, and calls specifying this model identifier no longer receive model responses.
+migration_guide: Switch your integration to use Ministral 3 (14B), which is recommended by Mistral.
 text_by: writer
 source:
   kind: mistral
   url: https://docs.mistral.ai/getting-started/models/models_overview/
 published_at: 2026-10-14T20:16:06.656Z
-updated_at: 2026-11-06T17:02:33.459Z
+updated_at: 2026-12-31T06:28:45.267Z

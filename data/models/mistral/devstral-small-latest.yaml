@@ -1,0 +1,19 @@
+model: devstral-small-latest
+title: devstral-small-latest stops working
+outcome: fails
+announced_on: 2026-02-27
+shutdown_on: 2026-03-31
+replacement: "Recommended by Mistral: Mistral Medium 3.5."
+summary: >-
+  On March 31, 2026, Mistral retired model devstral-small-latest. Calls targeting model
+  devstral-small-latest on api.mistral.ai fail since that date. Mistral announced this retirement on
+  February 27, 2026, and requests sent with this model identifier are no longer accepted.
+migration_guide: >-
+  Update your requests to use Mistral Medium 3.5, which is recommended by Mistral as the
+  replacement.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-12-31T02:27:42.346Z
+updated_at: 2026-12-31T07:28:06.818Z

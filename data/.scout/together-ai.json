@@ -278,14 +278,14 @@
       "model": "bert-base-uncased",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2024-08-22; Model: bert-base-uncased; Supported by on-demand dedicated endpoints: No",
-      "shutdown_on": "2024-08-22",
+      "quote": "Removal date: 2025-02-06; Model: bert-base-uncased; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2025-02-06",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
       "title": "bert-base-uncased stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "black-forest-labs/flux-3": {
       "model": "black-forest-labs/flux-3",
@@ -808,38 +808,31 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "deepseek-ai/deepseek-r1": {
-      "migration_guide": "The previously suggested deepseek-ai/deepseek-v3.1 also stopped working on May 14, 2026. No working replacement is named yet.",
       "model": "deepseek-ai/deepseek-r1",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-05-14; Model: deepseek-ai/DeepSeek-R1; Supported by on-demand dedicated endpoints: No",
-      "replacement": "deepseek-ai/deepseek-v3.1, named first, stopped working on 2026-05-14. No replacement that holds is named yet.",
       "shutdown_on": "2026-05-14",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model deepseek-ai/deepseek-r1 on May 14, 2026. Calls specifying this model fail since that date. Dedicated on-demand endpoints do not support it.",
-      "text_by": "writer",
       "title": "deepseek-ai/deepseek-r1 stops working",
-      "updated_at": "2026-11-06T07:50:14.941Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "deepseek-ai/deepseek-r1-0528": {
-      "migration_guide": "The initially suggested replacement deepseek-ai/deepseek-v3.1 stopped working on May 14, 2026. No replacement that holds is named yet.",
       "model": "deepseek-ai/deepseek-r1-0528",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: deepseek-ai/DeepSeek-R1-0528; Suggested replacement: deepseek-ai/DeepSeek-V3.1",
       "replacement": "deepseek-ai/deepseek-v3.1, named first, stopped working on 2026-05-14. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model deepseek-ai/deepseek-r1-0528 on July 29, 2026. Calls to this model fail since that day. Requests to the model are no longer served.",
-      "text_by": "writer",
-      "title": "deepseek-ai/deepseek-r1-0528 stops working",
-      "updated_at": "2026-11-05T14:00:07.795Z"
+      "title": "deepseek-ai/deepseek-r1-0528 is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "deepseek-ai/deepseek-r1-0528-tput": {
       "model": "deepseek-ai/deepseek-r1-0528-tput",
@@ -855,55 +848,45 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "deepseek-ai/deepseek-r1-distill-llama-70b": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, which is recommended by Together AI.",
       "model": "deepseek-ai/deepseek-r1-distill-llama-70b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2025-12-23; Model: deepseek-ai/DeepSeek-R1-Distill-Llama-70B; Supported by on-demand dedicated endpoints: No",
-      "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
       "shutdown_on": "2025-12-23",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On December 23, 2025, Together AI retired model deepseek-ai/deepseek-r1-distill-llama-70b. Requests sent to this model fail since that date. The change affects all callers targeting the retired model identifier.",
-      "text_by": "writer",
       "title": "deepseek-ai/deepseek-r1-distill-llama-70b stops working",
-      "updated_at": "2026-11-06T18:02:14.170Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "deepseek-ai/deepseek-r1-distill-llama-70b-131k": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
       "model": "deepseek-ai/deepseek-r1-distill-llama-70b-131k",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: deepseek-ai/DeepSeek-R1-Distill-Llama-70B-131k; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired the model deepseek-ai/deepseek-r1-distill-llama-70b-131k. Calls targeting this model fail since that date.",
-      "text_by": "writer",
-      "title": "deepseek-ai/deepseek-r1-distill-llama-70b-131k stops working",
-      "updated_at": "2026-11-05T17:51:43.942Z"
+      "title": "deepseek-ai/deepseek-r1-distill-llama-70b-131k is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "deepseek-ai/deepseek-r1-distill-llama-70b-32k": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
       "model": "deepseek-ai/deepseek-r1-distill-llama-70b-32k",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: deepseek-ai/DeepSeek-R1-Distill-Llama-70B-32k; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model deepseek-ai/deepseek-r1-distill-llama-70b-32k. Requests targeting this model fail since that date.",
-      "text_by": "writer",
-      "title": "deepseek-ai/deepseek-r1-distill-llama-70b-32k stops working",
-      "updated_at": "2026-11-05T19:37:39.100Z"
+      "title": "deepseek-ai/deepseek-r1-distill-llama-70b-32k is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "deepseek-ai/deepseek-r1-distill-llama-70b-free": {
       "model": "deepseek-ai/deepseek-r1-distill-llama-70b-free",
@@ -919,89 +902,75 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "deepseek-ai/deepseek-r1-distill-qwen-1.5b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, which is recommended by Together AI.",
       "model": "deepseek-ai/deepseek-r1-distill-qwen-1.5b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2025-08-28; Model: deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B; Supported by on-demand dedicated endpoints: No",
-      "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
       "shutdown_on": "2025-08-28",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model deepseek-ai/deepseek-r1-distill-qwen-1.5b on August 28, 2025. Calls using this model fail since that day. The model is also not supported by on-demand dedicated endpoints.",
-      "text_by": "writer",
       "title": "deepseek-ai/deepseek-r1-distill-qwen-1.5b stops working",
-      "updated_at": "2026-11-19T15:50:23.103Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "deepseek-ai/deepseek-r1-distill-qwen-14b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-27B, which is recommended by Together AI.",
       "model": "deepseek-ai/deepseek-r1-distill-qwen-14b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2025-11-13; Model: deepseek-ai/DeepSeek-R1-Distill-Qwen-14B; Supported by on-demand dedicated endpoints: No",
-      "replacement": "Move to Qwen/Qwen3.5-27B, recommended by Together AI.",
       "shutdown_on": "2025-11-13",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On November 13, 2025, Together AI retired model deepseek-ai/deepseek-r1-distill-qwen-14b. Calls using this model fail since that day. Dedicated on-demand endpoints do not support it.",
-      "text_by": "writer",
       "title": "deepseek-ai/deepseek-r1-distill-qwen-14b stops working",
-      "updated_at": "2026-11-06T19:02:25.621Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "deepseek-ai/deepseek-v3": {
-      "migration_guide": "The suggested replacement deepseek-ai/DeepSeek-V3.1, named first, stopped working on May 14, 2026. No replacement that holds is named yet.",
       "model": "deepseek-ai/deepseek-v3",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: deepseek-ai/DeepSeek-V3; Suggested replacement: deepseek-ai/DeepSeek-V3.1",
       "replacement": "deepseek-ai/deepseek-v3.1, named first, stopped working on 2026-05-14. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model deepseek-ai/deepseek-v3 on July 29, 2026. Calls targeting this model fail since that date. The removal took effect across all requests using that specific model identifier.",
-      "text_by": "writer",
-      "title": "deepseek-ai/deepseek-v3 stops working",
-      "updated_at": "2026-11-05T17:51:49.457Z"
+      "title": "deepseek-ai/deepseek-v3 is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "deepseek-ai/deepseek-v3-0324": {
-      "migration_guide": "The suggested replacement deepseek-ai/deepseek-v3.1 was named first but stopped working on May 14, 2026. No replacement that holds is named yet.",
       "model": "deepseek-ai/deepseek-v3-0324",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: deepseek-ai/DeepSeek-V3-0324; Suggested replacement: deepseek-ai/DeepSeek-V3.1",
       "replacement": "deepseek-ai/deepseek-v3.1, named first, stopped working on 2026-05-14. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model deepseek-ai/deepseek-v3-0324. Calls using this model fail since that date. The removal took effect on api.together.xyz.",
-      "text_by": "writer",
-      "title": "deepseek-ai/deepseek-v3-0324 stops working",
-      "updated_at": "2026-11-05T17:51:49.461Z"
+      "title": "deepseek-ai/deepseek-v3-0324 is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "deepseek-ai/deepseek-v3-base": {
-      "migration_guide": "The initially suggested replacement, deepseek-ai/deepseek-v3.1, stopped working on May 14, 2026. No replacement that holds is named yet.",
+      "migration_guide": "The initial suggested replacement, deepseek-ai/deepseek-v3.1, stopped working on May 14, 2026. No replacement that remains functional has been named yet.",
       "model": "deepseek-ai/deepseek-v3-base",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: deepseek-ai/DeepSeek-V3-Base; Suggested replacement: deepseek-ai/DeepSeek-V3.1",
       "replacement": "deepseek-ai/deepseek-v3.1, named first, stopped working on 2026-05-14. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model deepseek-ai/deepseek-v3-base. Any calls targeting this model fail since that date. The removal shut down the endpoint without redirecting traffic to another model.",
+      "summary": "Together AI deprecated model deepseek-ai/deepseek-v3-base, listing a removal date of July 29, 2026. Calls using this model fail since that date. The deprecation applies to all requests targeting the deepseek-ai/deepseek-v3-base identifier.",
       "text_by": "writer",
-      "title": "deepseek-ai/deepseek-v3-base stops working",
-      "updated_at": "2026-11-05T13:59:57.468Z"
+      "title": "deepseek-ai/deepseek-v3-base is deprecated",
+      "updated_at": "2026-12-31T12:24:08.293Z"
     },
     "deepseek-ai/deepseek-v3.1": {
       "model": "deepseek-ai/deepseek-v3.1",
@@ -1017,21 +986,18 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "deepseek-ai/deepseek-v3.1-base": {
-      "migration_guide": "The documentation initially suggested deepseek-ai/deepseek-v3.1, but that model stopped working on May 14, 2026. No replacement that holds is named yet.",
       "model": "deepseek-ai/deepseek-v3.1-base",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: deepseek-ai/DeepSeek-V3.1-Base; Suggested replacement: deepseek-ai/DeepSeek-V3.1",
       "replacement": "deepseek-ai/deepseek-v3.1, named first, stopped working on 2026-05-14. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model deepseek-ai/deepseek-v3.1-base. Calls targeting this model fail since that date.",
-      "text_by": "writer",
-      "title": "deepseek-ai/deepseek-v3.1-base stops working",
-      "updated_at": "2026-11-05T14:00:13.934Z"
+      "title": "deepseek-ai/deepseek-v3.1-base is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "deepseek-ai/deepseek-v4-flash-0731": {
       "model": "deepseek-ai/deepseek-v4-flash-0731",
@@ -1071,57 +1037,6 @@
       },
       "title": "deepseek-ai/deepseek-v4-pro-0813 stops working",
       "updated_at": "2026-12-12T09:15:33.941Z"
-    },
-    "deepseek-r1": {
-      "migration_guide": "Update your requests to use DeepSeek-R1-0528, as recommended by Together AI.",
-      "model": "deepseek-r1",
-      "outcome": "redirected",
-      "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Original model: DeepSeek-R1; Redirects to: DeepSeek-R1-0528; Notes: Same architecture, targeted improvements",
-      "replacement": "Move to DeepSeek-R1-0528, recommended by Together AI.",
-      "shutdown_on": "2027-01-04",
-      "source": {
-        "kind": "model_deprecations",
-        "url": "https://docs.together.ai/docs/deprecations"
-      },
-      "summary": "Starting January 4, 2027, calls using model deepseek-r1 on api.together.xyz will be redirected to a newer version. Together AI will route all traffic targeting model deepseek-r1 to DeepSeek-R1-0528 instead of failing incoming requests. The replacement shares the same architecture with targeted improvements.",
-      "text_by": "writer",
-      "title": "deepseek-r1 is redirected to a newer model",
-      "updated_at": "2026-12-22T19:09:53.589Z"
-    },
-    "deepseek-v3": {
-      "migration_guide": "Move to DeepSeek-V3.1, recommended by Together AI.",
-      "model": "deepseek-v3",
-      "outcome": "redirected",
-      "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Original model: DeepSeek-V3; Redirects to: DeepSeek-V3.1; Notes: Same architecture, targeted improvements",
-      "replacement": "Move to DeepSeek-V3.1, recommended by Together AI.",
-      "shutdown_on": "2027-01-04",
-      "source": {
-        "kind": "model_deprecations",
-        "url": "https://docs.together.ai/docs/deprecations"
-      },
-      "summary": "On January 4, 2027, requests targeting model deepseek-v3 will be redirected to DeepSeek-V3.1. Calls specifying this model will not fail, as the provider will answer them from the newer version instead. The replacement model features the same architecture with targeted improvements.",
-      "text_by": "writer",
-      "title": "deepseek-v3 is redirected to a newer model",
-      "updated_at": "2026-12-22T19:09:43.951Z"
-    },
-    "deepseek-v3-0324": {
-      "migration_guide": "Move to DeepSeek-V3.1, as recommended by Together AI.",
-      "model": "deepseek-v3-0324",
-      "outcome": "redirected",
-      "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Original model: DeepSeek-V3-0324; Redirects to: DeepSeek-V3.1; Notes: Same architecture, targeted improvements",
-      "replacement": "Move to DeepSeek-V3.1, recommended by Together AI.",
-      "shutdown_on": "2027-01-04",
-      "source": {
-        "kind": "model_deprecations",
-        "url": "https://docs.together.ai/docs/deprecations"
-      },
-      "summary": "Starting January 4, 2027, requests using model deepseek-v3-0324 will be redirected to DeepSeek-V3.1. Calls to this model will not fail, but Together AI will answer them using the newer version instead.",
-      "text_by": "writer",
-      "title": "deepseek-v3-0324 is redirected to a newer model",
-      "updated_at": "2026-12-22T19:09:50.621Z"
     },
     "garage-baind/platypus2-70b-instruct": {
       "model": "garage-baind/platypus2-70b-instruct",
@@ -1241,225 +1156,186 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "google/gemma-3-12b-it": {
-      "migration_guide": "Move to google/gemma-4-26B-A4B-it, recommended by Together AI.",
       "model": "google/gemma-3-12b-it",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-12b-it; Suggested replacement: google/gemma-4-26B-A4B-it",
       "replacement": "Move to google/gemma-4-26B-A4B-it, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "The model google/gemma-3-12b-it was retired on July 29, 2026. Calls specifying model google/gemma-3-12b-it fail since that day.",
-      "text_by": "writer",
-      "title": "google/gemma-3-12b-it stops working",
-      "updated_at": "2026-11-12T18:11:50.597Z"
+      "title": "google/gemma-3-12b-it is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-12b-it-vlm": {
-      "migration_guide": "Switch your requests to google/gemma-4-31B-it-VLM, which is the replacement recommended by Together AI.",
       "model": "google/gemma-3-12b-it-vlm",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-12b-it-VLM; Suggested replacement: google/gemma-4-31B-it-VLM",
       "replacement": "Move to google/gemma-4-31B-it-VLM, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model google/gemma-3-12b-it-vlm on July 29, 2026. Calls specifying this model fail since that day. The provider marked it for removal and ceased processing requests sent to the identifier.",
-      "text_by": "writer",
-      "title": "google/gemma-3-12b-it-vlm stops working",
-      "updated_at": "2026-11-05T19:37:38.155Z"
+      "title": "google/gemma-3-12b-it-vlm is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-12b-pt": {
-      "migration_guide": "Move to google/gemma-4-26B-A4B-it, recommended by Together AI.",
       "model": "google/gemma-3-12b-pt",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-12b-pt; Suggested replacement: google/gemma-4-26B-A4B-it",
       "replacement": "Move to google/gemma-4-26B-A4B-it, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model google/gemma-3-12b-pt on July 29, 2026. Calls requesting model google/gemma-3-12b-pt fail since that date.",
-      "text_by": "writer",
-      "title": "google/gemma-3-12b-pt stops working",
-      "updated_at": "2026-11-05T17:52:11.425Z"
+      "title": "google/gemma-3-12b-pt is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-1b-it": {
-      "migration_guide": "Update your requests to use google/gemma-4-26B-A4B-it, which is the replacement recommended by Together AI.",
       "model": "google/gemma-3-1b-it",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-1b-it; Suggested replacement: google/gemma-4-26B-A4B-it",
       "replacement": "Move to google/gemma-4-26B-A4B-it, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model google/gemma-3-1b-it on July 29, 2026. Calls specifying this model fail since that date. Any application still targeting this identifier receives errors rather than completions.",
-      "text_by": "writer",
-      "title": "google/gemma-3-1b-it stops working",
-      "updated_at": "2026-11-05T15:15:11.605Z"
+      "title": "google/gemma-3-1b-it is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-1b-pt": {
-      "migration_guide": "Move to google/gemma-4-26B-A4B-it, which is recommended by Together AI.",
       "model": "google/gemma-3-1b-pt",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-1b-pt; Suggested replacement: google/gemma-4-26B-A4B-it",
       "replacement": "Move to google/gemma-4-26B-A4B-it, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Requests to model google/gemma-3-1b-pt fail since July 29, 2026. Together AI retired the model on that date, and calls using it no longer succeed.",
-      "text_by": "writer",
-      "title": "google/gemma-3-1b-pt stops working",
-      "updated_at": "2026-11-05T14:00:20.340Z"
+      "title": "google/gemma-3-1b-pt is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-270m": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, which is recommended by Together AI as the replacement.",
       "model": "google/gemma-3-270m",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-270m; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model google/gemma-3-270m. Calls targeting this model fail since that date. The removal took effect on api.together.xyz across all integrations using this identifier.",
-      "text_by": "writer",
-      "title": "google/gemma-3-270m stops working",
-      "updated_at": "2026-11-19T15:50:15.695Z"
+      "title": "google/gemma-3-270m is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-270m-it": {
-      "migration_guide": "Update requests to use Qwen/Qwen3.5-4B instead, which is recommended by Together AI as the replacement.",
       "model": "google/gemma-3-270m-it",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-270m-it; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired the model google/gemma-3-270m-it on api.together.xyz. Calls specifying this model fail since that day. Requests no longer execute against the endpoint.",
-      "text_by": "writer",
-      "title": "google/gemma-3-270m-it stops working",
-      "updated_at": "2026-11-19T15:48:42.049Z"
+      "title": "google/gemma-3-270m-it is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-27b-it": {
-      "migration_guide": "Move to zai-org/glm-5.3-flash. The model google/gemma-4-31b-it, which was named first as a replacement, stopped working on September 14, 2026.",
       "model": "google/gemma-3-27b-it",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-27b-it; Suggested replacement: google/gemma-4-31B-it",
       "replacement": "Move to zai-org/glm-5.3-flash. google/gemma-4-31b-it, named first, stopped working on 2026-09-14.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired the model google/gemma-3-27b-it on July 29, 2026. Calls to model google/gemma-3-27b-it fail since that day. Any requests sent to api.together.xyz targeting this model are no longer processed.",
-      "text_by": "writer",
-      "title": "google/gemma-3-27b-it stops working",
-      "updated_at": "2026-11-05T14:00:11.155Z"
+      "title": "google/gemma-3-27b-it is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-27b-it-vlm": {
-      "migration_guide": "Move to google/gemma-4-31B-it-VLM, which is recommended by Together AI as the replacement.",
       "model": "google/gemma-3-27b-it-vlm",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-27b-it-VLM; Suggested replacement: google/gemma-4-31B-it-VLM",
       "replacement": "Move to google/gemma-4-31B-it-VLM, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, the model google/gemma-3-27b-it-vlm was removed from service. Requests using this model id fail since that date. The change impacts any call targeted directly at the model.",
-      "text_by": "writer",
-      "title": "google/gemma-3-27b-it-vlm stops working",
-      "updated_at": "2026-11-05T17:52:08.427Z"
+      "title": "google/gemma-3-27b-it-vlm is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-27b-pt": {
-      "migration_guide": "Move to zai-org/glm-5.3-flash. The originally suggested replacement, google/gemma-4-31b-it, stopped working on September 14, 2026.",
       "model": "google/gemma-3-27b-pt",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-27b-pt; Suggested replacement: google/gemma-4-31B-it",
       "replacement": "Move to zai-org/glm-5.3-flash. google/gemma-4-31b-it, named first, stopped working on 2026-09-14.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired the model google/gemma-3-27b-pt on July 29, 2026. Calls specifying model google/gemma-3-27b-pt fail since that date.",
-      "text_by": "writer",
-      "title": "google/gemma-3-27b-pt stops working",
-      "updated_at": "2026-11-05T17:52:01.404Z"
+      "title": "google/gemma-3-27b-pt is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-4b-it": {
-      "migration_guide": "Move to google/gemma-4-26B-A4B-it, which is recommended by Together AI.",
       "model": "google/gemma-3-4b-it",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-4b-it; Suggested replacement: google/gemma-4-26B-A4B-it",
       "replacement": "Move to google/gemma-4-26B-A4B-it, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model google/gemma-3-4b-it on July 29, 2026. Calls specifying this model fail since that date. The removal affects any requests directed to model google/gemma-3-4b-it on api.together.xyz.",
-      "text_by": "writer",
-      "title": "google/gemma-3-4b-it stops working",
-      "updated_at": "2026-11-05T17:51:49.451Z"
+      "title": "google/gemma-3-4b-it is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-4b-it-vlm": {
-      "migration_guide": "Move to google/gemma-4-26B-A4B-it, recommended by Together AI.",
       "model": "google/gemma-3-4b-it-vlm",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-4b-it-VLM; Suggested replacement: google/gemma-4-26B-A4B-it",
       "replacement": "Move to google/gemma-4-26B-A4B-it, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired google/gemma-3-4b-it-vlm on July 29, 2026. Calls specifying model google/gemma-3-4b-it-vlm fail since that date.",
-      "text_by": "writer",
-      "title": "google/gemma-3-4b-it-vlm stops working",
-      "updated_at": "2026-11-05T17:52:00.447Z"
+      "title": "google/gemma-3-4b-it-vlm is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3-4b-pt": {
-      "migration_guide": "Move to google/gemma-4-26B-A4B-it, recommended by Together AI.",
       "model": "google/gemma-3-4b-pt",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: google/gemma-3-4b-pt; Suggested replacement: google/gemma-4-26B-A4B-it",
       "replacement": "Move to google/gemma-4-26B-A4B-it, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model google/gemma-3-4b-pt on api.together.xyz. Calls targeting this model fail since that date.",
-      "text_by": "writer",
-      "title": "google/gemma-3-4b-pt stops working",
-      "updated_at": "2026-11-05T15:15:03.307Z"
+      "title": "google/gemma-3-4b-pt is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "google/gemma-3n-e4b-it": {
       "model": "google/gemma-3n-e4b-it",
@@ -1475,21 +1351,21 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "google/gemma-4-31b-it": {
-      "migration_guide": "Move to zai-org/GLM-5.3-Flash, which Together AI recommends as the replacement.",
+      "migration_guide": "Move to zai-org/GLM-5.3-Flash, which is recommended by Together AI as the replacement.",
       "model": "google/gemma-4-31b-it",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2026-09-14; Model: google/gemma-4-31B-it; Recommended replacement: zai-org/GLM-5.3-Flash; Supported by on-demand dedicated endpoints: Yes",
+      "quote": "Removal date: 2026-09-15; Model: google/gemma-4-31B-it; Supported by on-demand dedicated endpoints: Yes",
       "replacement": "Move to zai-org/GLM-5.3-Flash, recommended by Together AI.",
-      "shutdown_on": "2026-09-14",
+      "shutdown_on": "2026-09-15",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model google/gemma-4-31b-it on September 14, 2026. Calls specifying this model fail since that date. The change affects any requests sent to the Together AI API targeting this identifier.",
+      "summary": "On September 15, 2026, Together AI retired model google/gemma-4-31b-it across its platform. Any API requests targeting model google/gemma-4-31b-it fail since that date rather than being redirected to a newer model. Prior to its removal, the model was supported by on-demand dedicated endpoints.",
       "text_by": "writer",
       "title": "google/gemma-4-31b-it stops working",
-      "updated_at": "2026-11-05T08:07:45.457Z"
+      "updated_at": "2026-12-31T04:28:13.654Z"
     },
     "google/gemma-7b": {
       "model": "google/gemma-7b",
@@ -1638,31 +1514,14 @@
       "model": "intfloat/multilingual-e5-large-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2026-09-14; Model: intfloat/multilingual-e5-large-instruct; Supported by on-demand dedicated endpoints: No",
-      "shutdown_on": "2026-09-14",
+      "quote": "Removal date: 2026-09-15; Model: intfloat/multilingual-e5-large-instruct; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-09-15",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
       "title": "intfloat/multilingual-e5-large-instruct stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
-    },
-    "kimi-k2": {
-      "migration_guide": "Update your requests to move to Kimi-K2-0905, as recommended by Together AI.",
-      "model": "kimi-k2",
-      "outcome": "redirected",
-      "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Original model: Kimi-K2; Redirects to: Kimi-K2-0905; Notes: Same architecture, improved post-training",
-      "replacement": "Move to Kimi-K2-0905, recommended by Together AI.",
-      "shutdown_on": "2027-01-04",
-      "source": {
-        "kind": "model_deprecations",
-        "url": "https://docs.together.ai/docs/deprecations"
-      },
-      "summary": "Starting January 4, 2027, calls to model kimi-k2 will be automatically redirected to Kimi-K2-0905. Existing requests using model kimi-k2 will continue to be answered rather than fail, but the provider will serve them from the newer model. This change features the same architecture with improved post-training.",
-      "text_by": "writer",
-      "title": "kimi-k2 is redirected to a newer model",
-      "updated_at": "2026-12-22T19:09:44.640Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "lmsys/vicuna-13b-v1.5": {
       "model": "lmsys/vicuna-13b-v1.5",
@@ -1899,72 +1758,60 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "meta-llama/llama-3.2-1b": {
-      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, which is recommended by Together AI as the replacement.",
       "model": "meta-llama/llama-3.2-1b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Llama-3.2-1B; Suggested replacement: meta-llama/Meta-Llama-3.1-8B-Instruct-Reference",
       "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model meta-llama/llama-3.2-1b on July 29, 2026. Calls specifying this model fail since that date. The change impacts all requests sent to host api.together.xyz targeting this identifier.",
-      "text_by": "writer",
-      "title": "meta-llama/llama-3.2-1b stops working",
-      "updated_at": "2026-11-05T15:14:58.429Z"
+      "title": "meta-llama/llama-3.2-1b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/llama-3.2-1b-instruct": {
-      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
       "model": "meta-llama/llama-3.2-1b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Llama-3.2-1B-Instruct; Suggested replacement: meta-llama/Meta-Llama-3.1-8B-Instruct-Reference",
       "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Calls to model meta-llama/llama-3.2-1b-instruct fail since July 29, 2026, when Together AI retired the model. Any requests still sending this model identifier to api.together.xyz now return errors instead of responses.",
-      "text_by": "writer",
-      "title": "meta-llama/llama-3.2-1b-instruct stops working",
-      "updated_at": "2026-11-05T14:00:05.803Z"
+      "title": "meta-llama/llama-3.2-1b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/llama-3.2-3b": {
-      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, which is recommended by Together AI as the replacement.",
       "model": "meta-llama/llama-3.2-3b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Llama-3.2-3B; Suggested replacement: meta-llama/Meta-Llama-3.1-8B-Instruct-Reference",
       "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model meta-llama/llama-3.2-3b on July 29, 2026. Calls specifying this model fail since that date. The change impacts all requests that target this specific model identifier on api.together.xyz.",
-      "text_by": "writer",
-      "title": "meta-llama/llama-3.2-3b stops working",
-      "updated_at": "2026-11-05T14:00:09.308Z"
+      "title": "meta-llama/llama-3.2-3b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/llama-3.2-3b-instruct": {
-      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, which is recommended by Together AI.",
       "model": "meta-llama/llama-3.2-3b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Llama-3.2-3B-Instruct; Suggested replacement: meta-llama/Meta-Llama-3.1-8B-Instruct-Reference",
       "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model meta-llama/llama-3.2-3b-instruct. Requests using this model have failed since that date.",
-      "text_by": "writer",
-      "title": "meta-llama/llama-3.2-3b-instruct stops working",
-      "updated_at": "2026-11-05T15:15:14.542Z"
+      "title": "meta-llama/llama-3.2-3b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/llama-3.2-3b-instruct-turbo": {
       "model": "meta-llama/llama-3.2-3b-instruct-turbo",
@@ -2006,38 +1853,32 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "meta-llama/llama-3.3-70b-131k-instruct-reference": {
-      "migration_guide": "Update requests to use the recommended replacement, meta-llama/Llama-3.3-70B-Instruct-Reference.",
       "model": "meta-llama/llama-3.3-70b-131k-instruct-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Llama-3.3-70B-131k-Instruct-Reference; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Calls to model meta-llama/llama-3.3-70b-131k-instruct-reference fail since July 29, 2026. Together AI retired the model on that day, and subsequent requests to it are no longer served.",
-      "text_by": "writer",
-      "title": "meta-llama/llama-3.3-70b-131k-instruct-reference stops working",
-      "updated_at": "2026-11-05T17:51:52.752Z"
+      "title": "meta-llama/llama-3.3-70b-131k-instruct-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/llama-3.3-70b-32k-instruct-reference": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
       "model": "meta-llama/llama-3.3-70b-32k-instruct-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Llama-3.3-70B-32k-Instruct-Reference; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, the model meta-llama/llama-3.3-70b-32k-instruct-reference was retired. Requests using this model fail since that day. The shutdown affects all API calls targeting this model identifier.",
-      "text_by": "writer",
-      "title": "meta-llama/llama-3.3-70b-32k-instruct-reference stops working",
-      "updated_at": "2026-11-05T17:52:05.739Z"
+      "title": "meta-llama/llama-3.3-70b-32k-instruct-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/llama-3.3-70b-instruct-turbo": {
       "model": "meta-llama/llama-3.3-70b-instruct-turbo",
@@ -2066,21 +1907,18 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "meta-llama/llama-4-maverick-17b-128e": {
-      "migration_guide": "Move to meta-llama/Llama-4-Maverick-17B-128E-Instruct, which is recommended by Together AI.",
       "model": "meta-llama/llama-4-maverick-17b-128e",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Llama-4-Maverick-17B-128E; Suggested replacement: meta-llama/Llama-4-Maverick-17B-128E-Instruct",
       "replacement": "Move to meta-llama/Llama-4-Maverick-17B-128E-Instruct, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired meta-llama/llama-4-maverick-17b-128e. Calls to model meta-llama/llama-4-maverick-17b-128e fail since that date.",
-      "text_by": "writer",
-      "title": "meta-llama/llama-4-maverick-17b-128e stops working",
-      "updated_at": "2026-11-05T15:14:58.650Z"
+      "title": "meta-llama/llama-4-maverick-17b-128e is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/llama-4-maverick-17b-128e-instruct-fp8": {
       "model": "meta-llama/llama-4-maverick-17b-128e-instruct-fp8",
@@ -2096,21 +1934,18 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "meta-llama/llama-4-scout-17b-16e": {
-      "migration_guide": "The initially suggested replacement, meta-llama/llama-4-scout-17b-16e-instruct, stopped working on February 6, 2026. No replacement that holds is named yet.",
       "model": "meta-llama/llama-4-scout-17b-16e",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Llama-4-Scout-17B-16E; Suggested replacement: meta-llama/Llama-4-Scout-17B-16E-Instruct",
       "replacement": "meta-llama/llama-4-scout-17b-16e-instruct, named first, stopped working on 2026-02-06. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Requests to model meta-llama/llama-4-scout-17b-16e fail since July 29, 2026. The provider retired the model on api.together.xyz on that day. Any API calls still targeting this identifier are no longer served.",
-      "text_by": "writer",
-      "title": "meta-llama/llama-4-scout-17b-16e stops working",
-      "updated_at": "2026-11-05T15:15:13.431Z"
+      "title": "meta-llama/llama-4-scout-17b-16e is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/llama-4-scout-17b-16e-instruct": {
       "model": "meta-llama/llama-4-scout-17b-16e-instruct",
@@ -2204,21 +2039,18 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "meta-llama/meta-llama-3-70b-instruct": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, which is recommended by Together AI.",
       "model": "meta-llama/meta-llama-3-70b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3-70B-Instruct; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model meta-llama/meta-llama-3-70b-instruct. Requests using this model fail since that date. Any calls targeting this identifier are no longer served.",
-      "text_by": "writer",
-      "title": "meta-llama/meta-llama-3-70b-instruct stops working",
-      "updated_at": "2026-11-05T15:14:52.812Z"
+      "title": "meta-llama/meta-llama-3-70b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3-70b-instruct-lite": {
       "model": "meta-llama/meta-llama-3-70b-instruct-lite",
@@ -2247,38 +2079,31 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "meta-llama/meta-llama-3-8b": {
-      "migration_guide": "Update your requests to use meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, which is recommended by Together AI as the replacement.",
       "model": "meta-llama/meta-llama-3-8b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3-8B; Suggested replacement: meta-llama/Meta-Llama-3.1-8B-Instruct-Reference",
       "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired the meta-llama/meta-llama-3-8b model on July 29, 2026. Calls targeting this model fail since that date. The removal affects all requests specifying the model meta-llama/meta-llama-3-8b.",
-      "text_by": "writer",
-      "title": "meta-llama/meta-llama-3-8b stops working",
-      "updated_at": "2026-11-05T15:15:17.570Z"
+      "title": "meta-llama/meta-llama-3-8b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3-8b-instruct": {
-      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, which is recommended by Together AI.",
       "model": "meta-llama/meta-llama-3-8b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2025-08-28; Model: meta-llama/Meta-Llama-3-8B-Instruct; Supported by on-demand dedicated endpoints: No",
-      "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
       "shutdown_on": "2025-08-28",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model meta-llama/meta-llama-3-8b-instruct on August 28, 2025. Calls using this model fail since that date, and it is not supported by on-demand dedicated endpoints.",
-      "text_by": "writer",
       "title": "meta-llama/meta-llama-3-8b-instruct stops working",
-      "updated_at": "2026-11-07T00:33:45.634Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3-8b-instruct-lite": {
       "model": "meta-llama/meta-llama-3-8b-instruct-lite",
@@ -2298,65 +2123,75 @@
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-405B-10k-Instruct-Reference",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [
+        "no_migration"
+      ],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "title": "meta-llama/meta-llama-3.1-405b-10k-instruct-reference stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "title": "meta-llama/meta-llama-3.1-405b-10k-instruct-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-405b-10k-reference": {
       "model": "meta-llama/meta-llama-3.1-405b-10k-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-405B-10k-Reference",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [
+        "no_migration"
+      ],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "title": "meta-llama/meta-llama-3.1-405b-10k-reference stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "title": "meta-llama/meta-llama-3.1-405b-10k-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-405b-8k-instruct-reference": {
       "model": "meta-llama/meta-llama-3.1-405b-8k-instruct-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-405B-8k-Instruct-Reference",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [
+        "no_migration"
+      ],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "title": "meta-llama/meta-llama-3.1-405b-8k-instruct-reference stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "title": "meta-llama/meta-llama-3.1-405b-8k-instruct-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-405b-8k-reference": {
       "model": "meta-llama/meta-llama-3.1-405b-8k-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-405B-8k-Reference",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [
+        "no_migration"
+      ],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "title": "meta-llama/meta-llama-3.1-405b-8k-reference stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "title": "meta-llama/meta-llama-3.1-405b-8k-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-405b-instruct-reference": {
       "model": "meta-llama/meta-llama-3.1-405b-instruct-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-405B-Instruct-Reference",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [
+        "no_migration"
+      ],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "title": "meta-llama/meta-llama-3.1-405b-instruct-reference stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "title": "meta-llama/meta-llama-3.1-405b-instruct-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-405b-instruct-turbo": {
       "model": "meta-llama/meta-llama-3.1-405b-instruct-turbo",
@@ -2376,98 +2211,85 @@
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-405B-Reference",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [
+        "no_migration"
+      ],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "title": "meta-llama/meta-llama-3.1-405b-reference stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "title": "meta-llama/meta-llama-3.1-405b-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-70b-131k-instruct-reference": {
-      "migration_guide": "Update your requests to use the recommended replacement model meta-llama/Llama-3.3-70B-Instruct-Reference.",
       "model": "meta-llama/meta-llama-3.1-70b-131k-instruct-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-70B-131k-Instruct-Reference; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired the model meta-llama/meta-llama-3.1-70b-131k-instruct-reference. Requests sent to this model fail since that date.",
-      "text_by": "writer",
-      "title": "meta-llama/meta-llama-3.1-70b-131k-instruct-reference stops working",
-      "updated_at": "2026-11-05T15:15:09.233Z"
+      "title": "meta-llama/meta-llama-3.1-70b-131k-instruct-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-70b-131k-reference": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, which is recommended by Together AI.",
       "model": "meta-llama/meta-llama-3.1-70b-131k-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-70B-131k-Reference; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, model meta-llama/meta-llama-3.1-70b-131k-reference was retired. Requests calling model meta-llama/meta-llama-3.1-70b-131k-reference fail since that date.",
-      "text_by": "writer",
-      "title": "meta-llama/meta-llama-3.1-70b-131k-reference stops working",
-      "updated_at": "2026-11-05T15:14:47.996Z"
+      "title": "meta-llama/meta-llama-3.1-70b-131k-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-70b-32k-instruct-reference": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, which is recommended by Together AI as the replacement.",
       "model": "meta-llama/meta-llama-3.1-70b-32k-instruct-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-70B-32k-Instruct-Reference; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "The model meta-llama/meta-llama-3.1-70b-32k-instruct-reference was retired on July 29, 2026. Requests specifying this model fail since that date. Any calls targeting this reference model receive errors instead of responses.",
-      "text_by": "writer",
-      "title": "meta-llama/meta-llama-3.1-70b-32k-instruct-reference stops working",
-      "updated_at": "2026-11-05T14:00:07.099Z"
+      "title": "meta-llama/meta-llama-3.1-70b-32k-instruct-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-70b-32k-reference": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
       "model": "meta-llama/meta-llama-3.1-70b-32k-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-70B-32k-Reference; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model meta-llama/meta-llama-3.1-70b-32k-reference on July 29, 2026. Requests specifying this model fail since that date.",
-      "text_by": "writer",
-      "title": "meta-llama/meta-llama-3.1-70b-32k-reference stops working",
-      "updated_at": "2026-11-05T14:00:21.964Z"
+      "title": "meta-llama/meta-llama-3.1-70b-32k-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-70b-instruct-reference": {
-      "migration_guide": "Update your requests to use the recommended replacement, meta-llama/Llama-3.3-70B-Instruct-Reference.",
       "model": "meta-llama/meta-llama-3.1-70b-instruct-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-70B-Instruct-Reference; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model meta-llama/meta-llama-3.1-70b-instruct-reference on July 29, 2026. Calls targeting this model fail since that date.",
-      "text_by": "writer",
-      "title": "meta-llama/meta-llama-3.1-70b-instruct-reference stops working",
-      "updated_at": "2026-11-05T15:14:57.467Z"
+      "title": "meta-llama/meta-llama-3.1-70b-instruct-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-70b-instruct-turbo": {
       "model": "meta-llama/meta-llama-3.1-70b-instruct-turbo",
@@ -2483,55 +2305,46 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "meta-llama/meta-llama-3.1-70b-reference": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
       "model": "meta-llama/meta-llama-3.1-70b-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-70B-Reference; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model meta-llama/meta-llama-3.1-70b-reference on July 29, 2026. Calls specifying this model fail since that date. The change affects all requests targeting the retired model identifier.",
-      "text_by": "writer",
-      "title": "meta-llama/meta-llama-3.1-70b-reference stops working",
-      "updated_at": "2026-11-05T17:51:58.266Z"
+      "title": "meta-llama/meta-llama-3.1-70b-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-8b-131k-instruct-reference": {
-      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
       "model": "meta-llama/meta-llama-3.1-8b-131k-instruct-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-8B-131k-Instruct-Reference; Suggested replacement: meta-llama/Meta-Llama-3.1-8B-Instruct-Reference",
       "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model meta-llama/meta-llama-3.1-8b-131k-instruct-reference on July 29, 2026. Calls targeting this model fail since that date.",
-      "text_by": "writer",
-      "title": "meta-llama/meta-llama-3.1-8b-131k-instruct-reference stops working",
-      "updated_at": "2026-11-05T15:15:06.018Z"
+      "title": "meta-llama/meta-llama-3.1-8b-131k-instruct-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-8b-131k-reference": {
-      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
       "model": "meta-llama/meta-llama-3.1-8b-131k-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-8B-131k-Reference; Suggested replacement: meta-llama/Meta-Llama-3.1-8B-Instruct-Reference",
       "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Requests using model meta-llama/meta-llama-3.1-8b-131k-reference fail since July 29, 2026. Together AI retired this model on that date, and calls to it are no longer served.",
-      "text_by": "writer",
-      "title": "meta-llama/meta-llama-3.1-8b-131k-reference stops working",
-      "updated_at": "2026-11-05T15:15:10.287Z"
+      "title": "meta-llama/meta-llama-3.1-8b-131k-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-3.1-8b-instruct-turbo": {
       "model": "meta-llama/meta-llama-3.1-8b-instruct-turbo",
@@ -2560,21 +2373,18 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "meta-llama/meta-llama-3.1-8b-reference": {
-      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
       "model": "meta-llama/meta-llama-3.1-8b-reference",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: meta-llama/Meta-Llama-3.1-8B-Reference; Suggested replacement: meta-llama/Meta-Llama-3.1-8B-Instruct-Reference",
       "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, the model meta-llama/meta-llama-3.1-8b-reference was retired. Requests targeting model meta-llama/meta-llama-3.1-8b-reference fail since that day.",
-      "text_by": "writer",
-      "title": "meta-llama/meta-llama-3.1-8b-reference stops working",
-      "updated_at": "2026-11-05T17:51:52.898Z"
+      "title": "meta-llama/meta-llama-3.1-8b-reference is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "meta-llama/meta-llama-guard-3-8b": {
       "model": "meta-llama/meta-llama-guard-3-8b",
@@ -2746,55 +2556,45 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "mistralai/mistral-7b-instruct-v0.2": {
-      "migration_guide": "The originally suggested replacement, mistralai/mixtral-8x7b-instruct-v0.1, stopped working on April 16, 2026. No replacement that holds is named yet.",
       "model": "mistralai/mistral-7b-instruct-v0.2",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: mistralai/Mistral-7B-Instruct-v0.2; Suggested replacement: mistralai/Mixtral-8x7B-Instruct-v0.1",
       "replacement": "mistralai/mixtral-8x7b-instruct-v0.1, named first, stopped working on 2026-04-16. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired mistralai/mistral-7b-instruct-v0.2. Calls to model mistralai/mistral-7b-instruct-v0.2 fail since that day. The change directly affects any integration requesting this specific model.",
-      "text_by": "writer",
-      "title": "mistralai/mistral-7b-instruct-v0.2 stops working",
-      "updated_at": "2026-11-05T15:15:18.016Z"
+      "title": "mistralai/mistral-7b-instruct-v0.2 is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "mistralai/mistral-7b-instruct-v0.3": {
-      "migration_guide": "Update your code to call mistralai/Ministral-3-14B-Instruct-2512 directly, as recommended by Together AI.",
       "model": "mistralai/mistral-7b-instruct-v0.3",
       "outcome": "redirected",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Original model: mistralai/Mistral-7B-Instruct-v0.3; Redirects to: mistralai/Ministral-3-14B-Instruct-2512; Notes: Same lineage, upgraded version",
       "replacement": "Move to mistralai/Ministral-3-14B-Instruct-2512, recommended by Together AI.",
-      "shutdown_on": "2027-01-04",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On January 4, 2027, calls to model mistralai/mistral-7b-instruct-v0.3 will be redirected to a newer model. After this date, requests using this identifier will not fail, but Together AI will answer them from mistralai/Ministral-3-14B-Instruct-2512 instead.",
-      "text_by": "writer",
       "title": "mistralai/mistral-7b-instruct-v0.3 is redirected to a newer model",
-      "updated_at": "2026-12-22T19:09:52.002Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "mistralai/mistral-7b-v0.1": {
-      "migration_guide": "The initially suggested replacement, mistralai/mixtral-8x7b-instruct-v0.1, stopped working on April 16, 2026. No replacement that holds is named yet.",
       "model": "mistralai/mistral-7b-v0.1",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2025-03-27; Model: mistralai/Mistral-7B-v0.1; Supported by on-demand dedicated endpoints: No",
-      "replacement": "mistralai/mixtral-8x7b-instruct-v0.1, named first, stopped working on 2026-04-16. No replacement that holds is named yet.",
       "shutdown_on": "2025-03-27",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Requests to model mistralai/mistral-7b-v0.1 fail since March 27, 2025. Together AI removed the model entirely and it is not supported by on-demand dedicated endpoints.",
-      "text_by": "writer",
       "title": "mistralai/mistral-7b-v0.1 stops working",
-      "updated_at": "2026-11-07T04:33:55.666Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "mistralai/mistral-small-24b-instruct-2501": {
       "model": "mistralai/mistral-small-24b-instruct-2501",
@@ -2836,21 +2636,18 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "mistralai/mixtral-8x7b-v0.1": {
-      "migration_guide": "The suggested replacement mistralai/mixtral-8x7b-instruct-v0.1 stopped working on April 16, 2026. No replacement that holds is named yet.",
       "model": "mistralai/mixtral-8x7b-v0.1",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: mistralai/Mixtral-8x7B-v0.1; Suggested replacement: mistralai/Mixtral-8x7B-Instruct-v0.1",
       "replacement": "mistralai/mixtral-8x7b-instruct-v0.1, named first, stopped working on 2026-04-16. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Calls to model mistralai/mixtral-8x7b-v0.1 fail since July 29, 2026. Together AI retired the model on that day, and subsequent requests to api.together.xyz using this identifier are no longer served.",
-      "text_by": "writer",
-      "title": "mistralai/mixtral-8x7b-v0.1 stops working",
-      "updated_at": "2026-11-05T15:15:03.268Z"
+      "title": "mistralai/mixtral-8x7b-v0.1 is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "mistralai/voxtral-mini-3b-2507": {
       "model": "mistralai/voxtral-mini-3b-2507",
@@ -2885,83 +2682,68 @@
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: moonshotai/Kimi-K2-Base; Suggested replacement: moonshotai/Kimi-K2.6",
       "replacement": "moonshotai/kimi-k2.6, named first, stopped working on 2026-08-19. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired the model moonshotai/kimi-k2-base on July 29, 2026. Calls specifying this model fail since that date. The removal affects any requests directed to model moonshotai/kimi-k2-base on api.together.xyz.",
+      "summary": "Calls targeting model moonshotai/kimi-k2-base fail following its scheduled removal on July 29, 2026. Together AI retired this model, and any requests that attempt to invoke model moonshotai/kimi-k2-base fail instead of returning completions. This change affects all traffic directed to the retired model identifier.",
       "text_by": "writer",
-      "title": "moonshotai/kimi-k2-base stops working",
-      "updated_at": "2026-11-05T14:00:05.445Z"
+      "title": "moonshotai/kimi-k2-base is deprecated",
+      "updated_at": "2026-12-31T10:55:05.447Z"
     },
     "moonshotai/kimi-k2-instruct": {
-      "migration_guide": "The initial suggested replacement moonshotai/Kimi-K2.6 also stopped working on August 19, 2026. No replacement that holds is named yet.",
       "model": "moonshotai/kimi-k2-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: moonshotai/Kimi-K2-Instruct; Suggested replacement: moonshotai/Kimi-K2.6",
       "replacement": "moonshotai/kimi-k2.6, named first, stopped working on 2026-08-19. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model moonshotai/kimi-k2-instruct on July 29, 2026. Calls targeting this model fail since that date. The removal took effect without an earlier announced date in the records.",
-      "text_by": "writer",
-      "title": "moonshotai/kimi-k2-instruct stops working",
-      "updated_at": "2026-11-05T19:37:37.989Z"
+      "title": "moonshotai/kimi-k2-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "moonshotai/kimi-k2-instruct-0905": {
-      "migration_guide": "The previously named replacement moonshotai/kimi-k2.6 stopped working on August 19, 2026. No replacement that holds is named yet.",
       "model": "moonshotai/kimi-k2-instruct-0905",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-03-06; Model: moonshotai/Kimi-K2-Instruct-0905; Supported by on-demand dedicated endpoints: No",
-      "replacement": "moonshotai/kimi-k2.6, named first, stopped working on 2026-08-19. No replacement that holds is named yet.",
       "shutdown_on": "2026-03-06",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On March 6, 2026, Together AI retired model moonshotai/kimi-k2-instruct-0905. Requests specifying this model fail since that date. Dedicated endpoints also do not support it.",
-      "text_by": "writer",
       "title": "moonshotai/kimi-k2-instruct-0905 stops working",
-      "updated_at": "2026-11-06T15:02:12.557Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "moonshotai/kimi-k2-thinking": {
-      "migration_guide": "The initial alternative moonshotai/kimi-k2.6 stopped working on August 19, 2026. No permanent replacement model has been named.",
       "model": "moonshotai/kimi-k2-thinking",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-03-06; Model: moonshotai/Kimi-K2-Thinking; Supported by on-demand dedicated endpoints: No",
-      "replacement": "moonshotai/kimi-k2.6, named first, stopped working on 2026-08-19. No replacement that holds is named yet.",
       "shutdown_on": "2026-03-06",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Requests to model moonshotai/kimi-k2-thinking fail since March 6, 2026. Together AI retired the model on that day and no longer supports it on dedicated endpoints. Any API calls targeting this identifier are rejected.",
-      "text_by": "writer",
       "title": "moonshotai/kimi-k2-thinking stops working",
-      "updated_at": "2026-11-06T15:02:13.394Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "moonshotai/kimi-k2.5": {
-      "migration_guide": "The initially suggested replacement, moonshotai/kimi-k2.6, stopped working on August 19, 2026. No permanent replacement has been named yet.",
       "model": "moonshotai/kimi-k2.5",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-05-21; Model: moonshotai/Kimi-K2.5; Supported by on-demand dedicated endpoints: No",
-      "replacement": "moonshotai/kimi-k2.6, named first, stopped working on 2026-08-19. No replacement that holds is named yet.",
       "shutdown_on": "2026-05-21",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model moonshotai/kimi-k2.5 on May 21, 2026. Calls to this model fail since that date, and it is not supported by on-demand dedicated endpoints. Requests sent to api.together.xyz using this identifier no longer return responses.",
-      "text_by": "writer",
       "title": "moonshotai/kimi-k2.5 stops working",
-      "updated_at": "2026-11-06T06:50:27.779Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "moonshotai/kimi-k2.6": {
       "model": "moonshotai/kimi-k2.6",
@@ -3124,13 +2906,15 @@
       "outcome": "fails",
       "published_at": "2026-11-05T04:08:11.728Z",
       "quote": "Removal date: 2026-09-11; Model: nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
-      "shutdown_on": "2026-09-11",
+      "shortfall": [
+        "no_migration"
+      ],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "title": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-bf16 stops working",
-      "updated_at": "2026-11-05T04:08:11.728Z"
+      "title": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-bf16 is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "nvidia/nemotron-3-ultra-550b-a55b": {
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -3150,13 +2934,15 @@
       "outcome": "fails",
       "published_at": "2026-11-05T04:08:11.728Z",
       "quote": "Removal date: 2026-09-11; Model: nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
-      "shutdown_on": "2026-09-11",
+      "shortfall": [
+        "no_migration"
+      ],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "title": "nvidia/nvidia-nemotron-3-super-120b-a12b-bf16 stops working",
-      "updated_at": "2026-11-05T04:08:11.728Z"
+      "title": "nvidia/nvidia-nemotron-3-super-120b-a12b-bf16 is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "nvidia/nvidia-nemotron-3.5-super-vl-120b-a12b-bf16": {
       "announced_on": "2026-11-19",
@@ -3177,21 +2963,17 @@
       "updated_at": "2026-11-24T16:48:41.481Z"
     },
     "nvidia/nvidia-nemotron-nano-9b-v2": {
-      "migration_guide": "Move to Qwen/Qwen3.5-9B, as recommended by Together AI.",
       "model": "nvidia/nvidia-nemotron-nano-9b-v2",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-02-25; Model: nvidia/Nvidia-Nemotron-Nano-9B-v2; Supported by on-demand dedicated endpoints: No",
-      "replacement": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
       "shutdown_on": "2026-02-25",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model nvidia/nvidia-nemotron-nano-9b-v2 on February 25, 2026. Requests specifying this model fail since that date. The model is also no longer supported by on-demand dedicated endpoints.",
-      "text_by": "writer",
       "title": "nvidia/nvidia-nemotron-nano-9b-v2 stops working",
-      "updated_at": "2026-11-06T15:02:30.143Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "open-orca/mistral-7b-openorca": {
       "model": "open-orca/mistral-7b-openorca",
@@ -3246,21 +3028,21 @@
       "updated_at": "2026-12-10T07:45:23.446Z"
     },
     "openai/gpt-oss-20b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
+      "migration_guide": "Switch to Qwen/Qwen3.5-9B, which is recommended by Together AI as the replacement.",
       "model": "openai/gpt-oss-20b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2026-09-14; Model: openai/gpt-oss-20b; Recommended replacement: Qwen/Qwen3.5-9B; Supported by on-demand dedicated endpoints: Yes",
+      "quote": "Removal date: 2026-09-15; Model: openai/gpt-oss-20b; Supported by on-demand dedicated endpoints: Yes",
       "replacement": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
-      "shutdown_on": "2026-09-14",
+      "shutdown_on": "2026-09-15",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model openai/gpt-oss-20b on September 14, 2026. Calls specifying this model fail since that date. The removal impacts any requests made using model openai/gpt-oss-20b on api.together.xyz.",
+      "summary": "Together AI retired model openai/gpt-oss-20b on September 15, 2026. Calls specifying model openai/gpt-oss-20b fail since that date, as the provider discontinued support for it on api.together.xyz. Any existing implementations that continue to send requests to model openai/gpt-oss-20b fail rather than receiving responses redirected to a newer model.",
       "text_by": "writer",
       "title": "openai/gpt-oss-20b stops working",
-      "updated_at": "2026-11-05T08:07:44.954Z"
+      "updated_at": "2026-12-31T04:28:22.654Z"
     },
     "openchat/openchat-3.5-1210": {
       "model": "openchat/openchat-3.5-1210",
@@ -3653,106 +3435,96 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "qwen/qwen2-1.5b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
       "model": "qwen/qwen2-1.5b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2-1.5B; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2-1.5b on July 29, 2026. Requests calling model qwen/qwen2-1.5b fail since that date.",
-      "text_by": "writer",
-      "title": "qwen/qwen2-1.5b stops working",
-      "updated_at": "2026-11-19T15:48:51.931Z"
+      "title": "qwen/qwen2-1.5b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2-1.5b-instruct": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, which is recommended by Together AI as the replacement.",
+      "migration_guide": "Update requests to use Qwen/Qwen3.5-4B, which is the replacement recommended by Together AI.",
       "model": "qwen/qwen2-1.5b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2-1.5B-Instruct; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2-1.5b-instruct on July 29, 2026. Calls specifying this model fail since that date. Developers using this model identifier receive errors instead of responses.",
+      "summary": "Together AI retired model qwen/qwen2-1.5b-instruct on July 29, 2026. Calls using this model fail since that date. Any existing requests to api.together.xyz targeting this identifier are no longer served.",
       "text_by": "writer",
-      "title": "qwen/qwen2-1.5b-instruct stops working",
-      "updated_at": "2026-11-19T15:49:39.716Z"
+      "title": "qwen/qwen2-1.5b-instruct is deprecated",
+      "updated_at": "2026-12-31T09:55:51.099Z"
     },
     "qwen/qwen2-72b": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, which is recommended by Together AI as the replacement.",
       "model": "qwen/qwen2-72b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2-72B; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2-72b on July 29, 2026. Calls requesting this model fail since that date. The removal applies to all requests sent to host api.together.xyz targeting this identifier.",
-      "text_by": "writer",
-      "title": "qwen/qwen2-72b stops working",
-      "updated_at": "2026-11-05T17:51:42.300Z"
+      "title": "qwen/qwen2-72b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2-72b-instruct": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, as recommended by Together AI.",
       "model": "qwen/qwen2-72b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2025-08-28; Model: Qwen/Qwen2-72B-Instruct; Supported by on-demand dedicated endpoints: No",
-      "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
       "shutdown_on": "2025-08-28",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2-72b-instruct on August 28, 2025. Calls targeting this model fail since that date, and it is not supported by on-demand dedicated endpoints. Check your configurations if your application still attempts to use this model identifier.",
-      "text_by": "writer",
       "title": "qwen/qwen2-72b-instruct stops working",
-      "updated_at": "2026-11-07T00:33:45.969Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2-7b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-9B, which is recommended by Together AI as the replacement.",
+      "migration_guide": "Move to Qwen/Qwen3.5-9B, as recommended by Together AI.",
       "model": "qwen/qwen2-7b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2-7B; Suggested replacement: Qwen/Qwen3.5-9B",
       "replacement": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2-7b on July 29, 2026. Calls to this model fail since that date. The removal affects all requests specifying this identifier.",
+      "summary": "Together AI retired model qwen/qwen2-7b on July 29, 2026. This change impacts all API calls to api.together.xyz that use model qwen/qwen2-7b. Since that date, any requests directed to this model fail instead of returning completions. Existing integrations that still reference this identifier must be updated to avoid broken requests.",
       "text_by": "writer",
-      "title": "qwen/qwen2-7b stops working",
-      "updated_at": "2026-11-05T14:00:14.166Z"
+      "title": "qwen/qwen2-7b is deprecated",
+      "updated_at": "2026-12-31T08:57:05.898Z"
     },
     "qwen/qwen2-7b-instruct": {
-      "migration_guide": "Move to Qwen/Qwen3.5-9B, which is recommended by Together AI as the replacement.",
+      "migration_guide": "Update your API calls to use Qwen/Qwen3.5-9B instead, which is the recommended replacement from Together AI.",
       "model": "qwen/qwen2-7b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2-7B-Instruct; Suggested replacement: Qwen/Qwen3.5-9B",
       "replacement": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model qwen/qwen2-7b-instruct. Requests sent to this model fail since that date. The removal affects all callers attempting to use the deprecated model identifier.",
+      "summary": "Together AI retired model qwen/qwen2-7b-instruct on July 29, 2026. This breaking change affects all API requests specifying model qwen/qwen2-7b-instruct on api.together.xyz. Calls to this model fail since that date, as the provider shut down access instead of redirecting requests to another version.",
       "text_by": "writer",
-      "title": "qwen/qwen2-7b-instruct stops working",
-      "updated_at": "2026-11-05T14:00:10.366Z"
+      "title": "qwen/qwen2-7b-instruct is deprecated",
+      "updated_at": "2026-12-31T08:56:46.859Z"
     },
     "qwen/qwen2-vl-72b-instruct": {
       "model": "qwen/qwen2-vl-72b-instruct",
@@ -3768,174 +3540,143 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "qwen/qwen2.5-1.5b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, which Together AI recommends as the replacement.",
       "model": "qwen/qwen2.5-1.5b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2.5-1.5B; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2.5-1.5b on July 29, 2026. Calls to this model fail since that date. The change affects any requests sent to the api.together.xyz endpoint referencing this identifier.",
-      "text_by": "writer",
-      "title": "qwen/qwen2.5-1.5b stops working",
-      "updated_at": "2026-11-26T15:50:24.876Z"
+      "title": "qwen/qwen2.5-1.5b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-1.5b-instruct": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, which is recommended by Together AI as the replacement.",
       "model": "qwen/qwen2.5-1.5b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2.5-1.5B-Instruct; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2.5-1.5b-instruct on July 29, 2026. Any API requests targeting this model fail since that date.",
-      "text_by": "writer",
-      "title": "qwen/qwen2.5-1.5b-instruct stops working",
-      "updated_at": "2026-11-19T15:50:11.771Z"
+      "title": "qwen/qwen2.5-1.5b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-14b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-27B, which is recommended by Together AI.",
       "model": "qwen/qwen2.5-14b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2025-08-28; Model: Qwen/Qwen2.5-14B; Supported by on-demand dedicated endpoints: No",
-      "replacement": "Move to Qwen/Qwen3.5-27B, recommended by Together AI.",
       "shutdown_on": "2025-08-28",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2.5-14b on August 28, 2025. Calls using this model fail since that date. The change took effect after the provider removed support, including for on-demand dedicated endpoints.",
-      "text_by": "writer",
       "title": "qwen/qwen2.5-14b stops working",
-      "updated_at": "2026-11-07T00:33:45.596Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-14b-instruct": {
-      "migration_guide": "Move to Qwen/Qwen3.5-27B, which is recommended by Together AI as the replacement.",
       "model": "qwen/qwen2.5-14b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2.5-14B-Instruct; Suggested replacement: Qwen/Qwen3.5-27B",
       "replacement": "Move to Qwen/Qwen3.5-27B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model qwen/qwen2.5-14b-instruct. Calls targeting this model fail since that date. The change affects all requests sent to the retired model identifier.",
-      "text_by": "writer",
-      "title": "qwen/qwen2.5-14b-instruct stops working",
-      "updated_at": "2026-11-05T14:00:11.682Z"
+      "title": "qwen/qwen2.5-14b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-32b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-27B, which Together AI recommends as the replacement.",
       "model": "qwen/qwen2.5-32b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2.5-32B; Suggested replacement: Qwen/Qwen3.5-27B",
       "replacement": "Move to Qwen/Qwen3.5-27B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2.5-32b on July 29, 2026. Calls targeting this model fail since that date. The removal took effect for all requests sent to api.together.xyz using this identifier.",
-      "text_by": "writer",
-      "title": "qwen/qwen2.5-32b stops working",
-      "updated_at": "2026-11-05T15:15:07.516Z"
+      "title": "qwen/qwen2.5-32b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-32b-instruct": {
-      "migration_guide": "Move to Qwen/Qwen3.5-27B, which is recommended by Together AI as the replacement.",
       "model": "qwen/qwen2.5-32b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2.5-32B-Instruct; Suggested replacement: Qwen/Qwen3.5-27B",
       "replacement": "Move to Qwen/Qwen3.5-27B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2.5-32b-instruct on July 29, 2026. Requests targeting this model fail since that date. The change affects all calls specifying model qwen/qwen2.5-32b-instruct.",
-      "text_by": "writer",
-      "title": "qwen/qwen2.5-32b-instruct stops working",
-      "updated_at": "2026-11-05T14:00:19.070Z"
+      "title": "qwen/qwen2.5-32b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-3b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, which is recommended by Together AI as the replacement.",
       "model": "qwen/qwen2.5-3b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2.5-3B; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2.5-3b on July 29, 2026. Requests specifying this model fail since that date. The change affects any direct calls configured with model qwen/qwen2.5-3b sent to api.together.xyz.",
-      "text_by": "writer",
-      "title": "qwen/qwen2.5-3b stops working",
-      "updated_at": "2026-11-05T14:00:00.836Z"
+      "title": "qwen/qwen2.5-3b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-3b-instruct": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
       "model": "qwen/qwen2.5-3b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2.5-3B-Instruct; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, the model qwen/qwen2.5-3b-instruct was retired by Together AI. Requests specifying model qwen/qwen2.5-3b-instruct fail since that day.",
-      "text_by": "writer",
-      "title": "qwen/qwen2.5-3b-instruct stops working",
-      "updated_at": "2026-11-05T17:52:02.454Z"
+      "title": "qwen/qwen2.5-3b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-72b": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
       "model": "qwen/qwen2.5-72b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2.5-72B; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2.5-72b on July 29, 2026. Calls targeting this model fail since that day. The removal affects all requests sent to this model identifier on api.together.xyz.",
-      "text_by": "writer",
-      "title": "qwen/qwen2.5-72b stops working",
-      "updated_at": "2026-11-05T15:14:55.606Z"
+      "title": "qwen/qwen2.5-72b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-72b-instruct": {
-      "migration_guide": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
       "model": "qwen/qwen2.5-72b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2.5-72B-Instruct; Suggested replacement: meta-llama/Llama-3.3-70B-Instruct-Reference",
       "replacement": "Move to meta-llama/Llama-3.3-70B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Requests to model qwen/qwen2.5-72b-instruct fail since July 29, 2026. Together AI retired the model on api.together.xyz on that date, and any calls using this identifier no longer succeed.",
-      "text_by": "writer",
-      "title": "qwen/qwen2.5-72b-instruct stops working",
-      "updated_at": "2026-11-05T17:52:08.594Z"
+      "title": "qwen/qwen2.5-72b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-72b-instruct-turbo": {
       "model": "qwen/qwen2.5-72b-instruct-turbo",
@@ -3951,38 +3692,31 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "qwen/qwen2.5-7b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
       "model": "qwen/qwen2.5-7b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2.5-7B; Suggested replacement: Qwen/Qwen3.5-9B",
-      "replacement": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "quote": "Removal date: 2026-08-19; Model: Qwen/Qwen2.5-7B; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2026-08-19",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2.5-7b on July 29, 2026. Requests specifying this model fail since that date. The removal took effect immediately without automatic redirection.",
-      "text_by": "writer",
       "title": "qwen/qwen2.5-7b stops working",
-      "updated_at": "2026-11-05T15:14:52.575Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-7b-instruct": {
-      "migration_guide": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
       "model": "qwen/qwen2.5-7b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen2.5-7B-Instruct; Suggested replacement: Qwen/Qwen3.5-9B",
       "replacement": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen2.5-7b-instruct on July 29, 2026. Calls targeting this model fail since that date. Requests sent to api.together.xyz using this identifier no longer return completions.",
-      "text_by": "writer",
-      "title": "qwen/qwen2.5-7b-instruct stops working",
-      "updated_at": "2026-11-05T17:51:55.981Z"
+      "title": "qwen/qwen2.5-7b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen2.5-coder-32b-instruct": {
       "model": "qwen/qwen2.5-coder-32b-instruct",
@@ -4011,123 +3745,102 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "qwen/qwen3-0.6b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
       "model": "qwen/qwen3-0.6b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-0.6B; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Model qwen/qwen3-0.6b was retired on July 29, 2026. Calls to this model fail since that date. The removal affects any integration targeting the qwen/qwen3-0.6b model ID.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-0.6b stops working",
-      "updated_at": "2026-11-19T15:50:40.549Z"
+      "title": "qwen/qwen3-0.6b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-0.6b-base": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, which is recommended by Together AI as the replacement.",
       "model": "qwen/qwen3-0.6b-base",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-0.6B-Base; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen3-0.6b-base on July 29, 2026. Calls to this model fail since that date. The change impacts any integrations relying on api.together.xyz with this specific identifier.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-0.6b-base stops working",
-      "updated_at": "2026-11-19T15:51:17.097Z"
+      "title": "qwen/qwen3-0.6b-base is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-1.7b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
       "model": "qwen/qwen3-1.7b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-1.7B; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, model qwen/qwen3-1.7b was retired by Together AI. Calls targeting this model fail since that date. The change took effect on July 29, 2026, and requests to the retired model are no longer processed.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-1.7b stops working",
-      "updated_at": "2026-11-19T15:49:46.277Z"
+      "title": "qwen/qwen3-1.7b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-1.7b-base": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, which is recommended by Together AI as the replacement.",
       "model": "qwen/qwen3-1.7b-base",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-1.7B-Base; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Requests using model qwen/qwen3-1.7b-base fail since July 29, 2026. Together AI retired the model on that date, and calls targeting it no longer succeed.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-1.7b-base stops working",
-      "updated_at": "2026-11-19T15:50:14.070Z"
+      "title": "qwen/qwen3-1.7b-base is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-14b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-27B, which is recommended by Together AI.",
       "model": "qwen/qwen3-14b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-14B; Suggested replacement: Qwen/Qwen3.5-27B",
       "replacement": "Move to Qwen/Qwen3.5-27B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen3-14b on July 29, 2026. Requests specifying this model fail since that date. The removal took effect across all calls targeting api.together.xyz with this identifier.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-14b stops working",
-      "updated_at": "2026-11-05T17:51:51.772Z"
+      "title": "qwen/qwen3-14b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-14b-base": {
-      "migration_guide": "Move to Qwen/Qwen3.5-27B, which is recommended by Together AI as the replacement.",
       "model": "qwen/qwen3-14b-base",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-14B-Base; Suggested replacement: Qwen/Qwen3.5-27B",
       "replacement": "Move to Qwen/Qwen3.5-27B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen3-14b-base on July 29, 2026. Calls targeting this model fail since that date. The removal took effect across all requests using this specific model identifier on api.together.xyz.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-14b-base stops working",
-      "updated_at": "2026-11-05T14:00:16.210Z"
+      "title": "qwen/qwen3-14b-base is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-235b-a22b": {
-      "migration_guide": "The suggested replacement qwen/qwen3.5-397b-a17b stopped working on June 29, 2026. No replacement that holds is named yet.",
       "model": "qwen/qwen3-235b-a22b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-235B-A22B; Suggested replacement: Qwen/Qwen3.5-397B-A17B",
       "replacement": "qwen/qwen3.5-397b-a17b, named first, stopped working on 2026-06-29. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model qwen/qwen3-235b-a22b. Requests to model qwen/qwen3-235b-a22b fail since that date.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-235b-a22b stops working",
-      "updated_at": "2026-11-05T17:51:57.624Z"
+      "title": "qwen/qwen3-235b-a22b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-235b-a22b-fp8-tput": {
       "model": "qwen/qwen3-235b-a22b-fp8-tput",
@@ -4143,21 +3856,18 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "qwen/qwen3-235b-a22b-instruct-2507": {
-      "migration_guide": "The provider initially suggested Qwen/Qwen3.5-397B-A17B, which corresponds to qwen/qwen3.5-397b-a17b, but that model stopped working on June 29, 2026. No replacement that holds is named yet.",
       "model": "qwen/qwen3-235b-a22b-instruct-2507",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-235B-A22B-Instruct-2507; Suggested replacement: Qwen/Qwen3.5-397B-A17B",
       "replacement": "qwen/qwen3.5-397b-a17b, named first, stopped working on 2026-06-29. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen3-235b-a22b-instruct-2507 on July 29, 2026. Calls targeting this model fail since that date. The change affects all requests sent to the model on api.together.xyz.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-235b-a22b-instruct-2507 stops working",
-      "updated_at": "2026-11-05T14:00:04.713Z"
+      "title": "qwen/qwen3-235b-a22b-instruct-2507 is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-235b-a22b-instruct-2507-tput": {
       "model": "qwen/qwen3-235b-a22b-instruct-2507-tput",
@@ -4176,180 +3886,161 @@
       "model": "qwen/qwen3-235b-a22b-thinking-2507",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2026-03-06; Model: Qwen/Qwen3-235B-A22B-Thinking-2507; Supported by on-demand dedicated endpoints: Yes",
-      "shutdown_on": "2026-03-06",
+      "quote": "Removal date: 2026-04-16; Model: Qwen/Qwen3-235B-A22B-Thinking-2507; Supported by on-demand dedicated endpoints: Yes",
+      "shutdown_on": "2026-04-16",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
       "title": "qwen/qwen3-235b-a22b-thinking-2507 stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-30b-a3b": {
-      "migration_guide": "Move to Qwen/Qwen3.6-35B-A3B, recommended by Together AI.",
+      "migration_guide": "Move to Qwen/Qwen3.6-35B-A3B as recommended by Together AI.",
       "model": "qwen/qwen3-30b-a3b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-30B-A3B; Suggested replacement: Qwen/Qwen3.6-35B-A3B",
       "replacement": "Move to Qwen/Qwen3.6-35B-A3B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model qwen/qwen3-30b-a3b. Calls targeting this model fail since that date. Requests must point to an active model to continue working.",
+      "summary": "Together AI set the removal date for model qwen/qwen3-30b-a3b to July 29, 2026. Requests to api.together.xyz that specify model qwen/qwen3-30b-a3b fail since that day. The retirement directly affects any integration calling this model, and requests fail rather than being redirected to a newer model.",
       "text_by": "writer",
-      "title": "qwen/qwen3-30b-a3b stops working",
-      "updated_at": "2026-11-12T14:11:56.088Z"
+      "title": "qwen/qwen3-30b-a3b is deprecated",
+      "updated_at": "2026-12-31T10:55:48.489Z"
     },
     "qwen/qwen3-30b-a3b-base": {
-      "migration_guide": "Move to Qwen/Qwen3.6-35B-A3B, which is recommended by Together AI.",
       "model": "qwen/qwen3-30b-a3b-base",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-30B-A3B-Base; Suggested replacement: Qwen/Qwen3.6-35B-A3B",
       "replacement": "Move to Qwen/Qwen3.6-35B-A3B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen3-30b-a3b-base on July 29, 2026. Calls to this model fail since that date. The change affects any requests targeting the specified base model.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-30b-a3b-base stops working",
-      "updated_at": "2026-11-05T15:15:11.032Z"
+      "title": "qwen/qwen3-30b-a3b-base is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-30b-a3b-instruct-2507": {
-      "migration_guide": "Move to Qwen/Qwen3.6-35B-A3B, recommended by Together AI.",
       "model": "qwen/qwen3-30b-a3b-instruct-2507",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-30B-A3B-Instruct-2507; Suggested replacement: Qwen/Qwen3.6-35B-A3B",
       "replacement": "Move to Qwen/Qwen3.6-35B-A3B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model qwen/qwen3-30b-a3b-instruct-2507. Calls requesting this model fail since that date. The removal took effect across all endpoints targeting the identifier.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-30b-a3b-instruct-2507 stops working",
-      "updated_at": "2026-11-05T15:15:01.110Z"
+      "title": "qwen/qwen3-30b-a3b-instruct-2507 is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-32b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-27B, recommended by Together AI.",
       "model": "qwen/qwen3-32b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-32B; Suggested replacement: Qwen/Qwen3.5-27B",
       "replacement": "Move to Qwen/Qwen3.5-27B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Requests to model qwen/qwen3-32b fail after its retirement on July 29, 2026. Calls specifying this model no longer succeed after that date.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-32b stops working",
-      "updated_at": "2026-11-05T15:14:55.435Z"
+      "title": "qwen/qwen3-32b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-4b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
       "model": "qwen/qwen3-4b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-4B; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen3-4b on July 29, 2026. Calls to this model fail since that date. The change affects any requests targeting the model on api.together.xyz.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-4b stops working",
-      "updated_at": "2026-11-05T17:51:58.351Z"
+      "title": "qwen/qwen3-4b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-4b-base": {
-      "migration_guide": "Switch your requests to use Qwen/Qwen3.5-4B, which Together AI recommends as the replacement.",
       "model": "qwen/qwen3-4b-base",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-4B-Base; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen3-4b-base on July 29, 2026. Requests specifying this model fail since that date. The removal affects all calls relying on Qwen/Qwen3-4B-Base through api.together.xyz.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-4b-base stops working",
-      "updated_at": "2026-11-05T19:37:36.824Z"
+      "title": "qwen/qwen3-4b-base is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-8b": {
-      "migration_guide": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
       "model": "qwen/qwen3-8b",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-8B; Suggested replacement: Qwen/Qwen3.5-9B",
       "replacement": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model qwen/qwen3-8b. Calls targeting this model fail since that date. The change took effect on api.together.xyz without redirecting requests to a newer version.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-8b stops working",
-      "updated_at": "2026-11-11T14:11:50.352Z"
+      "title": "qwen/qwen3-8b is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-8b-base": {
-      "migration_guide": "Move to Qwen/Qwen3.5-9B, which is recommended by Together AI as the replacement.",
       "model": "qwen/qwen3-8b-base",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-8B-Base; Suggested replacement: Qwen/Qwen3.5-9B",
       "replacement": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Model qwen/qwen3-8b-base was retired on July 29, 2026. Calls specifying this model fail since that date. The removal took effect without redirection to a newer model.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-8b-base stops working",
-      "updated_at": "2026-11-05T14:00:24.358Z"
+      "title": "qwen/qwen3-8b-base is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-coder-30b-a3b-instruct": {
-      "migration_guide": "Move to Qwen/Qwen3.6-35B-A3B, recommended by Together AI.",
+      "migration_guide": "Update requests to use the suggested replacement model Qwen/Qwen3.6-35B-A3B.",
       "model": "qwen/qwen3-coder-30b-a3b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-Coder-30B-A3B-Instruct; Suggested replacement: Qwen/Qwen3.6-35B-A3B",
       "replacement": "Move to Qwen/Qwen3.6-35B-A3B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, Together AI retired model qwen/qwen3-coder-30b-a3b-instruct. Calls targeting this model fail since that date. The change affects all requests made to api.together.xyz using this identifier.",
+      "summary": "Together AI retired the model qwen/qwen3-coder-30b-a3b-instruct on July 29, 2026. Requests made to this model fail since that date.",
       "text_by": "writer",
-      "title": "qwen/qwen3-coder-30b-a3b-instruct stops working",
-      "updated_at": "2026-11-05T14:00:02.382Z"
+      "title": "qwen/qwen3-coder-30b-a3b-instruct is deprecated",
+      "updated_at": "2026-12-31T08:56:05.362Z"
     },
     "qwen/qwen3-coder-480b-a35b-instruct": {
       "model": "qwen/qwen3-coder-480b-a35b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-Coder-480B-A35B-Instruct",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [
+        "no_migration"
+      ],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "title": "qwen/qwen3-coder-480b-a35b-instruct stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "title": "qwen/qwen3-coder-480b-a35b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-coder-480b-a35b-instruct-fp8": {
       "model": "qwen/qwen3-coder-480b-a35b-instruct-fp8",
@@ -4378,68 +4069,59 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "qwen/qwen3-next-80b-a3b-instruct": {
-      "migration_guide": "Move to Qwen/Qwen3.5-122B-A10B, recommended by Together AI.",
       "model": "qwen/qwen3-next-80b-a3b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-04-02; Model: Qwen/Qwen3-Next-80B-A3B-Instruct; Supported by on-demand dedicated endpoints: Yes",
-      "replacement": "Move to Qwen/Qwen3.5-122B-A10B, recommended by Together AI.",
       "shutdown_on": "2026-04-02",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen3-next-80b-a3b-instruct on April 2, 2026. Calls specifying this model fail since that date.",
-      "text_by": "writer",
       "title": "qwen/qwen3-next-80b-a3b-instruct stops working",
-      "updated_at": "2026-11-06T13:02:13.361Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-next-80b-a3b-thinking": {
-      "migration_guide": "Move to Qwen/Qwen3.5-122B-A10B, recommended by Together AI.",
       "model": "qwen/qwen3-next-80b-a3b-thinking",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-02-25; Model: Qwen/Qwen3-Next-80B-A3B-Thinking; Supported by on-demand dedicated endpoints: No",
-      "replacement": "Move to Qwen/Qwen3.5-122B-A10B, recommended by Together AI.",
       "shutdown_on": "2026-02-25",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model qwen/qwen3-next-80b-a3b-thinking on February 25, 2026. Calls using this model fail since that date and are not supported by on-demand dedicated endpoints.",
-      "text_by": "writer",
       "title": "qwen/qwen3-next-80b-a3b-thinking stops working",
-      "updated_at": "2026-11-06T15:02:27.792Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-vl-235b-a22b-instruct": {
       "model": "qwen/qwen3-vl-235b-a22b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-VL-235B-A22B-Instruct",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [
+        "no_migration"
+      ],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "title": "qwen/qwen3-vl-235b-a22b-instruct stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "title": "qwen/qwen3-vl-235b-a22b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-vl-30b-a3b-instruct": {
-      "migration_guide": "Move to Qwen/Qwen3.5-4B, which is recommended by Together AI as the replacement.",
       "model": "qwen/qwen3-vl-30b-a3b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: Qwen/Qwen3-VL-30B-A3B-Instruct; Suggested replacement: Qwen/Qwen3.5-4B",
       "replacement": "Move to Qwen/Qwen3.5-4B, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On July 29, 2026, model qwen/qwen3-vl-30b-a3b-instruct was retired. Calls targeting this model fail since that date. The removal took effect across all requests using this model identifier.",
-      "text_by": "writer",
-      "title": "qwen/qwen3-vl-30b-a3b-instruct stops working",
-      "updated_at": "2026-11-05T15:15:00.722Z"
+      "title": "qwen/qwen3-vl-30b-a3b-instruct is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3-vl-32b-instruct": {
       "model": "qwen/qwen3-vl-32b-instruct",
@@ -4455,38 +4137,31 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "qwen/qwen3-vl-8b-instruct": {
-      "migration_guide": "Move to Qwen/Qwen3.5-9B, which is recommended by Together AI.",
       "model": "qwen/qwen3-vl-8b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-04-16; Model: Qwen/Qwen3-VL-8B-Instruct; Supported by on-demand dedicated endpoints: Yes",
-      "replacement": "Move to Qwen/Qwen3.5-9B, recommended by Together AI.",
       "shutdown_on": "2026-04-16",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On April 16, 2026, Together AI retired model qwen/qwen3-vl-8b-instruct. Calls targeting this model fail since that date. The retirement affects requests made to api.together.xyz using this identifier.",
-      "text_by": "writer",
       "title": "qwen/qwen3-vl-8b-instruct stops working",
-      "updated_at": "2026-11-06T10:02:40.444Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3.5-35b-a3b-base": {
-      "migration_guide": "Update requests to use Qwen/Qwen3.5-35B-A3B, which is the replacement recommended by Together AI.",
       "model": "qwen/qwen3.5-35b-a3b-base",
       "outcome": "fails",
       "published_at": "2026-11-05T04:08:11.728Z",
       "quote": "Removal date: 2026-09-11; Model: Qwen/Qwen3.5-35B-A3B-Base; Suggested replacement: Qwen/Qwen3.5-35B-A3B",
       "replacement": "Move to Qwen/Qwen3.5-35B-A3B, recommended by Together AI.",
-      "shutdown_on": "2026-09-11",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On September 11, 2026, Together AI retired model qwen/qwen3.5-35b-a3b-base. Calls targeting this model fail since that day. Requests are no longer served under the retired base identifier.",
-      "text_by": "writer",
-      "title": "qwen/qwen3.5-35b-a3b-base stops working",
-      "updated_at": "2026-11-05T09:59:17.142Z"
+      "title": "qwen/qwen3.5-35b-a3b-base is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "qwen/qwen3.5-397b-a17b": {
       "model": "qwen/qwen3.5-397b-a17b",
@@ -4682,14 +4357,14 @@
       "model": "sentence-transformers/msmarco-bert-base-dot-v5",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2024-08-22; Model: sentence-transformers/msmarco-bert-base-dot-v5; Supported by on-demand dedicated endpoints: No",
-      "shutdown_on": "2024-08-22",
+      "quote": "Removal date: 2025-02-06; Model: sentence-transformers/msmarco-bert-base-dot-v5; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2025-02-06",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
       "title": "sentence-transformers/msmarco-bert-base-dot-v5 stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "servicenow-ai/apriel-1.5-15b-thinker": {
       "model": "servicenow-ai/apriel-1.5-15b-thinker",
@@ -4773,14 +4448,14 @@
       "model": "stabilityai/stable-diffusion-xl-base-1.0",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2025-04-14; Model: stabilityai/stable-diffusion-xl-base-1.0; Supported by on-demand dedicated endpoints: No",
-      "shutdown_on": "2025-04-14",
+      "quote": "Removal date: 2027-01-04; Model: stabilityai/stable-diffusion-xl-base-1.0; Supported by on-demand dedicated endpoints: No",
+      "shutdown_on": "2027-01-04",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
       "title": "stabilityai/stable-diffusion-xl-base-1.0 stops working",
-      "updated_at": "2026-11-04T03:15:52.773Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "teknium/openhermes-2-mistral-7b": {
       "model": "teknium/openhermes-2-mistral-7b",
@@ -4822,21 +4497,21 @@
       "updated_at": "2026-12-10T07:45:23.446Z"
     },
     "thinkingmachines/inkling-small": {
-      "migration_guide": "Move to zai-org/GLM-5.3-Flash, which is the recommended replacement from Together AI.",
+      "migration_guide": "Move to zai-org/GLM-5.3-Flash, which is recommended by Together AI as the replacement.",
       "model": "thinkingmachines/inkling-small",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
-      "quote": "Removal date: 2026-09-14; Model: thinkingmachines/Inkling-Small; Recommended replacement: zai-org/GLM-5.3-Flash; Supported by on-demand dedicated endpoints: Yes",
+      "quote": "Removal date: 2026-09-15; Model: thinkingmachines/Inkling-Small; Supported by on-demand dedicated endpoints: Yes",
       "replacement": "Move to zai-org/GLM-5.3-Flash, recommended by Together AI.",
-      "shutdown_on": "2026-09-14",
+      "shutdown_on": "2026-09-15",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired model thinkingmachines/inkling-small on September 14, 2026. Requests specifying this model fail since that date. The change affects any calls targeting the thinkingmachines/inkling-small model on api.together.xyz.",
+      "summary": "On September 15, 2026, Together AI removed the model thinkingmachines/inkling-small from its platform. Any requests sent to model thinkingmachines/inkling-small fail since that date. This retirement affects all workloads targeting this specific model identifier on api.together.xyz.",
       "text_by": "writer",
       "title": "thinkingmachines/inkling-small stops working",
-      "updated_at": "2026-11-05T08:07:53.231Z"
+      "updated_at": "2026-12-31T04:28:20.219Z"
     },
     "together/tev1-4b-experimental": {
       "model": "together/tev1-4b-experimental",
@@ -4982,21 +4657,18 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "togethercomputer/llama-2-7b-chat": {
-      "migration_guide": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, which Together AI recommends as the replacement.",
       "model": "togethercomputer/llama-2-7b-chat",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: togethercomputer/llama-2-7b-chat; Suggested replacement: meta-llama/Meta-Llama-3.1-8B-Instruct-Reference",
       "replacement": "Move to meta-llama/Meta-Llama-3.1-8B-Instruct-Reference, recommended by Together AI.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Requests to model togethercomputer/llama-2-7b-chat fail since July 29, 2026. Together AI retired the model on that date, meaning any calls targeting it no longer receive responses.",
-      "text_by": "writer",
-      "title": "togethercomputer/llama-2-7b-chat stops working",
-      "updated_at": "2026-11-05T14:00:16.476Z"
+      "title": "togethercomputer/llama-2-7b-chat is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "togethercomputer/m2-bert-80m-32k-retrieval": {
       "model": "togethercomputer/m2-bert-80m-32k-retrieval",
@@ -5363,55 +5035,44 @@
       "updated_at": "2026-11-04T03:15:52.773Z"
     },
     "zai-org/glm-4.6": {
-      "migration_guide": "The initially suggested replacement, zai-org/glm-5.1, stopped working on July 10, 2026. No replacement that holds is named yet.",
       "model": "zai-org/glm-4.6",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-07-29; Model: zai-org/GLM-4.6; Suggested replacement: zai-org/GLM-5.1",
       "replacement": "zai-org/glm-5.1, named first, stopped working on 2026-07-10. No replacement that holds is named yet.",
-      "shutdown_on": "2026-07-29",
+      "shortfall": [],
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Together AI retired the model zai-org/glm-4.6 on July 29, 2026. Calls targeting this model fail since that day. The change directly impacts all requests sent to model zai-org/glm-4.6.",
-      "text_by": "writer",
-      "title": "zai-org/glm-4.6 stops working",
-      "updated_at": "2026-11-05T15:15:00.784Z"
+      "title": "zai-org/glm-4.6 is deprecated",
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "zai-org/glm-4.7": {
-      "migration_guide": "The initial replacement zai-org/glm-5.1 stopped working on July 10, 2026. No replacement that holds is named yet.",
       "model": "zai-org/glm-4.7",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-04-02; Model: zai-org/GLM-4.7; Supported by on-demand dedicated endpoints: No",
-      "replacement": "zai-org/glm-5.1, named first, stopped working on 2026-07-10. No replacement that holds is named yet.",
       "shutdown_on": "2026-04-02",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "On April 2, 2026, Together AI retired model zai-org/glm-4.7. Requests specifying this model fail since that date, and it is not supported by on-demand dedicated endpoints.",
-      "text_by": "writer",
       "title": "zai-org/glm-4.7 stops working",
-      "updated_at": "2026-11-06T13:02:10.155Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "zai-org/glm-5": {
-      "migration_guide": "The initial replacement zai-org/glm-5.1 stopped working on July 10, 2026. No replacement that holds is named yet.",
       "model": "zai-org/glm-5",
       "outcome": "fails",
       "published_at": "2026-10-19T18:49:51.342Z",
       "quote": "Removal date: 2026-06-22; Model: zai-org/GLM-5; Supported by on-demand dedicated endpoints: No",
-      "replacement": "zai-org/glm-5.1, named first, stopped working on 2026-07-10. No replacement that holds is named yet.",
       "shutdown_on": "2026-06-22",
       "source": {
         "kind": "model_deprecations",
         "url": "https://docs.together.ai/docs/deprecations"
       },
-      "summary": "Requests to model zai-org/glm-5 fail since June 22, 2026. Together AI retired the model on that day and removed support from on-demand dedicated endpoints. Any API calls targeting this model now fail.",
-      "text_by": "writer",
       "title": "zai-org/glm-5 stops working",
-      "updated_at": "2026-11-06T02:50:09.443Z"
+      "updated_at": "2026-12-31T00:29:23.696Z"
     },
     "zai-org/glm-5.1": {
       "model": "zai-org/glm-5.1",

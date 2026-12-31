@@ -4,12 +4,16 @@ outcome: fails
 shutdown_on: 2026-12-31
 replacement: "OpenRouter stops serving it: move to another model it lists."
 summary: >-
-  On December 31, 2026, OpenRouter will retire model microsoft/phi-4. Calls requesting model
-  microsoft/phi-4 will fail after that date.
-migration_guide: OpenRouter stops serving it, so move to another model it lists.
+  On December 31, 2026, OpenRouter retired model microsoft/phi-4. All API requests configured with
+  model microsoft/phi-4 fail since that date, as OpenRouter stopped serving it. Calls using this
+  identifier are not answered or redirected to an alternative version, resulting in failures for any
+  integration still targeting it.
+migration_guide: >-
+  OpenRouter stopped serving this model. Switch your requests to another model that OpenRouter
+  lists.
 text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-12-02T05:26:51.176Z
-updated_at: 2026-12-02T06:25:37.981Z
+updated_at: 2026-12-31T00:27:53.454Z

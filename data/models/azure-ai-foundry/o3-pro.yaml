@@ -2,17 +2,18 @@ model: o3-pro
 title: o3-pro stops working
 outcome: fails
 shutdown_on: 2026-11-19
-replacement: Move to gpt-5.6-sol 4, recommended by Microsoft.
+replacement: Move to gpt-5.6-sol, recommended by Microsoft.
 summary: >-
-  On November 19, 2026, model o3-pro reached retirement. Calls to model o3-pro fail starting on this
-  date. Requests are no longer served under this identifier.
-migration_guide: Move to gpt-5.6-sol 4, recommended by Microsoft.
+  Azure AI Foundry retired model o3-pro on November 19, 2026. Calls targeting model o3-pro,
+  including version 2025-06-10, fail since that date. These requests are no longer served, and any
+  calls referencing this deprecated model fail instead of being redirected to a newer version.
+migration_guide: Update your calls to use gpt-5.6-sol, which is the replacement recommended by Microsoft.
 text_by: writer
 quote: >-
   Model: o3-pro; Version: 2025-06-10; Lifecycle: Deprecated; Retirement date: 2026-11-19;
-  Replacement: gpt-5.6-sol 4
+  Replacement: gpt-5.6-sol
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-19T13:48:39.304Z
+updated_at: 2026-12-31T02:28:05.315Z

@@ -1,19 +1,20 @@
 model: gemini-2.5-pro-preview-tts
 title: gemini-2.5-pro-preview-tts stops working
 outcome: fails
-shutdown_on: 2026-12-18
+shutdown_on: 2027-01-30
 replacement: Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, recommended by Google.
 summary: >-
-  On December 18, 2026, the model gemini-2.5-pro-preview-tts reached its shutdown date and was
-  retired from the Gemini API. Calls sent to model gemini-2.5-pro-preview-tts fail since that day.
-  Any systems still targeting this model require updates, as requests are no longer processed.
-migration_guide: Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, which are recommended by Google.
+  On January 30, 2027, the Gemini API will shut down model gemini-2.5-pro-preview-tts. All
+  subsequent requests targeting model gemini-2.5-pro-preview-tts will fail after that day. Any
+  application calling this model on generativelanguage.googleapis.com must be updated prior to the
+  retirement date to avoid failed calls.
+migration_guide: Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, recommended by Google.
 text_by: writer
 quote: >-
-  Model: gemini-2.5-pro-preview-tts; Release date: May 20, 2025; Shutdown date: December 18, 2026;
+  Model: gemini-2.5-pro-preview-tts; Release date: May 20, 2025; Shutdown date: January 30, 2027;
   Recommended replacement: gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts
 source:
   kind: model_deprecations
   url: https://ai.google.dev/gemini-api/docs/deprecations
 published_at: 2026-10-14T20:15:59.464Z
-updated_at: 2026-12-18T00:10:30.737Z
+updated_at: 2026-12-31T07:27:15.407Z

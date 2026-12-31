@@ -1,11 +1,18 @@
 model: kimi-k2.5
-title: kimi-k2.5 is deprecated
+title: kimi-k2.5 stops working
 outcome: fails
+shutdown_on: 2026-08-31
+replacement: Move to kimi-k3.1-pro, recommended by Moonshot AI.
+summary: >-
+  On August 31, 2026, Moonshot AI retired model kimi-k2.5. Requests specifying model kimi-k2.5 fail
+  since that day, as the provider marked the model as Deprecated in its documentation. Any
+  applications sending requests to api.moonshot.ai using this model identifier receive failures
+  instead of valid responses.
+migration_guide: Move to kimi-k3.1-pro, as recommended by Moonshot AI.
+text_by: writer
 quote: "Model Name: kimi-k2.5; Description: Deprecated"
 source:
   kind: model_deprecations
   url: https://platform.kimi.ai/docs/models.md
-shortfall:
-  - no_migration
 published_at: 2026-10-15T08:52:38.493Z
-updated_at: 2026-11-05T06:08:02.191Z
+updated_at: 2026-12-31T04:28:36.092Z

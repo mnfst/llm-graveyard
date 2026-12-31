@@ -1,0 +1,50 @@
+{
+  "logo": "77f4feaf33e61075e1105153dad89b388ede11ad4f2b6fb2809d67d63247a1e2",
+  "models": {
+    "qwen3.6-35b": {
+      "model": "qwen3.6-35b",
+      "outcome": "fails",
+      "published_at": "2026-12-31T10:58:59.493Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#neuralwatt"
+      },
+      "title": "qwen3.6-35b is deprecated",
+      "updated_at": "2026-12-31T10:58:59.493Z"
+    },
+    "qwen3.6-35b-fast": {
+      "model": "qwen3.6-35b-fast",
+      "outcome": "fails",
+      "published_at": "2026-12-31T10:58:59.493Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#neuralwatt"
+      },
+      "title": "qwen3.6-35b-fast is deprecated",
+      "updated_at": "2026-12-31T10:58:59.493Z"
+    },
+    "qwen3.6-35b-flex": {
+      "model": "qwen3.6-35b-flex",
+      "outcome": "fails",
+      "published_at": "2026-12-31T10:58:59.493Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#neuralwatt"
+      },
+      "title": "qwen3.6-35b-flex is deprecated",
+      "updated_at": "2026-12-31T10:58:59.493Z"
+    }
+  },
+  "provider": {
+    "category": "inference",
+    "host": "api.neuralwatt.com",
+    "name": "Neuralwatt",
+    "site": "https://neuralwatt.com",
+    "sources": [
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#neuralwatt"
+      }
+    ]
+  }
+}

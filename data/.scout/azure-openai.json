@@ -1,6 +1,19 @@
 {
   "logo": "33a03200b71055b3eafcd46496b977612b1e28f828bdc2eaf1f8c78035ccc6ab",
   "models": {
+    "codex-mini": {
+      "model": "codex-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: codex-mini; Version: 2025-05-16; Lifecycle: Deprecated; Retirement date: 2026-11-17; Replacement: —",
+      "shutdown_on": "2026-11-17",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "codex-mini stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
     "cohere-embed-v3-english": {
       "model": "cohere-embed-v3-english",
       "outcome": "fails",
@@ -82,66 +95,750 @@
       "model": "gpt-4.1",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:24.179Z",
-      "quote": "Model: gpt-4.1; Version: 2025-04-14; Training retirement date: No earlier than 2027-04-14 1; Deployment retirement date: 2027-10-14",
-      "shutdown_on": "2027-10-14",
+      "quote": "Model: gpt-4.1; Version: 2025-04-14; Lifecycle: Deprecated; Retirement date: 2027-04-14; Replacement: —",
+      "shutdown_on": "2027-04-14",
       "source": {
         "kind": "model_deprecations",
-        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
       },
       "title": "gpt-4.1 stops working",
-      "updated_at": "2026-11-04T05:15:38.033Z"
+      "updated_at": "2026-12-30T18:25:54.397Z"
     },
     "gpt-4.1-mini": {
+      "migration_guide": "Move workloads to gpt-6-luna. While gpt-5-mini is also named as a replacement, it stops working on July 13, 2027.",
       "model": "gpt-4.1-mini",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:24.179Z",
-      "quote": "Model: gpt-4.1-mini; Version: 2025-04-14; Training retirement date: No earlier than 2027-04-14 1; Deployment retirement date: 2027-10-14",
-      "shutdown_on": "2027-10-14",
+      "quote": "Model: gpt-4.1-mini; Version: 2025-04-14; Lifecycle: Deprecated; Retirement date: 2027-04-14 3; Replacement: Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5-mini (2025-08-07)",
+      "replacement": "Move to gpt-6-luna. gpt-5-mini, also named, stops working on 2027-07-13.",
+      "shutdown_on": "2027-04-14",
       "source": {
         "kind": "model_deprecations",
-        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
       },
+      "summary": "On April 14, 2027, Azure OpenAI will retire model gpt-4.1-mini. All requests targeting model gpt-4.1-mini will fail after that day. The model has reached deprecated status under Azure OpenAI's lifecycle schedule, ending support for version 2025-04-14.",
+      "text_by": "writer",
       "title": "gpt-4.1-mini stops working",
-      "updated_at": "2026-11-04T05:15:38.033Z"
+      "updated_at": "2026-12-30T22:28:21.853Z"
     },
     "gpt-4.1-nano": {
       "model": "gpt-4.1-nano",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:24.179Z",
-      "quote": "Model: gpt-4.1-nano; Version: 2025-04-14; Training retirement date: No earlier than 2027-04-14 1; Deployment retirement date: 2028-04-13",
-      "shutdown_on": "2028-04-13",
+      "quote": "Model: gpt-4.1-nano; Version: 2025-04-14; Lifecycle: Deprecated; Retirement date: 2027-04-14; Replacement: —",
+      "shutdown_on": "2027-04-14",
       "source": {
         "kind": "model_deprecations",
-        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
       },
       "title": "gpt-4.1-nano stops working",
-      "updated_at": "2026-11-19T16:49:16.561Z"
+      "updated_at": "2026-12-30T18:25:54.397Z"
     },
     "gpt-4o": {
+      "migration_guide": "Move to gpt-6-luna. The model gpt-5.1 is also named, but it stops working on July 13, 2027.",
       "model": "gpt-4o",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:24.179Z",
-      "quote": "Model: gpt-4o; Version: 2024-08-06; Training retirement date: No earlier than 2027-04-01 1; Deployment retirement date: 2027-10-01",
-      "shutdown_on": "2027-10-01",
+      "quote": "Model: gpt-4o; Version: 2024-08-06; Lifecycle: Deprecated; Retirement date: 2027-04-14 3; Replacement: Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5.1 (2025-11-13)",
+      "replacement": "Move to gpt-6-luna. gpt-5.1, also named, stops working on 2027-07-13.",
+      "shutdown_on": "2027-04-14",
       "source": {
         "kind": "model_deprecations",
-        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
       },
+      "summary": "Azure OpenAI will retire model gpt-4o on April 14, 2027. Calls using model gpt-4o will fail after that day. Workloads and applications currently configured to use model gpt-4o must be updated to an alternate model to avoid disruptions.",
+      "text_by": "writer",
       "title": "gpt-4o stops working",
-      "updated_at": "2026-11-04T05:15:38.033Z"
+      "updated_at": "2026-12-30T22:28:10.531Z"
     },
     "gpt-4o-mini": {
+      "migration_guide": "Update deployments to use gpt-6-luna. While gpt-5-mini is also named as a replacement, it stops working on July 13, 2027.",
       "model": "gpt-4o-mini",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:24.179Z",
-      "quote": "Model: gpt-4o-mini; Version: 2024-07-18; Training retirement date: No earlier than 2027-04-01 1; Deployment retirement date: 2027-10-01",
-      "shutdown_on": "2027-10-01",
+      "quote": "Model: gpt-4o-mini; Version: 2024-07-18; Lifecycle: Deprecated; Retirement date: 2027-04-14 3; Replacement: Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5-mini (2025-08-07)",
+      "replacement": "Move to gpt-6-luna. gpt-5-mini, also named, stops working on 2027-07-13.",
+      "shutdown_on": "2027-04-14",
       "source": {
         "kind": "model_deprecations",
-        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
       },
+      "summary": "On April 14, 2027, model gpt-4o-mini will be retired in Azure OpenAI. Any API requests targeting model gpt-4o-mini will fail after this cutoff date. The change affects version 2024-07-18, which has been marked as deprecated ahead of its complete shutdown.",
+      "text_by": "writer",
       "title": "gpt-4o-mini stops working",
-      "updated_at": "2026-11-04T05:15:38.033Z"
+      "updated_at": "2026-12-31T00:30:35.204Z"
+    },
+    "gpt-4o-mini-transcribe": {
+      "migration_guide": "Move to gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5, Azure LLM Speech 5, or MAI-Transcribe-2.5 5, as recommended by Microsoft.",
+      "model": "gpt-4o-mini-transcribe",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-4o-mini-transcribe; Version: 2025-12-15; Lifecycle: GA; Retirement date: 2027-06-15; Replacement: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+      "replacement": "Move to gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5, Azure LLM Speech 5, MAI-Transcribe-2.5 5, recommended by Microsoft.",
+      "shutdown_on": "2027-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On June 15, 2027, Azure OpenAI will retire model gpt-4o-mini-transcribe version 2025-12-15. Calls sent to model gpt-4o-mini-transcribe will fail after that day. Developers currently deploying this model must transition their workloads before the retirement date to prevent service interruptions.",
+      "text_by": "writer",
+      "title": "gpt-4o-mini-transcribe stops working",
+      "updated_at": "2026-12-31T01:28:39.183Z"
+    },
+    "gpt-4o-mini-tts": {
+      "migration_guide": "Switch to one of the recommended replacements: Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech DragonHDOmni 7, MAI-Voice-2.1 8, or MAI-Voice-2.1-Flash 8.",
+      "model": "gpt-4o-mini-tts",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-4o-mini-tts; Version: 2025-12-15; Lifecycle: GA; Retirement date: 2027-06-15; Replacement: Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
+      "replacement": "Recommended by Microsoft: Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech DragonHDOmni 7, MAI-Voice-2.1 8, MAI-Voice-2.1-Flash 8.",
+      "shutdown_on": "2027-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On June 15, 2027, Azure OpenAI will retire model gpt-4o-mini-tts. Any calls targeting model gpt-4o-mini-tts, including version 2025-12-15, will fail after this date rather than redirecting to a newer model. Applications relying on this model must be updated before the cutoff.",
+      "text_by": "writer",
+      "title": "gpt-4o-mini-tts stops working",
+      "updated_at": "2026-12-31T00:31:26.514Z"
+    },
+    "gpt-4o-transcribe": {
+      "migration_guide": "Migrate calls to gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5, Azure LLM Speech 5, or MAI-Transcribe-2.5 5, as recommended by Microsoft.",
+      "model": "gpt-4o-transcribe",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-4o-transcribe; Version: 2025-03-20; Lifecycle: GA; Retirement date: 2027-02-26; Replacement: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5",
+      "replacement": "Move to gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5, Azure LLM Speech 5, MAI-Transcribe-2.5 5, recommended by Microsoft.",
+      "shutdown_on": "2027-02-26",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On February 26, 2027, Azure OpenAI will retire model gpt-4o-transcribe version 2025-03-20. Requests sent to model gpt-4o-transcribe will fail after that date. Applications integrating with this model on *.openai.azure.com will no longer receive responses once the retirement takes effect.",
+      "text_by": "writer",
+      "title": "gpt-4o-transcribe stops working",
+      "updated_at": "2026-12-30T19:39:49.591Z"
+    },
+    "gpt-4o-transcribe-diarize": {
+      "migration_guide": "Migrate to Azure Transcribe 5, Azure LLM Speech 5, or MAI-Transcribe-2.5 5 (with diarization enabled).",
+      "model": "gpt-4o-transcribe-diarize",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-4o-transcribe-diarize; Version: 2025-10-15; Lifecycle: GA; Retirement date: 2027-04-15; Replacement: Azure Transcribe 5 , Azure LLM Speech 5 , MAI-Transcribe-2.5 5 (with diarization enabled)",
+      "replacement": "Recommended by Microsoft: Azure Transcribe 5, Azure LLM Speech 5, MAI-Transcribe-2.5 5 (with diarization enabled).",
+      "shutdown_on": "2027-04-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On April 15, 2027, Azure OpenAI will retire model gpt-4o-transcribe-diarize. Any API calls specifying model gpt-4o-transcribe-diarize will fail after that date. The change applies to version 2025-10-15 of the model, which will no longer be available for requests.",
+      "text_by": "writer",
+      "title": "gpt-4o-transcribe-diarize stops working",
+      "updated_at": "2026-12-30T23:27:40.712Z"
+    },
+    "gpt-5": {
+      "model": "gpt-5",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5; Version: 2025-08-07; Lifecycle: GA; Retirement date: 2027-02-09; Replacement: —",
+      "shutdown_on": "2027-02-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5 stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5-codex": {
+      "model": "gpt-5-codex",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5-codex; Version: 2025-09-15; Lifecycle: GA; Retirement date: 2027-03-17; Replacement: —",
+      "shutdown_on": "2027-03-17",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5-codex stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5-mini": {
+      "model": "gpt-5-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5-mini; Version: 2025-08-07; Lifecycle: GA; Retirement date: 2027-07-13; Replacement: —",
+      "shutdown_on": "2027-07-13",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5-mini stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5-nano": {
+      "model": "gpt-5-nano",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5-nano; Version: 2025-08-07; Lifecycle: GA; Retirement date: 2027-02-09; Replacement: —",
+      "shutdown_on": "2027-02-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5-nano stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5-pro": {
+      "model": "gpt-5-pro",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5-pro; Version: 2025-10-06; Lifecycle: GA; Retirement date: 2027-04-07; Replacement: —",
+      "shutdown_on": "2027-04-07",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5-pro stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.1": {
+      "model": "gpt-5.1",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.1; Version: 2025-11-13; Lifecycle: GA; Retirement date: 2027-07-13; Replacement: —",
+      "shutdown_on": "2027-07-13",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.1 stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.1-codex": {
+      "model": "gpt-5.1-codex",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.1-codex; Version: 2025-11-13; Lifecycle: GA; Retirement date: 2027-05-15; Replacement: —",
+      "shutdown_on": "2027-05-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.1-codex stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.1-codex-max": {
+      "model": "gpt-5.1-codex-max",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.1-codex-max; Version: 2025-12-04; Lifecycle: GA; Retirement date: 2027-05-18; Replacement: —",
+      "shutdown_on": "2027-05-18",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.1-codex-max stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.1-codex-mini": {
+      "model": "gpt-5.1-codex-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.1-codex-mini; Version: 2025-11-13; Lifecycle: GA; Retirement date: 2027-05-15; Replacement: —",
+      "shutdown_on": "2027-05-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.1-codex-mini stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.2": {
+      "model": "gpt-5.2",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.2; Version: 2025-12-11; Lifecycle: GA; Retirement date: 2027-06-08; Replacement: —",
+      "shutdown_on": "2027-06-08",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.2 stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.2-codex": {
+      "model": "gpt-5.2-codex",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.2-codex; Version: 2026-01-14; Lifecycle: GA; Retirement date: 2027-07-13; Replacement: —",
+      "shutdown_on": "2027-07-13",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.2-codex stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.3-codex": {
+      "model": "gpt-5.3-codex",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.3-codex; Version: 2026-02-24; Lifecycle: GA; Retirement date: 2027-08-24; Replacement: —",
+      "shutdown_on": "2027-08-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.3-codex stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.4": {
+      "model": "gpt-5.4",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.4; Version: 2026-03-05; Lifecycle: GA; Retirement date: 2027-09-02; Replacement: —",
+      "shutdown_on": "2027-09-02",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.4 stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.4-mini": {
+      "model": "gpt-5.4-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.4-mini; Version: 2026-03-17; Lifecycle: GA; Retirement date: 2027-09-21; Replacement: —",
+      "shutdown_on": "2027-09-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.4-mini stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.4-nano": {
+      "model": "gpt-5.4-nano",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.4-nano; Version: 2026-03-17; Lifecycle: GA; Retirement date: 2027-09-21; Replacement: —",
+      "shutdown_on": "2027-09-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.4-nano stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.4-pro": {
+      "model": "gpt-5.4-pro",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.4-pro; Version: 2026-03-05; Lifecycle: GA; Retirement date: 2027-09-07; Replacement: —",
+      "shutdown_on": "2027-09-07",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.4-pro stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.5": {
+      "model": "gpt-5.5",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.5; Version: 2026-04-24; Lifecycle: GA; Retirement date: 2027-10-26; Replacement: —",
+      "shutdown_on": "2027-10-26",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.5 stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.6-luna": {
+      "model": "gpt-5.6-luna",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.6-luna; Version: 2026-07-09; Lifecycle: GA; Retirement date: 2028-01-11; Replacement: —",
+      "shutdown_on": "2028-01-11",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.6-luna stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.6-sol": {
+      "model": "gpt-5.6-sol",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.6-sol; Version: 2026-07-09; Lifecycle: GA; Retirement date: 2028-01-11; Replacement: —",
+      "shutdown_on": "2028-01-11",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.6-sol stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-5.6-terra": {
+      "model": "gpt-5.6-terra",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-5.6-terra; Version: 2026-07-09; Lifecycle: GA; Retirement date: 2028-01-11; Replacement: —",
+      "shutdown_on": "2028-01-11",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-5.6-terra stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-6-astra": {
+      "model": "gpt-6-astra",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-6-astra; Version: 2026-09-03; Lifecycle: GA; Retirement date: 2028-01-11; Replacement: —",
+      "shutdown_on": "2028-01-11",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-6-astra stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-6-luna": {
+      "model": "gpt-6-luna",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-6-luna; Version: 2026-09-22; Lifecycle: GA; Retirement date: 2028-03-11; Replacement: —",
+      "shutdown_on": "2028-03-11",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-6-luna stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-6-sol": {
+      "model": "gpt-6-sol",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-6-sol; Version: 2026-09-22; Lifecycle: GA; Retirement date: 2028-03-11; Replacement: —",
+      "shutdown_on": "2028-03-11",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-6-sol stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-6.1-sol": {
+      "model": "gpt-6.1-sol",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-6.1-sol; Version: 2026-09-29; Lifecycle: GA; Retirement date: 2028-03-11; Replacement: —",
+      "shutdown_on": "2028-03-11",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-6.1-sol stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-6.1-terra": {
+      "model": "gpt-6.1-terra",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-6.1-terra; Version: 2026-10-26; Lifecycle: GA; Retirement date: 2027-10-26; Replacement: —",
+      "shutdown_on": "2027-10-26",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-6.1-terra stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-audio": {
+      "migration_guide": "Migrate your calls to gpt-audio-1.5. Be aware that gpt-audio-1.5 stops working on August 24, 2027, and no replacement that holds is named yet.",
+      "model": "gpt-audio",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-audio; Version: 2025-08-28; Lifecycle: GA; Retirement date: 2027-03-02; Replacement: gpt-audio-1.5",
+      "replacement": "gpt-audio-1.5, named first, stops working on 2027-08-24. No replacement that holds is named yet.",
+      "shutdown_on": "2027-03-02",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On March 2, 2027, Azure OpenAI will retire model gpt-audio. This breaking change affects all API requests specifying model gpt-audio, specifically version 2025-08-28. After March 2, 2027, calls to this model will fail.",
+      "text_by": "writer",
+      "title": "gpt-audio stops working",
+      "updated_at": "2026-12-30T23:27:10.758Z"
+    },
+    "gpt-audio-1.5": {
+      "model": "gpt-audio-1.5",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-audio-1.5; Version: 2026-02-23; Lifecycle: GA; Retirement date: 2027-08-24; Replacement: —",
+      "shutdown_on": "2027-08-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-audio-1.5 stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-audio-mini": {
+      "migration_guide": "Switch calls to gpt-audio-1.5 as the replacement. Note that gpt-audio-1.5 stops working on August 24, 2027, and no replacement that holds is named yet.",
+      "model": "gpt-audio-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-audio-mini; Version: 2025-12-15; Lifecycle: GA; Retirement date: 2027-06-15; Replacement: gpt-audio-1.5",
+      "replacement": "gpt-audio-1.5, named first, stops working on 2027-08-24. No replacement that holds is named yet.",
+      "shutdown_on": "2027-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On June 15, 2027, Azure OpenAI will retire model gpt-audio-mini. Calls specifying model gpt-audio-mini will fail after that day rather than being redirected to another model. According to the retirement schedule, version 2025-12-15 reaches its retirement date on that day.",
+      "text_by": "writer",
+      "title": "gpt-audio-mini stops working",
+      "updated_at": "2026-12-31T01:28:47.172Z"
+    },
+    "gpt-chat-latest": {
+      "model": "gpt-chat-latest",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-chat-latest; Version: 2026-10-07; Lifecycle: Preview; Retirement date: 2027-02-02; Replacement: —",
+      "shutdown_on": "2027-02-02",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-chat-latest stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-image-1": {
+      "model": "gpt-image-1",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-image-1; Version: 2025-04-15; Lifecycle: Preview; Retirement date: 2026-10-28; Replacement: —",
+      "shutdown_on": "2026-10-28",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-image-1 stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-image-1-mini": {
+      "migration_guide": "Switch your calls to gpt-image-2.6-flare. Be aware that gpt-image-2.6-flare stops working on November 4, 2027, and no replacement that holds has been named yet.",
+      "model": "gpt-image-1-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-image-1-mini; Version: 2025-10-06; Lifecycle: GA; Retirement date: 2027-03-01; Replacement: gpt-image-2.6-flare",
+      "replacement": "gpt-image-2.6-flare, named first, stops working on 2027-11-04. No replacement that holds is named yet.",
+      "shutdown_on": "2027-03-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On March 1, 2027, Azure OpenAI will retire model gpt-image-1-mini. Calls targeting model gpt-image-1-mini, including version 2025-10-06, will fail after that day. Applications relying on this model must be updated before the cutoff date to avoid failed requests.",
+      "text_by": "writer",
+      "title": "gpt-image-1-mini stops working",
+      "updated_at": "2026-12-30T19:40:20.323Z"
+    },
+    "gpt-image-1.5": {
+      "migration_guide": "Switch to gpt-image-2.6-flare, which is named as the first replacement. Note that gpt-image-2.6-flare stops working on November 4, 2027, and no replacement that holds is named yet.",
+      "model": "gpt-image-1.5",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-image-1.5; Version: 2025-12-16; Lifecycle: GA; Retirement date: 2027-03-01; Replacement: gpt-image-2.6-flare",
+      "replacement": "gpt-image-2.6-flare, named first, stops working on 2027-11-04. No replacement that holds is named yet.",
+      "shutdown_on": "2027-03-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On March 1, 2027, model gpt-image-1.5 will be permanently retired. The change impacts all API calls specifying model gpt-image-1.5, specifically version 2025-12-16. Once this retirement takes effect, any requests directed to this model will fail rather than return a response.",
+      "text_by": "writer",
+      "title": "gpt-image-1.5 stops working",
+      "updated_at": "2026-12-30T19:40:29.829Z"
+    },
+    "gpt-image-2": {
+      "migration_guide": "Migrate to gpt-image-2.6-flare or gpt-image-2.6-sunburst. Both gpt-image-2.6-flare and gpt-image-2.6-sunburst stop working on November 4, 2027, and no replacement that holds is named yet.",
+      "model": "gpt-image-2",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-image-2; Version: 2026-04-21; Lifecycle: GA; Retirement date: 2027-03-01; Replacement: gpt-image-2.6-flare or gpt-image-2.6-sunburst",
+      "replacement": "gpt-image-2.6-flare, named first, stops working on 2027-11-04. gpt-image-2.6-sunburst, named first, stops working on 2027-11-04. No replacement that holds is named yet.",
+      "shutdown_on": "2027-03-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On March 1, 2027, Azure OpenAI will retire model gpt-image-2. All requests directed to model gpt-image-2, including version 2026-04-21, will fail after this date. Applications making calls to this model must be updated before the cutoff to prevent service disruption.",
+      "text_by": "writer",
+      "title": "gpt-image-2 stops working",
+      "updated_at": "2026-12-30T19:40:19.275Z"
+    },
+    "gpt-image-2.5-flare": {
+      "model": "gpt-image-2.5-flare",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-image-2.5-flare; Version: 2026-09-09; Lifecycle: GA; Retirement date: 2027-09-09; Replacement: —",
+      "shutdown_on": "2027-09-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-image-2.5-flare stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-image-2.5-sunburst": {
+      "model": "gpt-image-2.5-sunburst",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-image-2.5-sunburst; Version: 2026-09-09; Lifecycle: GA; Retirement date: 2027-09-09; Replacement: —",
+      "shutdown_on": "2027-09-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-image-2.5-sunburst stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-image-2.6-flare": {
+      "model": "gpt-image-2.6-flare",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-image-2.6-flare; Version: 2026-11-04; Lifecycle: GA; Retirement date: 2027-11-04; Replacement: —",
+      "shutdown_on": "2027-11-04",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-image-2.6-flare stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-image-2.6-sunburst": {
+      "model": "gpt-image-2.6-sunburst",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-image-2.6-sunburst; Version: 2026-11-04; Lifecycle: GA; Retirement date: 2027-11-04; Replacement: —",
+      "shutdown_on": "2027-11-04",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-image-2.6-sunburst stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-live-transcribe": {
+      "model": "gpt-live-transcribe",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-live-transcribe; Version: 2026-07-28; Lifecycle: GA; Retirement date: 2028-02-01; Replacement: —",
+      "shutdown_on": "2028-02-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-live-transcribe stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-realtime": {
+      "migration_guide": "Update your integration to use gpt-realtime-2.1, which is recommended by Microsoft as the replacement.",
+      "model": "gpt-realtime",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-realtime; Version: 2025-08-28; Lifecycle: GA; Retirement date: 2027-03-02; Replacement: gpt-realtime-2.1",
+      "replacement": "Move to gpt-realtime-2.1, recommended by Microsoft.",
+      "shutdown_on": "2027-03-02",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On March 2, 2027, Azure OpenAI will retire model gpt-realtime. All requests targeting model gpt-realtime, specifically version 2025-08-28, will fail after that day. Any applications that continue sending traffic to this model will encounter failures once the retirement takes effect.",
+      "text_by": "writer",
+      "title": "gpt-realtime stops working",
+      "updated_at": "2026-12-30T22:27:35.533Z"
+    },
+    "gpt-realtime-2": {
+      "migration_guide": "Update your deployments to use gpt-realtime-2.1, as recommended by Microsoft.",
+      "model": "gpt-realtime-2",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-realtime-2; Version: 2026-05-06; Lifecycle: Preview; Retirement date: 2027-01-20; Replacement: gpt-realtime-2.1",
+      "replacement": "Move to gpt-realtime-2.1, recommended by Microsoft.",
+      "shutdown_on": "2027-01-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On January 20, 2027, Azure OpenAI will retire model gpt-realtime-2. Any API requests directed to model gpt-realtime-2, including preview version 2026-05-06, will fail after this date. Applications that continue targeting this model deployment will no longer receive responses once retirement takes effect.",
+      "text_by": "writer",
+      "title": "gpt-realtime-2 stops working",
+      "updated_at": "2026-12-30T19:39:06.991Z"
+    },
+    "gpt-realtime-mini": {
+      "migration_guide": "Move to gpt-realtime-2.1-mini, as recommended by Microsoft.",
+      "model": "gpt-realtime-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-realtime-mini; Version: 2025-12-15; Lifecycle: GA; Retirement date: 2027-06-15; Replacement: gpt-realtime-2.1-mini",
+      "replacement": "Move to gpt-realtime-2.1-mini, recommended by Microsoft.",
+      "shutdown_on": "2027-06-15",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On June 15, 2027, model gpt-realtime-mini will reach its retirement date and stop functioning in Azure OpenAI. Calls made to model gpt-realtime-mini will fail after that day. This change affects version 2025-12-15 of the model at the end of its lifecycle.",
+      "text_by": "writer",
+      "title": "gpt-realtime-mini stops working",
+      "updated_at": "2026-12-30T23:28:14.323Z"
+    },
+    "gpt-realtime-translate": {
+      "model": "gpt-realtime-translate",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-realtime-translate; Version: 2026-05-06; Lifecycle: GA; Retirement date: 2027-11-09; Replacement: —",
+      "shutdown_on": "2027-11-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-realtime-translate stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-realtime-whisper": {
+      "model": "gpt-realtime-whisper",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-realtime-whisper; Version: 2026-05-06; Lifecycle: GA; Retirement date: 2027-11-09; Replacement: —",
+      "shutdown_on": "2027-11-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-realtime-whisper stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "gpt-transcribe": {
+      "model": "gpt-transcribe",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: gpt-transcribe; Version: 2026-07-28; Lifecycle: GA; Retirement date: 2028-02-01; Replacement: —",
+      "shutdown_on": "2028-02-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "gpt-transcribe stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
     },
     "mistral-small-2503": {
       "model": "mistral-small-2503",
@@ -154,18 +851,180 @@
       "title": "mistral-small-2503 is deprecated",
       "updated_at": "2026-11-25T22:49:13.730Z"
     },
+    "o1": {
+      "migration_guide": "Move to gpt-5.6-sol 4, which is the replacement recommended by Microsoft.",
+      "model": "o1",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: o1; Version: 2024-12-17; Lifecycle: Deprecated; Retirement date: 2026-11-19; Replacement: gpt-5.6-sol 4",
+      "replacement": "Move to gpt-5.6-sol 4, recommended by Microsoft.",
+      "shutdown_on": "2026-11-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "Azure OpenAI retired model o1 on November 19, 2026. Any calls to model o1 fail since that date. The retirement affects version 2024-12-17, which reached the end of its lifecycle after being marked deprecated, and the platform no longer fulfills requests sent to this model.",
+      "text_by": "writer",
+      "title": "o1 stops working",
+      "updated_at": "2026-12-31T04:27:51.054Z"
+    },
+    "o1-pro": {
+      "migration_guide": "Move to gpt-5.6-sol 4, which is recommended by Microsoft.",
+      "model": "o1-pro",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: o1-pro; Version: 2025-03-19; Lifecycle: Deprecated; Retirement date: 2026-11-19; Replacement: gpt-5.6-sol 4",
+      "replacement": "Move to gpt-5.6-sol 4, recommended by Microsoft.",
+      "shutdown_on": "2026-11-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On November 19, 2026, Azure OpenAI retired model o1-pro. All API calls targeting model o1-pro fail since that day. Any application that continues to send requests to model o1-pro no longer receives completions and encounters failure instead.",
+      "text_by": "writer",
+      "title": "o1-pro stops working",
+      "updated_at": "2026-12-31T03:28:00.607Z"
+    },
+    "o3": {
+      "migration_guide": "Move to gpt-5.6-sol 4, as recommended by Microsoft.",
+      "model": "o3",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: o3; Version: 2025-04-16; Lifecycle: Deprecated; Retirement date: 2026-11-19; Replacement: gpt-5.6-sol 4",
+      "replacement": "Move to gpt-5.6-sol 4, recommended by Microsoft.",
+      "shutdown_on": "2026-11-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On November 19, 2026, model o3 was retired on Azure OpenAI. Any requests using model o3 fail since that date rather than being redirected. The retirement impacts version 2025-04-16 of the model, which reached its final lifecycle date and is no longer supported for incoming calls.",
+      "text_by": "writer",
+      "title": "o3 stops working",
+      "updated_at": "2026-12-31T03:27:43.133Z"
+    },
+    "o3-deep-research": {
+      "migration_guide": "Move to gpt-5.6-sol 4, which is the replacement recommended by Microsoft.",
+      "model": "o3-deep-research",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: o3-deep-research; Version: 2025-06-26; Lifecycle: Deprecated; Retirement date: 2026-11-19; Replacement: gpt-5.6-sol 4",
+      "replacement": "Move to gpt-5.6-sol 4, recommended by Microsoft.",
+      "shutdown_on": "2026-11-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On November 19, 2026, model o3-deep-research reached its retirement date and stopped working. This shutdown impacts all API requests directed to model o3-deep-research, including version 2025-06-26. Calls made to this model fail since that day as the provider no longer fulfills them.",
+      "text_by": "writer",
+      "title": "o3-deep-research stops working",
+      "updated_at": "2026-12-31T02:28:57.720Z"
+    },
+    "o3-mini": {
+      "migration_guide": "Move to gpt-5.6-terra 4, recommended by Microsoft.",
+      "model": "o3-mini",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: o3-mini; Version: 2025-01-31; Lifecycle: Deprecated; Retirement date: 2026-11-19; Replacement: gpt-5.6-terra 4",
+      "replacement": "Move to gpt-5.6-terra 4, recommended by Microsoft.",
+      "shutdown_on": "2026-11-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "Model o3-mini was retired on November 19, 2026, across Azure OpenAI. Calls made to model o3-mini fail since that date rather than returning responses. This change affects all applications and workflows configured to use model o3-mini, as the service no longer serves traffic for this retired model.",
+      "text_by": "writer",
+      "title": "o3-mini stops working",
+      "updated_at": "2026-12-31T02:29:00.404Z"
+    },
+    "o3-pro": {
+      "migration_guide": "Move to gpt-5.6-sol 4, which is recommended by Microsoft as the replacement.",
+      "model": "o3-pro",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: o3-pro; Version: 2025-06-10; Lifecycle: Deprecated; Retirement date: 2026-11-19; Replacement: gpt-5.6-sol 4",
+      "replacement": "Move to gpt-5.6-sol 4, recommended by Microsoft.",
+      "shutdown_on": "2026-11-19",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On November 19, 2026, Azure OpenAI retired model o3-pro. API calls targeting model o3-pro fail since that day. Applications configured to use this model no longer receive completions and must be updated to an active model.",
+      "text_by": "writer",
+      "title": "o3-pro stops working",
+      "updated_at": "2026-12-31T02:28:44.973Z"
+    },
     "o4-mini": {
+      "migration_guide": "Move to gpt-5.6-terra 4, which is recommended by Microsoft as the replacement.",
       "model": "o4-mini",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:24.179Z",
-      "quote": "Model: o4-mini; Version: 2025-04-16; Training retirement date: No earlier than 2027-04-16 1; Deployment retirement date: 2027-10-16",
-      "shutdown_on": "2027-10-16",
+      "quote": "Model: o4-mini; Version: 2025-04-16; Lifecycle: Deprecated; Retirement date: 2026-11-19; Replacement: gpt-5.6-terra 4",
+      "replacement": "Move to gpt-5.6-terra 4, recommended by Microsoft.",
+      "shutdown_on": "2026-11-19",
       "source": {
         "kind": "model_deprecations",
-        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
       },
+      "summary": "On November 19, 2026, Azure OpenAI retired model o4-mini. Calls targeting model o4-mini fail since that date. Any applications still sending requests to this model must be updated to avoid errors.",
+      "text_by": "writer",
       "title": "o4-mini stops working",
-      "updated_at": "2026-11-04T05:15:38.033Z"
+      "updated_at": "2026-12-31T02:27:19.981Z"
+    },
+    "text-embedding-3-large": {
+      "model": "text-embedding-3-large",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: text-embedding-3-large; Version: 1; Lifecycle: GA; Retirement date: 2028-02-09; Replacement: —",
+      "shutdown_on": "2028-02-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "text-embedding-3-large stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "text-embedding-3-small": {
+      "model": "text-embedding-3-small",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: text-embedding-3-small; Version: 1; Lifecycle: GA; Retirement date: 2028-02-09; Replacement: —",
+      "shutdown_on": "2028-02-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "text-embedding-3-small stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "text-embedding-ada-002": {
+      "model": "text-embedding-ada-002",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: text-embedding-ada-002; Version: 1; Lifecycle: GA; Retirement date: 2028-02-09; Replacement: —",
+      "shutdown_on": "2028-02-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "title": "text-embedding-ada-002 stops working",
+      "updated_at": "2026-12-30T18:25:54.397Z"
+    },
+    "tts-hd": {
+      "migration_guide": "Microsoft recommends migrating to Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech DragonHDOmni 7, MAI-Voice-2.1 8, or MAI-Voice-2.1-Flash 8.",
+      "model": "tts-hd",
+      "outcome": "fails",
+      "published_at": "2026-12-30T18:25:54.397Z",
+      "quote": "Model: tts-hd; Version: 001; Lifecycle: GA; Retirement date: 2027-01-20; Replacement: Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 , MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8",
+      "replacement": "Recommended by Microsoft: Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech DragonHDOmni 7, MAI-Voice-2.1 8, MAI-Voice-2.1-Flash 8.",
+      "shutdown_on": "2027-01-20",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
+      },
+      "summary": "On January 20, 2027, Azure OpenAI will retire model tts-hd version 001. All API calls targeting model tts-hd will fail after that day. Applications sending requests to this model across openai.azure.com must transition to an alternative before the shutdown date.",
+      "text_by": "writer",
+      "title": "tts-hd stops working",
+      "updated_at": "2026-12-30T22:27:11.866Z"
     }
   },
   "provider": {
@@ -176,7 +1035,7 @@
     "sources": [
       {
         "kind": "model_deprecations",
-        "url": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements"
+        "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai"
       },
       {
         "kind": "models_dev",

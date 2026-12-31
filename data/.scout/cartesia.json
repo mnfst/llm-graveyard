@@ -1,6 +1,19 @@
 {
   "logo": "48830209284c7db389a0b1a86ea4720e0a9ab54db54c0155c64dc4006e14aaf6",
   "models": {
+    "sonic": {
+      "model": "sonic",
+      "outcome": "fails",
+      "published_at": "2026-12-31T10:58:49.452Z",
+      "quote": "Model: sonic; Snapshots affected: All; Sunsetted languages: All; Sunset date: June 1, 2026",
+      "shutdown_on": "2026-06-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/api-changes"
+      },
+      "title": "sonic stops working",
+      "updated_at": "2026-12-31T10:58:49.452Z"
+    },
     "sonic-2": {
       "model": "sonic-2",
       "outcome": "fails",

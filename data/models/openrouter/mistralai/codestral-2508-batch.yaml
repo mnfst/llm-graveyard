@@ -4,12 +4,15 @@ outcome: fails
 shutdown_on: 2026-12-31
 replacement: "OpenRouter stops serving it: move to another model it lists."
 summary: >-
-  On December 31, 2026, OpenRouter will retire model mistralai/codestral-2508:batch. Calls
-  specifying this model will fail after that date.
-migration_guide: OpenRouter stops serving it, so you must move to another model it lists.
+  On December 31, 2026, OpenRouter retired the model mistralai/codestral-2508:batch. Any requests
+  targeting this model fail as of this date. The endpoint no longer processes requests for this
+  identifier.
+migration_guide: >-
+  OpenRouter stopped serving this model, so you must update your requests to use another model
+  listed by the provider.
 text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-12-08T11:04:36.310Z
-updated_at: 2026-12-08T12:04:44.803Z
+updated_at: 2026-12-31T01:27:27.341Z

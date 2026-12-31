@@ -1,7 +1,6 @@
 model: grok-3-mini
 title: grok-3-mini stops working
 outcome: fails
-shutdown_on: 2026-10-14
 replacement: >-
   Move to grok-4.3. grok-4.3 with a low reasoning effort is the closest equivalent, though the price
   floor is considerably higher than Grok 3 Mini's was.
@@ -9,4 +8,4 @@ source:
   kind: models_dev
   url: https://modeldeprecations.dev/api/v1/models.json?provider=xai
 published_at: 2026-10-14T20:16:06.372Z
-updated_at: 2026-10-14T20:16:06.372Z
+updated_at: 2026-12-30T17:26:16.576Z

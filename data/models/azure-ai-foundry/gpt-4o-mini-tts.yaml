@@ -1,23 +1,24 @@
 model: gpt-4o-mini-tts
 title: gpt-4o-mini-tts stops working
 outcome: fails
-shutdown_on: 2027-01-20
+shutdown_on: 2027-06-15
 replacement: >-
-  Recommended by Microsoft: Azure Text to speech 6, Azure Speech DragonHD 7, Azure Speech
-  DragonHDOmni 7, MAI-Voice-2.1 8, MAI-Voice-2.1-Flash 8.
+  Recommended by Microsoft: Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni,
+  MAI-Voice-2.1, MAI-Voice-2.1-Flash.
 summary: >-
-  On January 20, 2027, model gpt-4o-mini-tts will be retired. Calls targeting model gpt-4o-mini-tts
-  with version 2025-03-20 will fail after that day.
+  On June 15, 2027, Azure AI Foundry will retire model gpt-4o-mini-tts. This change affects calls
+  targeting model gpt-4o-mini-tts, including version 2025-12-15. Any requests sent to this model
+  will fail after this retirement date, as the service will no longer accept or process them.
 migration_guide: >-
-  Switch to one of the recommended replacements: Azure Text to speech 6, Azure Speech DragonHD 7,
-  Azure Speech DragonHDOmni 7, MAI-Voice-2.1 8, or MAI-Voice-2.1-Flash 8.
+  Switch to one of the recommended replacements: Azure Text to speech, Azure Speech DragonHD, Azure
+  Speech DragonHDOmni, MAI-Voice-2.1, or MAI-Voice-2.1-Flash.
 text_by: writer
 quote: >-
-  Model: gpt-4o-mini-tts; Version: 2025-03-20; Lifecycle: Preview; Retirement date: 2027-01-20;
-  Replacement: Azure Text to speech 6 , Azure Speech DragonHD 7 , Azure Speech DragonHDOmni 7 ,
-  MAI-Voice-2.1 8 , MAI-Voice-2.1-Flash 8
+  Model: gpt-4o-mini-tts; Version: 2025-12-15; Lifecycle: GA; Retirement date: 2027-06-15;
+  Replacement: Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni,
+  MAI-Voice-2.1, MAI-Voice-2.1-Flash
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-12-10T08:41:27.697Z
+updated_at: 2026-12-31T01:28:29.021Z

@@ -3,14 +3,15 @@ title: open-codestral-mamba stops working
 outcome: fails
 announced_on: 2025-06-06
 shutdown_on: 2025-06-06
-replacement: "Recommended by Mistral: Codestral."
+replacement: "Recommended by Mistral: Codestral 24.05."
 summary: >-
-  On June 6, 2025, the open-codestral-mamba model was retired. Requests targeting model
-  open-codestral-mamba fail after this date.
-migration_guide: Mistral recommends migrating to Codestral.
+  On June 6, 2025, model open-codestral-mamba was retired from the Mistral API. This change directly
+  affects all requests sent to api.mistral.ai that specify model open-codestral-mamba. Since that
+  date, any API calls directed to this model fail instead of returning completions.
+migration_guide: Update your integrations to use Codestral 24.05, which is the replacement recommended by Mistral.
 text_by: writer
 source:
   kind: mistral
   url: https://docs.mistral.ai/getting-started/models/models_overview/
 published_at: 2026-10-14T20:16:06.656Z
-updated_at: 2026-10-24T21:33:18.508Z
+updated_at: 2026-12-31T09:54:51.700Z

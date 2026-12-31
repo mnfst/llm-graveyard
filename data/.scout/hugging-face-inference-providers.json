@@ -5,37 +5,34 @@
       "model": "inclusionai/ling-3.0-flash",
       "outcome": "fails",
       "published_at": "2026-12-17T15:26:21.525Z",
-      "shutdown_on": "2026-12-20",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#huggingface"
       },
       "title": "inclusionai/ling-3.0-flash stops working",
-      "updated_at": "2026-12-20T18:10:20.476Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "inclusionai/ling-3.0-flash-vl": {
       "model": "inclusionai/ling-3.0-flash-vl",
       "outcome": "fails",
       "published_at": "2026-12-17T15:26:21.525Z",
-      "shutdown_on": "2026-12-20",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#huggingface"
       },
       "title": "inclusionai/ling-3.0-flash-vl stops working",
-      "updated_at": "2026-12-20T18:10:20.476Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "qwen/qwen3.8-flash-next": {
       "model": "qwen/qwen3.8-flash-next",
       "outcome": "fails",
       "published_at": "2026-12-11T10:42:20.856Z",
-      "shutdown_on": "2026-12-19",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#huggingface"
       },
       "title": "qwen/qwen3.8-flash-next stops working",
-      "updated_at": "2026-12-19T17:10:22.043Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     }
   },
   "provider": {

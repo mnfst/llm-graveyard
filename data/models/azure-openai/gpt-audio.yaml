@@ -1,0 +1,22 @@
+model: gpt-audio
+title: gpt-audio stops working
+outcome: fails
+shutdown_on: 2027-03-02
+replacement: gpt-audio-1.5, named first, stops working on 2027-08-24. No replacement that holds is named yet.
+summary: >-
+  On March 2, 2027, Azure OpenAI will retire model gpt-audio. This breaking change affects all API
+  requests specifying model gpt-audio, specifically version 2025-08-28. After March 2, 2027, calls
+  to this model will fail.
+migration_guide: >-
+  Migrate your calls to gpt-audio-1.5. Be aware that gpt-audio-1.5 stops working on August 24, 2027,
+  and no replacement that holds is named yet.
+text_by: writer
+quote: >-
+  Model: gpt-audio; Version: 2025-08-28; Lifecycle: GA; Retirement date: 2027-03-02; Replacement:
+  gpt-audio-1.5
+source:
+  kind: model_deprecations
+  url: >-
+    https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai
+published_at: 2026-12-30T18:25:54.397Z
+updated_at: 2026-12-30T23:27:10.758Z

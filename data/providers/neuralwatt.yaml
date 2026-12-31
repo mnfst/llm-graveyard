@@ -1,0 +1,7 @@
+name: Neuralwatt
+host: api.neuralwatt.com
+site: https://neuralwatt.com
+category: inference
+sources:
+  - kind: models_dev
+    url: https://models.dev/api.json#neuralwatt

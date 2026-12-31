@@ -1,11 +1,17 @@
 model: kimi-k2-turbo-preview
-title: kimi-k2-turbo-preview is deprecated
+title: kimi-k2-turbo-preview stops working
 outcome: fails
+shutdown_on: 2026-05-25
+replacement: Move to kimi-k3.1-pro, recommended by Moonshot AI.
+summary: >-
+  On May 25, 2026, model kimi-k2-turbo-preview was retired and ceased functioning. Any API requests
+  sent to api.moonshot.ai that target model kimi-k2-turbo-preview fail since that date. Moonshot AI
+  marked the model as deprecated and no longer serves requests directed to it.
+migration_guide: Update your API calls to use kimi-k3.1-pro, which is recommended by Moonshot AI.
+text_by: writer
 quote: "Model Name: kimi-k2-turbo-preview; Description: Deprecated"
 source:
   kind: model_deprecations
   url: https://platform.kimi.ai/docs/models.md
-shortfall:
-  - no_migration
 published_at: 2026-10-15T08:52:38.493Z
-updated_at: 2026-11-05T06:08:02.191Z
+updated_at: 2026-12-31T07:27:57.734Z

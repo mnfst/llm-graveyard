@@ -3,39 +3,39 @@
   "models": {
     "deepseek-chat": {
       "announced_on": "2026-04-24",
-      "migration_guide": "Move to deepseek-flash. The model deepseek-v4-flash is also available and is answered by a newer model already.",
+      "migration_guide": "Move to deepseek-flash instead. The model deepseek-v4-flash is also named and is answered by a newer model already.",
       "model": "deepseek-chat",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:05.222Z",
       "quote": "The two legacy API model names, deepseek-chat and deepseek-reasoner, will be discontinued in three months (2026-07-24).",
-      "replacement": "Move to deepseek-flash. deepseek-chat, also named, stopped working on 2026-07-24. deepseek-v4-flash, also named, is answered by a newer model already.",
+      "replacement": "Move to deepseek-flash. deepseek-v4-flash, also named, is answered by a newer model already.",
       "shutdown_on": "2026-07-24",
       "source": {
         "kind": "archive",
         "url": "https://api-docs.deepseek.com/updates/#date-2026-04-24"
       },
-      "summary": "DeepSeek discontinued the legacy model deepseek-chat on July 24, 2026. Calls specifying model deepseek-chat fail since that date. The retirement was announced on April 24, 2026, alongside deepseek-reasoner.",
+      "summary": "On July 24, 2026, DeepSeek discontinued the model deepseek-chat. API calls that target model deepseek-chat fail since that date. The retirement followed an announcement on April 24, 2026, stating that the legacy model name would be discontinued in three months.",
       "text_by": "writer",
       "title": "deepseek-chat stops working",
-      "updated_at": "2026-11-05T22:49:51.306Z"
+      "updated_at": "2026-12-31T06:27:35.466Z"
     },
     "deepseek-reasoner": {
       "announced_on": "2026-04-24",
-      "migration_guide": "Move to deepseek-flash. The model deepseek-v4-flash is answered by a newer model already.",
+      "migration_guide": "Move your calls to deepseek-flash. You can also use deepseek-v4-flash, which is answered by a newer model already.",
       "model": "deepseek-reasoner",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:05.222Z",
       "quote": "The two legacy API model names, deepseek-chat and deepseek-reasoner, will be discontinued in three months (2026-07-24).",
-      "replacement": "Move to deepseek-flash. deepseek-reasoner, also named, stopped working on 2026-07-24. deepseek-v4-flash, also named, is answered by a newer model already.",
+      "replacement": "Move to deepseek-flash. deepseek-v4-flash, also named, is answered by a newer model already.",
       "shutdown_on": "2026-07-24",
       "source": {
         "kind": "archive",
         "url": "https://api-docs.deepseek.com/updates/#date-2026-04-24"
       },
-      "summary": "DeepSeek discontinued the legacy model deepseek-reasoner on July 24, 2026. Calls specifying model deepseek-reasoner fail since that date. The change was announced on April 24, 2026, stating that the model would be discontinued.",
+      "summary": "DeepSeek discontinued the model deepseek-reasoner on July 24, 2026. Requests using model deepseek-reasoner fail since that date, following an earlier announcement retiring legacy API model names. Calls specifying this model identifier are no longer processed and receive errors instead.",
       "text_by": "writer",
       "title": "deepseek-reasoner stops working",
-      "updated_at": "2026-11-05T22:49:53.750Z"
+      "updated_at": "2026-12-31T05:28:20.414Z"
     },
     "deepseek-v4-flash-vision-exp": {
       "model": "deepseek-v4-flash-vision-exp",

@@ -1,0 +1,23 @@
+model: tts
+title: tts stops working
+outcome: fails
+shutdown_on: 2027-01-20
+replacement: >-
+  Recommended by Microsoft: Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni,
+  MAI-Voice-2.1, MAI-Voice-2.1-Flash.
+summary: >-
+  On January 20, 2027, Azure AI Foundry will retire the preview model tts version 001. All calls
+  using model tts will fail after this date. Ensure your applications cease calling this model
+  before the shutdown to prevent service disruptions.
+migration_guide: >-
+  Switch to one of the recommended replacements: Azure Text to speech, Azure Speech DragonHD, Azure
+  Speech DragonHDOmni, MAI-Voice-2.1, or MAI-Voice-2.1-Flash.
+text_by: writer
+quote: >-
+  Model: tts; Version: 001; Lifecycle: Preview; Retirement date: 2027-01-20; Replacement: Azure Text
+  to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-12-31T00:29:09.274Z
+updated_at: 2026-12-31T01:27:50.889Z

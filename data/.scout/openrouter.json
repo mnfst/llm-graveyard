@@ -274,20 +274,16 @@
       "updated_at": "2026-12-15T16:56:51.580Z"
     },
     "google/gemini-2.5-flash-lite": {
-      "migration_guide": "OpenRouter stopped serving this model, so update your configuration to move to another model it lists.",
       "model": "google/gemini-2.5-flash-lite",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:45.292Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-10-20",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On October 20, 2026, OpenRouter retired the model google/gemini-2.5-flash-lite. Requests specifying model google/gemini-2.5-flash-lite fail since that date. The provider no longer serves requests for this identifier.",
-      "text_by": "writer",
-      "title": "google/gemini-2.5-flash-lite stops working",
-      "updated_at": "2026-11-05T02:07:49.426Z"
+      "title": "google/gemini-2.5-flash-lite is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "google/gemini-2.5-pro": {
       "migration_guide": "OpenRouter stopped serving this model, so you must update your requests to another model it lists.",
@@ -786,20 +782,16 @@
       "updated_at": "2026-11-13T00:11:59.864Z"
     },
     "meta-llama/llama-3.1-70b-instruct": {
-      "migration_guide": "OpenRouter stopped serving this model, so you must update your code to point to another model it lists.",
       "model": "meta-llama/llama-3.1-70b-instruct",
       "outcome": "fails",
       "published_at": "2026-10-28T03:37:38.733Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-11-03",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "Requests using model meta-llama/llama-3.1-70b-instruct fail since November 3, 2026. OpenRouter shut down the model on that day, and subsequent calls to it no longer succeed.",
-      "text_by": "writer",
-      "title": "meta-llama/llama-3.1-70b-instruct stops working",
-      "updated_at": "2026-11-04T22:07:41.908Z"
+      "title": "meta-llama/llama-3.1-70b-instruct is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "meta-llama/llama-3.2-1b-instruct": {
       "migration_guide": "OpenRouter stops serving it, so update your configuration to move to another model it lists.",
@@ -818,23 +810,19 @@
       "updated_at": "2026-11-20T00:48:38.111Z"
     },
     "meta-llama/llama-3.2-3b-instruct": {
-      "migration_guide": "OpenRouter stopped serving this model, so you must switch your calls to another model it lists.",
       "model": "meta-llama/llama-3.2-3b-instruct",
       "outcome": "fails",
       "published_at": "2026-11-14T15:29:35.987Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-11-20",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On November 20, 2026, OpenRouter retired the model meta-llama/llama-3.2-3b-instruct. Requests using this model fail since that date. Calls targeting this identifier are no longer served.",
-      "text_by": "writer",
-      "title": "meta-llama/llama-3.2-3b-instruct stops working",
-      "updated_at": "2026-11-20T00:48:38.603Z"
+      "title": "meta-llama/llama-3.2-3b-instruct is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "microsoft/phi-4": {
-      "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
+      "migration_guide": "OpenRouter stopped serving this model. Switch your requests to another model that OpenRouter lists.",
       "model": "microsoft/phi-4",
       "outcome": "fails",
       "published_at": "2026-12-02T05:26:51.176Z",
@@ -844,10 +832,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 31, 2026, OpenRouter will retire model microsoft/phi-4. Calls requesting model microsoft/phi-4 will fail after that date.",
+      "summary": "On December 31, 2026, OpenRouter retired model microsoft/phi-4. All API requests configured with model microsoft/phi-4 fail since that date, as OpenRouter stopped serving it. Calls using this identifier are not answered or redirected to an alternative version, resulting in failures for any integration still targeting it.",
       "text_by": "writer",
       "title": "microsoft/phi-4 stops working",
-      "updated_at": "2026-12-02T06:25:37.981Z"
+      "updated_at": "2026-12-31T00:27:53.454Z"
     },
     "minimax/minimax-01": {
       "migration_guide": "OpenRouter stopped serving it, so update your configuration to use another model it lists.",
@@ -930,39 +918,31 @@
       "updated_at": "2026-11-05T00:07:24.019Z"
     },
     "minimax/minimax-m2.7": {
-      "migration_guide": "OpenRouter stopped serving minimax/minimax-m2.7, so update your configuration to another model it lists.",
       "model": "minimax/minimax-m2.7",
       "outcome": "fails",
       "published_at": "2026-11-04T08:03:00.074Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-11-05",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "Calls to model minimax/minimax-m2.7 fail starting November 5, 2026. OpenRouter retired the model on this day and stopped answering requests sent to it.",
-      "text_by": "writer",
-      "title": "minimax/minimax-m2.7 stops working",
-      "updated_at": "2026-11-05T00:07:25.634Z"
+      "title": "minimax/minimax-m2.7 is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "minimax/minimax-m2.7-20260318": {
-      "migration_guide": "OpenRouter stopped serving this model, so update your configuration to use another model listed by the provider.",
       "model": "minimax/minimax-m2.7-20260318",
       "outcome": "fails",
       "published_at": "2026-11-04T08:03:00.074Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-11-05",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On November 5, 2026, OpenRouter retired the model minimax/minimax-m2.7-20260318. Calls requesting model minimax/minimax-m2.7-20260318 fail since that day.",
-      "text_by": "writer",
-      "title": "minimax/minimax-m2.7-20260318 stops working",
-      "updated_at": "2026-11-05T00:07:23.339Z"
+      "title": "minimax/minimax-m2.7-20260318 is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "mistralai/codestral-2508": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter stopped serving this model, so update your configuration to move to another model it lists.",
       "model": "mistralai/codestral-2508",
       "outcome": "fails",
       "published_at": "2026-12-08T11:04:36.310Z",
@@ -972,13 +952,13 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 31, 2026, OpenRouter will retire model mistralai/codestral-2508. Calls targeting this model will fail after that day. The provider will stop serving requests sent to this specific model ID.",
+      "summary": "Model mistralai/codestral-2508 was retired on December 31, 2026. This change affects all requests that call model mistralai/codestral-2508 on OpenRouter. Calls sent to model mistralai/codestral-2508 fail since that date, as the provider no longer answers requests for it.",
       "text_by": "writer",
       "title": "mistralai/codestral-2508 stops working",
-      "updated_at": "2026-12-08T12:03:53.572Z"
+      "updated_at": "2026-12-31T04:27:10.812Z"
     },
     "mistralai/codestral-2508-batch": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
+      "migration_guide": "OpenRouter stopped serving this model, so you must update your requests to use another model listed by the provider.",
       "model": "mistralai/codestral-2508:batch",
       "outcome": "fails",
       "published_at": "2026-12-08T11:04:36.310Z",
@@ -988,10 +968,10 @@
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 31, 2026, OpenRouter will retire model mistralai/codestral-2508:batch. Calls specifying this model will fail after that date.",
+      "summary": "On December 31, 2026, OpenRouter retired the model mistralai/codestral-2508:batch. Any requests targeting this model fail as of this date. The endpoint no longer processes requests for this identifier.",
       "text_by": "writer",
       "title": "mistralai/codestral-2508:batch stops working",
-      "updated_at": "2026-12-08T12:04:44.803Z"
+      "updated_at": "2026-12-31T01:27:27.341Z"
     },
     "moonshotai/kimi-k2.5": {
       "migration_guide": "OpenRouter stops serving this model, so you must move your integrations to another model it lists.",
@@ -1234,36 +1214,28 @@
       "updated_at": "2026-12-01T00:25:55.196Z"
     },
     "openai/gpt-5-mini": {
-      "migration_guide": "OpenRouter stopped serving this model. Move requests to another model that OpenRouter lists.",
       "model": "openai/gpt-5-mini",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-12-11",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter retired model openai/gpt-5-mini. Any API requests sent to openrouter.ai that specify model openai/gpt-5-mini fail since that day. The provider has stopped serving this model, meaning requests targeting this identifier are no longer fulfilled.",
-      "text_by": "writer",
-      "title": "openai/gpt-5-mini stops working",
-      "updated_at": "2026-12-11T00:43:15.882Z"
+      "title": "openai/gpt-5-mini is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "openai/gpt-5-mini-2025-08-07": {
-      "migration_guide": "OpenRouter has stopped serving this model, so you must update your configuration to move to another model it lists.",
       "model": "openai/gpt-5-mini-2025-08-07",
       "outcome": "fails",
       "published_at": "2026-11-12T14:13:05.167Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-12-11",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 11, 2026, OpenRouter retired model openai/gpt-5-mini-2025-08-07. Any API calls that specify model openai/gpt-5-mini-2025-08-07 fail since that day, as the provider has stopped serving it. Requests sent to this model identifier are no longer answered.",
-      "text_by": "writer",
-      "title": "openai/gpt-5-mini-2025-08-07 stops working",
-      "updated_at": "2026-12-11T00:43:24.567Z"
+      "title": "openai/gpt-5-mini-2025-08-07 is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "openai/gpt-5-mini-batch": {
       "migration_guide": "OpenRouter stopped serving this model, so you must update your configuration to point to another model it lists.",
@@ -1602,36 +1574,28 @@
       "updated_at": "2026-11-15T00:28:23.141Z"
     },
     "qwen/qwen3.5-9b": {
-      "migration_guide": "OpenRouter stopped serving this model, so you must update your requests to another model it lists.",
       "model": "qwen/qwen3.5-9b",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:45.292Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-10-21",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On October 21, 2026, OpenRouter retired model qwen/qwen3.5-9b. Calls using this model fail since that day. Any requests sent to model qwen/qwen3.5-9b no longer return responses from the provider.",
-      "text_by": "writer",
-      "title": "qwen/qwen3.5-9b stops working",
-      "updated_at": "2026-11-12T01:11:50.007Z"
+      "title": "qwen/qwen3.5-9b is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "qwen/qwen3.5-9b-20260310": {
-      "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
       "model": "qwen/qwen3.5-9b-20260310",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:45.292Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-10-21",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On October 21, 2026, OpenRouter retired model qwen/qwen3.5-9b-20260310. Calls specifying this model fail since that day. The provider shut down the model without serving requests from a newer version.",
-      "text_by": "writer",
-      "title": "qwen/qwen3.5-9b-20260310 stops working",
-      "updated_at": "2026-11-05T01:07:39.065Z"
+      "title": "qwen/qwen3.5-9b-20260310 is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "qwen/qwen3.8-2.4t-a95b": {
       "migration_guide": "OpenRouter stops serving it, so you must move to another model it lists.",
@@ -1666,20 +1630,16 @@
       "updated_at": "2026-12-24T00:10:02.821Z"
     },
     "sao10k/l3-lunaris-8b": {
-      "migration_guide": "OpenRouter stopped serving this model, so update your configuration to use another model it lists.",
       "model": "sao10k/l3-lunaris-8b",
       "outcome": "fails",
       "published_at": "2026-12-01T04:26:50.577Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-12-01",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "Calls to model sao10k/l3-lunaris-8b fail starting on December 1, 2026. OpenRouter retired the model on this day, and requests sent to it no longer succeed.",
-      "text_by": "writer",
-      "title": "sao10k/l3-lunaris-8b stops working",
-      "updated_at": "2026-12-01T05:25:32.696Z"
+      "title": "sao10k/l3-lunaris-8b is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "sao10k/l3.1-euryale-70b": {
       "migration_guide": "OpenRouter stopped serving this model, so update your configuration to move to another model it lists.",
@@ -1778,20 +1738,16 @@
       "updated_at": "2026-12-09T00:30:57.115Z"
     },
     "thinkingmachines/inkling-2-small-20261107": {
-      "migration_guide": "OpenRouter stopped serving this model, so you must transition your requests to another model it lists.",
       "model": "thinkingmachines/inkling-2-small-20261107",
       "outcome": "fails",
       "published_at": "2026-11-18T17:49:39.980Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-11-19",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On November 19, 2026, OpenRouter retired thinkingmachines/inkling-2-small-20261107. Calls requesting model thinkingmachines/inkling-2-small-20261107 fail since that day. The provider shut down the model without redirecting traffic to a newer alternative.",
-      "text_by": "writer",
-      "title": "thinkingmachines/inkling-2-small-20261107 stops working",
-      "updated_at": "2026-11-19T00:54:55.231Z"
+      "title": "thinkingmachines/inkling-2-small-20261107 is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "thinkingmachines/inkling-2-small-free": {
       "migration_guide": "Because OpenRouter stopped serving it, update your calls to another model listed by the provider.",
@@ -1810,20 +1766,16 @@
       "updated_at": "2026-11-19T00:54:11.675Z"
     },
     "thinkingmachines/inkling-20260715": {
-      "migration_guide": "OpenRouter stopped serving this model, so update your configuration to move to another model it lists.",
       "model": "thinkingmachines/inkling-20260715",
       "outcome": "fails",
       "published_at": "2026-11-03T07:27:58.163Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-11-04",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On November 4, 2026, the model thinkingmachines/inkling-20260715 was retired. Calls targeting this model fail since that date.",
-      "text_by": "writer",
-      "title": "thinkingmachines/inkling-20260715 stops working",
-      "updated_at": "2026-11-04T22:07:31.847Z"
+      "title": "thinkingmachines/inkling-20260715 is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "thinkingmachines/inkling-free": {
       "migration_guide": "OpenRouter stops serving it, so update your configuration to move to another model it lists.",
@@ -1858,20 +1810,16 @@
       "updated_at": "2026-12-24T00:09:45.162Z"
     },
     "thinkingmachines/inkling-small-20260730": {
-      "migration_guide": "OpenRouter stopped serving this model, so callers must move to another model listed by the provider.",
       "model": "thinkingmachines/inkling-small-20260730",
       "outcome": "fails",
       "published_at": "2026-11-03T07:27:58.163Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-12-24",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "On December 24, 2026, OpenRouter retired thinkingmachines/inkling-small-20260730. API requests specifying model thinkingmachines/inkling-small-20260730 fail since that day rather than returning responses. The provider has completely shut down access to this identifier, causing all subsequent calls referencing it to fail.",
-      "text_by": "writer",
-      "title": "thinkingmachines/inkling-small-20260730 stops working",
-      "updated_at": "2026-12-24T01:09:52.122Z"
+      "title": "thinkingmachines/inkling-small-20260730 is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "thinkingmachines/inkling-small-free": {
       "migration_guide": "OpenRouter stops serving it, so update your configuration to use another model it lists.",
@@ -1986,20 +1934,16 @@
       "updated_at": "2026-11-25T00:48:41.208Z"
     },
     "unbiased/pareto-latest": {
-      "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",
       "model": "~unbiased/pareto-latest",
       "outcome": "fails",
       "published_at": "2026-11-24T23:50:36.147Z",
       "replacement": "OpenRouter stops serving it: move to another model it lists.",
-      "shutdown_on": "2026-11-25",
       "source": {
         "kind": "gateway_models",
         "url": "https://openrouter.ai/api/v1/models"
       },
-      "summary": "OpenRouter retired model ~unbiased/pareto-latest on November 25, 2026. Requests specifying this model fail as of that date. Calls targeting this identifier are no longer served.",
-      "text_by": "writer",
-      "title": "~unbiased/pareto-latest stops working",
-      "updated_at": "2026-11-25T00:48:40.443Z"
+      "title": "~unbiased/pareto-latest is deprecated",
+      "updated_at": "2026-12-31T04:27:45.887Z"
     },
     "upstage/solar-mini4": {
       "migration_guide": "OpenRouter stops serving it, so move to another model it lists.",

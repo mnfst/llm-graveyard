@@ -1,8 +1,16 @@
 model: pixtral-12b-2409
-title: pixtral-12b-2409 stops working
-outcome: fails
+title: pixtral-12b-2409 is redirected to a newer model
+outcome: redirected
 announced_on: 2026-07-01
 shutdown_on: 2026-10-01
+replacement: Move to mistral-small-3.2-24b-instruct-2506, recommended by Scaleway.
+summary: >-
+  On October 1, 2026, Scaleway Generative APIs retired model pixtral-12b-2409 after deprecating it
+  on July 1, 2026. Calls specifying model pixtral-12b-2409 do not fail, but the provider no longer
+  serves them from the original version. Instead, incoming requests sent to model pixtral-12b-2409
+  are automatically redirected and answered by mistral-small-3.2-24b-instruct-2506.
+migration_guide: Update your code to call mistral-small-3.2-24b-instruct-2506 directly, as recommended by Scaleway.
+text_by: writer
 quote: >-
   Provider: Mistral; Model string: pixtral-12b-2409; Deprecation date: July 1, 2026; EOL date:
   October 1, 2026; Requests routed to model: mistral-small-3.2-24b-instruct-2506
@@ -10,4 +18,4 @@ source:
   kind: model_deprecations
   url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
 published_at: 2026-10-27T09:37:44.150Z
-updated_at: 2026-11-04T14:03:40.220Z
+updated_at: 2026-12-31T12:23:10.712Z

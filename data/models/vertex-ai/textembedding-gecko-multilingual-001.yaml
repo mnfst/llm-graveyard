@@ -1,0 +1,26 @@
+model: textembedding-gecko-multilingual@001
+title: textembedding-gecko-multilingual@001 stops working
+outcome: fails
+shutdown_on: 2025-05-24
+replacement: Move to gemini-embedding-001, recommended by Google.
+replacement_change: >-
+  Embeddings from another model are not comparable with this one's: vectors the code stores must all
+  be computed again with the new model.
+summary: >-
+  On May 24, 2025, Vertex AI retired model textembedding-gecko-multilingual@001. All calls using
+  model textembedding-gecko-multilingual@001 fail since that date. The provider does not redirect
+  these requests to a newer release, meaning any continued use of this model identifier results in
+  failed calls.
+migration_guide: >-
+  Move to gemini-embedding-001, recommended by Google. This transition requires more than updating
+  an ID, because embeddings from another model are not comparable with this one's, meaning all
+  vectors the code stores must be computed again with the new model.
+text_by: writer
+quote: >-
+  Model ID: textembedding-gecko-multilingual@001; Release date: November 2, 2023; Retirement date:
+  May 24, 2025; Recommended upgrade: gemini-embedding-001
+source:
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-12-31T02:27:45.852Z
+updated_at: 2026-12-31T07:29:09.012Z

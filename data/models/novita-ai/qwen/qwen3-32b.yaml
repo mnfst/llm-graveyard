@@ -1,19 +1,19 @@
 model: qwen/qwen3-32b
 title: qwen/qwen3-32b stops working
 outcome: fails
-shutdown_on: 2026-05-22
-replacement: Move to qwen/qwen3.5-27b, qwen/qwen3.6-27b, recommended by Novita.
+shutdown_on: 2026-07-01
+replacement: Move to qwen/qwen3.6-27b, recommended by Novita.
 summary: >-
-  On May 22, 2026, Novita AI retired the model qwen/qwen3-32b. Calls targeting model qwen/qwen3-32b
-  fail since that date. The provider listed the model as deprecated and noted it is also available
-  on Dedicated Endpoints.
-migration_guide: Move to recommended alternatives qwen/qwen3.5-27b or qwen/qwen3.6-27b.
+  Novita AI retired model qwen/qwen3-32b on July 1, 2026. Any calls specifying model qwen/qwen3-32b
+  fail since that day. Requests targeted at this model identifier are no longer processed and return
+  errors rather than model completions.
+migration_guide: Update your integration to call the replacement model qwen/qwen3.6-27b, as recommended by Novita.
 text_by: writer
 quote: >-
-  Deprecated model: qwen/qwen3-32b; Recommended alternatives: qwen/qwen3.5-27b, qwen/qwen3.6-27b;
-  Notes: Also available on Dedicated Endpoints
+  Model ID: qwen/qwen3-32b; Retirement time: Jul 1, 2026, 00:00 UTC; Replacement model:
+  qwen/qwen3.6-27b
 source:
   kind: model_index
   url: https://novita.ai/docs/llms-full.txt#deprecation-notice
 published_at: 2026-10-19T18:50:26.292Z
-updated_at: 2026-11-06T06:50:09.778Z
+updated_at: 2026-12-31T08:54:33.215Z

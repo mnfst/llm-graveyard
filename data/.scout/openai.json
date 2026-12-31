@@ -133,21 +133,21 @@
       "updated_at": "2026-11-20T22:48:38.900Z"
     },
     "code-davinci-002": {
-      "migration_guide": "Move to gpt-6-luna. Note that gpt-4o was named first as a replacement but stops working on January 14, 2027.",
+      "migration_guide": "Move to gpt-5.6-terra. The earlier replacement, gpt-3.5-turbo-instruct, stopped working on September 28, 2026.",
       "model": "code-davinci-002",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: Mar 23, 2023; Affected model or feature: code-davinci-002 (Codex models); Listed replacement: gpt-4o; Notice date: Mar 20, 2023",
-      "replacement": "Move to gpt-6-luna. gpt-4o, named first, stops working on 2027-01-14.",
-      "shutdown_on": "2023-03-23",
+      "quote": "Shutdown date: Jan 4, 2024; Affected model or feature: code-davinci-002 (base GPT models); Listed replacement: gpt-3.5-turbo-instruct; Notice date: Jul 6, 2023",
+      "replacement": "Move to gpt-5.6-terra. gpt-3.5-turbo-instruct, named first, stopped working on 2026-09-28.",
+      "shutdown_on": "2024-01-04",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On March 23, 2023, model code-davinci-002 was shut down. Requests sent to model code-davinci-002 fail since that day. This retirement directly affects all calls specifying this model identifier.",
+      "summary": "On January 4, 2024, the model code-davinci-002 reached its shutdown date and was retired. Calls directed to model code-davinci-002 fail since that day. This retirement impacts applications relying on code-davinci-002 among the base GPT models.",
       "text_by": "writer",
       "title": "code-davinci-002 stops working",
-      "updated_at": "2026-11-13T22:12:14.645Z"
+      "updated_at": "2026-12-31T08:55:53.210Z"
     },
     "code-davinci-edit-001": {
       "migration_guide": "Move to gpt-6-luna. The initially listed replacement, gpt-4o, stops working on January 14, 2027.",
@@ -667,21 +667,21 @@
       "updated_at": "2026-12-12T16:12:27.988Z"
     },
     "gpt-4-0314": {
-      "migration_guide": "Move to gpt-6-luna. The listed replacement gpt-4o stops working on January 14, 2027.",
+      "migration_guide": "Move to latency-sensitive. The replacement gpt-5 stopped working on December 11, 2026, while gpt-4.1 stops working on January 14, 2027.",
       "model": "gpt-4-0314",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:10.537Z",
-      "quote": "Shutdown date: Jun 13, 2024 Earliest estimate; Affected model or feature: gpt-4-0314 Historical price $30.00 / 1M input tokens + $60.00 / 1M output tokens; Listed replacement: gpt-4o; Notice date: Jun 13, 2023",
-      "replacement": "Move to gpt-6-luna. gpt-4o, named first, stops working on 2027-01-14.",
-      "shutdown_on": "2024-06-13",
+      "quote": "Shutdown date: Mar 26, 2026; Affected model or feature: gpt-4-0314; Listed replacement: gpt-5 , or gpt-4.1 for latency-sensitive tasks that don’t require reasoning; Notice date: Sep 26, 2025",
+      "replacement": "Move to latency-sensitive. gpt-5, also named, stopped working on 2026-12-11. gpt-4.1, also named, stops working on 2027-01-14.",
+      "shutdown_on": "2026-03-26",
       "source": {
         "kind": "model_deprecations",
         "url": "https://developers.openai.com/api/docs/deprecations"
       },
-      "summary": "On June 13, 2024, the gpt-4-0314 model stopped working and was retired. This change affects all requests directed to model gpt-4-0314. Calls targeting this model fail since that date.",
+      "summary": "The model gpt-4-0314 was retired on March 26, 2026. Any calls specifying model gpt-4-0314 fail since that date rather than being answered by a newer version. Developers sending requests with this identifier must update their configurations because the model is no longer available.",
       "text_by": "writer",
       "title": "gpt-4-0314 stops working",
-      "updated_at": "2026-11-13T21:12:10.487Z"
+      "updated_at": "2026-12-31T08:54:45.067Z"
     },
     "gpt-4-0613": {
       "migration_guide": "Move to gpt-5.6-sol, which is the replacement recommended by OpenAI.",

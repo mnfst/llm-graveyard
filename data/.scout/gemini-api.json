@@ -95,26 +95,24 @@
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:01.039Z",
       "replacement": "gemini-2.5-flash, named first, is closed to some callers (Google: \"we are limiting access to the 2.5 models to users who have actively used them in the past.\" Projects that already called it keep it; new projects are told to use 3.5 Flash-Lite or 3.8 Flash.). No replacement that holds is named yet. Flash has stayed the name for the fast tier across four generations, so this is the natural target. Google now limits 2.5 Flash to projects that already used it, so a new project should take the current Flash id.",
-      "shutdown_on": "2026-10-14",
       "source": {
         "kind": "models_dev",
         "url": "https://modeldeprecations.dev/api/v1/models.json?provider=google"
       },
       "title": "gemini-1.0-flash stops working",
-      "updated_at": "2026-10-19T13:25:36.409Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "gemini-1.0-pro": {
       "model": "gemini-1.0-pro",
       "outcome": "fails",
       "published_at": "2026-10-14T20:16:01.039Z",
       "replacement": "gemini-2.5-pro, named first, is closed to some callers (Google: \"we are limiting access to the 2.5 models to users who have actively used them in the past.\" Projects that already called it keep it; new projects are told to use 3.5 Flash-Lite or 3.8 Flash.). No replacement that holds is named yet. Nothing about a 1.0-era integration survives unchanged: the SDK, the request shape and the safety-setting enums have all been replaced since.",
-      "shutdown_on": "2026-10-14",
       "source": {
         "kind": "models_dev",
         "url": "https://modeldeprecations.dev/api/v1/models.json?provider=google"
       },
       "title": "gemini-1.0-pro stops working",
-      "updated_at": "2026-10-19T13:25:36.409Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "gemini-1.0-pro-vision": {
       "announced_on": "2024-07-12",
@@ -485,21 +483,21 @@
       "updated_at": "2026-11-05T21:50:17.129Z"
     },
     "gemini-2.5-flash": {
-      "migration_guide": "Move to gemini-3.5-flash-lite, which is the recommended replacement. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite.",
+      "migration_guide": "Migrate to gemini-3.5-flash-lite, which is the recommended replacement. Although the endpoint automatically routes requests to gemini-3.5-flash-lite, gemini-2.5-flash is deprecated and no longer available in Google AI Studio.",
       "model": "gemini-2.5-flash",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-11-04T09:04:40.047Z",
       "quote": "Model: gemini-2.5-flash; Release date: June 17, 2025; Shutdown date: December 1, 2026; Recommended replacement: gemini-3.5-flash-lite (gemini-2.5-flash is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite.)",
-      "replacement": "Move to gemini-3.5-flash-lite. gemini-2.5-flash, also named, stopped working on 2026-12-01. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite.), recommended by Google.",
+      "replacement": "Move to gemini-3.5-flash-lite, recommended by Google. gemini-2.5-flash is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "Calls to model gemini-2.5-flash fail since December 1, 2026. The model was shut down and is no longer available in Google AI Studio. Any requests explicitly targeting this model after that date fail.",
+      "summary": "On December 1, 2026, model gemini-2.5-flash was retired and is no longer available in Google AI Studio. Calls to model gemini-2.5-flash are now redirected, as the provider automatically routes API requests to a newer model rather than failing them. The change took effect on December 1, 2026.",
       "text_by": "writer",
-      "title": "gemini-2.5-flash stops working",
-      "updated_at": "2026-12-02T07:25:42.552Z"
+      "title": "gemini-2.5-flash is redirected to a newer model",
+      "updated_at": "2026-12-31T07:27:28.894Z"
     },
     "gemini-2.5-flash-exp-native-audio-thinking-dialog": {
       "announced_on": "2025-10-20",
@@ -585,21 +583,21 @@
       "updated_at": "2026-11-06T13:02:28.221Z"
     },
     "gemini-2.5-flash-native-audio-preview-12-2025": {
-      "migration_guide": "Move to gemini-4-live, which is recommended by Google.",
+      "migration_guide": "Move your requests to gemini-live-1, which is the recommended replacement provided by Google.",
       "model": "gemini-2.5-flash-native-audio-preview-12-2025",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:59.464Z",
-      "quote": "Model: gemini-2.5-flash-native-audio-preview-12-2025; Release date: December 12, 2025; Shutdown date: March 31, 2027; Recommended replacement: gemini-4-live",
-      "replacement": "Move to gemini-4-live, recommended by Google.",
+      "quote": "Model: gemini-2.5-flash-native-audio-preview-12-2025; Release date: December 12, 2025; Shutdown date: March 31, 2027; Recommended replacement: gemini-live-1",
+      "replacement": "Move to gemini-live-1, recommended by Google.",
       "shutdown_on": "2027-03-31",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "On March 31, 2027, model gemini-2.5-flash-native-audio-preview-12-2025 will be retired. Calls targeting this model will fail after that day. The shutdown affects requests sent to the Gemini API host generativelanguage.googleapis.com.",
+      "summary": "On March 31, 2027, the Gemini API will shut down model gemini-2.5-flash-native-audio-preview-12-2025. Any requests made to model gemini-2.5-flash-native-audio-preview-12-2025 will fail after that day. Existing workloads relying on this preview model must be updated before the shutdown occurs.",
       "text_by": "writer",
       "title": "gemini-2.5-flash-native-audio-preview-12-2025 stops working",
-      "updated_at": "2026-12-03T08:18:18.500Z"
+      "updated_at": "2026-12-31T07:27:20.063Z"
     },
     "gemini-2.5-flash-preview-05-20": {
       "migration_guide": "Move to the recommended replacement gemini-3.6-flash.",
@@ -670,38 +668,38 @@
       "updated_at": "2026-11-11T06:11:49.019Z"
     },
     "gemini-2.5-flash-preview-tts": {
-      "migration_guide": "Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, which are the recommended replacements.",
+      "migration_guide": "Migrate your calls to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, which Google recommends as replacements.",
       "model": "gemini-2.5-flash-preview-tts",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:59.464Z",
-      "quote": "Model: gemini-2.5-flash-preview-tts; Release date: May 20, 2025; Shutdown date: December 18, 2026; Recommended replacement: gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+      "quote": "Model: gemini-2.5-flash-preview-tts; Release date: May 20, 2025; Shutdown date: January 30, 2027; Recommended replacement: gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
       "replacement": "Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, recommended by Google.",
-      "shutdown_on": "2026-12-18",
+      "shutdown_on": "2027-01-30",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "On December 18, 2026, model gemini-2.5-flash-preview-tts reached its shutdown date and was retired. Calls specifying model gemini-2.5-flash-preview-tts fail starting on this day. Any requests sent to this model on generativelanguage.googleapis.com are no longer processed.",
+      "summary": "On January 30, 2027, the Gemini API will shut down model gemini-2.5-flash-preview-tts. Requests sent to model gemini-2.5-flash-preview-tts will fail after this shutdown date. Applications relying on this model must update their integration before the deadline to prevent failed requests.",
       "text_by": "writer",
       "title": "gemini-2.5-flash-preview-tts stops working",
-      "updated_at": "2026-12-18T01:10:28.439Z"
+      "updated_at": "2026-12-31T08:54:33.486Z"
     },
     "gemini-2.5-pro": {
-      "migration_guide": "Move to the recommended replacement gemini-3.8-flash.",
+      "migration_guide": "Update your requests to use gemini-3.8-flash, the recommended replacement. The gemini-2.5-pro model is deprecated and no longer available in Google AI Studio, though existing API requests to its endpoint are automatically routed to gemini-3.8-flash.",
       "model": "gemini-2.5-pro",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-11-04T09:04:40.047Z",
       "quote": "Model: gemini-2.5-pro; Release date: June 17, 2025; Shutdown date: December 1, 2026; Recommended replacement: gemini-3.8-flash (gemini-2.5-pro is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash.)",
-      "replacement": "Move to gemini-3.8-flash. gemini-2.5-pro, also named, stopped working on 2026-12-01. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash.), recommended by Google.",
+      "replacement": "Move to gemini-3.8-flash, recommended by Google. gemini-2.5-pro is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash.",
       "shutdown_on": "2026-12-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "On December 1, 2026, the model gemini-2.5-pro was retired and stopped working. Calls targeting model gemini-2.5-pro fail since that date, and the model is no longer available in Google AI Studio. The endpoint automatically routes API requests to gemini-3.8-flash.",
+      "summary": "On December 1, 2026, model gemini-2.5-pro was shut down and deprecated. Calls targeting model gemini-2.5-pro are affected, and the model is no longer available in Google AI Studio. Rather than failing, the endpoint now answers these calls by automatically routing API requests to gemini-3.8-flash.",
       "text_by": "writer",
-      "title": "gemini-2.5-pro stops working",
-      "updated_at": "2026-12-02T07:25:42.115Z"
+      "title": "gemini-2.5-pro is redirected to a newer model",
+      "updated_at": "2026-12-31T07:27:34.212Z"
     },
     "gemini-2.5-pro-exp-03-25": {
       "announced_on": "2025-06-26",
@@ -769,21 +767,21 @@
       "updated_at": "2026-11-06T18:02:31.143Z"
     },
     "gemini-2.5-pro-preview-tts": {
-      "migration_guide": "Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, which are recommended by Google.",
+      "migration_guide": "Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, recommended by Google.",
       "model": "gemini-2.5-pro-preview-tts",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:59.464Z",
-      "quote": "Model: gemini-2.5-pro-preview-tts; Release date: May 20, 2025; Shutdown date: December 18, 2026; Recommended replacement: gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+      "quote": "Model: gemini-2.5-pro-preview-tts; Release date: May 20, 2025; Shutdown date: January 30, 2027; Recommended replacement: gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
       "replacement": "Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, recommended by Google.",
-      "shutdown_on": "2026-12-18",
+      "shutdown_on": "2027-01-30",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "On December 18, 2026, the model gemini-2.5-pro-preview-tts reached its shutdown date and was retired from the Gemini API. Calls sent to model gemini-2.5-pro-preview-tts fail since that day. Any systems still targeting this model require updates, as requests are no longer processed.",
+      "summary": "On January 30, 2027, the Gemini API will shut down model gemini-2.5-pro-preview-tts. All subsequent requests targeting model gemini-2.5-pro-preview-tts will fail after that day. Any application calling this model on generativelanguage.googleapis.com must be updated prior to the retirement date to avoid failed calls.",
       "text_by": "writer",
       "title": "gemini-2.5-pro-preview-tts stops working",
-      "updated_at": "2026-12-18T00:10:30.737Z"
+      "updated_at": "2026-12-31T07:27:15.407Z"
     },
     "gemini-3-pro-image-preview": {
       "migration_guide": "Move to the recommended replacement gemini-3-pro-image.",
@@ -889,21 +887,21 @@
       "updated_at": "2026-11-06T06:50:00.035Z"
     },
     "gemini-3.1-flash-tts-preview": {
-      "migration_guide": "Update requests to use gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, which are recommended by Google as replacements.",
+      "migration_guide": "Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, which Google recommends as replacements.",
       "model": "gemini-3.1-flash-tts-preview",
       "outcome": "fails",
       "published_at": "2026-10-14T20:15:59.464Z",
-      "quote": "Model: gemini-3.1-flash-tts-preview; Release date: February 26, 2026; Shutdown date: December 18, 2026; Recommended replacement: gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+      "quote": "Model: gemini-3.1-flash-tts-preview; Release date: February 26, 2026; Shutdown date: January 30, 2027; Recommended replacement: gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
       "replacement": "Move to gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts, recommended by Google.",
-      "shutdown_on": "2026-12-18",
+      "shutdown_on": "2027-01-30",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "The Gemini API shut down model gemini-3.1-flash-tts-preview on December 18, 2026. Calls specifying model gemini-3.1-flash-tts-preview fail since that date, as the model reached its permanent shutdown date. Any client traffic sent to this model identifier is no longer processed and results in failure.",
+      "summary": "On January 30, 2027, the Gemini API will shut down model gemini-3.1-flash-tts-preview. All requests made to model gemini-3.1-flash-tts-preview will fail after that day. Applications calling this preview model on generativelanguage.googleapis.com must update their configurations to continue functioning.",
       "text_by": "writer",
       "title": "gemini-3.1-flash-tts-preview stops working",
-      "updated_at": "2026-12-18T01:10:34.688Z"
+      "updated_at": "2026-12-31T07:27:11.101Z"
     },
     "gemini-3.5-flash": {
       "announced_on": "2026-10-08",
@@ -942,21 +940,21 @@
       "updated_at": "2026-12-15T10:01:10.336Z"
     },
     "gemini-4-argon": {
-      "migration_guide": "Update calls to use gemini-4-carbon as the replacement model. Alternatively, consider gemini-4-neon for faster responses.",
+      "migration_guide": "Update your requests to target gemini-4-carbon, which is the recommended replacement. Alternatively, switch to gemini-4-neon if you require faster responses.",
       "model": "gemini-4-argon",
       "outcome": "redirected",
       "published_at": "2026-12-03T07:20:57.813Z",
-      "quote": "Model: gemini-4-argon; Release date: October 13, 2026; Shutdown date: December 15, 2026; Recommended replacement: gemini-4-carbon (gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.)",
-      "replacement": "Move to gemini-4-carbon. gemini-4-argon, also named, stops working on 2026-12-15. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.), recommended by Google.",
+      "quote": "Model: gemini-4-argon; Release date: October 13, 2026; Shutdown date: December 15, 2026; Recommended replacement: gemini-4-carbon (gemini-4-argon is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon. New projects cannot call gemini-4-argon. Use gemini-4-neon for faster",
+      "replacement": "Move to gemini-4-carbon, recommended by Google. gemini-4-argon is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon. New projects cannot call gemini-4-argon. Use gemini-4-neon for faster responses.",
       "shutdown_on": "2026-12-15",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "The model gemini-4-argon was retired on December 15, 2026. Calls specifying model gemini-4-argon do not fail; instead, the provider automatically routes requests to a newer model, answering them from gemini-4-carbon. This redirection took effect on December 15, 2026, when the model reached its scheduled shutdown date.",
+      "summary": "On December 15, 2026, model gemini-4-argon was retired and redirected to a newer model. API requests to model gemini-4-argon from existing projects now automatically route to gemini-4-carbon, and new projects cannot call it. The model is also no longer available in Google AI Studio.",
       "text_by": "writer",
       "title": "gemini-4-argon is redirected to a newer model",
-      "updated_at": "2026-12-15T00:00:57.891Z"
+      "updated_at": "2026-12-31T07:27:21.600Z"
     },
     "gemini-embedding-001": {
       "migration_guide": "Move to the recommended replacement gemini-embedding-2. The embedding spaces of gemini-embedding-001 and gemini-embedding-2 are incompatible, so you must re-embed all existing data. The task_type parameter is not supported, so put the task directly in the prompt.",
@@ -977,22 +975,22 @@
       "updated_at": "2026-11-04T12:01:46.545Z"
     },
     "gemini-embedding-2-preview": {
-      "migration_guide": "Update requests to use gemini-embedding-2 instead. Moving requires more than updating the model id, as embeddings from another model are not comparable, so all stored vectors must be recomputed with the new model.",
+      "migration_guide": "Update requests to use gemini-embedding-2. Moving to the replacement requires more than changing the model identifier, as embeddings from another model are not comparable and all stored vectors must be computed again.",
       "model": "gemini-embedding-2-preview",
       "outcome": "redirected",
       "published_at": "2026-11-04T09:04:40.047Z",
       "quote": "Model: gemini-embedding-2-preview; Release date: March 10, 2026; Shutdown date: November 6, 2026; Recommended replacement: gemini-embedding-2 (effective November 6, 2026, API requests to gemini-embedding-2-preview route to gemini-embedding-2)",
-      "replacement": "Move to gemini-embedding-2. gemini-embedding-2-preview, also named, stopped working on 2026-11-06.",
+      "replacement": "Move to gemini-embedding-2, recommended by Google. Effective November 6, 2026, API requests to gemini-embedding-2-preview route to gemini-embedding-2.",
       "replacement_change": "Embeddings from another model are not comparable with this one's: vectors the code stores must all be computed again with the new model.",
       "shutdown_on": "2026-11-06",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "On November 6, 2026, the provider retired model gemini-embedding-2-preview. Calls targeting this model are now redirected to gemini-embedding-2. Requests continue to be answered rather than failing, but they are served by the newer model.",
+      "summary": "On November 6, 2026, the Gemini API retired model gemini-embedding-2-preview. Requests made to model gemini-embedding-2-preview are no longer served by the preview release. Instead, the provider redirects incoming traffic to answer calls from a newer model, routing all requests directly to gemini-embedding-2.",
       "text_by": "writer",
       "title": "gemini-embedding-2-preview is redirected to a newer model",
-      "updated_at": "2026-11-07T13:16:16.780Z"
+      "updated_at": "2026-12-31T07:27:37.029Z"
     },
     "gemini-embedding-exp": {
       "migration_guide": "Move to the recommended replacement gemini-embedding-2. Embeddings from another model are not comparable, so any stored vectors must be computed again with the new model.",
@@ -1048,21 +1046,21 @@
       "updated_at": "2026-12-03T08:18:19.108Z"
     },
     "gemini-omni-1.1-flash": {
-      "migration_guide": "Update your API calls to move to gemini-omni-1.2-flash.",
+      "migration_guide": "Move your API calls to gemini-omni-1.2-flash, which is the recommended replacement from Google. Note that gemini-omni-1.1-flash is also no longer available in Google AI Studio.",
       "model": "gemini-omni-1.1-flash",
       "outcome": "redirected",
       "published_at": "2026-11-06T11:03:43.191Z",
       "quote": "Model: gemini-omni-1.1-flash; Release date: August 27, 2026; Shutdown date: December 10, 2026; Recommended replacement: gemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.)",
-      "replacement": "Move to gemini-omni-1.2-flash. gemini-omni-1.1-flash, also named, stopped working on 2026-12-10. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.), recommended by Google.",
+      "replacement": "Move to gemini-omni-1.2-flash, recommended by Google. gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.",
       "shutdown_on": "2026-12-10",
       "source": {
         "kind": "model_deprecations",
         "url": "https://ai.google.dev/gemini-api/docs/deprecations"
       },
-      "summary": "On December 10, 2026, the provider retired model gemini-omni-1.1-flash. API requests sent to model gemini-omni-1.1-flash are now redirected and answered by a newer model rather than failing. Additionally, the model is no longer available in Google AI Studio.",
+      "summary": "On December 10, 2026, model gemini-omni-1.1-flash reached its shutdown date. Calls made to model gemini-omni-1.1-flash are now redirected to gemini-omni-1.2-flash. The model is also no longer available in Google AI Studio, so the provider automatically answers incoming requests using the newer model.",
       "text_by": "writer",
       "title": "gemini-omni-1.1-flash is redirected to a newer model",
-      "updated_at": "2026-12-11T16:12:16.149Z"
+      "updated_at": "2026-12-31T07:27:22.981Z"
     },
     "gemini-omni-flash-preview": {
       "migration_guide": "Move to the recommended replacement gemini-omni-1.2-flash.",

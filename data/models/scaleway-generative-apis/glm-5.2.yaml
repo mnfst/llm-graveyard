@@ -1,8 +1,15 @@
 model: glm-5.2
-title: glm-5.2 stops working
-outcome: fails
+title: glm-5.2 is redirected to a newer model
+outcome: redirected
 announced_on: 2026-10-16
 shutdown_on: 2026-11-16
+replacement: Move to glm-5.3, recommended by Scaleway.
+summary: >-
+  On November 16, 2026, model glm-5.2 reached its end of life on Scaleway Generative APIs, following
+  an initial deprecation on October 16, 2026. Calls specifying model glm-5.2 do not fail. Instead,
+  the provider now automatically routes all incoming requests for model glm-5.2 to glm-5.3.
+migration_guide: Update your code to call glm-5.3, as recommended by Scaleway.
+text_by: writer
 quote: >-
   Provider: Z.ai; Model string: glm-5.2; Deprecation date: October 16, 2026; EOL date: November 16,
   2026; Requests routed to model: glm-5.3
@@ -10,4 +17,4 @@ source:
   kind: model_deprecations
   url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
 published_at: 2026-10-27T09:37:44.150Z
-updated_at: 2026-11-04T14:03:40.220Z
+updated_at: 2026-12-31T12:23:11.705Z

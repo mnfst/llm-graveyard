@@ -1,0 +1,8 @@
+model: qwen3.6-35b
+title: qwen3.6-35b is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#neuralwatt
+published_at: 2026-12-31T10:58:59.493Z
+updated_at: 2026-12-31T10:58:59.493Z

@@ -3,25 +3,27 @@ title: gemini-4-argon is redirected to a newer model
 outcome: redirected
 shutdown_on: 2026-12-15
 replacement: >-
-  Move to gemini-4-carbon. gemini-4-argon, also named, stops working on 2026-12-15. Effective
-  December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider
-  gemini-4-neon for faster responses.), recommended by Google.
+  Move to gemini-4-carbon, recommended by Google. gemini-4-argon is deprecated and is no longer
+  available in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from
+  existing projects automatically route to gemini-4-carbon. New projects cannot call gemini-4-argon.
+  Use gemini-4-neon for faster responses.
 summary: >-
-  The model gemini-4-argon was retired on December 15, 2026. Calls specifying model gemini-4-argon
-  do not fail; instead, the provider automatically routes requests to a newer model, answering them
-  from gemini-4-carbon. This redirection took effect on December 15, 2026, when the model reached
-  its scheduled shutdown date.
+  On December 15, 2026, model gemini-4-argon was retired and redirected to a newer model. API
+  requests to model gemini-4-argon from existing projects now automatically route to
+  gemini-4-carbon, and new projects cannot call it. The model is also no longer available in Google
+  AI Studio.
 migration_guide: >-
-  Update calls to use gemini-4-carbon as the replacement model. Alternatively, consider
-  gemini-4-neon for faster responses.
+  Update your requests to target gemini-4-carbon, which is the recommended replacement.
+  Alternatively, switch to gemini-4-neon if you require faster responses.
 text_by: writer
 quote: >-
   Model: gemini-4-argon; Release date: October 13, 2026; Shutdown date: December 15, 2026;
-  Recommended replacement: gemini-4-carbon (gemini-4-argon is deprecated. Effective December 15,
-  2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster
-  responses.)
+  Recommended replacement: gemini-4-carbon (gemini-4-argon is deprecated and is no longer available
+  in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing
+  projects automatically route to gemini-4-carbon. New projects cannot call gemini-4-argon. Use
+  gemini-4-neon for faster
 source:
   kind: model_deprecations
   url: https://ai.google.dev/gemini-api/docs/deprecations
 published_at: 2026-12-03T07:20:57.813Z
-updated_at: 2026-12-15T00:00:57.891Z
+updated_at: 2026-12-31T07:27:21.600Z

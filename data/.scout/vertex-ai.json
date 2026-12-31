@@ -174,25 +174,23 @@
       "model": "claude-opus-4-1@20250805",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:20.608Z",
-      "shutdown_on": "2026-12-19",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#google-vertex"
       },
       "title": "claude-opus-4-1@20250805 stops working",
-      "updated_at": "2026-12-19T17:10:18.776Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "claude-opus-4-20250514": {
       "model": "claude-opus-4@20250514",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:20.608Z",
-      "shutdown_on": "2026-12-19",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#google-vertex"
       },
       "title": "claude-opus-4@20250514 stops working",
-      "updated_at": "2026-12-19T17:10:18.776Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "claude-opus-4-5": {
       "model": "claude-opus-4-5",
@@ -221,13 +219,12 @@
       "model": "claude-sonnet-4@20250514",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:20.608Z",
-      "shutdown_on": "2026-12-19",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#google-vertex"
       },
       "title": "claude-sonnet-4@20250514 stops working",
-      "updated_at": "2026-12-19T17:10:18.776Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "claude-sonnet-4-5": {
       "model": "claude-sonnet-4-5",
@@ -905,94 +902,89 @@
       "updated_at": "2026-12-08T10:04:29.988Z"
     },
     "imagegeneration-002": {
-      "announced_on": "2025-06-24",
-      "migration_guide": "Migrate to Imagen 3 instead.",
+      "migration_guide": "Move to gemini-3.1-flash-lite-image. The earlier upgrade target, gemini-2.5-flash-image, stops working on March 15, 2027.",
       "model": "imagegeneration@002",
       "outcome": "fails",
-      "published_at": "2026-10-29T19:29:55.482Z",
-      "quote": "- Imagen 1 model imagegeneration@002",
-      "replacement": "For more information, see Migrate to Imagen 3.",
-      "shutdown_on": "2025-09-24",
+      "published_at": "2026-12-31T02:27:45.852Z",
+      "quote": "Model ID: imagegeneration@002; Release date: August 17, 2023; Retirement date: June 30, 2026; Recommended upgrade: gemini-2.5-flash-image",
+      "replacement": "Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on 2027-03-15.",
+      "shutdown_on": "2026-06-30",
       "source": {
-        "kind": "changelog",
-        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
       },
-      "summary": "On September 24, 2025, model imagegeneration@002 stopped working on Vertex AI. Calls targeting model imagegeneration@002 fail since that date. The retirement was announced on June 24, 2025.",
+      "summary": "On June 30, 2026, Vertex AI retired model imagegeneration@002. API calls specifying model imagegeneration@002 on aiplatform.googleapis.com fail since that date. The provider shut down the model on its retirement date, so requests directed to model imagegeneration@002 no longer succeed.",
       "text_by": "writer",
       "title": "imagegeneration@002 stops working",
-      "updated_at": "2026-11-06T22:34:00.837Z"
+      "updated_at": "2026-12-31T07:27:51.218Z"
     },
     "imagegeneration-003": {
-      "announced_on": "2026-03-24",
-      "migration_guide": "Update your model endpoints to gemini-2.5-flash-image.",
+      "migration_guide": "Move to gemini-3.1-flash-lite-image. The model gemini-2.5-flash-image, named first, stops working on March 15, 2027.",
       "model": "imagegeneration@003",
       "outcome": "fails",
-      "published_at": "2026-12-28T20:28:58.022Z",
-      "quote": "We recommend updating your model endpoints before June 30, 2026, to avoid service disruption.",
-      "replacement": "We recommend updating your model endpoints to gemini-2.5-flash-image.",
+      "published_at": "2026-12-31T02:27:45.852Z",
+      "quote": "Model ID: imagegeneration@003; Retirement date: June 30, 2026; Recommended upgrade: gemini-2.5-flash-image",
+      "replacement": "Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on 2027-03-15.",
       "shutdown_on": "2026-06-30",
       "source": {
-        "kind": "changelog",
-        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
       },
-      "summary": "On June 30, 2026, Vertex AI retired model imagegeneration@003 following an announcement made on March 24, 2026. Requests sent to model imagegeneration@003 fail since that date. The provider warned developers to update their endpoints before the retirement date to avoid service disruption.",
+      "summary": "The model imagegeneration@003 on Vertex AI was retired on June 30, 2026. All calls specifying model imagegeneration@003 fail since that date, as the service no longer supports the identifier. Applications still configured to use model imagegeneration@003 must be updated because the endpoint has completely shut down.",
       "text_by": "writer",
       "title": "imagegeneration@003 stops working",
-      "updated_at": "2026-12-28T21:19:34.792Z"
+      "updated_at": "2026-12-31T06:27:56.014Z"
     },
     "imagegeneration-004": {
-      "announced_on": "2026-03-24",
-      "migration_guide": "Update your model endpoints to gemini-2.5-flash-image.",
+      "migration_guide": "Move to gemini-3.1-flash-lite-image. While gemini-2.5-flash-image was named first, it stops working on March 15, 2027.",
       "model": "imagegeneration@004",
       "outcome": "fails",
-      "published_at": "2026-12-28T20:28:58.022Z",
-      "quote": "We recommend updating your model endpoints before June 30, 2026, to avoid service disruption.",
-      "replacement": "We recommend updating your model endpoints to gemini-2.5-flash-image.",
+      "published_at": "2026-12-31T02:27:45.852Z",
+      "quote": "Model ID: imagegeneration@004; Retirement date: June 30, 2026; Recommended upgrade: gemini-2.5-flash-image",
+      "replacement": "Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on 2027-03-15.",
       "shutdown_on": "2026-06-30",
       "source": {
-        "kind": "changelog",
-        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
       },
-      "summary": "On June 30, 2026, Vertex AI retired model imagegeneration@004. Calls directed to model imagegeneration@004 fail since that date. This retirement was announced on March 24, 2026, advising users to update their model endpoints before the deadline to avoid service disruption.",
+      "summary": "On June 30, 2026, Vertex AI retired model imagegeneration@004. All API requests specifying model imagegeneration@004 fail since that date. Because the model was shut down without redirection to a newer version, any calls sent to model imagegeneration@004 on aiplatform.googleapis.com now fail.",
       "text_by": "writer",
       "title": "imagegeneration@004 stops working",
-      "updated_at": "2026-12-28T21:19:33.910Z"
+      "updated_at": "2026-12-31T06:27:45.604Z"
     },
     "imagegeneration-005": {
-      "announced_on": "2025-06-24",
-      "migration_guide": "Migrate to Imagen 3 to replace the retired model.",
+      "migration_guide": "Move to gemini-3.1-flash-lite-image. While gemini-2.5-flash-image was initially recommended, it stops working on March 15, 2027.",
       "model": "imagegeneration@005",
       "outcome": "fails",
-      "published_at": "2026-10-29T19:29:55.482Z",
-      "quote": "- Imagen 2 models imagegeneration@005 and imagegeneration@006",
-      "replacement": "For more information, see Migrate to Imagen 3.",
-      "shutdown_on": "2025-09-24",
+      "published_at": "2026-12-31T02:27:45.852Z",
+      "quote": "Model ID: imagegeneration@005; Release date: November 22, 2023; Retirement date: June 30, 2026; Recommended upgrade: gemini-2.5-flash-image",
+      "replacement": "Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on 2027-03-15.",
+      "shutdown_on": "2026-06-30",
       "source": {
-        "kind": "changelog",
-        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
       },
-      "summary": "On September 24, 2025, model imagegeneration@005 was retired on Vertex AI. Requests targeting this model fail since that date. The retirement affected the Imagen 2 model imagegeneration@005 hosted at us-central1-aiplatform.googleapis.com.",
+      "summary": "On June 30, 2026, Vertex AI retired model imagegeneration@005. Requests sent to model imagegeneration@005 fail since that date. The model, originally released on November 22, 2023, is no longer operational, and calls using this identifier receive failure responses.",
       "text_by": "writer",
       "title": "imagegeneration@005 stops working",
-      "updated_at": "2026-11-06T22:33:58.860Z"
+      "updated_at": "2026-12-31T12:23:42.207Z"
     },
     "imagegeneration-006": {
-      "announced_on": "2025-06-24",
-      "migration_guide": "Migrate your workloads to Imagen 3 instead.",
+      "migration_guide": "Move to gemini-3.1-flash-lite-image. Although gemini-2.5-flash-image was named first, it stops working on March 15, 2027.",
       "model": "imagegeneration@006",
       "outcome": "fails",
-      "published_at": "2026-10-29T19:29:55.482Z",
-      "quote": "- Imagen 2 models imagegeneration@005 and imagegeneration@006",
-      "replacement": "For more information, see Migrate to Imagen 3.",
-      "shutdown_on": "2025-09-24",
+      "published_at": "2026-12-31T02:27:45.852Z",
+      "quote": "Model ID: imagegeneration@006; Release date: March 27, 2024; Retirement date: June 30, 2026; Recommended upgrade: gemini-2.5-flash-image",
+      "replacement": "Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on 2027-03-15.",
+      "shutdown_on": "2026-06-30",
       "source": {
-        "kind": "changelog",
-        "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes"
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
       },
-      "summary": "On September 24, 2025, model imagegeneration@006 was retired. API calls targeting this model fail since that date. The retirement follows an announcement made on June 24, 2025.",
+      "summary": "Vertex AI retired model imagegeneration@006 on June 30, 2026. All requests calling model imagegeneration@006 fail since that date. The provider no longer serves traffic for this model identifier, and affected calls receive errors instead of being redirected to a newer version.",
       "text_by": "writer",
       "title": "imagegeneration@006 stops working",
-      "updated_at": "2026-11-06T22:33:59.118Z"
+      "updated_at": "2026-12-31T05:28:52.651Z"
     },
     "imagen-2.0-edit-preview-0627": {
       "announced_on": "2026-02-17",
@@ -1292,6 +1284,23 @@
       "title": "imagen-product-recontext-preview-06-30 stops working",
       "updated_at": "2026-12-28T21:19:40.350Z"
     },
+    "imagetext": {
+      "migration_guide": "Move to gemini-3.1-flash-lite-image. The earlier upgrade option, gemini-2.5-flash-image, stops working on March 15, 2027.",
+      "model": "imagetext",
+      "outcome": "fails",
+      "published_at": "2026-12-31T02:27:45.852Z",
+      "quote": "Model ID: imagetext; Release date: June 7, 2023; Retirement date: September 24, 2025; Recommended upgrade: gemini-2.5-flash-image",
+      "replacement": "Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on 2027-03-15.",
+      "shutdown_on": "2025-09-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "The Vertex AI model imagetext reached its retirement date on September 24, 2025. This shutdown affects all API requests directed to model imagetext on aiplatform.googleapis.com. Calls targeting this model fail since that day, as the service no longer serves traffic for it.",
+      "text_by": "writer",
+      "title": "imagetext stops working",
+      "updated_at": "2026-12-31T10:54:37.912Z"
+    },
     "imagetext-001": {
       "announced_on": "2026-03-24",
       "migration_guide": "Update your model endpoints to use gemini-2.5-flash-image instead.",
@@ -1470,6 +1479,19 @@
       "title": "multilingual-e5-small-maas stops working",
       "updated_at": "2026-12-08T10:03:53.772Z"
     },
+    "multimodalembedding-001": {
+      "model": "multimodalembedding@001",
+      "outcome": "fails",
+      "published_at": "2026-12-31T02:27:45.852Z",
+      "quote": "Model ID: multimodalembedding@001; Release date: February 12, 2024; Retirement date: April 1, 2027",
+      "shutdown_on": "2027-04-01",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "title": "multimodalembedding@001 stops working",
+      "updated_at": "2026-12-31T02:27:45.852Z"
+    },
     "qwen3-235b-a22b-instruct-2507-maas": {
       "announced_on": "2026-07-21",
       "migration_guide": "Self-deploy Qwen3 in the model garden as an alternative.",
@@ -1597,6 +1619,78 @@
       },
       "title": "text-multilingual-embedding-002 stops working",
       "updated_at": "2026-11-04T05:15:33.844Z"
+    },
+    "textembedding-gecko-001": {
+      "migration_guide": "Move to gemini-embedding-001, which is recommended by Google. This transition requires more than updating the model ID, as embeddings from another model are not comparable and all stored vectors must be computed again with the new model.",
+      "model": "textembedding-gecko@001",
+      "outcome": "fails",
+      "published_at": "2026-12-31T02:27:45.852Z",
+      "quote": "Model ID: textembedding-gecko@001; Release date: June 7, 2023; Retirement date: April 21, 2025; Recommended upgrade: gemini-embedding-001",
+      "replacement": "Move to gemini-embedding-001, recommended by Google.",
+      "replacement_change": "Embeddings from another model are not comparable with this one's: vectors the code stores must all be computed again with the new model.",
+      "shutdown_on": "2025-04-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "On April 21, 2025, model textembedding-gecko@001 was retired on Vertex AI. Any calls targeting model textembedding-gecko@001 fail since that day. The model has been shut down completely, meaning requests to it are no longer processed or redirected to a newer embedding version.",
+      "text_by": "writer",
+      "title": "textembedding-gecko@001 stops working",
+      "updated_at": "2026-12-31T09:55:04.558Z"
+    },
+    "textembedding-gecko-002": {
+      "migration_guide": "Move to gemini-embedding-001 as recommended by Google. Moving requires more than updating the model identifier, as embeddings from another model are not comparable and all stored vectors must be computed again with the new model.",
+      "model": "textembedding-gecko@002",
+      "outcome": "fails",
+      "published_at": "2026-12-31T02:27:45.852Z",
+      "quote": "Model ID: textembedding-gecko@002; Release date: November 2, 2023; Retirement date: April 21, 2025; Recommended upgrade: gemini-embedding-001",
+      "replacement": "Move to gemini-embedding-001, recommended by Google.",
+      "replacement_change": "Embeddings from another model are not comparable with this one's: vectors the code stores must all be computed again with the new model.",
+      "shutdown_on": "2025-04-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "The model textembedding-gecko@002 was retired on April 21, 2025. Calls targeting model textembedding-gecko@002 fail since that date because the model has been shut down. Workflows that depend on this specific model identifier can no longer receive completed embedding responses.",
+      "text_by": "writer",
+      "title": "textembedding-gecko@002 stops working",
+      "updated_at": "2026-12-31T07:29:21.227Z"
+    },
+    "textembedding-gecko-003": {
+      "migration_guide": "Move to gemini-embedding-001, as recommended by Google. Switching requires more than updating an ID, because embeddings from another model are not comparable with this model's, meaning all stored vectors must be computed again with the new model.",
+      "model": "textembedding-gecko@003",
+      "outcome": "fails",
+      "published_at": "2026-12-31T02:27:45.852Z",
+      "quote": "Model ID: textembedding-gecko@003 *; Release date: December 12, 2023; Retirement date: May 24, 2025; Recommended upgrade: gemini-embedding-001",
+      "replacement": "Move to gemini-embedding-001, recommended by Google.",
+      "replacement_change": "Embeddings from another model are not comparable with this one's: vectors the code stores must all be computed again with the new model.",
+      "shutdown_on": "2025-05-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "Vertex AI retired model textembedding-gecko@003 on May 24, 2025. Any calls to model textembedding-gecko@003 fail since that day. The provider does not redirect traffic from this identifier to a newer version, causing unmigrated requests to fail.",
+      "text_by": "writer",
+      "title": "textembedding-gecko@003 stops working",
+      "updated_at": "2026-12-31T10:54:44.160Z"
+    },
+    "textembedding-gecko-multilingual-001": {
+      "migration_guide": "Move to gemini-embedding-001, recommended by Google. This transition requires more than updating an ID, because embeddings from another model are not comparable with this one's, meaning all vectors the code stores must be computed again with the new model.",
+      "model": "textembedding-gecko-multilingual@001",
+      "outcome": "fails",
+      "published_at": "2026-12-31T02:27:45.852Z",
+      "quote": "Model ID: textembedding-gecko-multilingual@001; Release date: November 2, 2023; Retirement date: May 24, 2025; Recommended upgrade: gemini-embedding-001",
+      "replacement": "Move to gemini-embedding-001, recommended by Google.",
+      "replacement_change": "Embeddings from another model are not comparable with this one's: vectors the code stores must all be computed again with the new model.",
+      "shutdown_on": "2025-05-24",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+      },
+      "summary": "On May 24, 2025, Vertex AI retired model textembedding-gecko-multilingual@001. All calls using model textembedding-gecko-multilingual@001 fail since that date. The provider does not redirect these requests to a newer release, meaning any continued use of this model identifier results in failed calls.",
+      "text_by": "writer",
+      "title": "textembedding-gecko-multilingual@001 stops working",
+      "updated_at": "2026-12-31T07:29:09.012Z"
     },
     "veo-001-preview": {
       "announced_on": "2026-03-03",

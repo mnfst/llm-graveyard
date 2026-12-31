@@ -1,0 +1,10 @@
+model: multimodalembedding@001
+title: multimodalembedding@001 stops working
+outcome: fails
+shutdown_on: 2027-04-01
+quote: "Model ID: multimodalembedding@001; Release date: February 12, 2024; Retirement date: April 1, 2027"
+source:
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-12-31T02:27:45.852Z
+updated_at: 2026-12-31T02:27:45.852Z

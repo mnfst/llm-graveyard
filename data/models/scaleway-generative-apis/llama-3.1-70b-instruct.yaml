@@ -1,8 +1,16 @@
 model: llama-3.1-70b-instruct
-title: llama-3.1-70b-instruct stops working
-outcome: fails
+title: llama-3.1-70b-instruct is redirected to a newer model
+outcome: redirected
 announced_on: 2025-02-25
 shutdown_on: 2025-05-25
+replacement: Move to llama-3.3-70b-instruct, recommended by Scaleway.
+summary: >-
+  On May 25, 2025, Scaleway retired model llama-3.1-70b-instruct after deprecating it on February
+  25, 2025. Calls specifying model llama-3.1-70b-instruct are no longer served by the original
+  version and are redirected to llama-3.3-70b-instruct. Requests sent to api.scaleway.ai continue to
+  receive responses from this newer model.
+migration_guide: Move to llama-3.3-70b-instruct, which is recommended by Scaleway.
+text_by: writer
 quote: >-
   Provider: Meta; Model string: llama-3.1-70b-instruct; Deprecation date: February 25, 2025; EOL
   date: May 25, 2025; Requests routed to model: llama-3.3-70b-instruct
@@ -10,4 +18,4 @@ source:
   kind: model_deprecations
   url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
 published_at: 2026-10-27T09:37:44.150Z
-updated_at: 2026-11-04T14:03:40.220Z
+updated_at: 2026-12-31T12:24:05.205Z

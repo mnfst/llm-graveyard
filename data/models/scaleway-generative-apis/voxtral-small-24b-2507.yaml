@@ -1,8 +1,18 @@
 model: voxtral-small-24b-2507
-title: voxtral-small-24b-2507 stops working
-outcome: fails
+title: voxtral-small-24b-2507 is redirected to a newer model
+outcome: redirected
 announced_on: 2026-07-01
 shutdown_on: 2026-08-01
+replacement: Move to whisper-large-v3 (/audio/transcription only), recommended by Scaleway.
+summary: >-
+  On August 1, 2026, Scaleway Generative APIs retired model voxtral-small-24b-2507 following its
+  deprecation on July 1, 2026. Calls specifying model voxtral-small-24b-2507 are no longer served by
+  the original model. Instead, the provider redirects these requests and routes them to
+  whisper-large-v3 (/audio/transcription only).
+migration_guide: >-
+  Update your requests to use whisper-large-v3 (/audio/transcription only), as recommended by
+  Scaleway.
+text_by: writer
 quote: >-
   Provider: Mistral; Model string: voxtral-small-24b-2507; Deprecation date: July 1, 2026; EOL date:
   August 1, 2026; Requests routed to model: whisper-large-v3 ( /audio/transcription only)
@@ -10,4 +20,4 @@ source:
   kind: model_deprecations
   url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
 published_at: 2026-10-27T09:37:44.150Z
-updated_at: 2026-11-04T14:03:40.220Z
+updated_at: 2026-12-31T12:23:29.479Z

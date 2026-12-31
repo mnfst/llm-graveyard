@@ -1,0 +1,18 @@
+model: voxtral-mini-realtime-latest
+title: voxtral-mini-realtime-latest stops working
+outcome: fails
+announced_on: 2026-10-31
+shutdown_on: 2027-04-30
+replacement: "Recommended by Mistral: Voxtral Mini Transcribe Realtime 3."
+summary: >-
+  On April 30, 2027, Mistral will retire model voxtral-mini-realtime-latest across api.mistral.ai.
+  Any API calls that specify model voxtral-mini-realtime-latest will fail once this retirement takes
+  effect. This change follows an announcement made on October 31, 2026, after which the model will
+  no longer accept incoming requests.
+migration_guide: Update your requests to use Voxtral Mini Transcribe Realtime 3, which is recommended by Mistral.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-12-31T02:27:42.346Z
+updated_at: 2026-12-31T04:27:13.353Z

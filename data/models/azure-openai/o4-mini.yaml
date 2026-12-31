@@ -1,12 +1,19 @@
 model: o4-mini
 title: o4-mini stops working
 outcome: fails
-shutdown_on: 2027-10-16
+shutdown_on: 2026-11-19
+replacement: Move to gpt-5.6-terra 4, recommended by Microsoft.
+summary: >-
+  On November 19, 2026, Azure OpenAI retired model o4-mini. Calls targeting model o4-mini fail since
+  that date. Any applications still sending requests to this model must be updated to avoid errors.
+migration_guide: Move to gpt-5.6-terra 4, which is recommended by Microsoft as the replacement.
+text_by: writer
 quote: >-
-  Model: o4-mini; Version: 2025-04-16; Training retirement date: No earlier than 2027-04-16 1;
-  Deployment retirement date: 2027-10-16
+  Model: o4-mini; Version: 2025-04-16; Lifecycle: Deprecated; Retirement date: 2026-11-19;
+  Replacement: gpt-5.6-terra 4
 source:
   kind: model_deprecations
-  url: https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements
+  url: >-
+    https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai
 published_at: 2026-10-19T18:50:24.179Z
-updated_at: 2026-11-04T05:15:38.033Z
+updated_at: 2026-12-31T02:27:19.981Z

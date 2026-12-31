@@ -1,0 +1,17 @@
+model: mistral-saba-latest
+title: mistral-saba-latest stops working
+outcome: fails
+announced_on: 2025-06-10
+shutdown_on: 2025-09-30
+replacement: "Recommended by Mistral: Mistral Small 4."
+summary: >-
+  On September 30, 2025, Mistral retired model mistral-saba-latest. Any API calls directed to model
+  mistral-saba-latest fail since that date. The retirement was announced on June 10, 2025, and
+  requests using this identifier no longer receive responses from the API.
+migration_guide: Update calls to use Mistral Small 4, which is recommended by Mistral as the replacement.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-12-31T02:27:42.346Z
+updated_at: 2026-12-31T06:28:59.113Z

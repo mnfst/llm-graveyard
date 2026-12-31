@@ -1,0 +1,21 @@
+model: o3-mini
+title: o3-mini stops working
+outcome: fails
+shutdown_on: 2026-11-19
+replacement: Move to gpt-5.6-terra 4, recommended by Microsoft.
+summary: >-
+  Model o3-mini was retired on November 19, 2026, across Azure OpenAI. Calls made to model o3-mini
+  fail since that date rather than returning responses. This change affects all applications and
+  workflows configured to use model o3-mini, as the service no longer serves traffic for this
+  retired model.
+migration_guide: Move to gpt-5.6-terra 4, recommended by Microsoft.
+text_by: writer
+quote: >-
+  Model: o3-mini; Version: 2025-01-31; Lifecycle: Deprecated; Retirement date: 2026-11-19;
+  Replacement: gpt-5.6-terra 4
+source:
+  kind: model_deprecations
+  url: >-
+    https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai
+published_at: 2026-12-30T18:25:54.397Z
+updated_at: 2026-12-31T02:29:00.404Z

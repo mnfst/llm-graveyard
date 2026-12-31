@@ -1,0 +1,721 @@
+{
+  "logo": "5563a89e162d5c5542f562c2b2e3148f4d7ed28fa3c14bc37d8df2b947afcc8a",
+  "models": {
+    "us-gov.anthropic.claude-opus-4-1-20250805-v1-0": {
+      "announced_on": "2026-07-08",
+      "model": "us-gov.anthropic.claude-opus-4-1-20250805-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Anthropic; Model name: Claude Opus 4.1; Model ID: anthropic.claude-opus-4-1-20250805-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: July 8, 2026; EOL date: January 8, 2027; Public extended access start date: October 8, 2026",
+      "shutdown_on": "2027-01-08",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.anthropic.claude-opus-4-1-20250805-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.anthropic.claude-opus-4-5-20251101-v1-0": {
+      "announced_on": "2026-11-23",
+      "model": "us-gov.anthropic.claude-opus-4-5-20251101-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-11-24T10:53:19.301Z",
+      "quote": "Model provider: Anthropic; Model name: Claude Opus 4.5; Model ID: anthropic.claude-opus-4-5-20251101-v1:0; Regions: af-south-1, ap-east-2, ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-south-2, ap-southeast-1, ap-southeast-2, ap-southeast-3, ap-southeast-4, ap-southeast-5, ap-southeast-6, ap-southeast-7, ca-central-1, ca-west-1, eu-central-1, eu-central-2, eu-north-1, eu-south-1,",
+      "shutdown_on": "2027-05-23",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.anthropic.claude-opus-4-5-20251101-v1:0 stops working",
+      "updated_at": "2026-11-24T10:53:19.301Z"
+    },
+    "us-gov.deepseek.r1-v1-0": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.deepseek.r1-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: DeepSeek; Model name: DeepSeek-R1; Model ID: deepseek.r1-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.deepseek.r1-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.deepseek.v3-v1-0": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.deepseek.v3-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: DeepSeek; Model name: DeepSeek-V3.1; Model ID: deepseek.v3-v1:0 (bedrock-runtime), deepseek.v3.1 (bedrock-mantle); Regions: ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-north-1, eu-west-2, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.deepseek.v3-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.deepseek.v3.1": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.deepseek.v3.1",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: DeepSeek; Model name: DeepSeek-V3.1; Model ID: deepseek.v3-v1:0 (bedrock-runtime), deepseek.v3.1 (bedrock-mantle); Regions: ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-north-1, eu-west-2, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.deepseek.v3.1 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.google.gemma-3-12b-it": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.google.gemma-3-12b-it",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Google; Model name: Gemma 3 12B IT; Model ID: google.gemma-3-12b-it; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.google.gemma-3-12b-it stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.google.gemma-3-27b-it": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.google.gemma-3-27b-it",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Google; Model name: Gemma 3 27B PT; Model ID: google.gemma-3-27b-it; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.google.gemma-3-27b-it stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.google.gemma-3-4b-it": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.google.gemma-3-4b-it",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Google; Model name: Gemma 3 4B IT; Model ID: google.gemma-3-4b-it; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.google.gemma-3-4b-it stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.meta.llama3-1-70b-instruct-v1-0": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.meta.llama3-1-70b-instruct-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Meta; Model name: Llama 3.1 70B Instruct; Model ID: meta.llama3-1-70b-instruct-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.meta.llama3-1-70b-instruct-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.meta.llama3-1-8b-instruct-v1-0": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.meta.llama3-1-8b-instruct-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Meta; Model name: Llama 3.1 8B Instruct; Model ID: meta.llama3-1-8b-instruct-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.meta.llama3-1-8b-instruct-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.meta.llama3-3-70b-instruct-v1-0": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.meta.llama3-3-70b-instruct-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Meta; Model name: Llama 3.3 70B Instruct; Model ID: meta.llama3-3-70b-instruct-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.meta.llama3-3-70b-instruct-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.meta.llama4-maverick-17b-instruct-v1-0": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.meta.llama4-maverick-17b-instruct-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Meta; Model name: Llama 4 Maverick 17B Instruct; Model ID: meta.llama4-maverick-17b-instruct-v1:0; Regions: us-east-1, us-east-2, us-west-1, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.meta.llama4-maverick-17b-instruct-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.meta.llama4-scout-17b-instruct-v1-0": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.meta.llama4-scout-17b-instruct-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Meta; Model name: Llama 4 Scout 17B Instruct; Model ID: meta.llama4-scout-17b-instruct-v1:0; Regions: us-east-1, us-east-2, us-west-1, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.meta.llama4-scout-17b-instruct-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.minimax.minimax-m2": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.minimax.minimax-m2",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: MiniMax; Model name: MiniMax M2; Model ID: minimax.minimax-m2; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.minimax.minimax-m2 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.minimax.minimax-m2.1": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.minimax.minimax-m2.1",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: MiniMax; Model name: MiniMax M2.1; Model ID: minimax.minimax-m2.1; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.minimax.minimax-m2.1 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.mistral.devstral-2-123b": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.mistral.devstral-2-123b",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Mistral AI; Model name: Devstral 2 123B; Model ID: mistral.devstral-2-123b; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.mistral.devstral-2-123b stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.mistral.mistral-7b-instruct-v0-2": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.mistral.mistral-7b-instruct-v0:2",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Mistral AI; Model name: Mistral 7B Instruct; Model ID: mistral.mistral-7b-instruct-v0:2; Regions: ap-south-1, ap-southeast-2, ca-central-1, eu-west-1, eu-west-2, eu-west-3, sa-east-1, us-east-1, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.mistral.mistral-7b-instruct-v0:2 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.mistral.mixtral-8x7b-instruct-v0-1": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.mistral.mixtral-8x7b-instruct-v0:1",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Mistral AI; Model name: Mixtral 8x7B Instruct; Model ID: mistral.mixtral-8x7b-instruct-v0:1; Regions: ap-south-1, ap-southeast-2, ca-central-1, eu-west-1, eu-west-2, eu-west-3, sa-east-1, us-east-1, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.mistral.mixtral-8x7b-instruct-v0:1 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.mistral.voxtral-mini-3b-2507": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.mistral.voxtral-mini-3b-2507",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Mistral AI; Model name: Voxtral Mini 3B 2507; Model ID: mistral.voxtral-mini-3b-2507; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.mistral.voxtral-mini-3b-2507 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.mistral.voxtral-small-24b-2507": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.mistral.voxtral-small-24b-2507",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Mistral AI; Model name: Voxtral Small 24B 2507; Model ID: mistral.voxtral-small-24b-2507; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.mistral.voxtral-small-24b-2507 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.moonshot.kimi-k2-thinking": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.moonshot.kimi-k2-thinking",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Moonshot AI; Model name: Kimi K2 Thinking; Model ID: moonshot.kimi-k2-thinking (bedrock-runtime), moonshotai.kimi-k2-thinking (bedrock-mantle); Regions: ap-northeast-1, ap-south-1, ap-southeast-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.moonshot.kimi-k2-thinking stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.moonshotai.kimi-k2-thinking": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.moonshotai.kimi-k2-thinking",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Moonshot AI; Model name: Kimi K2 Thinking; Model ID: moonshot.kimi-k2-thinking (bedrock-runtime), moonshotai.kimi-k2-thinking (bedrock-mantle); Regions: ap-northeast-1, ap-south-1, ap-southeast-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.moonshotai.kimi-k2-thinking stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.nvidia.nemotron-nano-12b-v2": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.nvidia.nemotron-nano-12b-v2",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: NVIDIA; Model name: NVIDIA Nemotron Nano 12B v2 VL BF16; Model ID: nvidia.nemotron-nano-12b-v2; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.nvidia.nemotron-nano-12b-v2 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.nvidia.nemotron-nano-9b-v2": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.nvidia.nemotron-nano-9b-v2",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: NVIDIA; Model name: NVIDIA Nemotron Nano 9B v2; Model ID: nvidia.nemotron-nano-9b-v2; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.nvidia.nemotron-nano-9b-v2 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.qwen.qwen3-coder-30b-a3b-instruct": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.qwen.qwen3-coder-30b-a3b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Qwen; Model name: Qwen3-Coder-30B-A3B-Instruct; Model ID: qwen.qwen3-coder-30b-a3b-v1:0 (bedrock-runtime), qwen.qwen3-coder-30b-a3b-instruct (bedrock-mantle); Regions: ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30,",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.qwen.qwen3-coder-30b-a3b-instruct stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.qwen.qwen3-coder-30b-a3b-v1-0": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.qwen.qwen3-coder-30b-a3b-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Qwen; Model name: Qwen3-Coder-30B-A3B-Instruct; Model ID: qwen.qwen3-coder-30b-a3b-v1:0 (bedrock-runtime), qwen.qwen3-coder-30b-a3b-instruct (bedrock-mantle); Regions: ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30,",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.qwen.qwen3-coder-30b-a3b-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.qwen.qwen3-coder-480b-a35b-instruct": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.qwen.qwen3-coder-480b-a35b-instruct",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Qwen; Model name: Qwen3 Coder 480B A35B Instruct; Model ID: qwen.qwen3-coder-480b-a35b-v1:0 (bedrock-runtime), qwen.qwen3-coder-480b-a35b-instruct (bedrock-mantle); Regions: ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-north-1, eu-west-2, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be annou",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.qwen.qwen3-coder-480b-a35b-instruct stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.qwen.qwen3-coder-480b-a35b-v1-0": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.qwen.qwen3-coder-480b-a35b-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Qwen; Model name: Qwen3 Coder 480B A35B Instruct; Model ID: qwen.qwen3-coder-480b-a35b-v1:0 (bedrock-runtime), qwen.qwen3-coder-480b-a35b-instruct (bedrock-mantle); Regions: ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-north-1, eu-west-2, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be annou",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.qwen.qwen3-coder-480b-a35b-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.stability.sd3-5-large-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.sd3-5-large-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Diffusion 3.5 Large; Model ID: stability.sd3-5-large-v1:0; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.sd3-5-large-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-conservative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-conservative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Conservative Upscale; Model ID: stability.stable-conservative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-conservative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-creative-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-creative-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Creative Upscale; Model ID: stability.stable-creative-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-creative-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-fast-upscale-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-fast-upscale-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Fast Upscale; Model ID: stability.stable-fast-upscale-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-fast-upscale-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-image-control-sketch-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-control-sketch-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Sketch; Model ID: stability.stable-image-control-sketch-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-control-sketch-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-image-control-structure-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-control-structure-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Control Structure; Model ID: stability.stable-image-control-structure-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-control-structure-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-image-core-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-core-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Core 1.0; Model ID: stability.stable-image-core-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-core-v1:1 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-image-erase-object-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-erase-object-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Erase Object; Model ID: stability.stable-image-erase-object-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-erase-object-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-image-inpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-inpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Inpaint; Model ID: stability.stable-image-inpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-inpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-image-remove-background-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-remove-background-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Remove Background; Model ID: stability.stable-image-remove-background-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-remove-background-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-image-search-recolor-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-search-recolor-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Recolor; Model ID: stability.stable-image-search-recolor-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-search-recolor-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-image-search-replace-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-search-replace-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Search and Replace; Model ID: stability.stable-image-search-replace-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-search-replace-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-image-style-guide-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-style-guide-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Guide; Model ID: stability.stable-image-style-guide-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-style-guide-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-image-ultra-v1-1": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-image-ultra-v1:1",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Ultra 1.0; Model ID: stability.stable-image-ultra-v1:1; Regions: us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-image-ultra-v1:1 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-outpaint-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-outpaint-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Outpaint; Model ID: stability.stable-outpaint-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-outpaint-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.stability.stable-style-transfer-v1-0": {
+      "announced_on": "2026-11-09",
+      "model": "us-gov.stability.stable-style-transfer-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-12-12T01:18:43.103Z",
+      "quote": "Model provider: Stability AI; Model name: Stable Image Style Transfer; Model ID: stability.stable-style-transfer-v1:0; Regions: us-east-1, us-east-2, us-west-2; Legacy date: November 9, 2026; EOL date: May 9, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-05-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.stability.stable-style-transfer-v1:0 stops working",
+      "updated_at": "2026-12-12T01:18:43.103Z"
+    },
+    "us-gov.twelvelabs.marengo-embed-3-0-v1-0": {
+      "announced_on": "2026-09-22",
+      "model": "us-gov.twelvelabs.marengo-embed-3-0-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: TwelveLabs; Model name: Marengo Embed 3.0; Model ID: twelvelabs.marengo-embed-3-0-v1:0; Regions: ap-northeast-2; Legacy date: September 22, 2026; EOL date: March 22, 2027; Public extended access start date: —",
+      "shutdown_on": "2027-03-22",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.twelvelabs.marengo-embed-3-0-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.twelvelabs.pegasus-1-2-v1-0": {
+      "announced_on": "2026-09-22",
+      "model": "us-gov.twelvelabs.pegasus-1-2-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: TwelveLabs; Model name: Pegasus v1.2; Model ID: twelvelabs.pegasus-1-2-v1:0; Regions: af-south-1, ap-east-2, ap-northeast-1, ap-northeast-2, ap-northeast-3, ap-south-1, ap-south-2, ap-southeast-1, ap-southeast-2, ap-southeast-3, ap-southeast-4, ap-southeast-5, ap-southeast-7, ca-central-1, ca-west-1, eu-central-1, eu-central-2, eu-north-1, eu-south-1, eu-south-2, eu-west-1, eu-west",
+      "shutdown_on": "2027-03-22",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.twelvelabs.pegasus-1-2-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.writer.palmyra-x4-v1-0": {
+      "announced_on": "2026-09-09",
+      "model": "us-gov.writer.palmyra-x4-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Writer; Model name: Palmyra X4; Model ID: writer.palmyra-x4-v1:0; Regions: us-east-1, us-east-2, us-west-1, us-west-2; Legacy date: September 9, 2026; EOL date: March 9, 2027; Public extended access start date: —",
+      "shutdown_on": "2027-03-09",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.writer.palmyra-x4-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.writer.palmyra-x5-v1-0": {
+      "announced_on": "2026-09-21",
+      "model": "us-gov.writer.palmyra-x5-v1:0",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Writer; Model name: Palmyra X5; Model ID: writer.palmyra-x5-v1:0; Regions: us-east-1, us-east-2, us-west-1, us-west-2; Legacy date: September 21, 2026; EOL date: March 21, 2027; Public extended access start date: —",
+      "shutdown_on": "2027-03-21",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.writer.palmyra-x5-v1:0 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.zai.glm-4.7": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.zai.glm-4.7",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Z.AI; Model name: GLM 4.7; Model ID: zai.glm-4.7; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-north-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.zai.glm-4.7 stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    },
+    "us-gov.zai.glm-4.7-flash": {
+      "announced_on": "2026-09-30",
+      "model": "us-gov.zai.glm-4.7-flash",
+      "outcome": "fails",
+      "published_at": "2026-10-26T12:45:27.077Z",
+      "quote": "Model provider: Z.AI; Model name: GLM 4.7 Flash; Model ID: zai.glm-4.7-flash; Regions: ap-northeast-1, ap-south-1, ap-southeast-2, ap-southeast-3, eu-central-1, eu-north-1, eu-south-1, eu-west-1, eu-west-2, sa-east-1, us-east-1, us-east-2, us-west-2; Legacy date: September 30, 2026; EOL date: March 30, 2027; Public extended access start date: To be announced",
+      "shutdown_on": "2027-03-30",
+      "source": {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      "title": "us-gov.zai.glm-4.7-flash stops working",
+      "updated_at": "2026-11-04T19:46:33.941Z"
+    }
+  },
+  "provider": {
+    "category": "cloud",
+    "host": "bedrock-runtime.us-east-1.amazonaws.com",
+    "name": "Amazon Bedrock (bedrock-runtime.us-east-1.amazonaws.com)",
+    "site": "https://amazonaws.com",
+    "sources": [
+      {
+        "kind": "model_deprecations",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html"
+      },
+      {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#amazon-bedrock"
+      }
+    ]
+  }
+}

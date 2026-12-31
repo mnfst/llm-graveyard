@@ -3,15 +3,16 @@ title: voxtral-mini-tts-2603 stops working
 outcome: fails
 announced_on: 2026-10-31
 shutdown_on: 2027-04-30
-replacement: "Recommended by Mistral: Voxtral TTS 3."
+replacement: "Recommended by Mistral: Voxtral Mini TTS 3."
 summary: >-
-  Mistral will retire the model voxtral-mini-tts-2603 on April 30, 2027. Starting on that date,
-  requests made to model voxtral-mini-tts-2603 will fail. The retirement was announced on October
-  31, 2026.
-migration_guide: Mistral recommends migrating to Voxtral TTS 3.
+  On April 30, 2027, model voxtral-mini-tts-2603 will be shut down on api.mistral.ai. Any API calls
+  using model voxtral-mini-tts-2603 will fail after this date. Mistral announced this retirement on
+  October 31, 2026, giving developers time to update their integrations before requests stop
+  working.
+migration_guide: Switch your requests to Voxtral Mini TTS 3, which is the recommended replacement from Mistral.
 text_by: writer
 source:
   kind: mistral
   url: https://docs.mistral.ai/getting-started/models/models_overview/
 published_at: 2026-10-31T02:21:02.793Z
-updated_at: 2026-11-01T07:42:12.377Z
+updated_at: 2026-12-31T03:27:12.056Z

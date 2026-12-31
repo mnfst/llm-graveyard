@@ -3,15 +3,16 @@ title: open-mistral-nemo-2407 stops working
 outcome: fails
 announced_on: 2026-05-22
 shutdown_on: 2026-07-31
-replacement: "Recommended by Mistral: Ministral 3 8B."
+replacement: "Recommended by Mistral: Ministral 3 (8B)."
 summary: >-
-  Mistral retired the open-mistral-nemo-2407 model on July 31, 2026. Calls specifying model
-  open-mistral-nemo-2407 fail since that date. The retirement was originally announced on May 22,
-  2026.
-migration_guide: Mistral recommends migrating to Ministral 3 8B.
+  On July 31, 2026, Mistral retired model open-mistral-nemo-2407 after announcing the change on May
+  22, 2026. This retirement directly affects all API calls sent to host api.mistral.ai that use
+  model open-mistral-nemo-2407. Any requests specifying model open-mistral-nemo-2407 fail since that
+  day instead of being redirected.
+migration_guide: Switch to Ministral 3 (8B), which is the replacement recommended by Mistral.
 text_by: writer
 source:
   kind: mistral
   url: https://docs.mistral.ai/getting-started/models/models_overview/
 published_at: 2026-10-14T20:16:06.656Z
-updated_at: 2026-11-05T12:46:00.222Z
+updated_at: 2026-12-31T05:27:52.553Z

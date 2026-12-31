@@ -1,12 +1,20 @@
 model: gpt-4o
 title: gpt-4o stops working
 outcome: fails
-shutdown_on: 2027-10-01
+shutdown_on: 2027-04-14
+replacement: Move to gpt-6-luna. gpt-5.1, also named, stops working on 2027-07-13.
+summary: >-
+  Azure OpenAI will retire model gpt-4o on April 14, 2027. Calls using model gpt-4o will fail after
+  that day. Workloads and applications currently configured to use model gpt-4o must be updated to
+  an alternate model to avoid disruptions.
+migration_guide: Move to gpt-6-luna. The model gpt-5.1 is also named, but it stops working on July 13, 2027.
+text_by: writer
 quote: >-
-  Model: gpt-4o; Version: 2024-08-06; Training retirement date: No earlier than 2027-04-01 1;
-  Deployment retirement date: 2027-10-01
+  Model: gpt-4o; Version: 2024-08-06; Lifecycle: Deprecated; Retirement date: 2027-04-14 3;
+  Replacement: Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5.1 (2025-11-13)
 source:
   kind: model_deprecations
-  url: https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements
+  url: >-
+    https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai
 published_at: 2026-10-19T18:50:24.179Z
-updated_at: 2026-11-04T05:15:38.033Z
+updated_at: 2026-12-30T22:28:10.531Z
