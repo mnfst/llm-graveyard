@@ -13,7 +13,6 @@
 
 <p align="center">
   <a href="https://github.com/mnfst/llm-shutdowns/actions/workflows/codeql.yml"><img src="https://github.com/mnfst/llm-shutdowns/actions/workflows/codeql.yml/badge.svg" alt="CodeQL"></a>
-  <a href="https://codecov.io/gh/mnfst/llm-shutdowns"><img src="https://codecov.io/gh/mnfst/llm-shutdowns/branch/main/graph/badge.svg" alt="Test coverage"></a>
 </p>
 
 <!-- board:start: written every day by `npm run readme`, edits here are lost -->
