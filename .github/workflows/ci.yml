@@ -10,6 +10,9 @@ jobs:
   build:
     name: Lint, typecheck, validate, test, build
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,7 +27,18 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm run validate
-      - run: npm test
+      # The coverage reporter is installed for this run only, so the lock file stays as it is.
+      - name: Test with coverage
+        run: |
+          npm install --no-save --ignore-scripts "@vitest/coverage-v8@$(node -p "require('vitest/package.json').version")"
+          npx vitest run --coverage --coverage.reporter=lcov --coverage.reporter=text-summary
+
+      - name: Send coverage to Codecov
+        if: github.event_name == 'push' || github.event.pull_request.head.repo.fork == false
+        uses: codecov/codecov-action@v5
+        with:
+          use_oidc: true
+          files: coverage/lcov.info
       - run: npm run build
 
       # A person's pull request: facts that change move updated_at, and data/.scout/ stays the scout's.

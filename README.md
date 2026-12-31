@@ -11,6 +11,11 @@
 
 <p align="center"><sub>Updated every day from the providers' own pages.</sub></p>
 
+<p align="center">
+  <a href="https://github.com/mnfst/llm-shutdowns/actions/workflows/codeql.yml"><img src="https://github.com/mnfst/llm-shutdowns/actions/workflows/codeql.yml/badge.svg" alt="CodeQL"></a>
+  <a href="https://codecov.io/gh/mnfst/llm-shutdowns"><img src="https://codecov.io/gh/mnfst/llm-shutdowns/branch/main/graph/badge.svg" alt="Test coverage"></a>
+</p>
+
 <!-- board:start: written every day by `npm run readme`, edits here are lost -->
 <!-- prettier-ignore-start -->
 
@@ -18,7 +23,6 @@
 
 | Shutdown<br><img src="media/spacer.png" width="1" height="1" alt=""> | Model<br><img src="media/spacer.png" width="1000" height="1" alt=""> | Provider&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><img src="media/spacer.png" width="1" height="1" alt=""> | Event<br><img src="media/spacer.png" width="1" height="1" alt=""> | Use instead<br><img src="media/spacer.png" width="1000" height="1" alt=""> |
 | :-- | :-- | :-- | :-- | :-- |
-| <sub>**Dec&nbsp;30**</sub> | <sub>[`s1`](https://manifest.build/models/retell-ai-api/s1/)</sub> | <sub><img src="data/logos/retell-ai-api.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Retell&nbsp;AI&nbsp;API](https://manifest.build/models/retell-ai-api/)</sub> | <sub>🔀&nbsp;redirected</sub> | <sub>—</sub> |
 | <sub>**Dec&nbsp;31**</sub> | <sub>[`microsoft/phi-4`](https://manifest.build/models/deepinfra/microsoft/phi-4/)</sub> | <sub><img src="data/logos/deepinfra.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[DeepInfra](https://manifest.build/models/deepinfra/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>`google/gemma-4-26B-A4B-it`</sub> |
 | <sub>**Dec&nbsp;31**</sub> | <sub>[`baai/bge-m3`](https://manifest.build/models/novita-ai/baai/bge-m3/)</sub> | <sub><img src="data/logos/novita-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Novita&nbsp;AI](https://manifest.build/models/novita-ai/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>—</sub> |
 | <sub>**Dec&nbsp;31**</sub> | <sub>[`qwen/qwen-mt-plus`](https://manifest.build/models/novita-ai/qwen/qwen-mt-plus/)</sub> | <sub><img src="data/logos/novita-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Novita&nbsp;AI](https://manifest.build/models/novita-ai/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>—</sub> |
@@ -48,13 +52,13 @@
 | <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`deepseek-v3`](https://manifest.build/models/together-ai/deepseek-v3/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>🔀&nbsp;redirected</sub> | <sub>`DeepSeek-V3.1`</sub> |
 | <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`deepseek-v3-0324`](https://manifest.build/models/together-ai/deepseek-v3-0324/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>🔀&nbsp;redirected</sub> | <sub>`DeepSeek-V3.1`</sub> |
 | <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`kimi-k2`](https://manifest.build/models/together-ai/kimi-k2/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>🔀&nbsp;redirected</sub> | <sub>`Kimi-K2-0905`</sub> |
+| <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`mistralai/mistral-7b-instruct-v0.3`](https://manifest.build/models/together-ai/mistralai/mistral-7b-instruct-v0.3/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>🔀&nbsp;redirected</sub> | <sub>`mistralai/Ministral-3-14B-Instruct-2512`</sub> |
 
 <details>
-<summary><b>153 more model shutdowns</b></summary>
+<summary><b>152 more model shutdowns</b></summary>
 
 | Shutdown<br><img src="media/spacer.png" width="1" height="1" alt=""> | Model<br><img src="media/spacer.png" width="1000" height="1" alt=""> | Provider&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br><img src="media/spacer.png" width="1" height="1" alt=""> | Event<br><img src="media/spacer.png" width="1" height="1" alt=""> | Use instead<br><img src="media/spacer.png" width="1000" height="1" alt=""> |
 | :-- | :-- | :-- | :-- | :-- |
-| <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`mistralai/mistral-7b-instruct-v0.3`](https://manifest.build/models/together-ai/mistralai/mistral-7b-instruct-v0.3/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>🔀&nbsp;redirected</sub> | <sub>`mistralai/Ministral-3-14B-Instruct-2512`</sub> |
 | <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`vidu/vidu-q1`](https://manifest.build/models/together-ai/vidu/vidu-q1/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>—</sub> |
 | <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`vidu/vidu-q3`](https://manifest.build/models/together-ai/vidu/vidu-q3/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>—</sub> |
 | <sub>**Jan&nbsp;4,&nbsp;2027**</sub> | <sub>[`google/veo-3.1`](https://manifest.build/models/together-ai/google/veo-3.1/)</sub> | <sub><img src="data/logos/together-ai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Together&nbsp;AI](https://manifest.build/models/together-ai/)</sub> | <sub>❌&nbsp;fails</sub> | <sub>—</sub> |
@@ -228,7 +232,7 @@
 | <sub><img src="data/logos/lovable-ai-gateway.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Lovable&nbsp;AI&nbsp;Gateway](https://manifest.build/models/lovable-ai-gateway/)</sub> | <sub>2</sub> | <sub>6</sub> | <sub>Jan 6, 2027</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/assemblyai-api.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[AssemblyAI&nbsp;API](https://manifest.build/models/assemblyai-api/)</sub> | <sub>2</sub> | <sub>2</sub> | <sub>Jan 14, 2027</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/kimi.jpg" alt="" width="14" height="14" align="absmiddle">&nbsp;[Kimi](https://manifest.build/models/kimi/)</sub> | <sub>2</sub> | <sub>2</sub> | <sub>Jan 12, 2027</sub> | <sub>—</sub> |
-| <sub><img src="data/logos/retell-ai-api.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Retell&nbsp;AI&nbsp;API](https://manifest.build/models/retell-ai-api/)</sub> | <sub>2</sub> | <sub>2</sub> | <sub>Dec 30</sub> | <sub>—</sub> |
+| <sub><img src="data/logos/retell-ai-api.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Retell&nbsp;AI&nbsp;API](https://manifest.build/models/retell-ai-api/)</sub> | <sub>1</sub> | <sub>1</sub> | <sub>Jan 13, 2027</sub> | <sub>—</sub> |
 | <sub><img src="data/logos/azure-openai.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Azure&nbsp;OpenAI](https://manifest.build/models/azure-openai/)</sub> | <sub>—</sub> | <sub>6</sub> | <sub>Oct 1, 2027</sub> | <sub>Azure sets a model's retirement date at launch and notifies at least 60 days before.</sub> |
 | <sub><img src="data/logos/mistral.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Mistral](https://manifest.build/models/mistral/)</sub> | <sub>—</sub> | <sub>5</sub> | <sub>Apr 30, 2027</sub> | <sub>Mistral gives 6 months' notice before retiring a GA model, 1 month for others.</sub> |
 | <sub><img src="data/logos/gemini-api.png" alt="" width="14" height="14" align="absmiddle">&nbsp;[Gemini&nbsp;API](https://manifest.build/models/gemini-api/)</sub> | <sub>—</sub> | <sub>4</sub> | <sub>Mar 15, 2027</sub> | <sub>Google lists each Gemini model's earliest shutdown day and gives the exact day ahead.</sub> |
