@@ -2,7 +2,7 @@
 // file: which to add, update, remove or leave, from the three sides of
 // src/scout/merge.ts.
 import type { ModelEntry } from "../schema/model.js";
-import { same } from "../data/files.js";
+import { same, byCodePoint } from "../data/files.js";
 import { type Conflict, mergeFields } from "./merge.js";
 
 export type Action =
@@ -99,7 +99,7 @@ export function planProvider(sides: Sides): ProviderPlan {
     actions: [],
   };
   const slugs = new Set([...Object.keys(sides.base), ...sides.ours.keys(), ...sides.theirs.keys()]);
-  for (const slug of [...slugs].sort()) {
+  for (const slug of [...slugs].sort(byCodePoint)) {
     if (sides.rejected.has(slug)) {
       const kept = sides.base[slug];
       if (kept) plan.base[slug] = kept;

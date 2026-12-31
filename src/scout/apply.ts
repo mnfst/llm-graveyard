@@ -17,6 +17,7 @@ import {
   toJson,
   toYaml,
   write,
+  byCodePoint,
 } from "../data/files.js";
 import { loadConfig, logoOf, modelPath } from "../data/load.js";
 import { mergeFields } from "./merge.js";
@@ -143,7 +144,7 @@ function planAll(
     .map((f) => f.replace(/\.json$/, ""));
   const planned: Planned[] = [];
   const refusals: string[] = [];
-  for (const provider of [...new Set([...known, ...scouts.keys()])].sort()) {
+  for (const provider of [...new Set([...known, ...scouts.keys()])].sort(byCodePoint)) {
     const scout = scouts.get(provider);
     const base = readJson<Base>(baseFile(root, provider), { logo: null, models: {} });
     const { ours, broken } = readOurs(root, provider, rejected);

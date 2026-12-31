@@ -88,10 +88,16 @@ export function listFiles(dir: string, ext: string): string[] {
   } catch (err) {
     if ((err as NodeJS.ErrnoException).code !== "ENOENT") throw err;
   }
-  return found.sort();
+  return found.sort(byCodePoint);
 }
 
 /** Deep equality of plain data: what two files or two fields say. */
 export function same(a: unknown, b: unknown): boolean {
   return JSON.stringify(sorted(a ?? null)) === JSON.stringify(sorted(b ?? null));
+}
+
+/** Sorts strings by code point, the order `sort()` uses with no argument, stated outright. */
+export function byCodePoint(a: string, b: string): number {
+  if (a < b) return -1;
+  return a > b ? 1 : 0;
 }

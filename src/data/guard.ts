@@ -12,6 +12,8 @@ const git = (args: string[]) =>
 
 /** `status\tpath` lines of what changed since `base`. */
 export function changedFiles(base: string): Array<{ status: string; path: string }> {
+  // `base` comes from the command line: only a plain ref name reaches git, never an option.
+  if (!/^[\w][\w./-]*$/.test(base)) throw new Error(`Not a git ref: ${base}`);
   return git(["diff", "--name-status", "--no-renames", `${base}...HEAD`])
     .split("\n")
     .filter(Boolean)
