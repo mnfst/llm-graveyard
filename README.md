@@ -14,6 +14,7 @@
 <p align="center">
   <a href="https://github.com/mnfst/llm-shutdowns/actions/workflows/codeql.yml"><img src="https://github.com/mnfst/llm-shutdowns/actions/workflows/codeql.yml/badge.svg" alt="CodeQL"></a>
   <a href="https://codecov.io/gh/mnfst/llm-shutdowns"><img src="https://codecov.io/gh/mnfst/llm-shutdowns/branch/main/graph/badge.svg" alt="Test coverage"></a>
+  <a href="https://sonarcloud.io/summary/overall?id=mnfst_llm-shutdowns"><img src="https://sonarcloud.io/api/project_badges/measure?project=mnfst_llm-shutdowns&metric=alert_status" alt="Quality gate"></a>
 </p>
 
 <!-- board:start: written every day by `npm run readme`, edits here are lost -->
