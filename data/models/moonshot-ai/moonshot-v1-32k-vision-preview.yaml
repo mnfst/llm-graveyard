@@ -1,11 +1,18 @@
 model: moonshot-v1-32k-vision-preview
-title: moonshot-v1-32k-vision-preview is deprecated
+title: moonshot-v1-32k-vision-preview stops working
 outcome: fails
+shutdown_on: 2026-08-31
+replacement: Move to kimi-k3.1-pro, recommended by Moonshot AI.
+summary: >-
+  On August 31, 2026, Moonshot AI retired model moonshot-v1-32k-vision-preview. Any API requests
+  targeting model moonshot-v1-32k-vision-preview fail since that date rather than being redirected
+  to an active alternative. The provider previously marked the model's description as deprecated
+  ahead of the shutdown.
+migration_guide: Switch calls to kimi-k3.1-pro, which Moonshot AI recommends as the replacement.
+text_by: writer
 quote: "Model Name: moonshot-v1-32k-vision-preview; Description: Deprecated"
 source:
   kind: model_deprecations
   url: https://platform.kimi.ai/docs/models.md
-shortfall:
-  - no_migration
 published_at: 2026-10-15T08:52:38.493Z
-updated_at: 2026-11-05T06:08:02.191Z
+updated_at: 2026-12-31T04:28:28.151Z

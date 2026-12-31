@@ -918,13 +918,12 @@
       "model": "inclusionai/ling-3.0-flash",
       "outcome": "fails",
       "published_at": "2026-12-08T09:04:34.592Z",
-      "shutdown_on": "2026-12-20",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#deepinfra"
       },
       "title": "inclusionai/ling-3.0-flash stops working",
-      "updated_at": "2026-12-20T18:10:12.382Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "inclusionai/ling-3.0-flash-fin": {
       "migration_guide": "Move to inclusionai/ling-3.3-flash. While inclusionai/ling-3.2-flash was named first, it stops working on January 4, 2027.",
@@ -962,13 +961,12 @@
       "model": "inclusionai/ling-3.0-flash-vl",
       "outcome": "fails",
       "published_at": "2026-12-08T09:04:34.592Z",
-      "shutdown_on": "2026-12-20",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#deepinfra"
       },
       "title": "inclusionai/ling-3.0-flash-vl stops working",
-      "updated_at": "2026-12-20T18:10:12.382Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "inclusionai/ling-3.1-flash": {
       "migration_guide": "Move to deepseek-ai/DeepSeek-V4.1-Flash-1017, which is recommended by DeepInfra.",
@@ -1435,7 +1433,7 @@
       "updated_at": "2026-11-05T23:50:14.468Z"
     },
     "microsoft/phi-4": {
-      "migration_guide": "Move to google/gemma-4-26B-A4B-it, which is recommended by DeepInfra.",
+      "migration_guide": "DeepInfra recommends migrating to google/gemma-4-26B-A4B-it.",
       "model": "microsoft/phi-4",
       "outcome": "fails",
       "published_at": "2026-12-02T01:26:35.032Z",
@@ -1445,10 +1443,10 @@
         "kind": "gateway_models",
         "url": "https://api.deepinfra.com/models/list"
       },
-      "summary": "DeepInfra will retire the microsoft/phi-4 model on December 31, 2026. Calls specifying model microsoft/phi-4 will fail after this date.",
+      "summary": "DeepInfra retired model microsoft/phi-4 on December 31, 2026. Any API calls that specify model microsoft/phi-4 fail since this date. The retirement affects every request directed to this identifier, and the provider no longer answers requests that use model microsoft/phi-4.",
       "text_by": "writer",
       "title": "microsoft/phi-4 stops working",
-      "updated_at": "2026-12-02T02:25:37.953Z"
+      "updated_at": "2026-12-31T01:27:16.981Z"
     },
     "microsoft/phi-4-multimodal-instruct": {
       "migration_guide": "Move to google/gemma-3-12b-it, which is recommended by DeepInfra.",
@@ -3153,13 +3151,12 @@
       "model": "thinkingmachines/inkling-small",
       "outcome": "fails",
       "published_at": "2026-12-24T22:10:11.732Z",
-      "shutdown_on": "2026-12-25",
       "source": {
         "kind": "models_dev",
         "url": "https://models.dev/api.json#deepinfra"
       },
       "title": "thinkingmachines/inkling-small stops working",
-      "updated_at": "2026-12-25T23:10:00.855Z"
+      "updated_at": "2026-12-30T17:26:16.576Z"
     },
     "wan-ai/wan2.1-t2v-1.3b": {
       "migration_guide": "Move to Wan-AI/Wan2.2-T2V-A14B, which is recommended by DeepInfra.",

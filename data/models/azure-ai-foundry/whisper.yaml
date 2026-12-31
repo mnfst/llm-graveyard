@@ -1,0 +1,25 @@
+model: whisper
+title: whisper stops working
+outcome: fails
+shutdown_on: 2027-02-26
+replacement: >-
+  Recommended by Microsoft: Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe,
+  Azure LLM Speech, MAI-Transcribe-2.5 Translation: gpt-realtime-translate or Azure LLM Speech.
+summary: >-
+  On February 26, 2027, Azure AI Foundry will retire model whisper. Any API calls to model whisper
+  will fail after that day. Workloads depending on this model must switch to an alternative model
+  before the retirement date to avoid failed requests.
+migration_guide: >-
+  For transcription, switch to gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM
+  Speech, or MAI-Transcribe-2.5. For translation, migrate to gpt-realtime-translate or Azure LLM
+  Speech.
+text_by: writer
+quote: >-
+  Model: whisper; Version: 001; Lifecycle: GA; Retirement date: 2027-02-26; Replacement:
+  Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech,
+  MAI-Transcribe-2.5 Translation: gpt-realtime-translate or Azure LLM Speech
+source:
+  kind: model_deprecations
+  url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
+published_at: 2026-12-31T00:29:09.274Z
+updated_at: 2026-12-31T01:28:05.453Z

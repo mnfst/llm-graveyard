@@ -1,18 +1,9 @@
 model: openai/gpt-5-mini-2025-08-07
-title: openai/gpt-5-mini-2025-08-07 stops working
+title: openai/gpt-5-mini-2025-08-07 is deprecated
 outcome: fails
-shutdown_on: 2026-12-11
 replacement: "OpenRouter stops serving it: move to another model it lists."
-summary: >-
-  On December 11, 2026, OpenRouter retired model openai/gpt-5-mini-2025-08-07. Any API calls that
-  specify model openai/gpt-5-mini-2025-08-07 fail since that day, as the provider has stopped
-  serving it. Requests sent to this model identifier are no longer answered.
-migration_guide: >-
-  OpenRouter has stopped serving this model, so you must update your configuration to move to
-  another model it lists.
-text_by: writer
 source:
   kind: gateway_models
   url: https://openrouter.ai/api/v1/models
 published_at: 2026-11-12T14:13:05.167Z
-updated_at: 2026-12-11T00:43:24.567Z
+updated_at: 2026-12-31T04:27:45.887Z

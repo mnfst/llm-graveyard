@@ -3,171 +3,216 @@
   "models": {
     "deepseek-r1-distill-llama-70b": {
       "announced_on": "2026-01-16",
+      "migration_guide": "Update your requests to use llama-3.3-70b-instruct as recommended by Scaleway.",
       "model": "deepseek-r1-distill-llama-70b",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Deepseek; Model string: deepseek-r1-distill-llama-70b; Deprecation date: January 16, 2026; EOL date: April 16, 2026; Requests routed to model: llama-3.3-70b-instruct",
+      "replacement": "Move to llama-3.3-70b-instruct, recommended by Scaleway.",
       "shutdown_on": "2026-04-16",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "deepseek-r1-distill-llama-70b stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On April 16, 2026, Scaleway retired model deepseek-r1-distill-llama-70b. Calls using this model are no longer answered by the original model and are redirected to llama-3.3-70b-instruct instead. The retirement followed an earlier deprecation announcement on January 16, 2026.",
+      "text_by": "writer",
+      "title": "deepseek-r1-distill-llama-70b is redirected to a newer model",
+      "updated_at": "2026-12-31T12:23:38.109Z"
     },
     "devstral-2-123b-instruct-2512": {
       "announced_on": "2026-07-01",
+      "migration_guide": "Update your requests to target qwen3.5-397b-a17b, which is the replacement model recommended by Scaleway.",
       "model": "devstral-2-123b-instruct-2512",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Mistral; Model string: devstral-2-123b-instruct-2512; Deprecation date: July 1, 2026; EOL date: August 1, 2026; Requests routed to model: qwen3.5-397b-a17b",
+      "replacement": "Move to qwen3.5-397b-a17b, recommended by Scaleway.",
       "shutdown_on": "2026-08-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "devstral-2-123b-instruct-2512 stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On August 1, 2026, Scaleway Generative APIs retired model devstral-2-123b-instruct-2512 following its deprecation on July 1, 2026. Calls specifying model devstral-2-123b-instruct-2512 are no longer served by the original model. Instead, the provider answers these requests by automatically routing them to qwen3.5-397b-a17b.",
+      "text_by": "writer",
+      "title": "devstral-2-123b-instruct-2512 is redirected to a newer model",
+      "updated_at": "2026-12-31T12:23:33.283Z"
     },
     "devstral-small-2505": {
       "announced_on": "2025-08-14",
+      "migration_guide": "Update your requests to call qwen3.6-35b-a3b. The original fallback target, qwen3-coder-30b-a3b-instruct, stopped working on October 1, 2026.",
       "model": "devstral-small-2505",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Mistral; Model string: devstral-small-2505; Deprecation date: August 14, 2025; EOL date: November 14, 2025; Requests routed to model: qwen3-coder-30b-a3b-instruct",
+      "replacement": "Move to qwen3.6-35b-a3b. qwen3-coder-30b-a3b-instruct, named first, stopped working on 2026-10-01.",
       "shutdown_on": "2025-11-14",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "devstral-small-2505 stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On November 14, 2025, model devstral-small-2505 reached its end of life on Scaleway Generative APIs. Incoming requests to model devstral-small-2505 were not cut off, but instead were redirected to qwen3-coder-30b-a3b-instruct. This retirement followed an initial deprecation announcement on August 14, 2025.",
+      "text_by": "writer",
+      "title": "devstral-small-2505 is redirected to a newer model",
+      "updated_at": "2026-12-31T12:23:56.792Z"
     },
     "gemma-3-27b-it": {
       "announced_on": "2026-07-01",
+      "migration_guide": "Update your requests to move to gemma-4-26b-a4b-it, as recommended by Scaleway.",
       "model": "gemma-3-27b-it",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Google; Model string: gemma-3-27b-it; Deprecation date: July 1, 2026; EOL date: August 1, 2026; Requests routed to model: gemma-4-26b-a4b-it",
+      "replacement": "Move to gemma-4-26b-a4b-it, recommended by Scaleway.",
       "shutdown_on": "2026-08-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "gemma-3-27b-it stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On August 1, 2026, Scaleway Generative APIs retired model gemma-3-27b-it following its deprecation on July 1, 2026. Calls requesting model gemma-3-27b-it no longer reach the original model, but rather get redirected by the provider. The service now answers these requests automatically using model gemma-4-26b-a4b-it.",
+      "text_by": "writer",
+      "title": "gemma-3-27b-it is redirected to a newer model",
+      "updated_at": "2026-12-31T12:23:34.069Z"
     },
     "glm-5.2": {
       "announced_on": "2026-10-16",
+      "migration_guide": "Update your code to call glm-5.3, as recommended by Scaleway.",
       "model": "glm-5.2",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Z.ai; Model string: glm-5.2; Deprecation date: October 16, 2026; EOL date: November 16, 2026; Requests routed to model: glm-5.3",
+      "replacement": "Move to glm-5.3, recommended by Scaleway.",
       "shutdown_on": "2026-11-16",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "glm-5.2 stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On November 16, 2026, model glm-5.2 reached its end of life on Scaleway Generative APIs, following an initial deprecation on October 16, 2026. Calls specifying model glm-5.2 do not fail. Instead, the provider now automatically routes all incoming requests for model glm-5.2 to glm-5.3.",
+      "text_by": "writer",
+      "title": "glm-5.2 is redirected to a newer model",
+      "updated_at": "2026-12-31T12:23:11.705Z"
     },
     "holo2-30b-a3b": {
       "announced_on": "2026-07-09",
+      "migration_guide": "Update your requests to target qwen3.6-35b-a3b as recommended by Scaleway.",
       "model": "holo2-30b-a3b",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: H Company; Model string: holo2-30b-a3b; Deprecation date: July 9, 2026; EOL date: August 9, 2026; Requests routed to model: qwen3.6-35b-a3b",
+      "replacement": "Move to qwen3.6-35b-a3b, recommended by Scaleway.",
       "shutdown_on": "2026-08-09",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "holo2-30b-a3b stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On August 9, 2026, Scaleway Generative APIs retired the holo2-30b-a3b model. Calls using model holo2-30b-a3b are no longer processed by the original model and are instead redirected to qwen3.6-35b-a3b. The provider previously deprecated the model on July 9, 2026.",
+      "text_by": "writer",
+      "title": "holo2-30b-a3b is redirected to a newer model",
+      "updated_at": "2026-12-31T12:23:24.667Z"
     },
     "llama-3.1-70b-instruct": {
       "announced_on": "2025-02-25",
+      "migration_guide": "Move to llama-3.3-70b-instruct, which is recommended by Scaleway.",
       "model": "llama-3.1-70b-instruct",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Meta; Model string: llama-3.1-70b-instruct; Deprecation date: February 25, 2025; EOL date: May 25, 2025; Requests routed to model: llama-3.3-70b-instruct",
+      "replacement": "Move to llama-3.3-70b-instruct, recommended by Scaleway.",
       "shutdown_on": "2025-05-25",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "llama-3.1-70b-instruct stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On May 25, 2025, Scaleway retired model llama-3.1-70b-instruct after deprecating it on February 25, 2025. Calls specifying model llama-3.1-70b-instruct are no longer served by the original version and are redirected to llama-3.3-70b-instruct. Requests sent to api.scaleway.ai continue to receive responses from this newer model.",
+      "text_by": "writer",
+      "title": "llama-3.1-70b-instruct is redirected to a newer model",
+      "updated_at": "2026-12-31T12:24:05.205Z"
     },
     "mistral-nemo-instruct-2407": {
       "announced_on": "2026-01-16",
       "model": "mistral-nemo-instruct-2407",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Mistral; Model string: mistral-nemo-instruct-2407; Deprecation date: January 16, 2026; EOL date: April 16, 2026; Requests routed to model: mistral-small-3.2-24b-instruct-2506",
+      "replacement": "Move to mistral-small-3.2-24b-instruct-2506, recommended by Scaleway.",
       "shutdown_on": "2026-04-16",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "mistral-nemo-instruct-2407 stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "title": "mistral-nemo-instruct-2407 is redirected to a newer model",
+      "updated_at": "2026-12-31T10:59:03.070Z"
     },
     "mistral-small-3.1-24b-instruct-2503": {
       "announced_on": "2025-08-14",
+      "migration_guide": "Update your requests to use mistral-small-3.2-24b-instruct-2506, as recommended by Scaleway.",
       "model": "mistral-small-3.1-24b-instruct-2503",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Mistral; Model string: mistral-small-3.1-24b-instruct-2503; Deprecation date: August 14, 2025; EOL date: November 14, 2025; Requests routed to model: mistral-small-3.2-24b-instruct-2506",
+      "replacement": "Move to mistral-small-3.2-24b-instruct-2506, recommended by Scaleway.",
       "shutdown_on": "2025-11-14",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "mistral-small-3.1-24b-instruct-2503 stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On November 14, 2025, Scaleway retired model mistral-small-3.1-24b-instruct-2503. Calls specifying this model are now automatically redirected to mistral-small-3.2-24b-instruct-2506 instead of failing. The change followed an initial deprecation announced on August 14, 2025.",
+      "text_by": "writer",
+      "title": "mistral-small-3.1-24b-instruct-2503 is redirected to a newer model",
+      "updated_at": "2026-12-31T12:23:48.550Z"
     },
     "pixtral-12b-2409": {
       "announced_on": "2026-07-01",
+      "migration_guide": "Update your code to call mistral-small-3.2-24b-instruct-2506 directly, as recommended by Scaleway.",
       "model": "pixtral-12b-2409",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Mistral; Model string: pixtral-12b-2409; Deprecation date: July 1, 2026; EOL date: October 1, 2026; Requests routed to model: mistral-small-3.2-24b-instruct-2506",
+      "replacement": "Move to mistral-small-3.2-24b-instruct-2506, recommended by Scaleway.",
       "shutdown_on": "2026-10-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "pixtral-12b-2409 stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On October 1, 2026, Scaleway Generative APIs retired model pixtral-12b-2409 after deprecating it on July 1, 2026. Calls specifying model pixtral-12b-2409 do not fail, but the provider no longer serves them from the original version. Instead, incoming requests sent to model pixtral-12b-2409 are automatically redirected and answered by mistral-small-3.2-24b-instruct-2506.",
+      "text_by": "writer",
+      "title": "pixtral-12b-2409 is redirected to a newer model",
+      "updated_at": "2026-12-31T12:23:10.712Z"
     },
     "qwen2.5-coder-32b-instruct": {
       "announced_on": "2025-08-14",
+      "migration_guide": "Update your integration to use qwen3.6-35b-a3b. Although requests initially routed to qwen3-coder-30b-a3b-instruct, that model stopped working on October 1, 2026.",
       "model": "qwen2.5-coder-32b-instruct",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Qwen; Model string: qwen2.5-coder-32b-instruct; Deprecation date: August 14, 2025; EOL date: November 14, 2025; Requests routed to model: qwen3-coder-30b-a3b-instruct",
+      "replacement": "Move to qwen3.6-35b-a3b. qwen3-coder-30b-a3b-instruct, named first, stopped working on 2026-10-01.",
       "shutdown_on": "2025-11-14",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "qwen2.5-coder-32b-instruct stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On November 14, 2025, model qwen2.5-coder-32b-instruct reached its end of life on Scaleway Generative APIs following an initial deprecation on August 14, 2025. This retirement affects all calls targeting model qwen2.5-coder-32b-instruct. Instead of failing, incoming requests were redirected so the provider answered them from qwen3-coder-30b-a3b-instruct.",
+      "text_by": "writer",
+      "title": "qwen2.5-coder-32b-instruct is redirected to a newer model",
+      "updated_at": "2026-12-31T12:23:59.381Z"
     },
     "qwen3-coder-30b-a3b-instruct": {
       "announced_on": "2026-07-01",
+      "migration_guide": "Update your requests to move to qwen3.6-35b-a3b, as recommended by Scaleway.",
       "model": "qwen3-coder-30b-a3b-instruct",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Qwen; Model string: qwen3-coder-30b-a3b-instruct; Deprecation date: July 1, 2026; EOL date: October 1, 2026; Requests routed to model: qwen3.6-35b-a3b",
+      "replacement": "Move to qwen3.6-35b-a3b, recommended by Scaleway.",
       "shutdown_on": "2026-10-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "qwen3-coder-30b-a3b-instruct stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On October 1, 2026, Scaleway Generative APIs retired model qwen3-coder-30b-a3b-instruct following its deprecation on July 1, 2026. Calls targeting model qwen3-coder-30b-a3b-instruct do not fail, but the provider now redirects them to a newer model. Any requests sent using model qwen3-coder-30b-a3b-instruct are automatically routed to and served by qwen3.6-35b-a3b.",
+      "text_by": "writer",
+      "title": "qwen3-coder-30b-a3b-instruct is redirected to a newer model",
+      "updated_at": "2026-12-31T12:23:07.196Z"
     },
     "sentence-t5-xxl": {
       "announced_on": "2024-11-26",
@@ -185,17 +230,21 @@
     },
     "voxtral-small-24b-2507": {
       "announced_on": "2026-07-01",
+      "migration_guide": "Update your requests to use whisper-large-v3 (/audio/transcription only), as recommended by Scaleway.",
       "model": "voxtral-small-24b-2507",
-      "outcome": "fails",
+      "outcome": "redirected",
       "published_at": "2026-10-27T09:37:44.150Z",
       "quote": "Provider: Mistral; Model string: voxtral-small-24b-2507; Deprecation date: July 1, 2026; EOL date: August 1, 2026; Requests routed to model: whisper-large-v3 ( /audio/transcription only)",
+      "replacement": "Move to whisper-large-v3 (/audio/transcription only), recommended by Scaleway.",
       "shutdown_on": "2026-08-01",
       "source": {
         "kind": "model_deprecations",
         "url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/"
       },
-      "title": "voxtral-small-24b-2507 stops working",
-      "updated_at": "2026-11-04T14:03:40.220Z"
+      "summary": "On August 1, 2026, Scaleway Generative APIs retired model voxtral-small-24b-2507 following its deprecation on July 1, 2026. Calls specifying model voxtral-small-24b-2507 are no longer served by the original model. Instead, the provider redirects these requests and routes them to whisper-large-v3 (/audio/transcription only).",
+      "text_by": "writer",
+      "title": "voxtral-small-24b-2507 is redirected to a newer model",
+      "updated_at": "2026-12-31T12:23:29.479Z"
     }
   },
   "provider": {

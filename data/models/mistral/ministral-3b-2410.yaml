@@ -3,15 +3,15 @@ title: ministral-3b-2410 stops working
 outcome: fails
 announced_on: 2025-12-02
 shutdown_on: 2025-12-31
-replacement: "Recommended by Mistral: Ministral 3 3B."
+replacement: "Recommended by Mistral: Ministral 3 (3B)."
 summary: >-
-  Requests using model ministral-3b-2410 fail since December 31, 2025. Mistral retired this model
-  after announcing the change on December 2, 2025. Calls targeting this identifier are no longer
-  served.
-migration_guide: Mistral recommends migrating to Ministral 3 3B.
+  On December 31, 2025, Mistral retired model ministral-3b-2410 on api.mistral.ai. Any API calls
+  specifying model ministral-3b-2410 fail since that date. Requests made to this model identifier
+  are no longer served and return errors following the change announced on December 2, 2025.
+migration_guide: Update your requests to use Ministral 3 (3B), which is recommended by Mistral.
 text_by: writer
 source:
   kind: mistral
   url: https://docs.mistral.ai/getting-started/models/models_overview/
 published_at: 2026-10-14T20:16:06.656Z
-updated_at: 2026-11-06T18:02:07.241Z
+updated_at: 2026-12-31T07:28:32.000Z

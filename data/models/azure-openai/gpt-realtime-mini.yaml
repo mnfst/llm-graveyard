@@ -1,0 +1,20 @@
+model: gpt-realtime-mini
+title: gpt-realtime-mini stops working
+outcome: fails
+shutdown_on: 2027-06-15
+replacement: Move to gpt-realtime-2.1-mini, recommended by Microsoft.
+summary: >-
+  On June 15, 2027, model gpt-realtime-mini will reach its retirement date and stop functioning in
+  Azure OpenAI. Calls made to model gpt-realtime-mini will fail after that day. This change affects
+  version 2025-12-15 of the model at the end of its lifecycle.
+migration_guide: Move to gpt-realtime-2.1-mini, as recommended by Microsoft.
+text_by: writer
+quote: >-
+  Model: gpt-realtime-mini; Version: 2025-12-15; Lifecycle: GA; Retirement date: 2027-06-15;
+  Replacement: gpt-realtime-2.1-mini
+source:
+  kind: model_deprecations
+  url: >-
+    https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai
+published_at: 2026-12-30T18:25:54.397Z
+updated_at: 2026-12-30T23:28:14.323Z

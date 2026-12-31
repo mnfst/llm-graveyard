@@ -1,0 +1,25 @@
+model: textembedding-gecko@001
+title: textembedding-gecko@001 stops working
+outcome: fails
+shutdown_on: 2025-04-21
+replacement: Move to gemini-embedding-001, recommended by Google.
+replacement_change: >-
+  Embeddings from another model are not comparable with this one's: vectors the code stores must all
+  be computed again with the new model.
+summary: >-
+  On April 21, 2025, model textembedding-gecko@001 was retired on Vertex AI. Any calls targeting
+  model textembedding-gecko@001 fail since that day. The model has been shut down completely,
+  meaning requests to it are no longer processed or redirected to a newer embedding version.
+migration_guide: >-
+  Move to gemini-embedding-001, which is recommended by Google. This transition requires more than
+  updating the model ID, as embeddings from another model are not comparable and all stored vectors
+  must be computed again with the new model.
+text_by: writer
+quote: >-
+  Model ID: textembedding-gecko@001; Release date: June 7, 2023; Retirement date: April 21, 2025;
+  Recommended upgrade: gemini-embedding-001
+source:
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-12-31T02:27:45.852Z
+updated_at: 2026-12-31T09:55:04.558Z

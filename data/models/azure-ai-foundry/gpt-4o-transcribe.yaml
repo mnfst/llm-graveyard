@@ -3,22 +3,22 @@ title: gpt-4o-transcribe stops working
 outcome: fails
 shutdown_on: 2027-02-26
 replacement: >-
-  Move to gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5, Azure LLM Speech 5,
-  MAI-Transcribe-2.5 5, recommended by Microsoft.
+  Move to gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech,
+  MAI-Transcribe-2.5, recommended by Microsoft.
 summary: >-
-  On February 26, 2027, model gpt-4o-transcribe will reach its retirement date and be shut down in
-  Azure AI Foundry. The change applies to calls using model gpt-4o-transcribe, specifically version
-  2025-03-20. After this deadline, all requests made to this model will fail.
+  On February 26, 2027, model gpt-4o-transcribe will be retired in Azure AI Foundry. Any requests
+  made to model gpt-4o-transcribe will fail after this date. Systems relying on these calls must
+  switch to a supported alternative to maintain functionality once the model shuts down.
 migration_guide: >-
-  Microsoft recommends moving to gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5, Azure LLM
-  Speech 5, or MAI-Transcribe-2.5 5.
+  Move to gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, or
+  MAI-Transcribe-2.5, as recommended by Microsoft.
 text_by: writer
 quote: >-
   Model: gpt-4o-transcribe; Version: 2025-03-20; Lifecycle: GA; Retirement date: 2027-02-26;
-  Replacement: gpt-transcribe, gpt-live-transcribe, Azure Transcribe 5 , Azure LLM Speech 5 ,
-  MAI-Transcribe-2.5 5
+  Replacement: gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech,
+  MAI-Transcribe-2.5
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-12-30T01:19:36.169Z
+updated_at: 2026-12-31T01:28:03.010Z

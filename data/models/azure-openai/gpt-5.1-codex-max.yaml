@@ -1,0 +1,13 @@
+model: gpt-5.1-codex-max
+title: gpt-5.1-codex-max stops working
+outcome: fails
+shutdown_on: 2027-05-18
+quote: >-
+  Model: gpt-5.1-codex-max; Version: 2025-12-04; Lifecycle: GA; Retirement date: 2027-05-18;
+  Replacement: —
+source:
+  kind: model_deprecations
+  url: >-
+    https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai
+published_at: 2026-12-30T18:25:54.397Z
+updated_at: 2026-12-30T18:25:54.397Z

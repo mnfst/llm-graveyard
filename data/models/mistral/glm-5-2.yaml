@@ -1,0 +1,17 @@
+model: glm-5-2
+title: glm-5-2 stops working
+outcome: fails
+announced_on: 2026-09-29
+shutdown_on: 2026-10-31
+replacement: "Recommended by Mistral: GLM 5.3."
+summary: >-
+  Mistral retired model glm-5-2 on October 31, 2026. Any API requests sent to api.mistral.ai
+  specifying model glm-5-2 fail since that date. The change was originally announced on September
+  29, 2026, and affects all calls utilizing this model identifier.
+migration_guide: Update your API calls to use GLM 5.3, which is the replacement recommended by Mistral.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-12-31T02:27:42.346Z
+updated_at: 2026-12-31T04:28:03.731Z

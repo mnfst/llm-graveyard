@@ -1,11 +1,17 @@
 model: kimi-k2-thinking-turbo
-title: kimi-k2-thinking-turbo is deprecated
+title: kimi-k2-thinking-turbo stops working
 outcome: fails
+shutdown_on: 2026-05-25
+replacement: Move to kimi-k3.1-pro, recommended by Moonshot AI.
+summary: >-
+  On May 25, 2026, Moonshot AI retired model kimi-k2-thinking-turbo. Any API calls specifying model
+  kimi-k2-thinking-turbo fail since that date. The provider marked the model description as
+  Deprecated and shut down the model, causing all subsequent requests using this identifier to fail.
+migration_guide: Switch to kimi-k3.1-pro as recommended by Moonshot AI.
+text_by: writer
 quote: "Model Name: kimi-k2-thinking-turbo; Description: Deprecated"
 source:
   kind: model_deprecations
   url: https://platform.kimi.ai/docs/models.md
-shortfall:
-  - no_migration
 published_at: 2026-10-15T08:52:38.493Z
-updated_at: 2026-11-05T06:08:02.191Z
+updated_at: 2026-12-31T06:28:24.592Z

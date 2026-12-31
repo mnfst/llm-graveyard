@@ -1,19 +1,20 @@
 model: openai/gpt-oss-20b
 title: openai/gpt-oss-20b stops working
 outcome: fails
-shutdown_on: 2026-09-14
+shutdown_on: 2026-09-15
 replacement: Move to Qwen/Qwen3.5-9B, recommended by Together AI.
 summary: >-
-  Together AI retired model openai/gpt-oss-20b on September 14, 2026. Calls specifying this model
-  fail since that date. The removal impacts any requests made using model openai/gpt-oss-20b on
-  api.together.xyz.
-migration_guide: Move to Qwen/Qwen3.5-9B, recommended by Together AI.
+  Together AI retired model openai/gpt-oss-20b on September 15, 2026. Calls specifying model
+  openai/gpt-oss-20b fail since that date, as the provider discontinued support for it on
+  api.together.xyz. Any existing implementations that continue to send requests to model
+  openai/gpt-oss-20b fail rather than receiving responses redirected to a newer model.
+migration_guide: Switch to Qwen/Qwen3.5-9B, which is recommended by Together AI as the replacement.
 text_by: writer
 quote: >-
-  Removal date: 2026-09-14; Model: openai/gpt-oss-20b; Recommended replacement: Qwen/Qwen3.5-9B;
-  Supported by on-demand dedicated endpoints: Yes
+  Removal date: 2026-09-15; Model: openai/gpt-oss-20b; Supported by on-demand dedicated endpoints:
+  Yes
 source:
   kind: model_deprecations
   url: https://docs.together.ai/docs/deprecations
 published_at: 2026-10-19T18:49:51.342Z
-updated_at: 2026-11-05T08:07:44.954Z
+updated_at: 2026-12-31T04:28:22.654Z

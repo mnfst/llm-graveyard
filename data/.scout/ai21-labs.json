@@ -76,10 +76,6 @@
       {
         "kind": "model_deprecations",
         "url": "https://docs.ai21.com/docs/jamba-foundation-models"
-      },
-      {
-        "kind": "models_dev",
-        "url": "https://models.dev/api.json#ai21"
       }
     ]
   }

@@ -3,14 +3,15 @@ title: deepseek-reasoner stops working
 outcome: fails
 announced_on: 2026-04-24
 shutdown_on: 2026-07-24
-replacement: >-
-  Move to deepseek-flash. deepseek-reasoner, also named, stopped working on 2026-07-24.
-  deepseek-v4-flash, also named, is answered by a newer model already.
+replacement: Move to deepseek-flash. deepseek-v4-flash, also named, is answered by a newer model already.
 summary: >-
-  DeepSeek discontinued the legacy model deepseek-reasoner on July 24, 2026. Calls specifying model
-  deepseek-reasoner fail since that date. The change was announced on April 24, 2026, stating that
-  the model would be discontinued.
-migration_guide: Move to deepseek-flash. The model deepseek-v4-flash is answered by a newer model already.
+  DeepSeek discontinued the model deepseek-reasoner on July 24, 2026. Requests using model
+  deepseek-reasoner fail since that date, following an earlier announcement retiring legacy API
+  model names. Calls specifying this model identifier are no longer processed and receive errors
+  instead.
+migration_guide: >-
+  Move your calls to deepseek-flash. You can also use deepseek-v4-flash, which is answered by a
+  newer model already.
 text_by: writer
 quote: >-
   The two legacy API model names, deepseek-chat and deepseek-reasoner, will be discontinued in three
@@ -19,4 +20,4 @@ source:
   kind: archive
   url: https://api-docs.deepseek.com/updates/#date-2026-04-24
 published_at: 2026-10-14T20:16:05.222Z
-updated_at: 2026-11-05T22:49:53.750Z
+updated_at: 2026-12-31T05:28:20.414Z

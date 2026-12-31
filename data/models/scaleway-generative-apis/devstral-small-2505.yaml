@@ -1,8 +1,18 @@
 model: devstral-small-2505
-title: devstral-small-2505 stops working
-outcome: fails
+title: devstral-small-2505 is redirected to a newer model
+outcome: redirected
 announced_on: 2025-08-14
 shutdown_on: 2025-11-14
+replacement: Move to qwen3.6-35b-a3b. qwen3-coder-30b-a3b-instruct, named first, stopped working on 2026-10-01.
+summary: >-
+  On November 14, 2025, model devstral-small-2505 reached its end of life on Scaleway Generative
+  APIs. Incoming requests to model devstral-small-2505 were not cut off, but instead were redirected
+  to qwen3-coder-30b-a3b-instruct. This retirement followed an initial deprecation announcement on
+  August 14, 2025.
+migration_guide: >-
+  Update your requests to call qwen3.6-35b-a3b. The original fallback target,
+  qwen3-coder-30b-a3b-instruct, stopped working on October 1, 2026.
+text_by: writer
 quote: >-
   Provider: Mistral; Model string: devstral-small-2505; Deprecation date: August 14, 2025; EOL date:
   November 14, 2025; Requests routed to model: qwen3-coder-30b-a3b-instruct
@@ -10,4 +20,4 @@ source:
   kind: model_deprecations
   url: https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/
 published_at: 2026-10-27T09:37:44.150Z
-updated_at: 2026-11-04T14:03:40.220Z
+updated_at: 2026-12-31T12:23:56.792Z

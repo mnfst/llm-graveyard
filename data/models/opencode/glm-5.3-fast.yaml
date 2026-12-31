@@ -1,0 +1,8 @@
+model: glm-5.3-fast
+title: glm-5.3-fast is deprecated
+outcome: fails
+source:
+  kind: models_dev
+  url: https://models.dev/api.json#opencode
+published_at: 2026-12-31T02:27:49.707Z
+updated_at: 2026-12-31T02:27:49.707Z

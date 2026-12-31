@@ -1,8 +1,10 @@
 model: codestral-2508
-title: codestral-2508 is deprecated
+title: codestral-2508 stops working
 outcome: fails
+announced_on: 2026-11-30
+shutdown_on: 2026-12-31
 source:
-  kind: models_dev
-  url: https://models.dev/api.json#mistral
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
 published_at: 2026-12-01T01:26:05.358Z
-updated_at: 2026-12-01T01:26:05.358Z
+updated_at: 2026-12-31T02:27:42.346Z

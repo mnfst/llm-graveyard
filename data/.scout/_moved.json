@@ -2200,14 +2200,6 @@
     "to": "/models/amazon-bedrock/us-gov.anthropic.claude-3-sonnet-20240229-v1-0/"
   },
   {
-    "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-opus-4-1-20250805-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.anthropic.claude-opus-4-1-20250805-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-opus-4-5-20251101-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.anthropic.claude-opus-4-5-20251101-v1-0/"
-  },
-  {
     "from": "/models/amazon-bedrock-2/us-gov.anthropic.claude-sonnet-4-20250514-v1-0/",
     "to": "/models/amazon-bedrock/us-gov.anthropic.claude-sonnet-4-20250514-v1-0/"
   },
@@ -2224,40 +2216,8 @@
     "to": "/models/amazon-bedrock/us-gov.cohere.command-r-v1-0/"
   },
   {
-    "from": "/models/amazon-bedrock-2/us-gov.deepseek.r1-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.deepseek.r1-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.deepseek.v3-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.deepseek.v3-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.deepseek.v3.1/",
-    "to": "/models/amazon-bedrock/us-gov.deepseek.v3.1/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.google.gemma-3-12b-it/",
-    "to": "/models/amazon-bedrock/us-gov.google.gemma-3-12b-it/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.google.gemma-3-27b-it/",
-    "to": "/models/amazon-bedrock/us-gov.google.gemma-3-27b-it/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.google.gemma-3-4b-it/",
-    "to": "/models/amazon-bedrock/us-gov.google.gemma-3-4b-it/"
-  },
-  {
     "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-1-405b-instruct-v1-0/",
     "to": "/models/amazon-bedrock/us-gov.meta.llama3-1-405b-instruct-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-1-70b-instruct-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.meta.llama3-1-70b-instruct-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-1-8b-instruct-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.meta.llama3-1-8b-instruct-v1-0/"
   },
   {
     "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-2-11b-instruct-v1-0/",
@@ -2276,10 +2236,6 @@
     "to": "/models/amazon-bedrock/us-gov.meta.llama3-2-90b-instruct-v1-0/"
   },
   {
-    "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-3-70b-instruct-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.meta.llama3-3-70b-instruct-v1-0/"
-  },
-  {
     "from": "/models/amazon-bedrock-2/us-gov.meta.llama3-70b-instruct-v1-0/",
     "to": "/models/amazon-bedrock/us-gov.meta.llama3-70b-instruct-v1-0/"
   },
@@ -2288,164 +2244,8 @@
     "to": "/models/amazon-bedrock/us-gov.meta.llama3-8b-instruct-v1-0/"
   },
   {
-    "from": "/models/amazon-bedrock-2/us-gov.meta.llama4-maverick-17b-instruct-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.meta.llama4-maverick-17b-instruct-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.meta.llama4-scout-17b-instruct-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.meta.llama4-scout-17b-instruct-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.minimax.minimax-m2.1/",
-    "to": "/models/amazon-bedrock/us-gov.minimax.minimax-m2.1/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.minimax.minimax-m2/",
-    "to": "/models/amazon-bedrock/us-gov.minimax.minimax-m2/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.mistral.devstral-2-123b/",
-    "to": "/models/amazon-bedrock/us-gov.mistral.devstral-2-123b/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.mistral.mistral-7b-instruct-v0-2/",
-    "to": "/models/amazon-bedrock/us-gov.mistral.mistral-7b-instruct-v0-2/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.mistral.mixtral-8x7b-instruct-v0-1/",
-    "to": "/models/amazon-bedrock/us-gov.mistral.mixtral-8x7b-instruct-v0-1/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.mistral.voxtral-mini-3b-2507/",
-    "to": "/models/amazon-bedrock/us-gov.mistral.voxtral-mini-3b-2507/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.mistral.voxtral-small-24b-2507/",
-    "to": "/models/amazon-bedrock/us-gov.mistral.voxtral-small-24b-2507/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.moonshot.kimi-k2-thinking/",
-    "to": "/models/amazon-bedrock/us-gov.moonshot.kimi-k2-thinking/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.moonshotai.kimi-k2-thinking/",
-    "to": "/models/amazon-bedrock/us-gov.moonshotai.kimi-k2-thinking/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.nvidia.nemotron-nano-12b-v2/",
-    "to": "/models/amazon-bedrock/us-gov.nvidia.nemotron-nano-12b-v2/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.nvidia.nemotron-nano-9b-v2/",
-    "to": "/models/amazon-bedrock/us-gov.nvidia.nemotron-nano-9b-v2/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.qwen.qwen3-coder-30b-a3b-instruct/",
-    "to": "/models/amazon-bedrock/us-gov.qwen.qwen3-coder-30b-a3b-instruct/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.qwen.qwen3-coder-30b-a3b-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.qwen.qwen3-coder-30b-a3b-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.qwen.qwen3-coder-480b-a35b-instruct/",
-    "to": "/models/amazon-bedrock/us-gov.qwen.qwen3-coder-480b-a35b-instruct/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.qwen.qwen3-coder-480b-a35b-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.qwen.qwen3-coder-480b-a35b-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.sd3-5-large-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.sd3-5-large-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-conservative-upscale-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-conservative-upscale-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-creative-upscale-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-creative-upscale-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-fast-upscale-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-fast-upscale-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-image-control-sketch-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-image-control-sketch-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-image-control-structure-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-image-control-structure-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-image-core-v1-1/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-image-core-v1-1/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-image-erase-object-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-image-erase-object-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-image-inpaint-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-image-inpaint-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-image-remove-background-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-image-remove-background-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-image-search-recolor-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-image-search-recolor-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-image-search-replace-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-image-search-replace-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-image-style-guide-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-image-style-guide-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-image-ultra-v1-1/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-image-ultra-v1-1/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-outpaint-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-outpaint-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.stability.stable-style-transfer-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.stability.stable-style-transfer-v1-0/"
-  },
-  {
     "from": "/models/amazon-bedrock-2/us-gov.twelvelabs.marengo-embed-2-7-v1-0/",
     "to": "/models/amazon-bedrock/us-gov.twelvelabs.marengo-embed-2-7-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.twelvelabs.marengo-embed-3-0-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.twelvelabs.marengo-embed-3-0-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.twelvelabs.pegasus-1-2-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.twelvelabs.pegasus-1-2-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.writer.palmyra-x4-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.writer.palmyra-x4-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.writer.palmyra-x5-v1-0/",
-    "to": "/models/amazon-bedrock/us-gov.writer.palmyra-x5-v1-0/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.zai.glm-4.7-flash/",
-    "to": "/models/amazon-bedrock/us-gov.zai.glm-4.7-flash/"
-  },
-  {
-    "from": "/models/amazon-bedrock-2/us-gov.zai.glm-4.7/",
-    "to": "/models/amazon-bedrock/us-gov.zai.glm-4.7/"
   },
   {
     "from": "/models/amazon-bedrock-2/us.ai21.jamba-1-5-large-v1-0/",
@@ -2768,6 +2568,10 @@
     "to": "/models/amazon-bedrock/zai.glm-5/"
   },
   {
+    "from": "/models/azure-openai-5/codex-mini/",
+    "to": "/models/azure-openai/codex-mini/"
+  },
+  {
     "from": "/models/azure-openai-5/cohere-embed-v3-english/",
     "to": "/models/azure-openai/cohere-embed-v3-english/"
   },
@@ -2808,20 +2612,252 @@
     "to": "/models/azure-openai/gpt-4.1/"
   },
   {
+    "from": "/models/azure-openai-5/gpt-4o-mini-transcribe/",
+    "to": "/models/azure-openai/gpt-4o-mini-transcribe/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-4o-mini-tts/",
+    "to": "/models/azure-openai/gpt-4o-mini-tts/"
+  },
+  {
     "from": "/models/azure-openai-5/gpt-4o-mini/",
     "to": "/models/azure-openai/gpt-4o-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-4o-transcribe-diarize/",
+    "to": "/models/azure-openai/gpt-4o-transcribe-diarize/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-4o-transcribe/",
+    "to": "/models/azure-openai/gpt-4o-transcribe/"
   },
   {
     "from": "/models/azure-openai-5/gpt-4o/",
     "to": "/models/azure-openai/gpt-4o/"
   },
   {
+    "from": "/models/azure-openai-5/gpt-5-codex/",
+    "to": "/models/azure-openai/gpt-5-codex/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5-mini/",
+    "to": "/models/azure-openai/gpt-5-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5-nano/",
+    "to": "/models/azure-openai/gpt-5-nano/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5-pro/",
+    "to": "/models/azure-openai/gpt-5-pro/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.1-codex-max/",
+    "to": "/models/azure-openai/gpt-5.1-codex-max/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.1-codex-mini/",
+    "to": "/models/azure-openai/gpt-5.1-codex-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.1-codex/",
+    "to": "/models/azure-openai/gpt-5.1-codex/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.1/",
+    "to": "/models/azure-openai/gpt-5.1/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.2-codex/",
+    "to": "/models/azure-openai/gpt-5.2-codex/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.2/",
+    "to": "/models/azure-openai/gpt-5.2/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.3-codex/",
+    "to": "/models/azure-openai/gpt-5.3-codex/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.4-mini/",
+    "to": "/models/azure-openai/gpt-5.4-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.4-nano/",
+    "to": "/models/azure-openai/gpt-5.4-nano/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.4-pro/",
+    "to": "/models/azure-openai/gpt-5.4-pro/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.4/",
+    "to": "/models/azure-openai/gpt-5.4/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.5/",
+    "to": "/models/azure-openai/gpt-5.5/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.6-luna/",
+    "to": "/models/azure-openai/gpt-5.6-luna/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.6-sol/",
+    "to": "/models/azure-openai/gpt-5.6-sol/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5.6-terra/",
+    "to": "/models/azure-openai/gpt-5.6-terra/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-5/",
+    "to": "/models/azure-openai/gpt-5/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-6-astra/",
+    "to": "/models/azure-openai/gpt-6-astra/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-6-luna/",
+    "to": "/models/azure-openai/gpt-6-luna/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-6-sol/",
+    "to": "/models/azure-openai/gpt-6-sol/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-6.1-sol/",
+    "to": "/models/azure-openai/gpt-6.1-sol/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-6.1-terra/",
+    "to": "/models/azure-openai/gpt-6.1-terra/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-audio-1.5/",
+    "to": "/models/azure-openai/gpt-audio-1.5/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-audio-mini/",
+    "to": "/models/azure-openai/gpt-audio-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-audio/",
+    "to": "/models/azure-openai/gpt-audio/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-chat-latest/",
+    "to": "/models/azure-openai/gpt-chat-latest/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-image-1-mini/",
+    "to": "/models/azure-openai/gpt-image-1-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-image-1.5/",
+    "to": "/models/azure-openai/gpt-image-1.5/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-image-1/",
+    "to": "/models/azure-openai/gpt-image-1/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-image-2.5-flare/",
+    "to": "/models/azure-openai/gpt-image-2.5-flare/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-image-2.5-sunburst/",
+    "to": "/models/azure-openai/gpt-image-2.5-sunburst/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-image-2.6-flare/",
+    "to": "/models/azure-openai/gpt-image-2.6-flare/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-image-2.6-sunburst/",
+    "to": "/models/azure-openai/gpt-image-2.6-sunburst/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-image-2/",
+    "to": "/models/azure-openai/gpt-image-2/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-live-transcribe/",
+    "to": "/models/azure-openai/gpt-live-transcribe/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-realtime-2/",
+    "to": "/models/azure-openai/gpt-realtime-2/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-realtime-mini/",
+    "to": "/models/azure-openai/gpt-realtime-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-realtime-translate/",
+    "to": "/models/azure-openai/gpt-realtime-translate/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-realtime-whisper/",
+    "to": "/models/azure-openai/gpt-realtime-whisper/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-realtime/",
+    "to": "/models/azure-openai/gpt-realtime/"
+  },
+  {
+    "from": "/models/azure-openai-5/gpt-transcribe/",
+    "to": "/models/azure-openai/gpt-transcribe/"
+  },
+  {
     "from": "/models/azure-openai-5/mistral-small-2503/",
     "to": "/models/azure-openai/mistral-small-2503/"
   },
   {
+    "from": "/models/azure-openai-5/o1-pro/",
+    "to": "/models/azure-openai/o1-pro/"
+  },
+  {
+    "from": "/models/azure-openai-5/o1/",
+    "to": "/models/azure-openai/o1/"
+  },
+  {
+    "from": "/models/azure-openai-5/o3-deep-research/",
+    "to": "/models/azure-openai/o3-deep-research/"
+  },
+  {
+    "from": "/models/azure-openai-5/o3-mini/",
+    "to": "/models/azure-openai/o3-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/o3-pro/",
+    "to": "/models/azure-openai/o3-pro/"
+  },
+  {
+    "from": "/models/azure-openai-5/o3/",
+    "to": "/models/azure-openai/o3/"
+  },
+  {
     "from": "/models/azure-openai-5/o4-mini/",
     "to": "/models/azure-openai/o4-mini/"
+  },
+  {
+    "from": "/models/azure-openai-5/text-embedding-3-large/",
+    "to": "/models/azure-openai/text-embedding-3-large/"
+  },
+  {
+    "from": "/models/azure-openai-5/text-embedding-3-small/",
+    "to": "/models/azure-openai/text-embedding-3-small/"
+  },
+  {
+    "from": "/models/azure-openai-5/text-embedding-ada-002/",
+    "to": "/models/azure-openai/text-embedding-ada-002/"
+  },
+  {
+    "from": "/models/azure-openai-5/tts-hd/",
+    "to": "/models/azure-openai/tts-hd/"
   },
   {
     "from": "/models/cohere-2/c4ai-aya-expanse-8b/",
@@ -3448,18 +3484,6 @@
     "to": "/models/together-ai/deepseek-ai/deepseek-v4-pro/"
   },
   {
-    "from": "/models/together-ai-2/deepseek-r1/",
-    "to": "/models/together-ai/deepseek-r1/"
-  },
-  {
-    "from": "/models/together-ai-2/deepseek-v3-0324/",
-    "to": "/models/together-ai/deepseek-v3-0324/"
-  },
-  {
-    "from": "/models/together-ai-2/deepseek-v3/",
-    "to": "/models/together-ai/deepseek-v3/"
-  },
-  {
     "from": "/models/together-ai-2/garage-baind/platypus2-70b-instruct/",
     "to": "/models/together-ai/garage-baind/platypus2-70b-instruct/"
   },
@@ -3602,10 +3626,6 @@
   {
     "from": "/models/together-ai-2/intfloat/multilingual-e5-large-instruct/",
     "to": "/models/together-ai/intfloat/multilingual-e5-large-instruct/"
-  },
-  {
-    "from": "/models/together-ai-2/kimi-k2/",
-    "to": "/models/together-ai/kimi-k2/"
   },
   {
     "from": "/models/together-ai-2/lmsys/vicuna-13b-v1.5/",
@@ -4904,6 +4924,10 @@
     "to": "/models/vertex-ai/gpt-oss-20b-maas/"
   },
   {
+    "from": "/models/vertex-ai-2/imagegeneration-002-2/",
+    "to": "/models/vertex-ai/imagegeneration-002/"
+  },
+  {
     "from": "/models/vertex-ai-2/imagegeneration-002/",
     "to": "/models/vertex-ai/imagegeneration-002/"
   },
@@ -4916,8 +4940,16 @@
     "to": "/models/vertex-ai/imagegeneration-004/"
   },
   {
+    "from": "/models/vertex-ai-2/imagegeneration-005-2/",
+    "to": "/models/vertex-ai/imagegeneration-005/"
+  },
+  {
     "from": "/models/vertex-ai-2/imagegeneration-005/",
     "to": "/models/vertex-ai/imagegeneration-005/"
+  },
+  {
+    "from": "/models/vertex-ai-2/imagegeneration-006-2/",
+    "to": "/models/vertex-ai/imagegeneration-006/"
   },
   {
     "from": "/models/vertex-ai-2/imagegeneration-006/",
@@ -5000,6 +5032,10 @@
     "to": "/models/vertex-ai/imagetext-001/"
   },
   {
+    "from": "/models/vertex-ai-2/imagetext/",
+    "to": "/models/vertex-ai/imagetext/"
+  },
+  {
     "from": "/models/vertex-ai-2/jamba-1.5-large/",
     "to": "/models/vertex-ai/jamba-1.5-large/"
   },
@@ -5040,6 +5076,10 @@
     "to": "/models/vertex-ai/multilingual-e5-small-maas/"
   },
   {
+    "from": "/models/vertex-ai-2/multimodalembedding-001/",
+    "to": "/models/vertex-ai/multimodalembedding-001/"
+  },
+  {
     "from": "/models/vertex-ai-2/qwen3-235b-a22b-instruct-2507-maas/",
     "to": "/models/vertex-ai/qwen3-235b-a22b-instruct-2507-maas/"
   },
@@ -5070,6 +5110,22 @@
   {
     "from": "/models/vertex-ai-2/text-multilingual-embedding-002/",
     "to": "/models/vertex-ai/text-multilingual-embedding-002/"
+  },
+  {
+    "from": "/models/vertex-ai-2/textembedding-gecko-001/",
+    "to": "/models/vertex-ai/textembedding-gecko-001/"
+  },
+  {
+    "from": "/models/vertex-ai-2/textembedding-gecko-002/",
+    "to": "/models/vertex-ai/textembedding-gecko-002/"
+  },
+  {
+    "from": "/models/vertex-ai-2/textembedding-gecko-003/",
+    "to": "/models/vertex-ai/textembedding-gecko-003/"
+  },
+  {
+    "from": "/models/vertex-ai-2/textembedding-gecko-multilingual-001/",
+    "to": "/models/vertex-ai/textembedding-gecko-multilingual-001/"
   },
   {
     "from": "/models/vertex-ai-2/veo-001-preview-0815/",

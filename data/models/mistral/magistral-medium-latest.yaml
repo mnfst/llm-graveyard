@@ -1,8 +1,18 @@
 model: magistral-medium-latest
-title: magistral-medium-latest is deprecated
+title: magistral-medium-latest stops working
 outcome: fails
+announced_on: 2026-05-22
+shutdown_on: 2026-07-31
+replacement: "Recommended by Mistral: Mistral Medium 3.5."
+summary: >-
+  On July 31, 2026, Mistral retired model magistral-medium-latest. All API calls to api.mistral.ai
+  specifying model magistral-medium-latest fail since that date. Mistral previously announced this
+  model retirement on May 22, 2026. Any existing integration that still targets model
+  magistral-medium-latest fails until updated.
+migration_guide: Switch your requests to Mistral Medium 3.5, which is recommended by Mistral.
+text_by: writer
 source:
-  kind: models_dev
-  url: https://models.dev/api.json#mistral
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
 published_at: 2026-10-19T18:50:11.175Z
-updated_at: 2026-10-19T18:50:11.175Z
+updated_at: 2026-12-31T05:27:58.826Z

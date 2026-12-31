@@ -4,12 +4,13 @@ outcome: fails
 shutdown_on: 2026-12-31
 replacement: Move to google/gemma-4-26B-A4B-it, recommended by DeepInfra.
 summary: >-
-  DeepInfra will retire the microsoft/phi-4 model on December 31, 2026. Calls specifying model
-  microsoft/phi-4 will fail after this date.
-migration_guide: Move to google/gemma-4-26B-A4B-it, which is recommended by DeepInfra.
+  DeepInfra retired model microsoft/phi-4 on December 31, 2026. Any API calls that specify model
+  microsoft/phi-4 fail since this date. The retirement affects every request directed to this
+  identifier, and the provider no longer answers requests that use model microsoft/phi-4.
+migration_guide: DeepInfra recommends migrating to google/gemma-4-26B-A4B-it.
 text_by: writer
 source:
   kind: gateway_models
   url: https://api.deepinfra.com/models/list
 published_at: 2026-12-02T01:26:35.032Z
-updated_at: 2026-12-02T02:25:37.953Z
+updated_at: 2026-12-31T01:27:16.981Z

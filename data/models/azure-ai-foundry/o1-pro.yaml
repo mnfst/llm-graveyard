@@ -2,17 +2,18 @@ model: o1-pro
 title: o1-pro stops working
 outcome: fails
 shutdown_on: 2026-11-19
-replacement: Move to gpt-5.6-sol 4, recommended by Microsoft.
+replacement: Move to gpt-5.6-sol, recommended by Microsoft.
 summary: >-
-  Azure AI Foundry retired model o1-pro on November 19, 2026. Starting on this day, calls using this
-  model fail. The change applies to requests routed to the service host.
-migration_guide: Move to gpt-5.6-sol 4, which is recommended by Microsoft as the replacement.
+  On November 19, 2026, Azure AI Foundry retired model o1-pro. All calls directed to model o1-pro
+  fail since that day. The change applies to version 2025-03-19 across *.services.ai.azure.com
+  endpoints. Applications that still target this model identifier now fail.
+migration_guide: Move to gpt-5.6-sol, recommended by Microsoft.
 text_by: writer
 quote: >-
   Model: o1-pro; Version: 2025-03-19; Lifecycle: Deprecated; Retirement date: 2026-11-19;
-  Replacement: gpt-5.6-sol 4
+  Replacement: gpt-5.6-sol
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-19T13:48:41.173Z
+updated_at: 2026-12-31T02:28:15.392Z

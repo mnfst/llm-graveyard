@@ -254,6 +254,17 @@
       "title": "glm-5.2 is deprecated",
       "updated_at": "2026-11-19T16:49:15.260Z"
     },
+    "glm-5.3-fast": {
+      "model": "glm-5.3-fast",
+      "outcome": "fails",
+      "published_at": "2026-12-31T02:27:49.707Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "glm-5.3-fast is deprecated",
+      "updated_at": "2026-12-31T02:27:49.707Z"
+    },
     "glm-5.3-flash-free": {
       "model": "glm-5.3-flash-free",
       "outcome": "fails",
@@ -363,6 +374,17 @@
       },
       "title": "kimi-k2.6 is deprecated",
       "updated_at": "2026-11-24T21:49:18.339Z"
+    },
+    "kimi-k3.1-pro-fast": {
+      "model": "kimi-k3.1-pro-fast",
+      "outcome": "fails",
+      "published_at": "2026-12-31T02:27:49.707Z",
+      "source": {
+        "kind": "models_dev",
+        "url": "https://models.dev/api.json#opencode"
+      },
+      "title": "kimi-k3.1-pro-fast is deprecated",
+      "updated_at": "2026-12-31T02:27:49.707Z"
     },
     "laguna-s-2.1-free": {
       "model": "laguna-s-2.1-free",

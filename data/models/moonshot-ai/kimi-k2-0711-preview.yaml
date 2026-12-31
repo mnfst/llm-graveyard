@@ -1,11 +1,17 @@
 model: kimi-k2-0711-preview
-title: kimi-k2-0711-preview is deprecated
+title: kimi-k2-0711-preview stops working
 outcome: fails
+shutdown_on: 2026-05-25
+replacement: Move to kimi-k3.1-pro, recommended by Moonshot AI.
+summary: >-
+  On May 25, 2026, Moonshot AI retired the model kimi-k2-0711-preview. Any requests directed to
+  model kimi-k2-0711-preview fail since that day. The provider officially marked the model as
+  deprecated and discontinued service for it.
+migration_guide: Update your requests to use kimi-k3.1-pro, which is recommended by Moonshot AI as the replacement.
+text_by: writer
 quote: "Model Name: kimi-k2-0711-preview; Description: Deprecated"
 source:
   kind: model_deprecations
   url: https://platform.kimi.ai/docs/models.md
-shortfall:
-  - no_migration
 published_at: 2026-10-15T08:52:38.493Z
-updated_at: 2026-11-05T06:08:02.191Z
+updated_at: 2026-12-31T06:28:14.261Z

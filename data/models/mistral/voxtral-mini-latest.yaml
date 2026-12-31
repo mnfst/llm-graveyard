@@ -1,8 +1,16 @@
 model: voxtral-mini-latest
-title: voxtral-mini-latest is deprecated
+title: voxtral-mini-latest stops working
 outcome: fails
+announced_on: 2026-10-31
+shutdown_on: 2027-04-30
+replacement: "Recommended by Mistral: Voxtral Mini Transcribe 3."
+summary: >-
+  Mistral will retire model voxtral-mini-latest on April 30, 2027. Any API requests sent to model
+  voxtral-mini-latest will fail after that date.
+migration_guide: Switch to Voxtral Mini Transcribe 3, which is recommended by Mistral.
+text_by: writer
 source:
-  kind: models_dev
-  url: https://models.dev/api.json#mistral
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
 published_at: 2026-11-23T19:49:14.224Z
-updated_at: 2026-11-23T19:49:14.224Z
+updated_at: 2026-12-31T03:27:05.610Z

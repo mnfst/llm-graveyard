@@ -1,18 +1,23 @@
 model: imagegeneration@005
 title: imagegeneration@005 stops working
 outcome: fails
-announced_on: 2025-06-24
-shutdown_on: 2025-09-24
-replacement: For more information, see Migrate to Imagen 3.
+shutdown_on: 2026-06-30
+replacement: >-
+  Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on
+  2027-03-15.
 summary: >-
-  On September 24, 2025, model imagegeneration@005 was retired on Vertex AI. Requests targeting this
-  model fail since that date. The retirement affected the Imagen 2 model imagegeneration@005 hosted
-  at us-central1-aiplatform.googleapis.com.
-migration_guide: Migrate to Imagen 3 to replace the retired model.
+  On June 30, 2026, Vertex AI retired model imagegeneration@005. Requests sent to model
+  imagegeneration@005 fail since that date. The model, originally released on November 22, 2023, is
+  no longer operational, and calls using this identifier receive failure responses.
+migration_guide: >-
+  Move to gemini-3.1-flash-lite-image. While gemini-2.5-flash-image was initially recommended, it
+  stops working on March 15, 2027.
 text_by: writer
-quote: "- Imagen 2 models imagegeneration@005 and imagegeneration@006"
+quote: >-
+  Model ID: imagegeneration@005; Release date: November 22, 2023; Retirement date: June 30, 2026;
+  Recommended upgrade: gemini-2.5-flash-image
 source:
-  kind: changelog
-  url: https://docs.cloud.google.com/vertex-ai/generative-ai/docs/release-notes
-published_at: 2026-10-29T19:29:55.482Z
-updated_at: 2026-11-06T22:33:58.860Z
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-12-31T02:27:45.852Z
+updated_at: 2026-12-31T12:23:42.207Z

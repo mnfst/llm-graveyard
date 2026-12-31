@@ -1,0 +1,17 @@
+model: pixtral-large-latest
+title: pixtral-large-latest stops working
+outcome: fails
+announced_on: 2026-02-27
+shutdown_on: 2026-05-31
+replacement: "Recommended by Mistral: Mistral Medium 3.5."
+summary: >-
+  The model pixtral-large-latest was retired on May 31, 2026. This change directly affects any API
+  calls to api.mistral.ai specifying model pixtral-large-latest. Since that date, all requests
+  utilizing this identifier fail rather than returning responses.
+migration_guide: Switch to Mistral Medium 3.5, which is recommended by Mistral.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-12-31T02:27:42.346Z
+updated_at: 2026-12-31T06:28:04.380Z

@@ -1,9 +1,8 @@
 model: inclusionai/ling-3.0-flash-vl
 title: inclusionai/ling-3.0-flash-vl stops working
 outcome: fails
-shutdown_on: 2026-12-20
 source:
   kind: models_dev
   url: https://models.dev/api.json#deepinfra
 published_at: 2026-12-08T09:04:34.592Z
-updated_at: 2026-12-20T18:10:12.382Z
+updated_at: 2026-12-30T17:26:16.576Z

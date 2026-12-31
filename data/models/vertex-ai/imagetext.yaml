@@ -1,0 +1,23 @@
+model: imagetext
+title: imagetext stops working
+outcome: fails
+shutdown_on: 2025-09-24
+replacement: >-
+  Move to gemini-3.1-flash-lite-image. gemini-2.5-flash-image, named first, stops working on
+  2027-03-15.
+summary: >-
+  The Vertex AI model imagetext reached its retirement date on September 24, 2025. This shutdown
+  affects all API requests directed to model imagetext on aiplatform.googleapis.com. Calls targeting
+  this model fail since that day, as the service no longer serves traffic for it.
+migration_guide: >-
+  Move to gemini-3.1-flash-lite-image. The earlier upgrade option, gemini-2.5-flash-image, stops
+  working on March 15, 2027.
+text_by: writer
+quote: >-
+  Model ID: imagetext; Release date: June 7, 2023; Retirement date: September 24, 2025; Recommended
+  upgrade: gemini-2.5-flash-image
+source:
+  kind: model_deprecations
+  url: https://cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions
+published_at: 2026-12-31T02:27:45.852Z
+updated_at: 2026-12-31T10:54:37.912Z

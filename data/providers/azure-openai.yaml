@@ -4,6 +4,7 @@ site: https://azure.com
 category: cloud
 sources:
   - kind: model_deprecations
-    url: https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements
+    url: >-
+      https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai
   - kind: models_dev
     url: https://models.dev/api.json#azure

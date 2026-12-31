@@ -3,15 +3,15 @@ title: labs-mistral-small-creative stops working
 outcome: fails
 announced_on: 2026-03-31
 shutdown_on: 2026-04-30
-replacement: "Recommended by Mistral: Ministral 3 8B."
+replacement: "Recommended by Mistral: Ministral 3 (8B)."
 summary: >-
-  Mistral retired the model labs-mistral-small-creative on April 30, 2026. Any requests specifying
-  model labs-mistral-small-creative fail since that date. The change took effect following an
-  announcement on March 31, 2026.
-migration_guide: Switch to Ministral 3 8B, which is recommended by Mistral as the replacement.
+  The labs-mistral-small-creative model was retired on April 30, 2026, following an announcement on
+  March 31, 2026. API requests sent to model labs-mistral-small-creative fail since that date.
+  Applications targeting this model identifier no longer receive responses from the Mistral API.
+migration_guide: Update your requests to use Ministral 3 (8B), which is the replacement recommended by Mistral.
 text_by: writer
 source:
   kind: mistral
   url: https://docs.mistral.ai/getting-started/models/models_overview/
 published_at: 2026-10-14T20:16:06.656Z
-updated_at: 2026-11-06T08:57:00.482Z
+updated_at: 2026-12-31T10:54:33.656Z

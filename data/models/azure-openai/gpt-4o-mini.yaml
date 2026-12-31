@@ -1,12 +1,22 @@
 model: gpt-4o-mini
 title: gpt-4o-mini stops working
 outcome: fails
-shutdown_on: 2027-10-01
+shutdown_on: 2027-04-14
+replacement: Move to gpt-6-luna. gpt-5-mini, also named, stops working on 2027-07-13.
+summary: >-
+  On April 14, 2027, model gpt-4o-mini will be retired in Azure OpenAI. Any API requests targeting
+  model gpt-4o-mini will fail after this cutoff date. The change affects version 2024-07-18, which
+  has been marked as deprecated ahead of its complete shutdown.
+migration_guide: >-
+  Update deployments to use gpt-6-luna. While gpt-5-mini is also named as a replacement, it stops
+  working on July 13, 2027.
+text_by: writer
 quote: >-
-  Model: gpt-4o-mini; Version: 2024-07-18; Training retirement date: No earlier than 2027-04-01 1;
-  Deployment retirement date: 2027-10-01
+  Model: gpt-4o-mini; Version: 2024-07-18; Lifecycle: Deprecated; Retirement date: 2027-04-14 3;
+  Replacement: Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5-mini (2025-08-07)
 source:
   kind: model_deprecations
-  url: https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements
+  url: >-
+    https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai
 published_at: 2026-10-19T18:50:24.179Z
-updated_at: 2026-11-04T05:15:38.033Z
+updated_at: 2026-12-31T00:30:35.204Z

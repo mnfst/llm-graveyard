@@ -1,11 +1,17 @@
 model: moonshot-v1-8k
-title: moonshot-v1-8k is deprecated
+title: moonshot-v1-8k stops working
 outcome: fails
+shutdown_on: 2026-08-31
+replacement: Move to kimi-k3.1-pro, recommended by Moonshot AI.
+summary: >-
+  On August 31, 2026, Moonshot AI retired model moonshot-v1-8k. Requests sent to the api.moonshot.ai
+  host specifying model moonshot-v1-8k fail since that day. The model was previously listed with a
+  description of deprecated before all access was discontinued.
+migration_guide: Switch requests to kimi-k3.1-pro, which Moonshot AI recommends as the replacement.
+text_by: writer
 quote: "Model Name: moonshot-v1-8k; Description: Deprecated"
 source:
   kind: model_deprecations
   url: https://platform.kimi.ai/docs/models.md
-shortfall:
-  - no_migration
 published_at: 2026-10-15T08:52:38.493Z
-updated_at: 2026-11-05T06:08:02.191Z
+updated_at: 2026-12-31T04:28:44.492Z

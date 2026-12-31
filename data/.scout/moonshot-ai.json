@@ -18,94 +18,106 @@
       "updated_at": "2026-11-06T06:49:59.667Z"
     },
     "kimi-k2-0711-preview": {
+      "migration_guide": "Update your requests to use kimi-k3.1-pro, which is recommended by Moonshot AI as the replacement.",
       "model": "kimi-k2-0711-preview",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: kimi-k2-0711-preview; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-05-25",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "kimi-k2-0711-preview is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "On May 25, 2026, Moonshot AI retired the model kimi-k2-0711-preview. Any requests directed to model kimi-k2-0711-preview fail since that day. The provider officially marked the model as deprecated and discontinued service for it.",
+      "text_by": "writer",
+      "title": "kimi-k2-0711-preview stops working",
+      "updated_at": "2026-12-31T06:28:14.261Z"
     },
     "kimi-k2-0905-preview": {
+      "migration_guide": "Switch your requests to kimi-k3.1-pro, which is recommended by Moonshot AI as the replacement model.",
       "model": "kimi-k2-0905-preview",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: kimi-k2-0905-preview; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-05-25",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "kimi-k2-0905-preview is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "On May 25, 2026, Moonshot AI shut down model kimi-k2-0905-preview. All API calls using model kimi-k2-0905-preview fail since that date. The model was previously listed with a description of deprecated, and requests sent to api.moonshot.ai using this model ID can no longer be processed.",
+      "text_by": "writer",
+      "title": "kimi-k2-0905-preview stops working",
+      "updated_at": "2026-12-31T06:28:16.397Z"
     },
     "kimi-k2-thinking": {
+      "migration_guide": "Move to kimi-k3.1-pro, as recommended by Moonshot AI.",
       "model": "kimi-k2-thinking",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: kimi-k2-thinking; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-05-25",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "kimi-k2-thinking is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "On May 25, 2026, Moonshot AI retired model kimi-k2-thinking. API calls targeting model kimi-k2-thinking fail since that date. The provider listed model kimi-k2-thinking with the description Deprecated, and requests relying on this model are no longer processed.",
+      "text_by": "writer",
+      "title": "kimi-k2-thinking stops working",
+      "updated_at": "2026-12-31T06:28:09.283Z"
     },
     "kimi-k2-thinking-turbo": {
+      "migration_guide": "Switch to kimi-k3.1-pro as recommended by Moonshot AI.",
       "model": "kimi-k2-thinking-turbo",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: kimi-k2-thinking-turbo; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-05-25",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "kimi-k2-thinking-turbo is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "On May 25, 2026, Moonshot AI retired model kimi-k2-thinking-turbo. Any API calls specifying model kimi-k2-thinking-turbo fail since that date. The provider marked the model description as Deprecated and shut down the model, causing all subsequent requests using this identifier to fail.",
+      "text_by": "writer",
+      "title": "kimi-k2-thinking-turbo stops working",
+      "updated_at": "2026-12-31T06:28:24.592Z"
     },
     "kimi-k2-turbo-preview": {
+      "migration_guide": "Update your API calls to use kimi-k3.1-pro, which is recommended by Moonshot AI.",
       "model": "kimi-k2-turbo-preview",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: kimi-k2-turbo-preview; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-05-25",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "kimi-k2-turbo-preview is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "On May 25, 2026, model kimi-k2-turbo-preview was retired and ceased functioning. Any API requests sent to api.moonshot.ai that target model kimi-k2-turbo-preview fail since that date. Moonshot AI marked the model as deprecated and no longer serves requests directed to it.",
+      "text_by": "writer",
+      "title": "kimi-k2-turbo-preview stops working",
+      "updated_at": "2026-12-31T07:27:57.734Z"
     },
     "kimi-k2.5": {
+      "migration_guide": "Move to kimi-k3.1-pro, as recommended by Moonshot AI.",
       "model": "kimi-k2.5",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: kimi-k2.5; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-08-31",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "kimi-k2.5 is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "On August 31, 2026, Moonshot AI retired model kimi-k2.5. Requests specifying model kimi-k2.5 fail since that day, as the provider marked the model as Deprecated in its documentation. Any applications sending requests to api.moonshot.ai using this model identifier receive failures instead of valid responses.",
+      "text_by": "writer",
+      "title": "kimi-k2.5 stops working",
+      "updated_at": "2026-12-31T04:28:36.092Z"
     },
     "kimi-k2.6": {
       "model": "kimi-k2.6",
@@ -199,109 +211,123 @@
       "updated_at": "2026-11-05T09:59:41.368Z"
     },
     "moonshot-v1-128k": {
+      "migration_guide": "Update your API calls to use kimi-k3.1-pro, which Moonshot AI recommends as the replacement model.",
       "model": "moonshot-v1-128k",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: moonshot-v1-128k; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-08-31",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "moonshot-v1-128k is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "Moonshot AI retired model moonshot-v1-128k on August 31, 2026. Any API requests targeting model moonshot-v1-128k fail since that date rather than being redirected. The provider previously marked the model as deprecated in its documentation, and it is no longer available for completions.",
+      "text_by": "writer",
+      "title": "moonshot-v1-128k stops working",
+      "updated_at": "2026-12-31T04:28:44.010Z"
     },
     "moonshot-v1-128k-vision-preview": {
+      "migration_guide": "Update your integration to call kimi-k3.1-pro, which is recommended by Moonshot AI.",
       "model": "moonshot-v1-128k-vision-preview",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: moonshot-v1-128k-vision-preview; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-08-31",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "moonshot-v1-128k-vision-preview is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "Moonshot AI retired model moonshot-v1-128k-vision-preview on August 31, 2026. Any API requests directed to model moonshot-v1-128k-vision-preview fail since that cutoff date rather than returning a response. The provider documentation designated the model as deprecated and no longer available for production calls.",
+      "text_by": "writer",
+      "title": "moonshot-v1-128k-vision-preview stops working",
+      "updated_at": "2026-12-31T04:28:23.745Z"
     },
     "moonshot-v1-32k": {
+      "migration_guide": "Move to kimi-k3.1-pro, as recommended by Moonshot AI.",
       "model": "moonshot-v1-32k",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: moonshot-v1-32k; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-08-31",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "moonshot-v1-32k is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "On August 31, 2026, model moonshot-v1-32k was retired by Moonshot AI. Requests to model moonshot-v1-32k fail since that date. The provider marked the description of model moonshot-v1-32k as Deprecated. Calls made to api.moonshot.ai referencing model moonshot-v1-32k fail rather than being redirected.",
+      "text_by": "writer",
+      "title": "moonshot-v1-32k stops working",
+      "updated_at": "2026-12-31T04:28:36.379Z"
     },
     "moonshot-v1-32k-vision-preview": {
+      "migration_guide": "Switch calls to kimi-k3.1-pro, which Moonshot AI recommends as the replacement.",
       "model": "moonshot-v1-32k-vision-preview",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: moonshot-v1-32k-vision-preview; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-08-31",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "moonshot-v1-32k-vision-preview is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "On August 31, 2026, Moonshot AI retired model moonshot-v1-32k-vision-preview. Any API requests targeting model moonshot-v1-32k-vision-preview fail since that date rather than being redirected to an active alternative. The provider previously marked the model's description as deprecated ahead of the shutdown.",
+      "text_by": "writer",
+      "title": "moonshot-v1-32k-vision-preview stops working",
+      "updated_at": "2026-12-31T04:28:28.151Z"
     },
     "moonshot-v1-8k": {
+      "migration_guide": "Switch requests to kimi-k3.1-pro, which Moonshot AI recommends as the replacement.",
       "model": "moonshot-v1-8k",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: moonshot-v1-8k; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-08-31",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "moonshot-v1-8k is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "On August 31, 2026, Moonshot AI retired model moonshot-v1-8k. Requests sent to the api.moonshot.ai host specifying model moonshot-v1-8k fail since that day. The model was previously listed with a description of deprecated before all access was discontinued.",
+      "text_by": "writer",
+      "title": "moonshot-v1-8k stops working",
+      "updated_at": "2026-12-31T04:28:44.492Z"
     },
     "moonshot-v1-8k-vision-preview": {
+      "migration_guide": "Move to kimi-k3.1-pro, which is recommended by Moonshot AI as the replacement.",
       "model": "moonshot-v1-8k-vision-preview",
       "outcome": "fails",
       "published_at": "2026-10-15T08:52:38.493Z",
       "quote": "Model Name: moonshot-v1-8k-vision-preview; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-08-31",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "moonshot-v1-8k-vision-preview is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "Moonshot AI retired model moonshot-v1-8k-vision-preview on August 31, 2026. The provider marked it as deprecated, and all API requests specifying model moonshot-v1-8k-vision-preview fail since that date. Calls targeting this model are not redirected to an updated version.",
+      "text_by": "writer",
+      "title": "moonshot-v1-8k-vision-preview stops working",
+      "updated_at": "2026-12-31T04:28:37.588Z"
     },
     "moonshot-v1-auto": {
+      "migration_guide": "Update requests to use kimi-k3.1-pro, which Moonshot AI recommends as the replacement.",
       "model": "moonshot-v1-auto",
       "outcome": "fails",
       "published_at": "2026-10-19T18:50:21.972Z",
       "quote": "Model Name: moonshot-v1-auto; Description: Deprecated",
-      "shortfall": [
-        "no_migration"
-      ],
+      "replacement": "Move to kimi-k3.1-pro, recommended by Moonshot AI.",
+      "shutdown_on": "2026-08-31",
       "source": {
         "kind": "model_deprecations",
         "url": "https://platform.kimi.ai/docs/models.md"
       },
-      "title": "moonshot-v1-auto is deprecated",
-      "updated_at": "2026-11-05T06:08:02.191Z"
+      "summary": "Calls specifying model moonshot-v1-auto fail since August 31, 2026, when Moonshot AI retired the model. The model was marked as deprecated and is no longer operational. Any requests targeting this model id now result in errors.",
+      "text_by": "writer",
+      "title": "moonshot-v1-auto stops working",
+      "updated_at": "2026-12-31T07:27:37.379Z"
     }
   },
   "provider": {

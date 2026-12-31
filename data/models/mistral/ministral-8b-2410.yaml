@@ -3,14 +3,16 @@ title: ministral-8b-2410 stops working
 outcome: fails
 announced_on: 2025-12-02
 shutdown_on: 2025-12-31
-replacement: "Recommended by Mistral: Ministral 3 8B."
+replacement: "Recommended by Mistral: Ministral 3 (8B)."
 summary: >-
-  Mistral retired model ministral-8b-2410 on December 31, 2025. Calls using this model fail since
-  that date. The change took effect following its announcement on December 2, 2025.
-migration_guide: Mistral recommends migrating to Ministral 3 8B.
+  On December 31, 2025, Mistral retired model ministral-8b-2410 on api.mistral.ai. Calls targeting
+  model ministral-8b-2410 fail since that day instead of being routed to another version. Developers
+  still making requests with model ministral-8b-2410 must update their applications because those
+  calls fail.
+migration_guide: Update your calls to use Ministral 3 (8B), which is the replacement recommended by Mistral.
 text_by: writer
 source:
   kind: mistral
   url: https://docs.mistral.ai/getting-started/models/models_overview/
 published_at: 2026-10-14T20:16:06.656Z
-updated_at: 2026-11-06T17:02:34.642Z
+updated_at: 2026-12-31T06:28:56.111Z

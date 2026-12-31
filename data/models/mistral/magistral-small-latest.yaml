@@ -1,0 +1,18 @@
+model: magistral-small-latest
+title: magistral-small-latest stops working
+outcome: fails
+announced_on: 2026-04-30
+shutdown_on: 2026-07-31
+replacement: "Recommended by Mistral: Mistral Small 4."
+summary: >-
+  On July 31, 2026, Mistral retired model magistral-small-latest across api.mistral.ai. All calls
+  specifying model magistral-small-latest fail since that day. The provider announced this model
+  retirement on April 30, 2026, and incoming requests to the retired model are not redirected to
+  another version.
+migration_guide: Switch your requests to Mistral Small 4, which is recommended by Mistral as the replacement.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-12-31T02:27:42.346Z
+updated_at: 2026-12-31T05:28:04.048Z

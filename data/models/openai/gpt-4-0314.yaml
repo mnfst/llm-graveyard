@@ -1,19 +1,23 @@
 model: gpt-4-0314
 title: gpt-4-0314 stops working
 outcome: fails
-shutdown_on: 2024-06-13
-replacement: Move to gpt-6-luna. gpt-4o, named first, stops working on 2027-01-14.
+shutdown_on: 2026-03-26
+replacement: >-
+  Move to latency-sensitive. gpt-5, also named, stopped working on 2026-12-11. gpt-4.1, also named,
+  stops working on 2027-01-14.
 summary: >-
-  On June 13, 2024, the gpt-4-0314 model stopped working and was retired. This change affects all
-  requests directed to model gpt-4-0314. Calls targeting this model fail since that date.
-migration_guide: Move to gpt-6-luna. The listed replacement gpt-4o stops working on January 14, 2027.
+  The model gpt-4-0314 was retired on March 26, 2026. Any calls specifying model gpt-4-0314 fail
+  since that date rather than being answered by a newer version. Developers sending requests with
+  this identifier must update their configurations because the model is no longer available.
+migration_guide: >-
+  Move to latency-sensitive. The replacement gpt-5 stopped working on December 11, 2026, while
+  gpt-4.1 stops working on January 14, 2027.
 text_by: writer
 quote: >-
-  Shutdown date: Jun 13, 2024 Earliest estimate; Affected model or feature: gpt-4-0314 Historical
-  price $30.00 / 1M input tokens + $60.00 / 1M output tokens; Listed replacement: gpt-4o; Notice
-  date: Jun 13, 2023
+  Shutdown date: Mar 26, 2026; Affected model or feature: gpt-4-0314; Listed replacement: gpt-5 , or
+  gpt-4.1 for latency-sensitive tasks that don’t require reasoning; Notice date: Sep 26, 2025
 source:
   kind: model_deprecations
   url: https://developers.openai.com/api/docs/deprecations
 published_at: 2026-10-14T20:16:10.537Z
-updated_at: 2026-11-13T21:12:10.487Z
+updated_at: 2026-12-31T08:54:45.067Z

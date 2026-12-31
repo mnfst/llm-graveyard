@@ -3,22 +3,22 @@ title: cohere-command-a-plus-05-2026 stops working
 outcome: fails
 shutdown_on: 2026-10-16
 replacement: >-
-  Move to coherelabs-command-a-plus-05-2026-fp8 1, coherelabs-command-a-plus-05-2026-bf16 1,
-  coherelabs-command-a-plus-05-2026-w4a4 1, recommended by Microsoft.
+  Move to coherelabs-command-a-plus-05-2026-fp8, coherelabs-command-a-plus-05-2026-bf16,
+  coherelabs-command-a-plus-05-2026-w4a4, recommended by Microsoft.
 summary: >-
-  On October 16, 2026, Azure AI Foundry retired preview model cohere-command-a-plus-05-2026. Calls
-  targeting this model fail since that date. The change affects any requests directed to model
-  cohere-command-a-plus-05-2026 version 1.
+  Azure AI Foundry retired model cohere-command-a-plus-05-2026 on October 16, 2026. All calls to
+  model cohere-command-a-plus-05-2026 fail since that date. The model was previously available in
+  preview as version 1, and requests sent to it are no longer served.
 migration_guide: >-
-  Move to coherelabs-command-a-plus-05-2026-fp8 1, coherelabs-command-a-plus-05-2026-bf16 1, or
-  coherelabs-command-a-plus-05-2026-w4a4 1, as recommended by Microsoft.
+  Move to coherelabs-command-a-plus-05-2026-fp8, coherelabs-command-a-plus-05-2026-bf16, or
+  coherelabs-command-a-plus-05-2026-w4a4, as recommended by Microsoft.
 text_by: writer
 quote: >-
   Model: Cohere-command-a-plus-05-2026; Version: 1; Lifecycle: Preview; Retirement date: 2026-10-16;
-  Replacement: coherelabs-command-a-plus-05-2026-fp8 1 , coherelabs-command-a-plus-05-2026-bf16 1 ,
-  coherelabs-command-a-plus-05-2026-w4a4 1
+  Replacement: coherelabs-command-a-plus-05-2026-fp8, coherelabs-command-a-plus-05-2026-bf16,
+  coherelabs-command-a-plus-05-2026-w4a4
 source:
   kind: model_deprecations
   url: https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule
 published_at: 2026-10-28T17:19:29.198Z
-updated_at: 2026-11-05T03:07:42.540Z
+updated_at: 2026-12-31T04:28:14.526Z

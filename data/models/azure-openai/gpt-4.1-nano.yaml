@@ -1,12 +1,13 @@
 model: gpt-4.1-nano
 title: gpt-4.1-nano stops working
 outcome: fails
-shutdown_on: 2028-04-13
+shutdown_on: 2027-04-14
 quote: >-
-  Model: gpt-4.1-nano; Version: 2025-04-14; Training retirement date: No earlier than 2027-04-14 1;
-  Deployment retirement date: 2028-04-13
+  Model: gpt-4.1-nano; Version: 2025-04-14; Lifecycle: Deprecated; Retirement date: 2027-04-14;
+  Replacement: —
 source:
   kind: model_deprecations
-  url: https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-retirements
+  url: >-
+    https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule#azure-openai
 published_at: 2026-10-19T18:50:24.179Z
-updated_at: 2026-11-19T16:49:16.561Z
+updated_at: 2026-12-30T18:25:54.397Z

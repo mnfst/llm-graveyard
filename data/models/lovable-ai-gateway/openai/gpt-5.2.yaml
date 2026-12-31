@@ -1,9 +1,9 @@
 model: openai/gpt-5.2
 title: openai/gpt-5.2 is deprecated
-outcome: fails
-replacement: "Lovable AI Gateway stops serving it: move to another model it lists."
+outcome: redirected
+replacement: Move to openai/gpt-5.6-sol, recommended by Lovable AI Gateway.
 source:
   kind: gateway_models
   url: https://ai.gateway.lovable.dev/v1/models
 published_at: 2026-10-14T20:15:40.770Z
-updated_at: 2026-12-18T13:17:38.018Z
+updated_at: 2026-12-30T23:34:17.741Z

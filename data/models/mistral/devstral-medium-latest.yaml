@@ -1,0 +1,17 @@
+model: devstral-medium-latest
+title: devstral-medium-latest stops working
+outcome: fails
+announced_on: 2026-05-22
+shutdown_on: 2026-07-31
+replacement: "Recommended by Mistral: Mistral Medium 3.5."
+summary: >-
+  On July 31, 2026, Mistral retired model devstral-medium-latest on api.mistral.ai. All API calls
+  using model devstral-medium-latest fail since that date. The retirement was announced on May 22,
+  2026, and the provider no longer serves requests directed to this model identifier.
+migration_guide: Mistral recommends switching to Mistral Medium 3.5 as the replacement model.
+text_by: writer
+source:
+  kind: mistral
+  url: https://docs.mistral.ai/getting-started/models/models_overview/
+published_at: 2026-12-31T02:27:42.346Z
+updated_at: 2026-12-31T05:28:11.895Z

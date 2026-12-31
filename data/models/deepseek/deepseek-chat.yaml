@@ -3,16 +3,14 @@ title: deepseek-chat stops working
 outcome: fails
 announced_on: 2026-04-24
 shutdown_on: 2026-07-24
-replacement: >-
-  Move to deepseek-flash. deepseek-chat, also named, stopped working on 2026-07-24.
-  deepseek-v4-flash, also named, is answered by a newer model already.
+replacement: Move to deepseek-flash. deepseek-v4-flash, also named, is answered by a newer model already.
 summary: >-
-  DeepSeek discontinued the legacy model deepseek-chat on July 24, 2026. Calls specifying model
-  deepseek-chat fail since that date. The retirement was announced on April 24, 2026, alongside
-  deepseek-reasoner.
+  On July 24, 2026, DeepSeek discontinued the model deepseek-chat. API calls that target model
+  deepseek-chat fail since that date. The retirement followed an announcement on April 24, 2026,
+  stating that the legacy model name would be discontinued in three months.
 migration_guide: >-
-  Move to deepseek-flash. The model deepseek-v4-flash is also available and is answered by a newer
-  model already.
+  Move to deepseek-flash instead. The model deepseek-v4-flash is also named and is answered by a
+  newer model already.
 text_by: writer
 quote: >-
   The two legacy API model names, deepseek-chat and deepseek-reasoner, will be discontinued in three
@@ -21,4 +19,4 @@ source:
   kind: archive
   url: https://api-docs.deepseek.com/updates/#date-2026-04-24
 published_at: 2026-10-14T20:16:05.222Z
-updated_at: 2026-11-05T22:49:51.306Z
+updated_at: 2026-12-31T06:27:35.466Z

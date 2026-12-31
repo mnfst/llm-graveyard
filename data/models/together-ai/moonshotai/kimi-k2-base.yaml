@@ -1,14 +1,14 @@
 model: moonshotai/kimi-k2-base
-title: moonshotai/kimi-k2-base stops working
+title: moonshotai/kimi-k2-base is deprecated
 outcome: fails
-shutdown_on: 2026-07-29
 replacement: >-
   moonshotai/kimi-k2.6, named first, stopped working on 2026-08-19. No replacement that holds is
   named yet.
 summary: >-
-  Together AI retired the model moonshotai/kimi-k2-base on July 29, 2026. Calls specifying this
-  model fail since that date. The removal affects any requests directed to model
-  moonshotai/kimi-k2-base on api.together.xyz.
+  Calls targeting model moonshotai/kimi-k2-base fail following its scheduled removal on July 29,
+  2026. Together AI retired this model, and any requests that attempt to invoke model
+  moonshotai/kimi-k2-base fail instead of returning completions. This change affects all traffic
+  directed to the retired model identifier.
 migration_guide: >-
   The initially suggested replacement, moonshotai/kimi-k2.6, stopped working on August 19, 2026. No
   replacement that holds is named yet.
@@ -19,5 +19,6 @@ quote: >-
 source:
   kind: model_deprecations
   url: https://docs.together.ai/docs/deprecations
+shortfall: []
 published_at: 2026-10-19T18:49:51.342Z
-updated_at: 2026-11-05T14:00:05.445Z
+updated_at: 2026-12-31T10:55:05.447Z

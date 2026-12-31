@@ -1,11 +1,19 @@
 model: kimi-k2-0905-preview
-title: kimi-k2-0905-preview is deprecated
+title: kimi-k2-0905-preview stops working
 outcome: fails
+shutdown_on: 2026-05-25
+replacement: Move to kimi-k3.1-pro, recommended by Moonshot AI.
+summary: >-
+  On May 25, 2026, Moonshot AI shut down model kimi-k2-0905-preview. All API calls using model
+  kimi-k2-0905-preview fail since that date. The model was previously listed with a description of
+  deprecated, and requests sent to api.moonshot.ai using this model ID can no longer be processed.
+migration_guide: >-
+  Switch your requests to kimi-k3.1-pro, which is recommended by Moonshot AI as the replacement
+  model.
+text_by: writer
 quote: "Model Name: kimi-k2-0905-preview; Description: Deprecated"
 source:
   kind: model_deprecations
   url: https://platform.kimi.ai/docs/models.md
-shortfall:
-  - no_migration
 published_at: 2026-10-15T08:52:38.493Z
-updated_at: 2026-11-05T06:08:02.191Z
+updated_at: 2026-12-31T06:28:16.397Z

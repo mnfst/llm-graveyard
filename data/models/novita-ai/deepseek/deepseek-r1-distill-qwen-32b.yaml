@@ -1,18 +1,24 @@
 model: deepseek/deepseek-r1-distill-qwen-32b
 title: deepseek/deepseek-r1-distill-qwen-32b stops working
 outcome: fails
-shutdown_on: 2026-01-08
-replacement: Move to deepseek/deepseek-r1-0528, recommended by Novita.
+shutdown_on: 2026-07-01
+replacement: >-
+  Move to deepseek/deepseek-v4.1-flash. deepseek/deepseek-v4-flash, named first, stopped working on
+  2026-10-09.
 summary: >-
-  Calls to model deepseek/deepseek-r1-distill-qwen-32b fail since January 8, 2026. Novita AI retired
-  the model on that date, and requests targeting it no longer succeed.
-migration_guide: Move to deepseek/deepseek-r1-0528, recommended by Novita.
+  On July 1, 2026, the model deepseek/deepseek-r1-distill-qwen-32b was retired from Novita AI. Calls
+  that request model deepseek/deepseek-r1-distill-qwen-32b fail since that date rather than being
+  redirected to a newer version. Systems still configured to use this model identifier no longer
+  receive responses.
+migration_guide: >-
+  Move to deepseek/deepseek-v4.1-flash. The initial replacement model deepseek/deepseek-v4-flash
+  stopped working on October 9, 2026.
 text_by: writer
 quote: >-
-  Deprecated model: deepseek/deepseek-r1-distill-qwen-32b; Recommended alternatives:
-  deepseek/deepseek-r1-0528
+  Model ID: deepseek/deepseek-r1-distill-qwen-32b; Retirement time: Jul 1, 2026, 00:00 UTC;
+  Replacement model: deepseek/deepseek-v4-flash
 source:
   kind: model_index
   url: https://novita.ai/docs/llms-full.txt#deprecation-notice
 published_at: 2026-10-19T18:50:26.292Z
-updated_at: 2026-11-06T17:02:16.199Z
+updated_at: 2026-12-31T05:28:32.172Z
